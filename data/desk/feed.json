@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:49:00Z",
+  "updatedAt": "2026-11-28T17:33:02Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "error": null
     },
     {
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,66 @@
     }
   ],
   "items": [
+    {
+      "id": "f2a099e011c1c",
+      "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:53:20Z",
+      "time": "Sat 11:53 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "ff690522d41e0",
+      "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "publishedAt": "2026-11-28T15:59:08Z",
+      "time": "Sat 10:59 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f7d3195497f80",
+      "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "publishedAt": "2026-11-28T14:06:43Z",
+      "time": "Sat 9:06 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f17c06c34cfb1",
+      "headline": "Putin unveils new nuclear submarine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "publishedAt": "2026-11-28T13:32:51Z",
+      "time": "Sat 8:32 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f68c71e72f025",
+      "headline": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "time": "Sat 7:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f5e3b45232b7c",
       "headline": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
@@ -264,66 +324,6 @@
       "auto": true
     },
     {
-      "id": "f0f5157944871",
-      "headline": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-      "publishedAt": "2026-11-26T16:32:31Z",
-      "time": "Thu 11:32 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f8ea1761187ff",
-      "headline": "Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Traffic-at-Hormuz-Ticks-Up-Despite-Intensified-Attacks.html",
-      "publishedAt": "2026-11-26T16:30:00Z",
-      "time": "Thu 11:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f165bcbb7e7fb",
-      "headline": "Qatari, Egyptian leaders discuss Gaza ‘ceasefire’ and regional security",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/26/qatari-egyptian-leaders-discuss-gaza-ceasefire-and-regional-security?traffic_source=rss",
-      "publishedAt": "2026-11-26T15:45:59Z",
-      "time": "Thu 10:45 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f23beb8491677",
-      "headline": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-      "publishedAt": "2026-11-26T13:31:28Z",
-      "time": "Thu 8:31 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fdae34ef56243",
-      "headline": "Iran Says LNG Carrier Exploded After Hitting a Mine in Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-LNG-Carrier-Exploded-After-Hitting-a-Mine-in-Hormuz.html",
-      "publishedAt": "2026-11-26T12:30:00Z",
-      "time": "Thu 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fb00dbe0f59b5",
       "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
       "source": "CNBC",
@@ -344,6 +344,18 @@
       "time": "Wed 4:56 PM",
       "section": "fed",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f48b477b2161c",
+      "headline": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+      "publishedAt": "2026-11-28T16:00:43Z",
+      "time": "Sat 11:00 AM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -600,18 +612,6 @@
       "auto": true
     },
     {
-      "id": "ffe90579dd7cb",
-      "headline": "Tech sell-off resumes as Nvidia shares drop 5% and Anthropic tumbles below IPO price – as it happened",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates",
-      "publishedAt": "2026-11-24T15:36:28Z",
-      "time": "Tue 10:36 AM",
-      "section": "tech",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f8c1b23211034",
       "headline": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
       "source": "OilPrice",
@@ -633,6 +633,42 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f63690bf133eb",
+      "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T17:11:37Z",
+      "time": "Sat 12:11 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f8f5c2bb3c4c7",
+      "headline": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+      "publishedAt": "2026-11-28T13:24:24Z",
+      "time": "Sat 8:24 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fcb45797b9ddb",
+      "headline": "Argentina fails to block oil drilling off Falkland Islands",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "publishedAt": "2026-11-28T13:22:10Z",
+      "time": "Sat 8:22 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -690,42 +726,6 @@
       "url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
       "publishedAt": "2026-11-27T17:00:00Z",
       "time": "Fri 12:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f84c751ff8ba0",
-      "headline": "Trump backs Iraqi PM’s oil smuggling crackdown",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
-      "publishedAt": "2026-11-27T16:13:07Z",
-      "time": "Fri 11:13 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd00cd442c39f",
-      "headline": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
-      "publishedAt": "2026-11-27T14:30:00Z",
-      "time": "Fri 9:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f975d2fa5b8ad",
-      "headline": "South Sudan Readies Licensing Round to Boost Oil Production",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Sudan-Readies-Licensing-Round-to-Boost-Oil-Production.html",
-      "publishedAt": "2026-11-27T13:30:00Z",
-      "time": "Fri 8:30 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
