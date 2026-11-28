@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:33:02Z",
+  "updatedAt": "2026-11-28T23:40:49Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -576,42 +576,6 @@
       "auto": true
     },
     {
-      "id": "f7d76d723306d",
-      "headline": "Anthropic’s stock just broke below its IPO price for the first time",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-just-broke-below-its-ipo-price-for-the-first-time-5dc82668?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-24T21:46:00Z",
-      "time": "Tue 4:46 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fab2a7a8b9cf8",
-      "headline": "Anthropic closes below $83 IPO price, but analysts are still largely positive",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
-      "publishedAt": "2026-11-24T21:04:03Z",
-      "time": "Tue 4:04 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe90b6f9101c9",
-      "headline": "Anthropic shares fall below IPO price. Traders see even more pain",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
-      "publishedAt": "2026-11-24T19:47:42Z",
-      "time": "Tue 2:47 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f8c1b23211034",
       "headline": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
       "source": "OilPrice",
@@ -640,8 +604,8 @@
       "headline": "Argentina's bid to stop Falklands oil drilling rejected",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T17:11:37Z",
-      "time": "Sat 12:11 PM",
+      "publishedAt": "2026-11-28T18:01:05Z",
+      "time": "Sat 1:01 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
