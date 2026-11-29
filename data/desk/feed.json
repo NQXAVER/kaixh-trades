@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:27:53Z",
+  "updatedAt": "2026-11-29T17:52:04Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "error": null
     },
     {
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "f4dbd09b17e5d",
+      "headline": "Flames rise from burning ship near Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+      "publishedAt": "2026-11-29T12:55:00Z",
+      "time": "Sun 7:55 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f2a099e011c1c",
       "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f165ff4553237",
-      "headline": "The Next Hormuz?",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/The-Next-Hormuz.html",
-      "publishedAt": "2026-11-27T12:30:00Z",
-      "time": "Fri 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fb00dbe0f59b5",
       "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
       "source": "CNBC",
@@ -344,6 +344,18 @@
       "time": "Wed 4:56 PM",
       "section": "fed",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f2df163ed5c0f",
+      "headline": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-29T14:00:00Z",
+      "time": "Sun 9:00 AM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -390,30 +402,6 @@
       "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
       "publishedAt": "2026-11-26T19:41:35Z",
       "time": "Thu 2:41 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f1a4eec36a4d2",
-      "headline": "Spanish economist to become new European Central Bank chief",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/26/spanish-economist-to-become-new-european-central-bank-chief?traffic_source=rss",
-      "publishedAt": "2026-11-26T16:20:54Z",
-      "time": "Thu 11:20 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fddf3a4a008fc",
-      "headline": "New UK-EU treaty has 10-year termination clause",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T15:23:17Z",
-      "time": "Thu 10:23 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -492,54 +480,6 @@
       "auto": true
     },
     {
-      "id": "f200b71628d51",
-      "headline": "Trump’s Latest Tariffs Revive Focus on Pressuring China",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
-      "publishedAt": "2026-11-26T17:03:32Z",
-      "time": "Thu 12:03 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd9d945b64081",
-      "headline": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "publishedAt": "2026-11-26T12:46:55Z",
-      "time": "Thu 7:46 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2749dee13375",
-      "headline": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "publishedAt": "2026-11-26T12:22:25Z",
-      "time": "Thu 7:22 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f1b150b87e0f6",
-      "headline": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-      "publishedAt": "2026-11-26T12:00:22Z",
-      "time": "Thu 7:00 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f030d3962da9a",
       "headline": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
       "source": "CNBC",
@@ -552,14 +492,14 @@
       "auto": true
     },
     {
-      "id": "fad1ee7448dac",
-      "headline": "Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
-      "publishedAt": "2026-11-25T16:05:25Z",
-      "time": "Wed 11:05 AM",
+      "id": "ffceb261c517e",
+      "headline": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-29T12:26:00Z",
+      "time": "Sun 7:26 AM",
       "section": "tech",
-      "impact": "High",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -576,15 +516,15 @@
       "auto": true
     },
     {
-      "id": "f7943da8a237a",
-      "headline": "Oil Jumps Over 2% as Saudi Arabia Downs Drones Over Ras Tanura",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-Over-2-as-Saudi-Arabia-Downs-Drones-Over-Ras-Tanura.html",
-      "publishedAt": "2026-11-25T15:30:00Z",
-      "time": "Wed 10:30 AM",
+      "id": "fc93f4a26dd60",
+      "headline": "Argentina loses bid to stop Falkland oil drilling",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+      "publishedAt": "2026-11-29T15:30:13Z",
+      "time": "Sun 10:30 AM",
       "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -642,42 +582,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-27T20:34:45Z",
       "time": "Fri 3:34 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3c082f6d5d8e",
-      "headline": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
-      "publishedAt": "2026-11-27T17:30:00Z",
-      "time": "Fri 12:30 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6081cdafbdb9",
-      "headline": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
-      "publishedAt": "2026-11-27T17:04:00Z",
-      "time": "Fri 12:04 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f88fd613f64e8",
-      "headline": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-      "publishedAt": "2026-11-27T17:00:00Z",
-      "time": "Fri 12:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
