@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "grok": {
+    "date": "2026-11-29",
+    "at": "2026-11-29T12:29:33Z",
+    "pulse": "NQ heads into the 6 PM ET Sunday reopen leaning lower as IRGC-claimed mine strikes on two Hormuz tankers and Houthi hits on Saudi energy sites add oil risk to the S&P's 5th straight losing week, with only flat weekend tape and no new Trump shock offsetting it.",
+    "bias": "risk-off — Hormuz/Saudi energy headlines keep a CL bid and pressure NQ, with Section 301 tariff headlines and the Fed's AI-commitment warning adding to AI-trade fatigue ahead of a data week and Dec 9 FOMC hike risk.",
+    "items": [
+      "@FirstSquawk (~5:57 AM ET): IRGC Navy says two oil tankers hit naval mines in the Strait of Hormuz, one a supertanker with 2M+ bbl; CENTCOM disputes earlier Iranian claims — Bearish NQ",
+      "X News (~6:49 AM ET): Satellite images show heavy flaring at Saudi Ghawar after Houthi strikes; Saudis intercept missiles aimed at Riyadh and the Eastern Province — Bearish NQ",
+      "@unusual_whales (~11:02 PM ET Sat): US preparing Section 301 tariffs on China, the EU and 14 other economies (USTR proposal: China 20% up to 40%, Vietnam up to 35%, EU/Japan 15%) — Bearish NQ",
+      "X News (~5:44 AM ET): Fed Financial Stability Report flags $3T+ in unstarted data-center leases and AI guarantees at AMZN, GOOGL, AVGO, META, MSFT, NVDA, ORCL — Bearish NQ",
+      "@unusual_whales (~12:03 AM ET): SpaceX and Tesla pick five directors to lead merger talks, deal could come in December — Mixed NQ"
+    ],
+    "trump": "No new market-moving Trump posts overnight. His administration is preparing Section 301 tariffs on China, the EU and 14 other economies (via @unusual_whales, 11:02 PM ET Sat), and Commerce Sec. Lutnick urged investors to trust Trump amid the market slide.",
+    "watch": "Sun 6 PM ET CME reopen: CL/NQ reaction to Hormuz mine strikes and Saudi energy hits; Tue Dec 1 10 AM ET ISM Mfg; Tue Dec 1 AMC MRVL (4:30 PM call), OKTA; Wed Dec 2 ADP + AMC CRM, SNOW; Fri Dec 4 8:30 AM NFP; Dec 9 FOMC (hike risk) + AVGO AMC.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-11-29T12:01:08Z",
+        "pulse": "NQ and ES face pressure into the Sunday reopen from Hormuz tanker mine incidents and IRGC claims elevating oil risk, after the S&P's worst week since the Iran war began with a 5th straight loss, while the AI trade shows cracks amid persistent FOMC hike pricing for Dec 9.",
+        "bias": "risk-off — geopolitical oil risk from Iran/Hormuz dominates and weighs on equities after multi-week losses, only partly offset by residual AI resilience and flat weekend tape.",
+        "items": [
+          "MarketNewsFeed (~7:00 AM ET): Hormuz tanker incidents raise energy risk — Iran’s IRGC says two oil tankers hit mines; Saudi-Houthi strikes intensify",
+          "Willie Von Anders (~7:00 AM ET): The wheels are coming off the AI trade",
+          "MarketNewsFeed (~7:00 AM ET): Weekend markets mostly flat; U.S. stocks to go 23-hour trading from Dec. 6",
+          "yadigarcapital (~7:00 AM ET): Critical data week ahead of Dec 9 FOMC; NFP on Dec 4 key for rate path and risk assets",
+          "Web reports (~overnight): S&P 500 closes out its worst week since the Iran war started and its 5th losing week in a row"
+        ],
+        "trump": "none",
+        "watch": "Sunday 6 PM ET futures reopen for Hormuz/oil reaction and any OPEC+ update; data week into ISM, ADP, Dec 4 NFP; Dec 9 FOMC with hike expectations elevated.",
+        "forSite": []
+      },
+      {
+        "at": "2026-11-29T12:29:33Z",
+        "pulse": "NQ heads into the 6 PM ET Sunday reopen leaning lower as IRGC-claimed mine strikes on two Hormuz tankers and Houthi hits on Saudi energy sites add oil risk to the S&P's 5th straight losing week, with only flat weekend tape and no new Trump shock offsetting it.",
+        "bias": "risk-off — Hormuz/Saudi energy headlines keep a CL bid and pressure NQ, with Section 301 tariff headlines and the Fed's AI-commitment warning adding to AI-trade fatigue ahead of a data week and Dec 9 FOMC hike risk.",
+        "items": [
+          "@FirstSquawk (~5:57 AM ET): IRGC Navy says two oil tankers hit naval mines in the Strait of Hormuz, one a supertanker with 2M+ bbl; CENTCOM disputes earlier Iranian claims — Bearish NQ",
+          "X News (~6:49 AM ET): Satellite images show heavy flaring at Saudi Ghawar after Houthi strikes; Saudis intercept missiles aimed at Riyadh and the Eastern Province — Bearish NQ",
+          "@unusual_whales (~11:02 PM ET Sat): US preparing Section 301 tariffs on China, the EU and 14 other economies (USTR proposal: China 20% up to 40%, Vietnam up to 35%, EU/Japan 15%) — Bearish NQ",
+          "X News (~5:44 AM ET): Fed Financial Stability Report flags $3T+ in unstarted data-center leases and AI guarantees at AMZN, GOOGL, AVGO, META, MSFT, NVDA, ORCL — Bearish NQ",
+          "@unusual_whales (~12:03 AM ET): SpaceX and Tesla pick five directors to lead merger talks, deal could come in December — Mixed NQ"
+        ],
+        "trump": "No new market-moving Trump posts overnight. His administration is preparing Section 301 tariffs on China, the EU and 14 other economies (via @unusual_whales, 11:02 PM ET Sat), and Commerce Sec. Lutnick urged investors to trust Trump amid the market slide.",
+        "watch": "Sun 6 PM ET CME reopen: CL/NQ reaction to Hormuz mine strikes and Saudi energy hits; Tue Dec 1 10 AM ET ISM Mfg; Tue Dec 1 AMC MRVL (4:30 PM call), OKTA; Wed Dec 2 ADP + AMC CRM, SNOW; Fri Dec 4 8:30 AM NFP; Dec 9 FOMC (hike risk) + AVGO AMC.",
+        "forSite": []
+      }
+    ]
+  }
+}

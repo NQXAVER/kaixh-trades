@@ -1,16 +1,7 @@
 {
-  "date": "2026-11-28",
-  "at": "2026-11-29T03:27:53Z",
+  "date": "2026-11-29",
+  "at": "2026-11-29T12:29:33Z",
   "items": [
-    {
-      "ticker": "DE",
-      "company": "Deere & Co. (DE)",
-      "date": "2026-11-25",
-      "when": "BMO",
-      "status": "reported",
-      "sentiment": "Mixed",
-      "why": "FQ4 EPS $3.89 vs $4.03 est miss, net income $1.05B vs $1.08B est, net sales $12.12B; Small Ag & Turf $2.70B vs $2.74B est. Small NQ weight."
-    },
     {
       "ticker": "MRVL",
       "company": "Marvell Technology (MRVL)",
