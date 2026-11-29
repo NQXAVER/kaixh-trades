@@ -1,15 +1,78 @@
 {
-  "at": "2026-11-29T14:29:32Z",
-  "pulse": "NQ and ES enter the Sunday reopen after a strong Friday AI-led rebound that gave the S&P its best week in months, but ongoing Hormuz tanker mine claims and ~95% priced Dec FOMC hike keep the tone cautious.",
-  "bias": "mixed — Friday tech/AI bounce and best weekly gains in months offset by persistent Hormuz oil risk and elevated December hike odds.",
+  "date": "2026-11-29",
+  "at": "2026-11-29T14:35:57Z",
+  "pulse": "NQ sits flat in weekend indications (Nasdaq +0.05%) after its best week in over a year (Nasdaq +6.7%, S&P +5.6%) on the AI/NVDA rebound, but fresh IRGC mine claims on two Hormuz tankers, Houthi strikes on Saudi Ghawar and a US-drone incident near Sirik keep oil risk hanging over the 6 PM reopen.",
+  "bias": "mixed — strong AI-led weekly momentum and a quiet weekend tape offset by escalating Hormuz/Saudi energy headlines, NVDA's Congress scrutiny Dec 1-3 and a ~fully priced Dec 9 FOMC hike.",
   "items": [
-    "@izhewv (~9:27 AM ET): Jensen Huang may miss Nvidia GTC amid Congress questioning on AI exports, governance, and SE Asia server pause",
-    "CNBC (~8:41 AM ET): Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports, keeping Hormuz risk elevated",
-    "@ShadowAIphaX (Sat ~10:36 AM ET): IRGC claims two tankers hit mines near Hormuz; Dec 9 Fed hike ~97% priced; Friday S&P +1.6% Nasdaq +2.3%",
-    "@AI Investor (Fri evening): Black Friday melt-up with SPY +1.62% QQQ +2.69%; best S&P week since April 2025; chips strong",
-    "Bloomberg/Reuters (~overnight): OPEC+ agrees in principle to keep oil output quotas unchanged in Q1 2027 amid Iran disruptions"
+    "X News (~9:34 AM ET): IRGC Navy says a 2M+ bbl supertanker hit a mine north of Oman's Khasab and a second tanker struck one in the eastern Strait of Hormuz — Bearish NQ",
+    "X News (~8:20 AM ET): Iran accuses a US drone of striking a fishing boat near Sirik (Hormozgan) ~3:30 AM; IRGC Navy chief warns on control of the Strait — Bearish NQ",
+    "@FirstSquawk (~8:56 AM ET): Saudi-led coalition strikes Houthi targets as the group vows to hit key ports (CNBC); weekend indications NASDAQ +0.05%, USOIL -0.59% — Mixed NQ",
+    "X News (~9:14 AM ET): NVDA's Jensen Huang faces closed-door House interviews Dec 1, GC Dec 2, public Senate testimony Dec 3 on AI export controls and China ties — Bearish NQ",
+    "X News (~9:26 AM ET): S&P +5.6% / Nasdaq +6.7% for the week, strongest in over a year, led by NVDA and AI leaders after the Nov selloff — Bullish NQ"
   ],
   "trump": "none",
-  "watch": "Sunday 6 PM ET CME futures reopen for reaction to Hormuz/oil headlines; next week ISM manufacturing, NFP Friday Dec 4, and Dec 9 FOMC with hike heavily priced.",
-  "forSite": []
+  "watch": "Sun 6 PM ET CME reopen (Hormuz/Ghawar oil reaction in CL and NQ); Mon Dec 1: ISM Mfg 10 AM ET, Huang closed-door House interviews, MRVL/OKTA AMC; Tue Dec 2: CRM/SNOW AMC; Wed Dec 3: Huang public Senate testimony; Fri Dec 4: NFP 8:30 AM ET; Dec 9 FOMC (hike heavily priced).",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-11-29T12:01:08Z",
+      "pulse": "NQ and ES face pressure into the Sunday reopen from Hormuz tanker mine incidents and IRGC claims elevating oil risk, after the S&P's worst week since the Iran war began with a 5th straight loss, while the AI trade shows cracks amid persistent FOMC hike pricing for Dec 9.",
+      "bias": "risk-off — geopolitical oil risk from Iran/Hormuz dominates and weighs on equities after multi-week losses, only partly offset by residual AI resilience and flat weekend tape.",
+      "items": [
+        "MarketNewsFeed (~7:00 AM ET): Hormuz tanker incidents raise energy risk — Iran’s IRGC says two oil tankers hit mines; Saudi-Houthi strikes intensify",
+        "Willie Von Anders (~7:00 AM ET): The wheels are coming off the AI trade",
+        "MarketNewsFeed (~7:00 AM ET): Weekend markets mostly flat; U.S. stocks to go 23-hour trading from Dec. 6",
+        "yadigarcapital (~7:00 AM ET): Critical data week ahead of Dec 9 FOMC; NFP on Dec 4 key for rate path and risk assets",
+        "Web reports (~overnight): S&P 500 closes out its worst week since the Iran war started and its 5th losing week in a row"
+      ],
+      "trump": "none",
+      "watch": "Sunday 6 PM ET futures reopen for Hormuz/oil reaction and any OPEC+ update; data week into ISM, ADP, Dec 4 NFP; Dec 9 FOMC with hike expectations elevated.",
+      "forSite": []
+    },
+    {
+      "at": "2026-11-29T12:29:33Z",
+      "pulse": "NQ heads into the 6 PM ET Sunday reopen leaning lower as IRGC-claimed mine strikes on two Hormuz tankers and Houthi hits on Saudi energy sites add oil risk to the S&P's 5th straight losing week, with only flat weekend tape and no new Trump shock offsetting it.",
+      "bias": "risk-off — Hormuz/Saudi energy headlines keep a CL bid and pressure NQ, with Section 301 tariff headlines and the Fed's AI-commitment warning adding to AI-trade fatigue ahead of a data week and Dec 9 FOMC hike risk.",
+      "items": [
+        "@FirstSquawk (~5:57 AM ET): IRGC Navy says two oil tankers hit naval mines in the Strait of Hormuz, one a supertanker with 2M+ bbl; CENTCOM disputes earlier Iranian claims — Bearish NQ",
+        "X News (~6:49 AM ET): Satellite images show heavy flaring at Saudi Ghawar after Houthi strikes; Saudis intercept missiles aimed at Riyadh and the Eastern Province — Bearish NQ",
+        "@unusual_whales (~11:02 PM ET Sat): US preparing Section 301 tariffs on China, the EU and 14 other economies (USTR proposal: China 20% up to 40%, Vietnam up to 35%, EU/Japan 15%) — Bearish NQ",
+        "X News (~5:44 AM ET): Fed Financial Stability Report flags $3T+ in unstarted data-center leases and AI guarantees at AMZN, GOOGL, AVGO, META, MSFT, NVDA, ORCL — Bearish NQ",
+        "@unusual_whales (~12:03 AM ET): SpaceX and Tesla pick five directors to lead merger talks, deal could come in December — Mixed NQ"
+      ],
+      "trump": "No new market-moving Trump posts overnight. His administration is preparing Section 301 tariffs on China, the EU and 14 other economies (via @unusual_whales, 11:02 PM ET Sat), and Commerce Sec. Lutnick urged investors to trust Trump amid the market slide.",
+      "watch": "Sun 6 PM ET CME reopen: CL/NQ reaction to Hormuz mine strikes and Saudi energy hits; Tue Dec 1 10 AM ET ISM Mfg; Tue Dec 1 AMC MRVL (4:30 PM call), OKTA; Wed Dec 2 ADP + AMC CRM, SNOW; Fri Dec 4 8:30 AM NFP; Dec 9 FOMC (hike risk) + AVGO AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-11-29T14:29:32Z",
+      "pulse": "NQ and ES enter the Sunday reopen after a strong Friday AI-led rebound that gave the S&P its best week in months, but ongoing Hormuz tanker mine claims and ~95% priced Dec FOMC hike keep the tone cautious.",
+      "bias": "mixed — Friday tech/AI bounce and best weekly gains in months offset by persistent Hormuz oil risk and elevated December hike odds.",
+      "items": [
+        "@izhewv (~9:27 AM ET): Jensen Huang may miss Nvidia GTC amid Congress questioning on AI exports, governance, and SE Asia server pause",
+        "CNBC (~8:41 AM ET): Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports, keeping Hormuz risk elevated",
+        "@ShadowAIphaX (Sat ~10:36 AM ET): IRGC claims two tankers hit mines near Hormuz; Dec 9 Fed hike ~97% priced; Friday S&P +1.6% Nasdaq +2.3%",
+        "@AI Investor (Fri evening): Black Friday melt-up with SPY +1.62% QQQ +2.69%; best S&P week since April 2025; chips strong",
+        "Bloomberg/Reuters (~overnight): OPEC+ agrees in principle to keep oil output quotas unchanged in Q1 2027 amid Iran disruptions"
+      ],
+      "trump": "none",
+      "watch": "Sunday 6 PM ET CME futures reopen for reaction to Hormuz/oil headlines; next week ISM manufacturing, NFP Friday Dec 4, and Dec 9 FOMC with hike heavily priced.",
+      "forSite": []
+    },
+    {
+      "at": "2026-11-29T14:35:57Z",
+      "pulse": "NQ sits flat in weekend indications (Nasdaq +0.05%) after its best week in over a year (Nasdaq +6.7%, S&P +5.6%) on the AI/NVDA rebound, but fresh IRGC mine claims on two Hormuz tankers, Houthi strikes on Saudi Ghawar and a US-drone incident near Sirik keep oil risk hanging over the 6 PM reopen.",
+      "bias": "mixed — strong AI-led weekly momentum and a quiet weekend tape offset by escalating Hormuz/Saudi energy headlines, NVDA's Congress scrutiny Dec 1-3 and a ~fully priced Dec 9 FOMC hike.",
+      "items": [
+        "X News (~9:34 AM ET): IRGC Navy says a 2M+ bbl supertanker hit a mine north of Oman's Khasab and a second tanker struck one in the eastern Strait of Hormuz — Bearish NQ",
+        "X News (~8:20 AM ET): Iran accuses a US drone of striking a fishing boat near Sirik (Hormozgan) ~3:30 AM; IRGC Navy chief warns on control of the Strait — Bearish NQ",
+        "@FirstSquawk (~8:56 AM ET): Saudi-led coalition strikes Houthi targets as the group vows to hit key ports (CNBC); weekend indications NASDAQ +0.05%, USOIL -0.59% — Mixed NQ",
+        "X News (~9:14 AM ET): NVDA's Jensen Huang faces closed-door House interviews Dec 1, GC Dec 2, public Senate testimony Dec 3 on AI export controls and China ties — Bearish NQ",
+        "X News (~9:26 AM ET): S&P +5.6% / Nasdaq +6.7% for the week, strongest in over a year, led by NVDA and AI leaders after the Nov selloff — Bullish NQ"
+      ],
+      "trump": "none",
+      "watch": "Sun 6 PM ET CME reopen (Hormuz/Ghawar oil reaction in CL and NQ); Mon Dec 1: ISM Mfg 10 AM ET, Huang closed-door House interviews, MRVL/OKTA AMC; Tue Dec 2: CRM/SNOW AMC; Wed Dec 3: Huang public Senate testimony; Fri Dec 4: NFP 8:30 AM ET; Dec 9 FOMC (hike heavily priced).",
+      "forSite": []
+    }
+  ]
 }
