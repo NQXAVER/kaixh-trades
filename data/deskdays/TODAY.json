@@ -1,18 +1,18 @@
 {
   "date": "2026-11-29",
   "grok": {
-    "at": "2026-11-29T12:01:08Z",
-    "pulse": "NQ and ES face pressure into the Sunday reopen from Hormuz tanker mine incidents and IRGC claims elevating oil risk, after the S&P's worst week since the Iran war began with a 5th straight loss, while the AI trade shows cracks amid persistent FOMC hike pricing for Dec 9.",
-    "bias": "risk-off — geopolitical oil risk from Iran/Hormuz dominates and weighs on equities after multi-week losses, only partly offset by residual AI resilience and flat weekend tape.",
+    "at": "2026-11-29T14:29:32Z",
+    "pulse": "NQ and ES enter the Sunday reopen after a strong Friday AI-led rebound that gave the S&P its best week in months, but ongoing Hormuz tanker mine claims and ~95% priced Dec FOMC hike keep the tone cautious.",
+    "bias": "mixed — Friday tech/AI bounce and best weekly gains in months offset by persistent Hormuz oil risk and elevated December hike odds.",
     "items": [
-      "MarketNewsFeed (~7:00 AM ET): Hormuz tanker incidents raise energy risk — Iran’s IRGC says two oil tankers hit mines; Saudi-Houthi strikes intensify",
-      "Willie Von Anders (~7:00 AM ET): The wheels are coming off the AI trade",
-      "MarketNewsFeed (~7:00 AM ET): Weekend markets mostly flat; U.S. stocks to go 23-hour trading from Dec. 6",
-      "yadigarcapital (~7:00 AM ET): Critical data week ahead of Dec 9 FOMC; NFP on Dec 4 key for rate path and risk assets",
-      "Web reports (~overnight): S&P 500 closes out its worst week since the Iran war started and its 5th losing week in a row"
+      "@izhewv (~9:27 AM ET): Jensen Huang may miss Nvidia GTC amid Congress questioning on AI exports, governance, and SE Asia server pause",
+      "CNBC (~8:41 AM ET): Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports, keeping Hormuz risk elevated",
+      "@ShadowAIphaX (Sat ~10:36 AM ET): IRGC claims two tankers hit mines near Hormuz; Dec 9 Fed hike ~97% priced; Friday S&P +1.6% Nasdaq +2.3%",
+      "@AI Investor (Fri evening): Black Friday melt-up with SPY +1.62% QQQ +2.69%; best S&P week since April 2025; chips strong",
+      "Bloomberg/Reuters (~overnight): OPEC+ agrees in principle to keep oil output quotas unchanged in Q1 2027 amid Iran disruptions"
     ],
     "trump": "none",
-    "watch": "Sunday 6 PM ET futures reopen for Hormuz/oil reaction and any OPEC+ update; data week into ISM, ADP, Dec 4 NFP; Dec 9 FOMC with hike expectations elevated.",
+    "watch": "Sunday 6 PM ET CME futures reopen for reaction to Hormuz/oil headlines; next week ISM manufacturing, NFP Friday Dec 4, and Dec 9 FOMC with hike heavily priced.",
     "forSite": []
   }
 }
