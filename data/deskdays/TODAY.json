@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-29",
   "grok": {
-    "at": "2026-11-28T03:04:53Z",
-    "pulse": "Black Friday half-day closed with Nasdaq +2.3% to 24130 and S&P +1.6% to 7297 on AI rebound after Thanksgiving, while WTI near $83 and Brent elevated keep a Middle East risk premium amid fully priced December FOMC hike.",
-    "bias": "mixed — strong AI-led equity close and best week since April lean risk-on, but near-certain Dec rate hike, elevated oil from Iran/Hormuz tensions and thin holiday volume cap conviction.",
+    "at": "2026-11-29T12:01:08Z",
+    "pulse": "NQ and ES face pressure into the Sunday reopen from Hormuz tanker mine incidents and IRGC claims elevating oil risk, after the S&P's worst week since the Iran war began with a 5th straight loss, while the AI trade shows cracks amid persistent FOMC hike pricing for Dec 9.",
+    "bias": "risk-off — geopolitical oil risk from Iran/Hormuz dominates and weighs on equities after multi-week losses, only partly offset by residual AI resilience and flat weekend tape.",
     "items": [
-      "@TickerTH (~10:00 PM ET): S&P500 +1.60% Nasdaq100 +2.61% Dow +1.18%; AI stocks lead with MU +7.60% AVGO +3.82% NVDA +0.80% but yields higher on AI capex concerns",
-      "@AliveNhappy (~10:00 PM ET): Stocks close higher Black Friday: S&P +1.6% to 7,297, Nasdaq +2.3% to 24,130, best week since Apr 2025; BTC lags AI rebound",
-      "@bobnews2026 (~10:00 PM ET): Late-night digest S&P 7297.49 (+1.7%) Nasdaq 24129.50 WTI 83.08 (+3.63%)",
-      "@MEBriefNews (~10:00 PM ET): US disabled commercial vessel in Gulf of Oman under Iranian port blockade; Hormuz traffic down 42%, raising energy risk premium",
-      "@fundstrat / Tom Lee (~earlier): Sees best entry point in 18 months for stocks on AI lead and fear extremes despite near-term uncertainty"
+      "MarketNewsFeed (~7:00 AM ET): Hormuz tanker incidents raise energy risk — Iran’s IRGC says two oil tankers hit mines; Saudi-Houthi strikes intensify",
+      "Willie Von Anders (~7:00 AM ET): The wheels are coming off the AI trade",
+      "MarketNewsFeed (~7:00 AM ET): Weekend markets mostly flat; U.S. stocks to go 23-hour trading from Dec. 6",
+      "yadigarcapital (~7:00 AM ET): Critical data week ahead of Dec 9 FOMC; NFP on Dec 4 key for rate path and risk assets",
+      "Web reports (~overnight): S&P 500 closes out its worst week since the Iran war started and its 5th losing week in a row"
     ],
     "trump": "none",
-    "watch": "Weekend Iran/Hormuz blockade and oil response plus Sunday OPEC+; next session tests AI rebound hold versus fully priced Dec 9 FOMC 25bp hike and elevated yields.",
+    "watch": "Sunday 6 PM ET futures reopen for Hormuz/oil reaction and any OPEC+ update; data week into ISM, ADP, Dec 4 NFP; Dec 9 FOMC with hike expectations elevated.",
     "forSite": []
   }
 }
