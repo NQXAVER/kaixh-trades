@@ -2,18 +2,18 @@
   "date": "2026-11-28",
   "grok": {
     "date": "2026-11-28",
-    "at": "2026-11-28T21:37:11Z",
-    "pulse": "Weekend, no session: NQ sits on Friday's strong close (Nasdaq +2.31% to 24,129.50, S&P +1.6% to 7,297.49) but Hormuz escalation (tanker fires, US weighing pulling Gulf forces back) and the Bloomberg NVDA Blackwell-in-Shanghai story lean against it into the 6 PM ET Sunday reopen; in-line Oct PCE and Q3 GDP revised to 4.3% offset somewhat.",
-    "bias": "mixed — Friday's AI-led rally and in-line PCE support risk-on, offset by Hormuz/Iran oil risk (Brent $95.44 Fri, Sunday OPEC+), NVDA China-export headlines, Fed warnings on ~$1T bank/Big Tech AI exposure and crypto in extreme fear.",
+    "at": "2026-11-29T01:33:48Z",
+    "pulse": "Weekend, futures shut until the 6 PM ET Sunday reopen: NQ rests on Friday's AI-led close (Nasdaq +2.31% to 24,129.50; week +6.7%) and Huang's return as NVDA CEO is a tailwind, but fresh Hormuz damage (tanker hit a mine, Houthi missile at Riyadh) plus Sunday's OPEC+ decision keep CL gap risk against it.",
+    "bias": "mixed — NVDA leadership clarity and the strong week support risk-on, offset by Hormuz/Gulf escalation into Sunday's OPEC+ meeting (oil gap-up risk at the reopen) and Fed-hike chatter ahead of Friday's NFP.",
     "items": [
-      "@HormuzReport (~10:46 AM ET): WaPo — US weighing moving Gulf forces to Israel/Jordan after Iranian missile/drone attacks left the Bahrain base nearly empty; CENTCOM (Fri ~7:05 PM) rejects Iran's tanker-seizure claims — Bearish NQ (CL gap-up risk at Sun reopen)",
-      "@jonathanvswan (~8:33 AM ET): Bloomberg — $NVDA Blackwell chips found at a Shanghai data center tied to Huang scandal; Blackwell needs a US license for China — Bearish NQ (NVDA/SOXX headline risk)",
-      "@KobeissiLetter (~12:05 PM ET): Oct US goods trade deficit widens $14.6B to -$149.5B (3rd widest on record), imports +6.1% on AI capex goods — Mixed NQ",
-      "@unusual_whales (~1:01 PM ET): Fed warns biggest US banks have ~$1T exposure to the AI boom; Big Tech holds >$1T in off-balance-sheet leases (~2:01 PM) — Bearish NQ (AI-credit worries)",
-      "@DeItaone (~12:41 PM ET): Trump-backed $WLFI -50% overnight (Reuters); @WatcherGuru (~12:05 PM): BTC Fear & Greed 10, extreme fear — Mixed NQ (crypto-equity sentiment)"
+      "@FirstSquawk (~5:24 PM ET): Iranian Navy — non-compliant oil tanker caught fire after hitting a mine east of the Strait of Hormuz, two tankers turned back to the Gulf; Saudi Civil Defense warning for Buqayq/Al-Ahsa (~5:25 PM) — Bearish NQ (CL gap-up risk Sun)",
+      "@unusual_whales (~6:01 PM ET): Bloomberg — Jensen Huang's 'shock return' at $NVDA; X News (~7:57 PM): Nvidia reinstates Huang as CEO after Trump/Vance intervened — Bullish NQ (removes NVDA leadership overhang)",
+      "@zerohedge (~6:40 PM ET): Goldman — S&P de-rated 25% while earnings up 30%, traders hunting for a 'Warsh put' — Mixed NQ",
+      "X News (~8:25 PM ET): CENTCOM rejects Iran's Hormuz claims (no US tanker seizure, USS Abraham Lincoln unhit); Saudi coalition says it intercepted a Houthi ballistic missile at Riyadh — Bearish NQ (Gulf escalation, oil bid)",
+      "X News (~6:51 PM ET): Nasdaq/NYSE Arca move to 23-hour trading days from Dec 6 (Sun 9 PM to Fri 8 PM ET) — Mixed NQ (more overnight liquidity/headline gaps)"
     ],
-    "trump": "No tariff or Fed news. @WatcherGuru (~2:05 PM ET): Trump says the SEC will soon require \"AI\" to be called \"Super Intelligence\" (headline only). Trump-family crypto WLFI -94% since launch (@WatcherGuru ~2:45 PM). Lutnick: \"You have to trust Donald Trump in the White House. Let him fix it.\"",
-    "watch": "Sun OPEC+ meeting; Sun 6:00 PM ET futures reopen (Hormuz tankers, US Gulf force moves); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 Nasdaq/NYSE Arca 23-hour trading starts; Dec 9 FOMC.",
+    "trump": "No tariff or Fed comments tonight. Trump and VP Vance reportedly intervened to bring Jensen Huang back as NVDA CEO. @WhiteHouse (~6:26 PM ET) touted 'trade deals' from the Philippines/China trip, no specifics.",
+    "watch": "Sun Nov 29 OPEC+ meeting (all day, no fixed time); Sun 6:00 PM ET futures reopen (Hormuz tanker/mine headlines, Houthi strikes); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
     "forSite": [],
     "reports": [
       {
@@ -59,6 +59,21 @@
         ],
         "trump": "No tariff or Fed news. @WatcherGuru (~2:05 PM ET): Trump says the SEC will soon require \"AI\" to be called \"Super Intelligence\" (headline only). Trump-family crypto WLFI -94% since launch (@WatcherGuru ~2:45 PM). Lutnick: \"You have to trust Donald Trump in the White House. Let him fix it.\"",
         "watch": "Sun OPEC+ meeting; Sun 6:00 PM ET futures reopen (Hormuz tankers, US Gulf force moves); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 Nasdaq/NYSE Arca 23-hour trading starts; Dec 9 FOMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-11-29T01:33:48Z",
+        "pulse": "Weekend, futures shut until the 6 PM ET Sunday reopen: NQ rests on Friday's AI-led close (Nasdaq +2.31% to 24,129.50; week +6.7%) and Huang's return as NVDA CEO is a tailwind, but fresh Hormuz damage (tanker hit a mine, Houthi missile at Riyadh) plus Sunday's OPEC+ decision keep CL gap risk against it.",
+        "bias": "mixed — NVDA leadership clarity and the strong week support risk-on, offset by Hormuz/Gulf escalation into Sunday's OPEC+ meeting (oil gap-up risk at the reopen) and Fed-hike chatter ahead of Friday's NFP.",
+        "items": [
+          "@FirstSquawk (~5:24 PM ET): Iranian Navy — non-compliant oil tanker caught fire after hitting a mine east of the Strait of Hormuz, two tankers turned back to the Gulf; Saudi Civil Defense warning for Buqayq/Al-Ahsa (~5:25 PM) — Bearish NQ (CL gap-up risk Sun)",
+          "@unusual_whales (~6:01 PM ET): Bloomberg — Jensen Huang's 'shock return' at $NVDA; X News (~7:57 PM): Nvidia reinstates Huang as CEO after Trump/Vance intervened — Bullish NQ (removes NVDA leadership overhang)",
+          "@zerohedge (~6:40 PM ET): Goldman — S&P de-rated 25% while earnings up 30%, traders hunting for a 'Warsh put' — Mixed NQ",
+          "X News (~8:25 PM ET): CENTCOM rejects Iran's Hormuz claims (no US tanker seizure, USS Abraham Lincoln unhit); Saudi coalition says it intercepted a Houthi ballistic missile at Riyadh — Bearish NQ (Gulf escalation, oil bid)",
+          "X News (~6:51 PM ET): Nasdaq/NYSE Arca move to 23-hour trading days from Dec 6 (Sun 9 PM to Fri 8 PM ET) — Mixed NQ (more overnight liquidity/headline gaps)"
+        ],
+        "trump": "No tariff or Fed comments tonight. Trump and VP Vance reportedly intervened to bring Jensen Huang back as NVDA CEO. @WhiteHouse (~6:26 PM ET) touted 'trade deals' from the Philippines/China trip, no specifics.",
+        "watch": "Sun Nov 29 OPEC+ meeting (all day, no fixed time); Sun 6:00 PM ET futures reopen (Hormuz tanker/mine headlines, Houthi strikes); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
         "forSite": []
       }
     ]
