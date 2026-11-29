@@ -2,18 +2,18 @@
   "date": "2026-11-28",
   "grok": {
     "date": "2026-11-28",
-    "at": "2026-11-29T01:33:48Z",
-    "pulse": "Weekend, futures shut until the 6 PM ET Sunday reopen: NQ rests on Friday's AI-led close (Nasdaq +2.31% to 24,129.50; week +6.7%) and Huang's return as NVDA CEO is a tailwind, but fresh Hormuz damage (tanker hit a mine, Houthi missile at Riyadh) plus Sunday's OPEC+ decision keep CL gap risk against it.",
-    "bias": "mixed — NVDA leadership clarity and the strong week support risk-on, offset by Hormuz/Gulf escalation into Sunday's OPEC+ meeting (oil gap-up risk at the reopen) and Fed-hike chatter ahead of Friday's NFP.",
+    "at": "2026-11-29T03:27:53Z",
+    "pulse": "Next-day setup: NQ comes into the 6 PM ET Sunday reopen on Friday's AI-led high (Nasdaq +2.31%, week +6.7%), but tonight's tape has NVDA doubts (Nomura cuts its 2026 view, a senator questions Trump's role in bringing Huang back) on top of Gulf escalation (Hormuz mine strike, Houthi missile at Riyadh) into Sunday's OPEC+ meeting. Google buying more SpaceX/NVDA compute partly offsets it.",
+    "bias": "mixed — the strong week and AI-compute demand (Google buying more SpaceX compute) support risk-on, offset by oil gap-up risk from Hormuz/Houthi headlines into OPEC+, NVDA estimate cuts and political noise, and cheap Chinese open-weight AI pressuring AI pricing.",
     "items": [
-      "@FirstSquawk (~5:24 PM ET): Iranian Navy — non-compliant oil tanker caught fire after hitting a mine east of the Strait of Hormuz, two tankers turned back to the Gulf; Saudi Civil Defense warning for Buqayq/Al-Ahsa (~5:25 PM) — Bearish NQ (CL gap-up risk Sun)",
-      "@unusual_whales (~6:01 PM ET): Bloomberg — Jensen Huang's 'shock return' at $NVDA; X News (~7:57 PM): Nvidia reinstates Huang as CEO after Trump/Vance intervened — Bullish NQ (removes NVDA leadership overhang)",
-      "@zerohedge (~6:40 PM ET): Goldman — S&P de-rated 25% while earnings up 30%, traders hunting for a 'Warsh put' — Mixed NQ",
-      "X News (~8:25 PM ET): CENTCOM rejects Iran's Hormuz claims (no US tanker seizure, USS Abraham Lincoln unhit); Saudi coalition says it intercepted a Houthi ballistic missile at Riyadh — Bearish NQ (Gulf escalation, oil bid)",
-      "X News (~6:51 PM ET): Nasdaq/NYSE Arca move to 23-hour trading days from Dec 6 (Sun 9 PM to Fri 8 PM ET) — Mixed NQ (more overnight liquidity/headline gaps)"
+      "@zerohedge (~8:45 PM ET): Nomura cuts $NVDA 2026 on a rocky Vera Rubin ramp, bets 2027 on SpaceX (now NVDA's largest customer) and sees a 2028 air pocket — Bearish NQ (NVDA/SOXX)",
+      "@FirstSquawk (~9:03 PM ET): Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh; IRGC says a tanker hit a mine east of Hormuz — Bearish NQ (CL gap-up risk at Sun reopen)",
+      "@FirstSquawk (~9:07 PM ET): Huawei and a Chinese software partner team up on alternatives to US chip-design tools — Bearish NQ (SNPS/CDNS, China decoupling)",
+      "X News (~9:41 PM ET): Google eyes more SpaceX compute; it already pays ~$920M/month for 110K NVDA GPUs through mid-2029 — Bullish NQ (AI capex demand)",
+      "@zerohedge (~10:00 PM ET): China is winning the open-weight AI war as US firms move to models up to 30x cheaper — Bearish NQ (AI monetization/pricing)"
     ],
-    "trump": "No tariff or Fed comments tonight. Trump and VP Vance reportedly intervened to bring Jensen Huang back as NVDA CEO. @WhiteHouse (~6:26 PM ET) touted 'trade deals' from the Philippines/China trip, no specifics.",
-    "watch": "Sun Nov 29 OPEC+ meeting (all day, no fixed time); Sun 6:00 PM ET futures reopen (Hormuz tanker/mine headlines, Houthi strikes); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
+    "trump": "X News (~9:17 PM ET): Sen. Rosen questions Trump's role in reinstating Jensen Huang as NVDA CEO, citing China chip concerns. @FirstSquawk (~9:09 PM ET): ProPublica says the Pentagon is considering a $15B loan to a startup tied to Trump Jr. No tariff or Fed comments.",
+    "watch": "Sun Nov 29 OPEC+ meeting (no fixed time; Brent ~$95-97); Sun 6:00 PM ET futures reopen (Hormuz mines, Houthi/Saudi headlines, NVDA reaction); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
     "forSite": [],
     "reports": [
       {
@@ -74,6 +74,21 @@
         ],
         "trump": "No tariff or Fed comments tonight. Trump and VP Vance reportedly intervened to bring Jensen Huang back as NVDA CEO. @WhiteHouse (~6:26 PM ET) touted 'trade deals' from the Philippines/China trip, no specifics.",
         "watch": "Sun Nov 29 OPEC+ meeting (all day, no fixed time); Sun 6:00 PM ET futures reopen (Hormuz tanker/mine headlines, Houthi strikes); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-11-29T03:27:53Z",
+        "pulse": "Next-day setup: NQ comes into the 6 PM ET Sunday reopen on Friday's AI-led high (Nasdaq +2.31%, week +6.7%), but tonight's tape has NVDA doubts (Nomura cuts its 2026 view, a senator questions Trump's role in bringing Huang back) on top of Gulf escalation (Hormuz mine strike, Houthi missile at Riyadh) into Sunday's OPEC+ meeting. Google buying more SpaceX/NVDA compute partly offsets it.",
+        "bias": "mixed — the strong week and AI-compute demand (Google buying more SpaceX compute) support risk-on, offset by oil gap-up risk from Hormuz/Houthi headlines into OPEC+, NVDA estimate cuts and political noise, and cheap Chinese open-weight AI pressuring AI pricing.",
+        "items": [
+          "@zerohedge (~8:45 PM ET): Nomura cuts $NVDA 2026 on a rocky Vera Rubin ramp, bets 2027 on SpaceX (now NVDA's largest customer) and sees a 2028 air pocket — Bearish NQ (NVDA/SOXX)",
+          "@FirstSquawk (~9:03 PM ET): Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh; IRGC says a tanker hit a mine east of Hormuz — Bearish NQ (CL gap-up risk at Sun reopen)",
+          "@FirstSquawk (~9:07 PM ET): Huawei and a Chinese software partner team up on alternatives to US chip-design tools — Bearish NQ (SNPS/CDNS, China decoupling)",
+          "X News (~9:41 PM ET): Google eyes more SpaceX compute; it already pays ~$920M/month for 110K NVDA GPUs through mid-2029 — Bullish NQ (AI capex demand)",
+          "@zerohedge (~10:00 PM ET): China is winning the open-weight AI war as US firms move to models up to 30x cheaper — Bearish NQ (AI monetization/pricing)"
+        ],
+        "trump": "X News (~9:17 PM ET): Sen. Rosen questions Trump's role in reinstating Jensen Huang as NVDA CEO, citing China chip concerns. @FirstSquawk (~9:09 PM ET): ProPublica says the Pentagon is considering a $15B loan to a startup tied to Trump Jr. No tariff or Fed comments.",
+        "watch": "Sun Nov 29 OPEC+ meeting (no fixed time; Brent ~$95-97); Sun 6:00 PM ET futures reopen (Hormuz mines, Houthi/Saudi headlines, NVDA reaction); Mon Nov 30 Cyber Monday spend; Tue Dec 1 ISM Mfg 10:00 AM ET, MRVL & OKTA AMC; Wed Dec 2 ADP 8:15 AM ET, CRM & SNOW AMC; Fri Dec 4 Nov NFP 8:30 AM ET (~90K est, 4.1% UE); Dec 6 23-hour trading starts; Dec 9 FOMC.",
         "forSite": []
       }
     ]
