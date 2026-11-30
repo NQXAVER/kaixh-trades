@@ -1,15 +1,48 @@
 {
-  "at": "2026-11-30T12:00:43Z",
-  "pulse": "US equity futures rise with Nasdaq leading as the AI trade steadies after a volatile November, while oil ticks higher on persistent Hormuz and Iran risks ahead of Friday's jobs report and a heavily priced December FOMC hike.",
-  "bias": "mixed — AI-led futures bounce and light systematic positioning support risk-on flows, offset by ~99% odds of a December rate hike and ongoing Middle East oil supply threats.",
+  "date": "2026-11-30",
+  "at": "2026-11-30T12:26:37Z",
+  "pulse": "NQ futures ~+1% (~26,970) extending last week's +6.7% Nasdaq rip, led by memory (SNDK ~+7%, MU ~+4% pre) on Kioxia/Nvidia SSD-memory news, offset by NVDA ~-1% pre into Huang's Congress hearings, fresh Israel–Iran strike fears and ~99% odds of a Dec 9 Fed hike.",
+  "bias": "risk-on — AI/memory momentum and light systematic positioning keep dips bought, but Iran/Hormuz headlines, VIX ~23.5 and a near-certain Dec hike cap upside into Friday NFP.",
   "items": [
-    "Reuters (~5:34 AM ET): Wall St futures rise as AI trade steadies; Nasdaq +0.71%, S&P +0.37% awaiting Friday payrolls",
-    "CNBC/markets (~overnight): Nasdaq-100 futures +~1.3%, oil Brent ~$96.4 on Hormuz tanker attacks and Saudi facility concerns",
-    "@salihenergy (~7:00 AM ET): Hormuz incidents continue (tanker struck Nov 28); OPEC+ deferred capacity review; Iran rial beyond 3M/USD",
-    "@neilsethinew (~7:00 AM ET): BofA systematic positioning lowest since May 2025; now models buying in flat or up weeks after CTA risk reduction",
-    "@Andrea_Lisi_CFA (~7:00 AM ET): ~99% priced for Dec hike; Friday NFP consensus +90K after +165K; S&P near 200-day MA"
+    "@alexkoh (~7:22 AM ET): NQ futs +0.96%, ES +0.45%; SNDK +7.3%, MU +4.5% pre, NVDA -1.0% pre; VIX 23.46 — Bullish NQ",
+    "Reuters/X News (~4:24 AM ET): Memory rebound — SNDK +16%, MU ~+8% on Kioxia demo of SSDs expanding Nvidia GPU memory for AI — Bullish NQ",
+    "@DeItaone (~7:05 AM ET): Semafor — US officials fear Israel could launch unilateral strikes on Iran in coming weeks; Trump to Axios (~6:12 AM): 'I did not give Netanyahu the green light' — Bearish NQ",
+    "X News (~7:05 AM ET): CENTCOM destroyed IRGC drone boat in Hormuz; UKMTO tanker struck Nov 28; Iraq mulls quitting OPEC as OPEC+ defers quota decisions to Jun 6 — Mixed NQ",
+    "X News (~7:12 AM ET): BOJ's Ueda signals likely Dec 17-18 hike; Fed Dec 9 hike ~99% priced, DXY ~104 — Bearish NQ"
   ],
-  "trump": "none",
-  "watch": "Friday Dec 4 NFP jobs report for confirmation of resilient growth and its impact on the nearly fully priced Dec 9 FOMC rate hike; ongoing Hormuz risks and month-end rebalancing flows today.",
-  "forSite": []
+  "trump": "Trump to Axios: 'I did not give Netanyahu the green light to attack Iran' and Israel shouldn't attack before a new government is formed; overnight he accused his own Commerce Dept of issuing incorrect growth figures on purpose and wants an investigation.",
+  "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed 10:30 AM; RBRK earnings; NBIS/CRWV Nasdaq-100 cutoff at today's close. Tue: ISM Mfg + JOLTS 10:00 AM, MRVL/CRDO/OKTA AMC. Wed: ADP 8:15 AM, CRM/SNOW AMC. NVDA Huang Congress hearings this week; Fri Dec 4 NFP 8:30 AM; FOMC Dec 9. Iran/Hormuz headlines.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-11-30T12:00:43Z",
+      "pulse": "US equity futures rise with Nasdaq leading as the AI trade steadies after a volatile November, while oil ticks higher on persistent Hormuz and Iran risks ahead of Friday's jobs report and a heavily priced December FOMC hike.",
+      "bias": "mixed — AI-led futures bounce and light systematic positioning support risk-on flows, offset by ~99% odds of a December rate hike and ongoing Middle East oil supply threats.",
+      "items": [
+        "Reuters (~5:34 AM ET): Wall St futures rise as AI trade steadies; Nasdaq +0.71%, S&P +0.37% awaiting Friday payrolls",
+        "CNBC/markets (~overnight): Nasdaq-100 futures +~1.3%, oil Brent ~$96.4 on Hormuz tanker attacks and Saudi facility concerns",
+        "@salihenergy (~7:00 AM ET): Hormuz incidents continue (tanker struck Nov 28); OPEC+ deferred capacity review; Iran rial beyond 3M/USD",
+        "@neilsethinew (~7:00 AM ET): BofA systematic positioning lowest since May 2025; now models buying in flat or up weeks after CTA risk reduction",
+        "@Andrea_Lisi_CFA (~7:00 AM ET): ~99% priced for Dec hike; Friday NFP consensus +90K after +165K; S&P near 200-day MA"
+      ],
+      "trump": "none",
+      "watch": "Friday Dec 4 NFP jobs report for confirmation of resilient growth and its impact on the nearly fully priced Dec 9 FOMC rate hike; ongoing Hormuz risks and month-end rebalancing flows today.",
+      "forSite": []
+    },
+    {
+      "at": "2026-11-30T12:26:37Z",
+      "pulse": "NQ futures ~+1% (~26,970) extending last week's +6.7% Nasdaq rip, led by memory (SNDK ~+7%, MU ~+4% pre) on Kioxia/Nvidia SSD-memory news, offset by NVDA ~-1% pre into Huang's Congress hearings, fresh Israel–Iran strike fears and ~99% odds of a Dec 9 Fed hike.",
+      "bias": "risk-on — AI/memory momentum and light systematic positioning keep dips bought, but Iran/Hormuz headlines, VIX ~23.5 and a near-certain Dec hike cap upside into Friday NFP.",
+      "items": [
+        "@alexkoh (~7:22 AM ET): NQ futs +0.96%, ES +0.45%; SNDK +7.3%, MU +4.5% pre, NVDA -1.0% pre; VIX 23.46 — Bullish NQ",
+        "Reuters/X News (~4:24 AM ET): Memory rebound — SNDK +16%, MU ~+8% on Kioxia demo of SSDs expanding Nvidia GPU memory for AI — Bullish NQ",
+        "@DeItaone (~7:05 AM ET): Semafor — US officials fear Israel could launch unilateral strikes on Iran in coming weeks; Trump to Axios (~6:12 AM): 'I did not give Netanyahu the green light' — Bearish NQ",
+        "X News (~7:05 AM ET): CENTCOM destroyed IRGC drone boat in Hormuz; UKMTO tanker struck Nov 28; Iraq mulls quitting OPEC as OPEC+ defers quota decisions to Jun 6 — Mixed NQ",
+        "X News (~7:12 AM ET): BOJ's Ueda signals likely Dec 17-18 hike; Fed Dec 9 hike ~99% priced, DXY ~104 — Bearish NQ"
+      ],
+      "trump": "Trump to Axios: 'I did not give Netanyahu the green light to attack Iran' and Israel shouldn't attack before a new government is formed; overnight he accused his own Commerce Dept of issuing incorrect growth figures on purpose and wants an investigation.",
+      "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed 10:30 AM; RBRK earnings; NBIS/CRWV Nasdaq-100 cutoff at today's close. Tue: ISM Mfg + JOLTS 10:00 AM, MRVL/CRDO/OKTA AMC. Wed: ADP 8:15 AM, CRM/SNOW AMC. NVDA Huang Congress hearings this week; Fri Dec 4 NFP 8:30 AM; FOMC Dec 9. Iran/Hormuz headlines.",
+      "forSite": []
+    }
+  ]
 }
