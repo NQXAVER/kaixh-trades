@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "grok": {
-    "at": "2026-11-29T14:29:32Z",
-    "pulse": "NQ and ES enter the Sunday reopen after a strong Friday AI-led rebound that gave the S&P its best week in months, but ongoing Hormuz tanker mine claims and ~95% priced Dec FOMC hike keep the tone cautious.",
-    "bias": "mixed — Friday tech/AI bounce and best weekly gains in months offset by persistent Hormuz oil risk and elevated December hike odds.",
+    "at": "2026-11-30T12:00:43Z",
+    "pulse": "US equity futures rise with Nasdaq leading as the AI trade steadies after a volatile November, while oil ticks higher on persistent Hormuz and Iran risks ahead of Friday's jobs report and a heavily priced December FOMC hike.",
+    "bias": "mixed — AI-led futures bounce and light systematic positioning support risk-on flows, offset by ~99% odds of a December rate hike and ongoing Middle East oil supply threats.",
     "items": [
-      "@izhewv (~9:27 AM ET): Jensen Huang may miss Nvidia GTC amid Congress questioning on AI exports, governance, and SE Asia server pause",
-      "CNBC (~8:41 AM ET): Saudi-led coalition strikes Houthi targets as Iran-backed group vows to hit key ports, keeping Hormuz risk elevated",
-      "@ShadowAIphaX (Sat ~10:36 AM ET): IRGC claims two tankers hit mines near Hormuz; Dec 9 Fed hike ~97% priced; Friday S&P +1.6% Nasdaq +2.3%",
-      "@AI Investor (Fri evening): Black Friday melt-up with SPY +1.62% QQQ +2.69%; best S&P week since April 2025; chips strong",
-      "Bloomberg/Reuters (~overnight): OPEC+ agrees in principle to keep oil output quotas unchanged in Q1 2027 amid Iran disruptions"
+      "Reuters (~5:34 AM ET): Wall St futures rise as AI trade steadies; Nasdaq +0.71%, S&P +0.37% awaiting Friday payrolls",
+      "CNBC/markets (~overnight): Nasdaq-100 futures +~1.3%, oil Brent ~$96.4 on Hormuz tanker attacks and Saudi facility concerns",
+      "@salihenergy (~7:00 AM ET): Hormuz incidents continue (tanker struck Nov 28); OPEC+ deferred capacity review; Iran rial beyond 3M/USD",
+      "@neilsethinew (~7:00 AM ET): BofA systematic positioning lowest since May 2025; now models buying in flat or up weeks after CTA risk reduction",
+      "@Andrea_Lisi_CFA (~7:00 AM ET): ~99% priced for Dec hike; Friday NFP consensus +90K after +165K; S&P near 200-day MA"
     ],
     "trump": "none",
-    "watch": "Sunday 6 PM ET CME futures reopen for reaction to Hormuz/oil headlines; next week ISM manufacturing, NFP Friday Dec 4, and Dec 9 FOMC with hike heavily priced.",
+    "watch": "Friday Dec 4 NFP jobs report for confirmation of resilient growth and its impact on the nearly fully priced Dec 9 FOMC rate hike; ongoing Hormuz risks and month-end rebalancing flows today.",
     "forSite": []
   }
 }
