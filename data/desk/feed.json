@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:16:46Z",
+  "updatedAt": "2026-11-30T03:32:01Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f50ef17fdfa12",
+      "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "publishedAt": "2026-11-30T02:34:00Z",
+      "time": "Sun 9:34 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f4dbd09b17e5d",
       "headline": "Flames rise from burning ship near Strait of Hormuz",
       "source": "Al Jazeera",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f055dfdf0eb36",
-      "headline": "Kyiv offers Black Sea ceasefire, as Putin expands Russia’s navy",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-      "publishedAt": "2026-11-27T17:44:33Z",
-      "time": "Fri 12:44 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "fb00dbe0f59b5",
       "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
       "source": "CNBC",
@@ -392,6 +392,18 @@
       "time": "Thu 1:27 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa03503d43658",
+      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "publishedAt": "2026-11-30T03:26:34Z",
+      "time": "Sun 10:26 PM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
