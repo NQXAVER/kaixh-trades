@@ -1,0 +1,65 @@
+{
+ "date": "2026-11-30",
+ "entryUrl": "https://app.notion.com/42860e8f5c45800d8b58e755d5b97907",
+ "summary": "You kept the lockout with real money: no live account touched, Account set to 'Day OFF', and the only fills are on TradingView Paper Trading. The read was good. Your pre-market said 'i still wanna see longs comin today' after PDH/PWH were taken overnight, and the paper long off EQ ran to 27,072, about 0.9R into your 1RR target. What worries me is the TALK, not the trade. Five days after Nov 25 ('risked super heavy… tilted so hard') you're practicing 'risk heavy to build my buffer' because a video said to stop being scared. Paper is the right place to test that, but one paper win is not proof of concept.",
+ "trade": "Long · NY-AM (~9:35-9:58 AM ET) · Paper (Day OFF, lockout) · Win · 2 @ 27,020.63 avg, stop ~26,961.75 (1-min low that rejected EQ, ~59 pts), target 27,078.25 (1RR) · exits 1 @ 27,016.75 (scratch) and 1 @ 27,072.00 (~0.9R)",
+ "rule": "Tuesday, Dec 1: if you go live, post your plan and risk-settings screenshot by hand in the pair channel before 9:30 AM ET (SYNDICATOR is still down), use your normal fixed risk with no 'heavy' sizing, take max 2 trades, and keep the 'buffer' size on paper until you have 20 logged paper trades at 1R.",
+ "screenshots": [
+  {
+   "label": "Execution 1 · 1min NQ + ES (9:58 AM)",
+   "feedback": "TradingView Paper Trading. Long box: entry 27,020, target 27,078.25, stop ~26,961.75 under the 1-min low that held EQ (fib 0.5) after the NYAM low. Fills: buy 2 @ 27,020.63, sell 1 @ 27,016.75 (about 4 pts below entry, so a scratch, not a partial), sell 1 @ 27,072.00, just under the NYAM high and 6 pts short of target. By 9:58 price was already back at 26,979.50, so taking it off near the high was right. Scaling out at break-even on half halves the 1R you said you were practicing. Decide before entry whether you hold both to target or not."
+  },
+  {
+   "label": "TimeFrame 1 · Daily ES/NQ (9:16 AM)",
+   "feedback": "NQ is bouncing off the late-Nov low into PD-H with PD-EQ and PD-L marked below. That supports a bullish day as long as PD-EQ holds. It fits your 'doubt we will dump to PDL' read."
+  },
+  {
+   "label": "TimeFrame 2 · 4h ES/NQ (9:16 AM)",
+   "feedback": "The magenta line on NQ marks the 4h high above PD-H, the 'wick at the 4hr above' you wanted. ES sits at its PD-H. This is a clear higher-timeframe draw for longs."
+  },
+  {
+   "label": "TimeFrame 3 · 1h ES/NQ (9:17 AM)",
+   "feedback": "NQ is pulling back from the overnight high toward PD-H with a small red zone marked on the retest. Both indices are above PD-H/PD-EQ, which supports a buy-the-dip bias rather than a short."
+  },
+  {
+   "label": "TimeFrame 4 · 15m ES/NQ (9:17 AM)",
+   "feedback": "Asia and London highs and lows are labelled. NQ dropped under LO.L into the red zone just above PD-H and D OPEN, and ES dipped toward D OPEN. This is the discount area you wanted longs from."
+  },
+  {
+   "label": "TimeFrame 5 · 5m ES/NQ (9:17 AM)",
+   "feedback": "Both ES and NQ show two lows with a pink line, and the red box sits on PD-H at about 26,870-26,915. This was a good pre-open map. The actual entry came later off the NYAM retrace to EQ, not from this box, so note that the plan zone and the trigger were different places."
+  }
+ ],
+ "good": [
+  "You honored the lockout: no live or funded account traded, and Gmail shows no prop-firm purchase despite Cyber Monday offers from Alpha Funded and Topstep landing today.",
+  "Your directional read was right. You expected longs after PDH/PWH were taken overnight, and the long worked.",
+  "The stop has a clear structural reason (the 1-min low that rejected EQ) and a defined 1RR target, instead of a 200-pt stop like Nov 25.",
+  "Bias screenshots were up by 9:16-9:18 AM ET, before the open, and the paper fill came after the NY open, not in Asia."
+ ],
+ "fix": [
+  "Pre-market said 'Wont be trading just viewing', then you took a trade. It was paper, but log it as Account 'Paper' rather than 'Day OFF' so the calendar's W isn't read as a live win.",
+  "'Risk heavy to build my buffer' is the exact mindset that ended Nov 25 red after you 'risked super heavy'. One paper win doesn't make it a proof of concept.",
+  "Half the position was closed at 27,016.75, below entry, so the 'Win' was really about +47 points on one contract, not a clean 1R on two.",
+  "There's no Morning Check-in or EOD card again (SYNDICATOR has been down since Nov 24), and the 10:04 AM 'xavier Journal' post ('not trading only paper') has no plan or screenshot."
+ ],
+ "questions": [
+  {
+   "q": "On Nov 25 you wrote 'risked super heavy… still left the day red'. Today you wrote 'i risked heavy to build my buffer'. What specifically is different now that makes heavy size safe for you, apart from a mentor video?"
+  },
+  {
+   "q": "You sold half at 27,016.75, below your 27,020.63 entry, while practicing 1RR. What made you cut that contract, and would you do the same with $500 on the line?"
+  },
+  {
+   "q": "Your mentor said to size up 'once we have proof of concept on our own trading an discipline'. How many logged trades, at what rule-follow rate, would count as proof for you?"
+  }
+ ],
+ "discord": {
+  "chartsOpened": "No SYNDICATOR Morning Check-in card today, so there's no charts-opened time. The bot hasn't posted any card since Nov 24 at 10:35 PM ET. Your TradingView bias screenshots are timestamped 9:16-9:18 AM ET.",
+  "plan": "No morning plan posted in the pair channel. Your only messages were at 8:51 AM ET ('anddd we're back bro…') and 8:53 AM ET ('it definitely helped me out alot im back better than ever').",
+  "risk": "No risk-settings screenshot posted today. Only paper was traded, so no real risk was taken.",
+  "eod": "No End of Day card for Nov 30 as of ~4:15 PM ET. SYNDICATOR is still down.",
+  "match": "Mostly consistent. Discord says 'not trading only paper' and Notion shows a paper long with Account 'Day OFF'. But 'back better than ever' at 8:53 AM sits awkwardly next to a TALK about risking heavy, and Bibz hasn't posted today.",
+  "journalChannel": "'xavier Journal' post at 10:04 AM ET: '11/30/26 - not trading only paper'. No screenshot and no plan attached. The previous post was Nov 25 at 11:06 AM ET."
+ },
+ "reviewedAt": "2026-11-30T21:11:24.838Z"
+}
