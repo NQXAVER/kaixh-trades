@@ -1,18 +1,18 @@
 {
   "date": "2026-11-30",
   "grok": {
-    "at": "2026-11-30T14:33:52Z",
-    "pulse": "NQ and ES open higher with Nasdaq leading ~0.7% as the AI/memory trade steadies into November's final session, oil edges up on Iran/Hormuz risks, and attention turns to today's PMI data plus Friday's NFP ahead of a fully priced Dec FOMC hike.",
-    "bias": "risk-on — AI rebound and futures bounce keep dips bought after last week's recovery, but elevated VIX, NVDA pressure into Huang hearings, and near-certain December rate hike cap upside.",
+    "at": "2026-11-30T21:27:59Z",
+    "pulse": "Nasdaq leads a tech/AI-driven rebound with NQ futures +1.3% and ES +0.7% into the close of November's final session, oil firm near $84 on Iran risks, while a fully priced December FOMC hike looms.",
+    "bias": "mixed — tech-led risk-on bounce after rough November, but Fed hike priced next week, NVDA lag, and Iran/Israel headlines keep upside capped.",
     "items": [
-      "@finsquawk_ (~9:33 AM ET): NASDAQ UP 161.48 POINTS OR 0.67% AT 24,290.98 AFTER MARKET OPEN; S&P +0.54%, DOW +0.49% — Bullish NQ",
-      "@TradingTit18796 (~9:33 AM ET): US stock futures higher as AI trade steadies into November's final session; Nasdaq leading gains after last week's rebound; Friday jobs key for Fed path",
-      "@tridenthodl (~9:31 AM ET): AI STOCKS FIGHTING BACK; Nasdaq futures nearly +1% as AI trade steadies after brutal November; NVDA remains under pressure ~-37% from Oct highs",
-      "@zerohedge (~9:32 AM ET): Key Events This Week: Jobs, ISMs, And Jensen Testifies",
-      "@GPTraderCo (~8:14 AM ET): Risk-on open with Nasdaq leading but bigger trend still lower; treating as bounce inside downtrend; oil up ~1.5% after OPEC+ held"
+      "@116sbz (~4:27 PM ET): AI rebound rolls on as Alphabet +7% and cyber stocks lead; many see Santa Claus rally but Fed hike fully priced for next week",
+      "@DJPropFirms (~1:12 PM ET): NQ leading +1.2% while ES +0.6%, YM/RTY flat; tech rebound from last week still the main story, crude higher",
+      "@andrewmoe (~11:01 AM ET): NQ futures +1.05% widening gap vs ES +0.42%; semiconductors driving selective strength",
+      "@s2funcensored (~4:27 PM ET): Trump told Axios Israel should not launch new strikes on Iran until a new Israeli government is formed",
+      "@OWBuilder (~4:27 PM ET): Close: narrow tech-led rally; Nasdaq 100 +1.09%, S&P +0.41%, Russell -0.13%"
     ],
-    "trump": "none",
-    "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed mfg 10:30 AM; NBIS/CRWV Nasdaq-100 inclusion cutoff at close. Tue: ISM Mfg + JOLTS, Huang closed-door. Wed: ADP, CRM/SNOW AMC. Thu: Huang Senate hearing. Fri Dec 4: NFP 8:30 AM (est ~90k). FOMC Dec 9. Iran/Hormuz headlines.",
+    "trump": "Trump told Axios that Israel should not launch any new strikes on Iran until a new Israeli government is formed; Netanyahu frustrated by hesitation.",
+    "watch": "Tue: ISM Manufacturing PMI + JOLTS; Huang meetings/testimony this week; Fri Dec 4 NFP; FOMC Dec 8-9 with hike fully priced; oil/Iran/Hormuz headlines; whether NQ holds lead.",
     "forSite": []
   }
 }
