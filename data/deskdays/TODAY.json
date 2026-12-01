@@ -1,18 +1,18 @@
 {
   "date": "2026-12-01",
   "grok": {
-    "at": "2026-12-01T12:01:00Z",
-    "pulse": "US equity futures rise modestly to open December as AI-linked shares extend their recovery after November's selloff, with oil climbing on Iran/Hormuz and Saudi-Houthi tensions ahead of today's ISM/JOLTS data and Jensen Huang hearings, while markets price ~95% odds of a Dec FOMC rate hike.",
-    "bias": "mixed — AI-led futures bounce and semis strength support risk-on flows, offset by rising crude on Middle East escalation, NVDA stake speculation and congressional scrutiny, and a near-certain December rate hike.",
+    "at": "2026-12-01T14:34:26Z",
+    "pulse": "NQ and ES futures hold premarket gains of ~0.5-1% as the AI rebound continues with NVDA leading on Trump stake speculation and Huang's testimony, but oil surge on Hormuz tanker incidents and 10Y at 5% keep the tone mixed ahead of 10AM ISM/JOLTS.",
+    "bias": "mixed — AI-led equity bid and NVDA strength support risk-on flows, offset by rising crude on Iran/Hormuz risks and elevated yields ahead of key data.",
     "items": [
-      "Reuters/Benzinga (~5:30 AM ET): Futures up Dow +0.13%, S&P +0.24%, Nasdaq +0.2%; AI shares rebound, AMD +1.3%, Broadcom +2.2% — Bullish NQ",
-      "Newsquawk (~6:05 AM ET): Trump seriously considering US equity stake in NVDA (Semafor); NQ Dec +0.6%, ES +0.5%, WTI +1.3%, Brent +1.4% — Mixed NQ",
-      "Gate Lordan (~7:00 AM ET): US futures higher awaiting JOLTS/ISM, Huang hearings; NVDA +3.11% pre, oil rises on Saudi-Houthi/Hormuz risks — Bullish NQ",
-      "AlphaBriefing (~6:58 AM ET): S&P futures +0.7%, Nasdaq 100 +0.9%; Brent ~$91.65/WTI ~$82.40 on Hormuz risks, Nvidia anchoring tech rebound — Bullish NQ",
-      "VolSight (~7:00 AM ET): NQ futures lagging ES by nearly 0.4% into open; Europe's tech-light rally lifting ES, dealers long gamma on SPY — Mixed NQ"
+      "@RonenTzirin (~9:33 AM ET): Nasdaq 100 futures +0.5%, S&P +0.5%; 10Y at 5.01%, oil up 3.8% to $85.5; Huang testifies today — Mixed NQ",
+      "@ozzy_livin (~8:46 AM ET): $ES +0.7% + $NQ +0.9% as AI trade steadies; Oil +1.4% Brent $91.67 after three tankers struck mines in Strait of Hormuz; Huang faces lawmakers — Mixed NQ",
+      "@FonsieTrader (~7:31 AM ET): Nasdaq futures +1.10%; FedWatch 94.6% odds of December rate HIKE; NVDA +4.6% on stake/deals reports — Bullish NQ",
+      "@0XZX (~3:02 AM ET): S&P 500 futures +0.6%, Nasdaq +1.0%; AI trade extends Friday's rebound — Bullish NQ",
+      "@quantalg0 (~7:04 PM ET prior): risk-on tone holding in equities, $NQ towards 27,156 near highs after recovery; oil struggling — Bullish NQ"
     ],
-    "trump": "Semafor reports Trump is seriously considering a US government equity stake in Nvidia (similar to prior Intel move); senior White House officials say comments should be taken seriously, but idea not yet raised with the company. NVDA shares up pre-market on the news.",
-    "watch": "Today Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang closed-door House interview on export controls/China business; AMC earnings MRVL, CRWD, OKTA, MDB, CRDO. Fri Dec 4 NFP; FOMC Dec 9 with ~95% odds of 25bp hike. Ongoing oil/Iran/Hormuz/Saudi-Houthi headlines and whether AI rebound holds into data.",
+    "trump": "Floating/considering US government equity stake in Nvidia (Semafor reports circulating); Huang testifying denying restricted chip sales to China and no sensitive info shared.",
+    "watch": "10:00 AM ET ISM Manufacturing PMI + JOLTS job openings; whether NQ holds the AI/NVDA-led gap amid oil and 10Y pressures; AMC earnings (MRVL, CRWD, OKTA, MDB); Iran/Hormuz tanker and de-escalation headlines; FOMC Dec 8-9 with high hike odds; Fri NFP.",
     "forSite": []
   }
 }
