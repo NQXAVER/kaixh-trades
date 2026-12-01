@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "at": "2026-12-01T14:26:45Z",
+  "at": "2026-12-01T21:33:51Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -17,40 +17,48 @@
       "company": "Credo Technology (CRDO)",
       "date": "2026-12-01",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "AI connectivity/semis name; read-through for AI networking alongside MRVL"
+      "status": "reported",
+      "reaction": "~-8% AH",
+      "sentiment": "Bearish",
+      "why": "Rev $540.2M (+101.5% YoY) beat the high end of guide and next-qtr rev guided up ~20%, but GM guide lowered to 65-67% vs 67.6%"
     },
     {
       "ticker": "CRWD",
       "company": "CrowdStrike (CRWD)",
       "date": "2026-12-01",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "FQ3 FY27 results Dec 1 (date per CrowdStrike IR); cyber/software bellwether for NQ."
+      "status": "reported",
+      "sentiment": "Mixed",
+      "why": "Rev $1.58B (+28%) beat by ~2%, record net new ARR $419M; also announced all-stock deal to acquire Zscaler (~$43.9B, per X posts) — AH reaction not yet confirmed"
     },
     {
       "ticker": "MDB",
       "company": "MongoDB (MDB)",
       "date": "2026-12-01",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 results Dec 1 after the close; AI data/database software read."
+      "status": "reported",
+      "sentiment": "Bullish",
+      "why": "Rev $781.7M vs ~$762M est, adj EPS $1.68 vs $1.61 beat; Atlas +29%; Q4 rev guide $814-819M above consensus, FY guide raised to $3.06B high end"
     },
     {
       "ticker": "MRVL",
       "company": "Marvell Technology (MRVL)",
       "date": "2026-12-01",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "FQ3 results Dec 1 AMC (consensus EPS ~$1.10, rev ~$3.15B per MarketBeat); AI custom silicon/semis read."
+      "status": "reported",
+      "reaction": "~-3% AH",
+      "sentiment": "Mixed",
+      "why": "Q3 rev $3.16B (+52% YoY) / adj EPS $1.11 in line; Q4 guide $3.90B vs ~$3.75B est, EPS ~$1.47 vs $1.37; DC sales seen more than doubling YoY; Lumentum deal announced; stock slipped AH anyway"
     },
     {
       "ticker": "OKTA",
       "company": "Okta (OKTA)",
       "date": "2026-12-01",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 FY27 results Dec 1 AMC (consensus EPS ~$0.93 per TradingView); cyber/software read."
+      "status": "reported",
+      "reaction": "~-10% AH",
+      "sentiment": "Bearish",
+      "why": "Rev $834M vs $816M est, adj EPS $1.04 vs $0.93 beat and FY raised, but Q4 EPS guide $0.97-0.99 vs ~$1.03 est missed"
     },
     {
       "ticker": "CRM",
