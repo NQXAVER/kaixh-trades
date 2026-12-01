@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-01T14:34:26Z",
-  "pulse": "NQ and ES futures hold premarket gains of ~0.5-1% as the AI rebound continues with NVDA leading on Trump stake speculation and Huang's testimony, but oil surge on Hormuz tanker incidents and 10Y at 5% keep the tone mixed ahead of 10AM ISM/JOLTS.",
-  "bias": "mixed — AI-led equity bid and NVDA strength support risk-on flows, offset by rising crude on Iran/Hormuz risks and elevated yields ahead of key data.",
+  "at": "2026-12-01T21:31:47Z",
+  "pulse": "Nasdaq closed +1.3% and S&P +0.8% as AI/chips led a risk-on session with VIX dropping below 20, but oil surged ~4.5-5% on Iran/Hormuz tensions and 10Y yield pushed above 5% after strong ISM 55.4 and JOLTS 7.7M, keeping the tone mixed into FOMC next week.",
+  "bias": "mixed — AI-led equity gains and lower VIX support risk-on flows, offset by oil spike on geopolitical risks, yields >5%, and near-certain Dec FOMC hike.",
   "items": [
-    "@RonenTzirin (~9:33 AM ET): Nasdaq 100 futures +0.5%, S&P +0.5%; 10Y at 5.01%, oil up 3.8% to $85.5; Huang testifies today — Mixed NQ",
-    "@ozzy_livin (~8:46 AM ET): $ES +0.7% + $NQ +0.9% as AI trade steadies; Oil +1.4% Brent $91.67 after three tankers struck mines in Strait of Hormuz; Huang faces lawmakers — Mixed NQ",
-    "@FonsieTrader (~7:31 AM ET): Nasdaq futures +1.10%; FedWatch 94.6% odds of December rate HIKE; NVDA +4.6% on stake/deals reports — Bullish NQ",
-    "@0XZX (~3:02 AM ET): S&P 500 futures +0.6%, Nasdaq +1.0%; AI trade extends Friday's rebound — Bullish NQ",
-    "@quantalg0 (~7:04 PM ET prior): risk-on tone holding in equities, $NQ towards 27,156 near highs after recovery; oil struggling — Bullish NQ"
+    "@RonenTzirin (~4:30 PM ET): Nasdaq 100 +1.7%, S&P +0.8%, SMH +4%, VIX -12.3% to 19.25; 10Y 5.06%, WTI +4.5%; Huang testified, Trump floated NVDA stake — Mixed NQ",
+    "@TickerGrove (~4:30 PM ET): Nasdaq +1.31% to 24,800, S&P +0.81%; semiconductor index +4.71%, AMD +8.4%, oil +4.9% at $86.41 — Mixed NQ",
+    "@TradeCompass5 (~4:30 PM ET): Nasdaq +1.30%, S&P +0.80%; semis led, NVDA +2.5%; S&P reclaimed 200-day MA but indexes below 50-day; yields and oil headwinds — Mixed NQ",
+    "@marketsinfive (~4:31 PM ET): Risk-on mildly; stocks edged up (Nasdaq +1.8%), oil up 4.4%, bitcoin +1.3% — Bullish NQ",
+    "@jinseongeo83473 (~4:31 PM ET): Nasdaq +1.31%, S&P +0.83%; 10Y 5.064%, WTI $86.25 +4.67%; strong data supports but oil/yields worry — Mixed NQ"
   ],
-  "trump": "Floating/considering US government equity stake in Nvidia (Semafor reports circulating); Huang testifying denying restricted chip sales to China and no sensitive info shared.",
-  "watch": "10:00 AM ET ISM Manufacturing PMI + JOLTS job openings; whether NQ holds the AI/NVDA-led gap amid oil and 10Y pressures; AMC earnings (MRVL, CRWD, OKTA, MDB); Iran/Hormuz tanker and de-escalation headlines; FOMC Dec 8-9 with high hike odds; Fri NFP.",
+  "trump": "Signaled no willingness to return to nuclear deal with Iran amid Hormuz/tanker threats; floated/considering US government equity stake in Nvidia (circulating Semafor reports); Huang testified denying restricted China chip sales.",
+  "watch": "Next session: hold of S&P 200-day MA and NQ strength amid oil/yields; AMC earnings (MRVL, OKTA, MDB, etc.); Wed ADP, Thu ISM services, Fri NFP; FOMC Dec 8-9 with high hike odds; ongoing Iran/Hormuz headlines.",
   "forSite": []
 }
