@@ -1,140 +1,15 @@
 {
-  "date": "2026-11-30",
-  "at": "2026-12-01T01:36:14Z",
-  "pulse": "NQ futures hold flat-to-soft overnight after Monday's AI/memory-led bounce (NDX +1.3%, Alphabet leading) capped the worst November for the S&P since 2008, with AH movers split (BE +8% on SpaceX data-center fuel cells, RBRK -14% despite a beat) and Hormuz tanker headlines keeping crude bid.",
-  "bias": "mixed — AI/semis rebound momentum and BE/data-center capex headlines support tech, offset by thin breadth, AI-financing worries (Fed circular-financing warning, Nvidia off-balance commitments), software weakness (RBRK guide) and fresh US-IRGC Hormuz clashes; HK tech signalling -2% at the open.",
+  "at": "2026-12-01T03:05:00Z",
+  "pulse": "Nasdaq led Monday's close higher on an AI/semiconductor rebound (Nasdaq Comp +1.45%, S&P +0.65%) after a weak November, with NQ futures holding firm overnight near highs while oil consolidates near $82 amid Iran risks and a fully priced December FOMC hike.",
+  "bias": "mixed — AI/memory strength and crushed VIX support risk-on flows, offset by thin breadth, near-certain Dec 9 rate hike, Huang congressional hearings, and persistent Iran/Hormuz oil supply threats.",
   "items": [
-    "@FirstSquawk (~4:42 PM ET): close — S&P +0.6%, Nasdaq 100 +1.3% on AI/tech recovery; NVDA up ahead of Huang's congressional testimony on chip smuggling/China exports — Bullish NQ",
-    "MarketWatch/Rubrik (~5:31 PM ET): RBRK Q3 rev $461.5M vs $430.4M est, adj EPS $0.27 vs $0.08, FY guide raised but soft Q4 rev guide; stock -14% AH ~$100.78 — Mixed NQ (software drag)",
-    "@zerohedge (~7:00 PM ET): US strikes IRGC mine-laying vessel amid fresh tanker explosions in Hormuz — Bearish NQ (oil risk)",
-    "@unusual_whales (~7:31 PM ET): Fed warns of circular financing in AI; Nvidia has ~$530B off-balance-sheet commitments — Bearish NQ",
-    "@wlfpkfinance (~8:29 PM ET): BE $207.80 AH (+8%) after +18% day on SpaceX ~4.3 GW Starbase AI data-center fuel-cell permit (Bloomberg) — Bullish NQ (AI power trade)",
-    "@FirstSquawk (~8:28 PM ET): Hang Seng Tech signals -2% at HK open; PBoC injects 1.397T yuan via overnight repos — Mixed NQ"
+    "@kwanqueror (~10:04 PM ET): Mon close — S&P +0.65% at 7,344.73, Nasdaq +1.45%; TSLA +3.4% / SpaceX +3.2% on merger talk, GOOGL +7.3%, ANT +15.9%, NVDA +1.4%; oil ~$82.40, 10y ~4.92% — Mixed NQ",
+    "@quantalg0 (~7:04 PM ET): Risk-on holding with NQ ~27,156 and ES ~7,368 near recent highs; CL struggling near $82.35; chipmakers supportive but software pressured by AI replacement fears — Bullish NQ",
+    "@Techmoneypress (~10:04 PM ET): Market recap — Nasdaq leads Nov's last session +1.45%, S&P +0.65%, Dow +0.1%; November: Nasdaq -3.8%, S&P -3.1% — Mixed NQ",
+    "Markets/X (~overnight): Nasdaq futures extend AI rebound gains into Asia; WTI consolidating after big Nov drop despite ongoing Hormuz/Iran headlines — Mixed NQ",
+    "@PavanCharts (~10:04 PM ET): ES futures tightly grinding up, possibly ready to breakout — Bullish ES"
   ],
-  "trump": "Trump will address the TSMC groundbreaking in Phoenix Dec 4 at 12:10 PM MST (~2:10 PM ET) (@FirstSquawk 5:50 PM ET) — chips/onshoring headline risk; zerohedge reports Trump 'slammed the brakes' on an Israeli Iran strike; Trump hosts Azerbaijan's Aliyev Tue to sign a cooperation charter. No new tariff posts.",
-  "watch": "Tue Dec 1: Asia/HK open overnight (HSTECH -2% signal); ISM Manufacturing + JOLTS 10:00 AM ET; Jensen Huang testimony on the Hill (NVDA); AMC: MRVL, CRWD, OKTA, MDB, CRDO. Wed Dec 2 AMC: CRM, SNOW. Thu Dec 4 ~2:10 PM ET: Trump at TSMC Phoenix. Ongoing: Hormuz/IRGC tanker headlines for CL.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-11-30T12:00:43Z",
-      "pulse": "US equity futures rise with Nasdaq leading as the AI trade steadies after a volatile November, while oil ticks higher on persistent Hormuz and Iran risks ahead of Friday's jobs report and a heavily priced December FOMC hike.",
-      "bias": "mixed — AI-led futures bounce and light systematic positioning support risk-on flows, offset by ~99% odds of a December rate hike and ongoing Middle East oil supply threats.",
-      "items": [
-        "Reuters (~5:34 AM ET): Wall St futures rise as AI trade steadies; Nasdaq +0.71%, S&P +0.37% awaiting Friday payrolls",
-        "CNBC/markets (~overnight): Nasdaq-100 futures +~1.3%, oil Brent ~$96.4 on Hormuz tanker attacks and Saudi facility concerns",
-        "@salihenergy (~7:00 AM ET): Hormuz incidents continue (tanker struck Nov 28); OPEC+ deferred capacity review; Iran rial beyond 3M/USD",
-        "@neilsethinew (~7:00 AM ET): BofA systematic positioning lowest since May 2025; now models buying in flat or up weeks after CTA risk reduction",
-        "@Andrea_Lisi_CFA (~7:00 AM ET): ~99% priced for Dec hike; Friday NFP consensus +90K after +165K; S&P near 200-day MA"
-      ],
-      "trump": "none",
-      "watch": "Friday Dec 4 NFP jobs report for confirmation of resilient growth and its impact on the nearly fully priced Dec 9 FOMC rate hike; ongoing Hormuz risks and month-end rebalancing flows today.",
-      "forSite": []
-    },
-    {
-      "at": "2026-11-30T12:26:37Z",
-      "pulse": "NQ futures ~+1% (~26,970) extending last week's +6.7% Nasdaq rip, led by memory (SNDK ~+7%, MU ~+4% pre) on Kioxia/Nvidia SSD-memory news, offset by NVDA ~-1% pre into Huang's Congress hearings, fresh Israel–Iran strike fears and ~99% odds of a Dec 9 Fed hike.",
-      "bias": "risk-on — AI/memory momentum and light systematic positioning keep dips bought, but Iran/Hormuz headlines, VIX ~23.5 and a near-certain Dec hike cap upside into Friday NFP.",
-      "items": [
-        "@alexkoh (~7:22 AM ET): NQ futs +0.96%, ES +0.45%; SNDK +7.3%, MU +4.5% pre, NVDA -1.0% pre; VIX 23.46 — Bullish NQ",
-        "Reuters/X News (~4:24 AM ET): Memory rebound — SNDK +16%, MU ~+8% on Kioxia demo of SSDs expanding Nvidia GPU memory for AI — Bullish NQ",
-        "@DeItaone (~7:05 AM ET): Semafor — US officials fear Israel could launch unilateral strikes on Iran in coming weeks; Trump to Axios (~6:12 AM): 'I did not give Netanyahu the green light' — Bearish NQ",
-        "X News (~7:05 AM ET): CENTCOM destroyed IRGC drone boat in Hormuz; UKMTO tanker struck Nov 28; Iraq mulls quitting OPEC as OPEC+ defers quota decisions to Jun 6 — Mixed NQ",
-        "X News (~7:12 AM ET): BOJ's Ueda signals likely Dec 17-18 hike; Fed Dec 9 hike ~99% priced, DXY ~104 — Bearish NQ"
-      ],
-      "trump": "Trump to Axios: 'I did not give Netanyahu the green light to attack Iran' and Israel shouldn't attack before a new government is formed; overnight he accused his own Commerce Dept of issuing incorrect growth figures on purpose and wants an investigation.",
-      "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed 10:30 AM; RBRK earnings; NBIS/CRWV Nasdaq-100 cutoff at today's close. Tue: ISM Mfg + JOLTS 10:00 AM, MRVL/CRDO/OKTA AMC. Wed: ADP 8:15 AM, CRM/SNOW AMC. NVDA Huang Congress hearings this week; Fri Dec 4 NFP 8:30 AM; FOMC Dec 9. Iran/Hormuz headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-11-30T14:30:55Z",
-      "pulse": "NQ futs ~+0.7% into the cash open (ES ~+0.4%, ~7,335 after a 7,374 ON high) as memory/storage (MU, SNDK, STX) and TSLA on a SpaceX tie-up report extend last week's AI rebound, offset by NVDA ~-2% pre into Huang's Hill week, a US strike on a Chinese-owned Iran-blockade runner and a near-fully priced Dec 9 Fed hike.",
-      "bias": "risk-on — AI/memory momentum, insider buying and an ending quant de-grossing keep dips bought, but NVDA weakness, Iran/China blockade escalation and VIX ~23.5 cap upside into Friday NFP.",
-      "items": [
-        "@zerohedge (~8:13 AM ET): Futures rise as AI rebound shrugs off Huang grilling; Mag7 mostly higher, TSLA leads on WSJ report of all-stock tie-up with SpaceX; Kospi +6% — Bullish NQ",
-        "@DeItaone (~9:01 AM ET): NVDA expands national-security/export-control compliance (non-US neoclouds must use Fleet Intelligence, post-shipment checks, will work with Congress on smuggling) ahead of Tue House / Thu Senate Huang hearings; NVDA ~-2% pre — Mixed NQ",
-        "@zerohedge (~9:05 AM ET): US bombs Chinese-owned bulk carrier it says tried to run the Iran blockade; Iraq again threatens OPEC exit (~8:55 AM) — Bearish NQ",
-        "X News (~8:41 AM ET): SK Hynix advances US DRAM plant at Intel's Ohio site; memory bid continues (MU ~+4.5%, SNDK higher, STX ~+7% on MS upgrade) — Bullish NQ",
-        "@DeItaone (~9:22 AM ET): Bloomberg — corporate insider buying at fastest pace since May 2025 after Nov rout; Goldman's Coppersmith says $285B quant puke almost over (@zerohedge ~8:10 AM) — Bullish NQ"
-      ],
-      "trump": "Trump backed Nvidia's Jensen Huang, comparing him to Babe Ruth and touting two upcoming Nvidia chips that make Blackwell obsolete (X News ~8:50 AM ET); earlier to Axios on Iran: 'I did not give Netanyahu the green light.'",
-      "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed 10:30 AM; NBIS/CRWV Nasdaq-100 cutoff at close. Tue: ISM Mfg + JOLTS 10:00 AM, Huang closed-door House interview, MRVL/CRDO/OKTA AMC. Wed: ADP 8:15 AM, CRM/SNOW AMC. Thu: Huang public Senate hearing. Fri Dec 4: NFP 8:30 AM (est ~90K, UR 4.1%). FOMC Dec 9. Iran/Hormuz blockade headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-11-30T14:33:52Z",
-      "pulse": "NQ and ES open higher with Nasdaq leading ~0.7% as the AI/memory trade steadies into November's final session, oil edges up on Iran/Hormuz risks, and attention turns to today's PMI data plus Friday's NFP ahead of a fully priced Dec FOMC hike.",
-      "bias": "risk-on — AI rebound and futures bounce keep dips bought after last week's recovery, but elevated VIX, NVDA pressure into Huang hearings, and near-certain December rate hike cap upside.",
-      "items": [
-        "@finsquawk_ (~9:33 AM ET): NASDAQ UP 161.48 POINTS OR 0.67% AT 24,290.98 AFTER MARKET OPEN; S&P +0.54%, DOW +0.49% — Bullish NQ",
-        "@TradingTit18796 (~9:33 AM ET): US stock futures higher as AI trade steadies into November's final session; Nasdaq leading gains after last week's rebound; Friday jobs key for Fed path",
-        "@tridenthodl (~9:31 AM ET): AI STOCKS FIGHTING BACK; Nasdaq futures nearly +1% as AI trade steadies after brutal November; NVDA remains under pressure ~-37% from Oct highs",
-        "@zerohedge (~9:32 AM ET): Key Events This Week: Jobs, ISMs, And Jensen Testifies",
-        "@GPTraderCo (~8:14 AM ET): Risk-on open with Nasdaq leading but bigger trend still lower; treating as bounce inside downtrend; oil up ~1.5% after OPEC+ held"
-      ],
-      "trump": "none",
-      "watch": "Today: Chicago PMI 9:45 AM ET, Dallas Fed mfg 10:30 AM; NBIS/CRWV Nasdaq-100 inclusion cutoff at close. Tue: ISM Mfg + JOLTS, Huang closed-door. Wed: ADP, CRM/SNOW AMC. Thu: Huang Senate hearing. Fri Dec 4: NFP 8:30 AM (est ~90k). FOMC Dec 9. Iran/Hormuz headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-11-30T21:27:59Z",
-      "pulse": "Nasdaq leads a tech/AI-driven rebound with NQ futures +1.3% and ES +0.7% into the close of November's final session, oil firm near $84 on Iran risks, while a fully priced December FOMC hike looms.",
-      "bias": "mixed — tech-led risk-on bounce after rough November, but Fed hike priced next week, NVDA lag, and Iran/Israel headlines keep upside capped.",
-      "items": [
-        "@116sbz (~4:27 PM ET): AI rebound rolls on as Alphabet +7% and cyber stocks lead; many see Santa Claus rally but Fed hike fully priced for next week",
-        "@DJPropFirms (~1:12 PM ET): NQ leading +1.2% while ES +0.6%, YM/RTY flat; tech rebound from last week still the main story, crude higher",
-        "@andrewmoe (~11:01 AM ET): NQ futures +1.05% widening gap vs ES +0.42%; semiconductors driving selective strength",
-        "@s2funcensored (~4:27 PM ET): Trump told Axios Israel should not launch new strikes on Iran until a new Israeli government is formed",
-        "@OWBuilder (~4:27 PM ET): Close: narrow tech-led rally; Nasdaq 100 +1.09%, S&P +0.41%, Russell -0.13%"
-      ],
-      "trump": "Trump told Axios that Israel should not launch any new strikes on Iran until a new Israeli government is formed; Netanyahu frustrated by hesitation.",
-      "watch": "Tue: ISM Manufacturing PMI + JOLTS; Huang meetings/testimony this week; Fri Dec 4 NFP; FOMC Dec 8-9 with hike fully priced; oil/Iran/Hormuz headlines; whether NQ holds lead.",
-      "forSite": []
-    },
-    {
-      "at": "2026-11-30T21:32:02Z",
-      "pulse": "NQ closed November's last session strong (Nasdaq Comp +1.47%, SOX +2.7%) on an AI/memory rebound (GOOGL +7%, MU/WDC/STX up big, Anthropic +16%) with VIX crushed ~-10%, offset by thin breadth, 10y near 4.92% and a Dec 9 FOMC hike still priced.",
-      "bias": "risk-on — AI/semis-led rally with VIX ~21.5 and WTI sliding to $82, but only ~189 of 503 S&P names rose and yields/hawkish Fed cap follow-through into ISM/JOLTS and MRVL/CRWD Tue",
-      "items": [
-        "@FirstSquawk (~4:03 PM ET): close — Nasdaq Comp +1.47% at 24,485.07, S&P +0.67% at 7,346.61, Dow +0.21% at 50,883.87; tech led — Bullish NQ",
-        "@ComanCodrin (~4:24 PM ET): SOX +2.74%, Anthropic (ANT) +15.86% at $106.45; @TheCompanyScope (~4:26 PM ET): MU +8.1%, WDC +10.7% on AI memory demand — Bullish NQ",
-        "@lvsrcube (~4:28 PM ET): VIX -9.6% to 21.5; S&P/NDX closed above prior-day high but breadth weak, Dow faded to session low — Mixed NQ",
-        "@opentradingai (~4:12 PM ET): WTI Jan settles -0.82% at $82.40, Brent +0.23% at $95.66; WTI's biggest monthly drop since Mar 2020 after OPEC+ deferred quota call — Bullish NQ",
-        "@FirstSquawk (~4:04 PM ET): NVDA weighing sweeping board changes (Semafor); earlier (~3:19 PM ET) Jeffries pushed 'meaningful export controls' ahead of Huang's Tue testimony — Mixed NQ"
-      ],
-      "trump": "No market-moving Trump headline this session; White House posts were Trump Accounts promo and DC crime, and Trump/USDA announced $8B Harvest Fuel Relief farm payments (not NQ-relevant).",
-      "watch": "Tue Dec 1: ISM Manufacturing + JOLTS 10:00 AM ET; Jensen Huang testimony (export controls); MRVL, CRWD, OKTA, MDB, CRDO AMC. Wed Dec 2: CRM, SNOW AMC. Dec 9 FOMC (hike priced). Nasdaq-100 reconstitution announcement Dec 11 (CRWV/NBIS at risk).",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-01T01:13:02Z",
-      "pulse": "NQ and ES futures edge higher overnight after Monday's AI-led close (Nasdaq Comp +1.45%, S&P +0.65%) that capped a weak November (S&P -3.1%, Nasdaq -3.8%), with oil firm near $82-84 on persistent Iran/Hormuz risks as focus turns to Tuesday data and a fully priced December FOMC hike.",
-      "bias": "mixed — AI/memory rebound and crushed VIX support risk-on flows, offset by 10y yields near 4.9%, near-certain Dec 9 rate hike, Huang congressional hearings, and ongoing Middle East oil supply threats.",
-      "items": [
-        "@Tickeron (~3:05 PM PT / ~6:05 PM ET): Monday close — S&P +0.65% at 7,344.73, Nasdaq +1.45% at 24,479.21, Dow +0.10%; futures now S&P +0.10%, NQ -0.06%, WTI ~$82.5 — Mixed NQ",
-        "@quantalg0 (~12:04 AM UTC / ~7:04 PM ET): Risk-on holding; NQ ~27,156, ES ~7,368 near highs, CL struggling toward $82.35; chipmakers supporting but software pressured by AI replacement fears — Bullish NQ",
-        "@DJPropFirms (~1:12 PM ET): NQ leading +1.2% while ES +0.6%, YM/RTY flat; tech rebound from last week main story, crude higher, 10y ~4.94% — Bullish NQ",
-        "Reuters/markets (~overnight): Nasdaq futures led gains on AI rebound (Micron, Alphabet, Amazon higher); oil on track for first monthly drop since June despite Iran tensions — Mixed NQ",
-        "@KeyboardVeeran / markets (~late ET): Anthropic +15.9% to $106.45 on AI safety pause news; SpaceX-Tesla merger talk; MS drops NVDA as top pick ahead of Huang testimony — Mixed NQ"
-      ],
-      "trump": "Trump previously intervened to reinstate Jensen Huang as Nvidia CEO amid investigations; no fresh market-moving posts this pulse, though Iran-related comments and Huang ties remain in focus.",
-      "watch": "Tue Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang House testimony on export controls; MRVL, CRWD, OKTA, MDB earnings after close. Fri Dec 4 NFP; FOMC Dec 9 with hike fully priced. Oil/Iran/Hormuz headlines and whether NQ holds Monday's lead into data.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-01T01:36:14Z",
-      "pulse": "NQ futures hold flat-to-soft overnight after Monday's AI/memory-led bounce (NDX +1.3%, Alphabet leading) capped the worst November for the S&P since 2008, with AH movers split (BE +8% on SpaceX data-center fuel cells, RBRK -14% despite a beat) and Hormuz tanker headlines keeping crude bid.",
-      "bias": "mixed — AI/semis rebound momentum and BE/data-center capex headlines support tech, offset by thin breadth, AI-financing worries (Fed circular-financing warning, Nvidia off-balance commitments), software weakness (RBRK guide) and fresh US-IRGC Hormuz clashes; HK tech signalling -2% at the open.",
-      "items": [
-        "@FirstSquawk (~4:42 PM ET): close — S&P +0.6%, Nasdaq 100 +1.3% on AI/tech recovery; NVDA up ahead of Huang's congressional testimony on chip smuggling/China exports — Bullish NQ",
-        "MarketWatch/Rubrik (~5:31 PM ET): RBRK Q3 rev $461.5M vs $430.4M est, adj EPS $0.27 vs $0.08, FY guide raised but soft Q4 rev guide; stock -14% AH ~$100.78 — Mixed NQ (software drag)",
-        "@zerohedge (~7:00 PM ET): US strikes IRGC mine-laying vessel amid fresh tanker explosions in Hormuz — Bearish NQ (oil risk)",
-        "@unusual_whales (~7:31 PM ET): Fed warns of circular financing in AI; Nvidia has ~$530B off-balance-sheet commitments — Bearish NQ",
-        "@wlfpkfinance (~8:29 PM ET): BE $207.80 AH (+8%) after +18% day on SpaceX ~4.3 GW Starbase AI data-center fuel-cell permit (Bloomberg) — Bullish NQ (AI power trade)",
-        "@FirstSquawk (~8:28 PM ET): Hang Seng Tech signals -2% at HK open; PBoC injects 1.397T yuan via overnight repos — Mixed NQ"
-      ],
-      "trump": "Trump will address the TSMC groundbreaking in Phoenix Dec 4 at 12:10 PM MST (~2:10 PM ET) (@FirstSquawk 5:50 PM ET) — chips/onshoring headline risk; zerohedge reports Trump 'slammed the brakes' on an Israeli Iran strike; Trump hosts Azerbaijan's Aliyev Tue to sign a cooperation charter. No new tariff posts.",
-      "watch": "Tue Dec 1: Asia/HK open overnight (HSTECH -2% signal); ISM Manufacturing + JOLTS 10:00 AM ET; Jensen Huang testimony on the Hill (NVDA); AMC: MRVL, CRWD, OKTA, MDB, CRDO. Wed Dec 2 AMC: CRM, SNOW. Thu Dec 4 ~2:10 PM ET: Trump at TSMC Phoenix. Ongoing: Hormuz/IRGC tanker headlines for CL.",
-      "forSite": []
-    }
-  ]
+  "trump": "No fresh market-moving Trump posts this pulse; prior comments on restraining Israeli strikes on Iran and ties to Nvidia/Huang remain relevant background.",
+  "watch": "Tue Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang House testimony on export controls; MRVL, CRWD, OKTA, MDB earnings after close. Fri Dec 4 NFP; FOMC Dec 9 with 25bp hike fully priced. Oil/Iran/Hormuz headlines and whether NQ holds Monday's lead into data.",
+  "forSite": []
 }

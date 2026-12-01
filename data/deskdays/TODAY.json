@@ -1,18 +1,18 @@
 {
   "date": "2026-12-01",
   "grok": {
-    "at": "2026-12-01T01:13:02Z",
-    "pulse": "NQ and ES futures edge higher overnight after Monday's AI-led close (Nasdaq Comp +1.45%, S&P +0.65%) that capped a weak November (S&P -3.1%, Nasdaq -3.8%), with oil firm near $82-84 on persistent Iran/Hormuz risks as focus turns to Tuesday data and a fully priced December FOMC hike.",
-    "bias": "mixed — AI/memory rebound and crushed VIX support risk-on flows, offset by 10y yields near 4.9%, near-certain Dec 9 rate hike, Huang congressional hearings, and ongoing Middle East oil supply threats.",
+    "at": "2026-12-01T03:05:00Z",
+    "pulse": "Nasdaq led Monday's close higher on an AI/semiconductor rebound (Nasdaq Comp +1.45%, S&P +0.65%) after a weak November, with NQ futures holding firm overnight near highs while oil consolidates near $82 amid Iran risks and a fully priced December FOMC hike.",
+    "bias": "mixed — AI/memory strength and crushed VIX support risk-on flows, offset by thin breadth, near-certain Dec 9 rate hike, Huang congressional hearings, and persistent Iran/Hormuz oil supply threats.",
     "items": [
-      "@Tickeron (~3:05 PM PT / ~6:05 PM ET): Monday close — S&P +0.65% at 7,344.73, Nasdaq +1.45% at 24,479.21, Dow +0.10%; futures now S&P +0.10%, NQ -0.06%, WTI ~$82.5 — Mixed NQ",
-      "@quantalg0 (~12:04 AM UTC / ~7:04 PM ET): Risk-on holding; NQ ~27,156, ES ~7,368 near highs, CL struggling toward $82.35; chipmakers supporting but software pressured by AI replacement fears — Bullish NQ",
-      "@DJPropFirms (~1:12 PM ET): NQ leading +1.2% while ES +0.6%, YM/RTY flat; tech rebound from last week main story, crude higher, 10y ~4.94% — Bullish NQ",
-      "Reuters/markets (~overnight): Nasdaq futures led gains on AI rebound (Micron, Alphabet, Amazon higher); oil on track for first monthly drop since June despite Iran tensions — Mixed NQ",
-      "@KeyboardVeeran / markets (~late ET): Anthropic +15.9% to $106.45 on AI safety pause news; SpaceX-Tesla merger talk; MS drops NVDA as top pick ahead of Huang testimony — Mixed NQ"
+      "@kwanqueror (~10:04 PM ET): Mon close — S&P +0.65% at 7,344.73, Nasdaq +1.45%; TSLA +3.4% / SpaceX +3.2% on merger talk, GOOGL +7.3%, ANT +15.9%, NVDA +1.4%; oil ~$82.40, 10y ~4.92% — Mixed NQ",
+      "@quantalg0 (~7:04 PM ET): Risk-on holding with NQ ~27,156 and ES ~7,368 near recent highs; CL struggling near $82.35; chipmakers supportive but software pressured by AI replacement fears — Bullish NQ",
+      "@Techmoneypress (~10:04 PM ET): Market recap — Nasdaq leads Nov's last session +1.45%, S&P +0.65%, Dow +0.1%; November: Nasdaq -3.8%, S&P -3.1% — Mixed NQ",
+      "Markets/X (~overnight): Nasdaq futures extend AI rebound gains into Asia; WTI consolidating after big Nov drop despite ongoing Hormuz/Iran headlines — Mixed NQ",
+      "@PavanCharts (~10:04 PM ET): ES futures tightly grinding up, possibly ready to breakout — Bullish ES"
     ],
-    "trump": "Trump previously intervened to reinstate Jensen Huang as Nvidia CEO amid investigations; no fresh market-moving posts this pulse, though Iran-related comments and Huang ties remain in focus.",
-    "watch": "Tue Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang House testimony on export controls; MRVL, CRWD, OKTA, MDB earnings after close. Fri Dec 4 NFP; FOMC Dec 9 with hike fully priced. Oil/Iran/Hormuz headlines and whether NQ holds Monday's lead into data.",
+    "trump": "No fresh market-moving Trump posts this pulse; prior comments on restraining Israeli strikes on Iran and ties to Nvidia/Huang remain relevant background.",
+    "watch": "Tue Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang House testimony on export controls; MRVL, CRWD, OKTA, MDB earnings after close. Fri Dec 4 NFP; FOMC Dec 9 with 25bp hike fully priced. Oil/Iran/Hormuz headlines and whether NQ holds Monday's lead into data.",
     "forSite": []
   }
 }
