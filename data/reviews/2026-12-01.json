@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-01",
+ "entryUrl": "https://app.notion.com/42960e8f5c458041aab3c75106146806",
+ "summary": "The Lucid trade was clean. You waited for the 10:00 open, saw the 4h midpoint and 1h bearish gap reject, waited for 1-min displacement, put the stop above the post-10:00 high and took a fixed 1R into the 5-min FVG. That is the plan you said you wanted to practise. The day is not a clean win, though. You also copy-traded two Alpha accounts with limit orders and a high stop, took 'a bad L', then took 'literally the same trade' on Lucid and 'made back the loss on the alpha'. That is a chase-the-loss sequence that happened to work. You wrote 'idc much about the account i just hate losing', and that loss-aversion is what drives the copy-trading and the make-it-back entries.",
+ "trade": "Short · NY-AM (entry ~10:03 AM ET, closed by ~10:08 AM ET) · XFA (Lucid; Alpha copy-trades on 2 accounts ended about BE after an earlier loss) · Win 1RR · entry ~27,349, stop ~27,439.25 (above the high that displaced after 10:00, ~90 pts), target ~27,256.75 (5-min FVG / fib 0.618, ~92 pts) · risk $500",
+ "rule": "Wednesday, Dec 2: one account, one entry. No copy-trading to the Alpha accounts and no resting limit or stop-entry orders. Enter only at market after the 1-min displacement you wrote down. Post your plan and risk screenshot by hand in the pair channel before 9:30 AM ET, since SYNDICATOR is still down.",
+ "screenshots": [
+  {
+   "label": "Execution 1 · 1min NQ + ES (10:08 AM)",
+   "feedback": "Short box: entry ~27,349, stop ~27,439.25 just above NYAM.H / the 10:00 high, target ~27,256.75 at the 0.618 of the NYAM low-to-high leg. A 1-min displacement candle broke down from the high right after 10:00, so the entry is after the open and the stop sits above a protected high. Price traded to ~27,257 and the 1R was taken. At 10:08 it was back near 27,299, so locking the 1R instead of holding was the right call on a 'rebalancing' trade. Your notes on the chart match the Notion entry word for word."
+  },
+  {
+   "label": "TimeFrame 1 · Daily ES/NQ (9:28 AM)",
+   "feedback": "NQ has bounced hard off the late-Nov low into PD-H, with a red bearish zone just above at about 27,500-27,600 and the leg's 0.786 at PD-H. Shorting from premium into that zone fits a 'rebalance' day better than calling a top."
+  },
+  {
+   "label": "TimeFrame 2 · 4h ES/NQ (9:29 AM)",
+   "feedback": "The 4h rejection block (red, ~27,450-27,560) sits above the 0.786 with PD-H, PD-EQ and PD-L marked. The 4h midpoint you list as the reason is this block. Price was just under it pre-open, which is the right place to look for a short trigger."
+  },
+  {
+   "label": "TimeFrame 3 · 1h ES/NQ (9:29 AM)",
+   "feedback": "The 1h bearish gap (red) is drawn above at ~27,440-27,600. The overnight high wicked to just under its bottom edge, so 'HTF 1hr bearish gap rejected' is a front-run of the gap rather than a clean tag. That's fine, but it's one more reason a 1R target made sense instead of the 'short all of this LRL' from pre-market."
+  },
+  {
+   "label": "TimeFrame 4 · 15m ES/NQ (9:29 AM)",
+   "feedback": "Asia and London highs and lows, D OPEN, PD-H/EQ/L and the 10:00 level are all mapped. NQ had swept AS.H and LO.H into PD-H overnight and was pulling back at 9:29. You had a clear map of the liquidity below (D OPEN, LO.L, AS.L) for the 'short all of this LRL' idea."
+  }
+ ],
+ "good": [
+  "You waited for the 10:00 open and a 1-min displacement before entering, which follows your own 'wait for 10am' process.",
+  "The stop is above the high that displaced after 10:00, a real protected high, at ~90 pts instead of the 200-pt stop from Nov 25.",
+  "You took a fixed 1R and wrote why: 'i rather secure profits than potentially getting BE'. That is the funded-account plan you set on Nov 30.",
+  "Your notes on the chart match Notion and the 10:17 AM Discord journal post exactly, and you logged the second short you didn't take with your reason.",
+  "Gmail shows only Cyber Monday marketing from Alpha Funded, Apex and Tradeify today. No new eval or account purchase."
+ ],
+ "fix": [
+  "You copy-traded 2 Alpha accounts, which is the copy-to-several-accounts habit. Then you 'took a bad L on alpha' and re-entered on Lucid to make it back. One account per trade until a payout.",
+  "'I get over confident an just enter limit orders or put a highstop'. You named the habit yourself. Resting orders skip the 1-min displacement confirmation that made the Lucid trade work.",
+  "Notion shows Account 'XFA', Result 'Win' and only the Lucid execution. The Alpha loss isn't logged, so the calendar W hides an about-BE day across accounts.",
+  "Yesterday's rule said normal size, no 'heavy' sizing. You risked $500 for the first time live and wrote 'my hands was shaking'. Size up only once that size feels boring.",
+  "There was no morning plan or risk screenshot in the pair channel again. SYNDICATOR is down, but posting it by hand was the agreed workaround and it didn't happen."
+ ],
+ "questions": [
+  {
+   "q": "You wrote 'i took a bad L on alpha than saw us accumalte… literally the same trade i took on the lucid'. Was the Lucid entry taken because the setup appeared, or because you wanted the Alpha loss back? How would you know the difference in the moment?"
+  },
+  {
+   "q": "You said 'idc much about the account i just hate losing'. If losing is what you hate, what does copy-trading two extra accounts with limit orders do to how often you lose?"
+  },
+  {
+   "q": "Pre-market said 'short all of this LRL', but you took 1R because it was 'more so a rebalancing trade'. What would have had to show up on the chart for you to hold for the LRL instead?"
+  }
+ ],
+ "discord": {
+  "chartsOpened": "No SYNDICATOR Morning Check-in card today. The bot hasn't posted since late Nov, and Bibz flagged it as broken on 11/25. Your TradingView bias screenshots are timestamped 9:28-9:29 AM ET.",
+  "plan": "No morning plan posted in the pair channel today. Yesterday's rule asked you to post it by hand before 9:30 AM ET. The last messages in the channel are yours from Nov 30 at 8:51 and 8:53 AM ET.",
+  "risk": "No risk-settings screenshot posted today. Notion says this was the 'first time risking 500'.",
+  "eod": "No End of Day card for Dec 1. SYNDICATOR is still down.",
+  "match": "The journal post matches Notion and the chart: a 1RR short executed, plus a second short logged but not taken. Neither Discord nor Notion's Account/Result fields mention the Alpha copy-trades or the Alpha loss, which only appear in the TALK.",
+  "journalChannel": "'xavier Journal' post at 10:17 AM ET: '12/01/2026 - i executed the 1RR but the 2nd SS is a trade i think is valid but did not take'. It has two 1-min charts. The first, at 10:08 AM, is the executed short with your notes. The second, at 10:16 AM, has NQ at ~27,189 and the note '2nd entry would be this… ES is displacing towards NYAM.L… did not take bc i wanted us to retrace into LTF EQ/OTE rejecting 5min'."
+ },
+ "reviewedAt": "2026-12-01T21:14:58.591Z"
+}
