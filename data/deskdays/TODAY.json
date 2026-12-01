@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "grok": {
-    "at": "2026-11-30T12:00:43Z",
-    "pulse": "US equity futures rise with Nasdaq leading as the AI trade steadies after a volatile November, while oil ticks higher on persistent Hormuz and Iran risks ahead of Friday's jobs report and a heavily priced December FOMC hike.",
-    "bias": "mixed — AI-led futures bounce and light systematic positioning support risk-on flows, offset by ~99% odds of a December rate hike and ongoing Middle East oil supply threats.",
+    "at": "2026-12-01T01:13:02Z",
+    "pulse": "NQ and ES futures edge higher overnight after Monday's AI-led close (Nasdaq Comp +1.45%, S&P +0.65%) that capped a weak November (S&P -3.1%, Nasdaq -3.8%), with oil firm near $82-84 on persistent Iran/Hormuz risks as focus turns to Tuesday data and a fully priced December FOMC hike.",
+    "bias": "mixed — AI/memory rebound and crushed VIX support risk-on flows, offset by 10y yields near 4.9%, near-certain Dec 9 rate hike, Huang congressional hearings, and ongoing Middle East oil supply threats.",
     "items": [
-      "Reuters (~5:34 AM ET): Wall St futures rise as AI trade steadies; Nasdaq +0.71%, S&P +0.37% awaiting Friday payrolls",
-      "CNBC/markets (~overnight): Nasdaq-100 futures +~1.3%, oil Brent ~$96.4 on Hormuz tanker attacks and Saudi facility concerns",
-      "@salihenergy (~7:00 AM ET): Hormuz incidents continue (tanker struck Nov 28); OPEC+ deferred capacity review; Iran rial beyond 3M/USD",
-      "@neilsethinew (~7:00 AM ET): BofA systematic positioning lowest since May 2025; now models buying in flat or up weeks after CTA risk reduction",
-      "@Andrea_Lisi_CFA (~7:00 AM ET): ~99% priced for Dec hike; Friday NFP consensus +90K after +165K; S&P near 200-day MA"
+      "@Tickeron (~3:05 PM PT / ~6:05 PM ET): Monday close — S&P +0.65% at 7,344.73, Nasdaq +1.45% at 24,479.21, Dow +0.10%; futures now S&P +0.10%, NQ -0.06%, WTI ~$82.5 — Mixed NQ",
+      "@quantalg0 (~12:04 AM UTC / ~7:04 PM ET): Risk-on holding; NQ ~27,156, ES ~7,368 near highs, CL struggling toward $82.35; chipmakers supporting but software pressured by AI replacement fears — Bullish NQ",
+      "@DJPropFirms (~1:12 PM ET): NQ leading +1.2% while ES +0.6%, YM/RTY flat; tech rebound from last week main story, crude higher, 10y ~4.94% — Bullish NQ",
+      "Reuters/markets (~overnight): Nasdaq futures led gains on AI rebound (Micron, Alphabet, Amazon higher); oil on track for first monthly drop since June despite Iran tensions — Mixed NQ",
+      "@KeyboardVeeran / markets (~late ET): Anthropic +15.9% to $106.45 on AI safety pause news; SpaceX-Tesla merger talk; MS drops NVDA as top pick ahead of Huang testimony — Mixed NQ"
     ],
-    "trump": "none",
-    "watch": "Friday Dec 4 NFP jobs report for confirmation of resilient growth and its impact on the nearly fully priced Dec 9 FOMC rate hike; ongoing Hormuz risks and month-end rebalancing flows today.",
+    "trump": "Trump previously intervened to reinstate Jensen Huang as Nvidia CEO amid investigations; no fresh market-moving posts this pulse, though Iran-related comments and Huang ties remain in focus.",
+    "watch": "Tue Dec 1: ISM Manufacturing PMI + JOLTS job openings 10:00 AM ET; Jensen Huang House testimony on export controls; MRVL, CRWD, OKTA, MDB earnings after close. Fri Dec 4 NFP; FOMC Dec 9 with hike fully priced. Oil/Iran/Hormuz headlines and whether NQ holds Monday's lead into data.",
     "forSite": []
   }
 }
