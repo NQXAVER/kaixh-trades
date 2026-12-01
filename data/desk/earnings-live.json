@@ -1,7 +1,17 @@
 {
   "date": "2026-11-30",
-  "at": "2026-11-30T21:32:02Z",
+  "at": "2026-12-01T01:36:14Z",
   "items": [
+    {
+      "ticker": "RBRK",
+      "company": "Rubrik (RBRK)",
+      "date": "2026-11-30",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "-14% AH",
+      "sentiment": "Mixed",
+      "why": "Q3 FY27 rev $461.5M (+32% y/y) vs $430.4M est; adj EPS $0.27 vs $0.08 est; FY rev guide raised to $1.732-1.734B but Q4 rev guide $456-458M disappointed; cyber/software read."
+    },
     {
       "ticker": "CRDO",
       "company": "Credo Technology (CRDO)",
@@ -9,22 +19,6 @@
       "when": "AMC",
       "status": "upcoming",
       "why": "AI connectivity/semis name; read-through for AI networking alongside MRVL"
-    },
-    {
-      "ticker": "MRVL",
-      "company": "Marvell Technology (MRVL)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "FQ3 results Dec 1 AMC (consensus EPS ~$1.10, rev ~$3.15B per MarketBeat); AI custom silicon/semis read."
-    },
-    {
-      "ticker": "OKTA",
-      "company": "Okta (OKTA)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 FY27 results Dec 1 AMC (consensus EPS ~$0.93 per TradingView); cyber/software read."
     },
     {
       "ticker": "CRWD",
@@ -41,6 +35,22 @@
       "when": "AMC",
       "status": "upcoming",
       "why": "Q3 results Dec 1 after the close; AI data/database software read."
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology (MRVL)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "FQ3 results Dec 1 AMC (consensus EPS ~$1.10, rev ~$3.15B per MarketBeat); AI custom silicon/semis read."
+    },
+    {
+      "ticker": "OKTA",
+      "company": "Okta (OKTA)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q3 FY27 results Dec 1 AMC (consensus EPS ~$0.93 per TradingView); cyber/software read."
     },
     {
       "ticker": "CRM",
