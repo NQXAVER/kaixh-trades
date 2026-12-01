@@ -1,17 +1,17 @@
 {
   "date": "2026-12-01",
-  "at": "2026-12-01T12:33:16Z",
-  "pulse": "NQ at session highs ~+1% premarket as NVDA rips +5% on the Semafor report Trump is serious about a US stake plus its $500B US-infra push, offset by the 10Y back above 5% (+7.5bp) and Brent ~$92 on tanker blasts near Hormuz ahead of 10 AM ISM/JOLTS.",
-  "bias": "risk-on \u2014 NVDA/AI-led gap up extends Monday's +1.45% Nasdaq rebound, but 10Y >5%, Brent ~$92 on Iran/Hormuz and Dec hike pricing can cap the open",
+  "at": "2026-12-01T14:26:45Z",
+  "pulse": "NQ holds a firm premarket bid into the open, led by NVDA after the report that Trump wants a stake, its AI deals (200k-GPU Israel rollout, Cerebras tie-up) and Huang's testimony denying China chip sales, offset by the 10Y back above 5%, Brent ~$92 on Hormuz and the Dec hike odds ahead of 10 AM ISM/JOLTS.",
+  "bias": "risk-on \u2014 NVDA-led AI bid and the Iran de-escalation headlines support the gap up; 10Y >5%, the hawkish Fed path (SocGen sees no lasting rally until hikes end in March) and the SPX test of its 200-day MA cap it",
   "items": [
-    "@FirstSquawk (~6:38 AM ET): Nasdaq 100 futures extend to session high, +1%; NVDA last +5.3% premarket (6:42 AM) \u2014 Bullish NQ",
-    "@FirstSquawk (~5:11 AM ET): Trump eyeing US equity stake in Nvidia (Semafor); NVDA + partners to build up to $500B US computing infra \u2014 Bullish NQ",
-    "@DeItaone (~7:32 AM ET): 10Y Treasury yield back above 5%, up 7.5bp \u2014 Bearish NQ",
-    "@LiveSquawk (~2:04 AM ET): IRGC says two oil tankers exploded east of Musandam/near Hormuz; Brent +$2 to $92.44 (@FirstSquawk ~1:22 AM); IRGC adviser says plans ready to counter US blockade (~6:07 AM) \u2014 Bearish NQ",
-    "@LiveSquawk (~7:30 AM ET): AP \u2014 Netanyahu backed off striking Iran after failing to get US support; Qatar working to revive US-Iran talks (@FirstSquawk ~5:17 AM) \u2014 Bullish NQ"
+    "@DeItaone (~8:51 AM ET): Huang's prepared testimony says Nvidia has not sold restricted chips to China, Megaspeed did not divert chips and he gave no sensitive info to Alice Huang \u2014 Bullish NQ",
+    "@zerohedge (~8:35 AM ET): Nvidia plans a 200,000 Blackwell/Rubin GPU deployment for Israel; @Briefingcom (~8:21 AM) Cerebras (CBRS) multi-year NVDA collaboration \u2014 Bullish NQ",
+    "@zerohedge (~8:31 AM ET): futures rise as Trump floats an NVDA stake ahead of Huang's Capitol Hill grilling; Deutsche (@DeItaone ~8:43 AM) says the Nov selloff doesn't match fundamentals \u2014 Bullish NQ",
+    "@DeItaone (~7:32 AM ET): 10Y yield back above 5% (+7.5bp); French 10Y +10bp to 4.72% (@zerohedge ~8:35 AM) \u2014 Bearish NQ",
+    "@unusual_whales (~8:57 AM ET): SocGen sees no sustained rally until March, when it expects the Fed to end rate hikes \u2014 Bearish NQ"
   ],
-  "trump": "Semafor: Trump raised and is 'serious' about a US government equity stake in Nvidia, White House monitoring Huang (@FirstSquawk/@LiveSquawk ~4:59-5:12 AM ET; @WatcherGuru ~6:59 AM ET) \u2014 NVDA bid; AP says US declined to back an Israeli strike on Iran (~7:23 AM ET).",
-  "watch": "9:30 AM ET open \u2014 does NQ hold the NVDA-led +1% gap; 10:00 AM ET ISM Manufacturing + JOLTS; 10Y vs 5%; Jensen Huang House interview on export controls/China (Reuters $13.3B China-linked chip deals story); AMC: MRVL, CRWD, OKTA, MDB, CRDO; Wed AMC CRM, SNOW; Fri Dec 4 NFP; FOMC Dec 9; Iran/Hormuz tanker headlines.",
+  "trump": "Floating a US government stake in Nvidia (Semafor, ~5:11 AM ET); told Axios he had a 'very good conversation' with Israel's Eisenkot (@DeItaone ~9:07 AM ET) after the US discouraged an Israeli strike on Iran (AP ~7:34 AM ET); House Dem leader Jeffries vows to move 'aggressively' to stop Trump tariffs (~8:56 AM ET).",
+  "watch": "9:30 AM ET open: does NQ hold the NVDA gap with SPX near its 200-day MA (~7,345 close); 10:00 AM ET ISM Manufacturing + JOLTS; 10Y vs 5%; headlines from Huang's closed-door House interview; AMC: MRVL, CRWD, OKTA, MDB, CRDO; Wed AMC CRM, SNOW; Fri Dec 4 NFP; FOMC Dec 9; Iran/Hormuz tanker headlines.",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "Semafor: Trump raised and is 'serious' about a US government equity stake in Nvidia, White House monitoring Huang (@FirstSquawk/@LiveSquawk ~4:59-5:12 AM ET; @WatcherGuru ~6:59 AM ET) \u2014 NVDA bid; AP says US declined to back an Israeli strike on Iran (~7:23 AM ET).",
       "watch": "9:30 AM ET open \u2014 does NQ hold the NVDA-led +1% gap; 10:00 AM ET ISM Manufacturing + JOLTS; 10Y vs 5%; Jensen Huang House interview on export controls/China (Reuters $13.3B China-linked chip deals story); AMC: MRVL, CRWD, OKTA, MDB, CRDO; Wed AMC CRM, SNOW; Fri Dec 4 NFP; FOMC Dec 9; Iran/Hormuz tanker headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-01T14:26:45Z",
+      "pulse": "NQ holds a firm premarket bid into the open, led by NVDA after the report that Trump wants a stake, its AI deals (200k-GPU Israel rollout, Cerebras tie-up) and Huang's testimony denying China chip sales, offset by the 10Y back above 5%, Brent ~$92 on Hormuz and the Dec hike odds ahead of 10 AM ISM/JOLTS.",
+      "bias": "risk-on \u2014 NVDA-led AI bid and the Iran de-escalation headlines support the gap up; 10Y >5%, the hawkish Fed path (SocGen sees no lasting rally until hikes end in March) and the SPX test of its 200-day MA cap it",
+      "items": [
+        "@DeItaone (~8:51 AM ET): Huang's prepared testimony says Nvidia has not sold restricted chips to China, Megaspeed did not divert chips and he gave no sensitive info to Alice Huang \u2014 Bullish NQ",
+        "@zerohedge (~8:35 AM ET): Nvidia plans a 200,000 Blackwell/Rubin GPU deployment for Israel; @Briefingcom (~8:21 AM) Cerebras (CBRS) multi-year NVDA collaboration \u2014 Bullish NQ",
+        "@zerohedge (~8:31 AM ET): futures rise as Trump floats an NVDA stake ahead of Huang's Capitol Hill grilling; Deutsche (@DeItaone ~8:43 AM) says the Nov selloff doesn't match fundamentals \u2014 Bullish NQ",
+        "@DeItaone (~7:32 AM ET): 10Y yield back above 5% (+7.5bp); French 10Y +10bp to 4.72% (@zerohedge ~8:35 AM) \u2014 Bearish NQ",
+        "@unusual_whales (~8:57 AM ET): SocGen sees no sustained rally until March, when it expects the Fed to end rate hikes \u2014 Bearish NQ"
+      ],
+      "trump": "Floating a US government stake in Nvidia (Semafor, ~5:11 AM ET); told Axios he had a 'very good conversation' with Israel's Eisenkot (@DeItaone ~9:07 AM ET) after the US discouraged an Israeli strike on Iran (AP ~7:34 AM ET); House Dem leader Jeffries vows to move 'aggressively' to stop Trump tariffs (~8:56 AM ET).",
+      "watch": "9:30 AM ET open: does NQ hold the NVDA gap with SPX near its 200-day MA (~7,345 close); 10:00 AM ET ISM Manufacturing + JOLTS; 10Y vs 5%; headlines from Huang's closed-door House interview; AMC: MRVL, CRWD, OKTA, MDB, CRDO; Wed AMC CRM, SNOW; Fri Dec 4 NFP; FOMC Dec 9; Iran/Hormuz tanker headlines.",
       "forSite": []
     }
   ]
