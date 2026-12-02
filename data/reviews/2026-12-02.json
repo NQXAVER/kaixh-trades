@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-02",
+ "entryUrl": "https://app.notion.com/42a60e8f5c458057bb9bc897c3f0cbad",
+ "summary": "The long you planned had a real setup behind it. NQ swept NYAM.L into the 0.618-0.786 OTE at PD-EQ, then made a V-shape recovery and a 1-min displacement, and you put the stop under that low. But you entered around 9:44 AM, before the 10:00 open, and then held past your own pre-market target (Asia high) for ES's daily UMG gap. After Asia high you saw the 1-min 'lose momentum' and a 15-min close rejecting, held anyway, and it came all the way back. You also broke yesterday's rule ('one account, one entry'). By 11:34 AM both Tradesea accounts were red (-$384.50 and -$357, about -$741 together), with a second Alpha entry taken after you 'wasnt satisifed w the lik 200 win'. You locked out of Lucid when you hit your limit and went for a walk. That part was good discipline.",
+ "trade": "Long · NY-AM (entry ~9:44 AM ET, before 10:00) · Notion says XFA, but the screenshots show two Tradesea accounts (LTF050…PRO002 and TS-146454, both locked out) · Loss · entry ~27,407.50, stop ~27,304.75 (under NYAM.L / 0.786, ~103 pts), target ~27,559.50 (NYAM.H, ~1.48R, held for ES daily UMG) · RPnL at 11:34 AM: -$384.50 and -$357",
+ "rule": "Thursday, Dec 3: no entry before 10:00 AM ET. Take the 1R or your pre-market target, whichever comes first, and close the trade when the 1-min loses momentum at that target. One entry per account. After a win or a loss on any account, you are done for the day.",
+ "screenshots": [
+  {
+   "label": "Discord journal · 1min NQ + 5min ES (9:53 AM)",
+   "feedback": "Long box: entry ~27,407.50, stop ~27,304.75 (red, under NYAM.L and the 0.786), target ~27,559.50 at NYAM.H (grey), about 1.48R. The entry candle is the 1-min displacement out of the circled V-shape low at the 0.618-0.705 / PD-EQ zone, around 9:44 AM, so it came before the 10:00 line drawn on your chart. The stop is under a real protected low. At 9:53, price was ~27,520 and the trade was about +1R in profit. Your note 'going to hold till ES hits Daily UMG hoping NQ follows' is where the plan changed from Asia high to hoping."
+  },
+  {
+   "label": "Execution 1 · 1min NQ + 5min ES (9:37 AM)",
+   "feedback": "The missed setup. A box is drawn at ~27,397.75 with a grey zone above to ~27,456.75 and a blue zone below to ~27,323.75. Price had already displaced through it to ~27,339 at 9:37, which fits your note that the big 1-min bullish gap got 'completely violated'. The chart shows the bullish gap failing before 10:00, so when the long set up 7 minutes later, it was a reversal inside a range and not a clean continuation."
+  },
+  {
+   "label": "Execution 2 · Tradesea MNQ 1min, LTF050…PRO002 (11:34 AM)",
+   "feedback": "Bal $52,360.50, RPnL -$384.50, POLL $700, 'Account Locked - Trading is not allowed during lockout window'. You locked the account when you said you would. The 1-min shows the run to ~27,550 around 10:00 and then a full round trip to ~27,250 by 10:30, so the 1.48R target never had momentum behind it after the first push."
+  },
+  {
+   "label": "Execution 3 · Tradesea MNQ 1min, TS-146454 (11:34 AM)",
+   "feedback": "Bal $49,643, RPnL -$357, POLL $500. This is the second account, and it lost too, after you say it had a ~$200 win first. Two accounts traded and both red is the opposite of yesterday's one-account rule. These numbers don't match the '183 loss' in your notes, so log the real figures in Notion."
+  },
+  {
+   "label": "TimeFrame 1 · Daily ES/NQ (9:25 AM)",
+   "feedback": "ES has the pink daily level at ~7,456.75 above PD-H. That's the UMG you were targeting. NQ is sitting just under its PD-H at ~27,600 after a big bounce off the November low. ES had further to go to its gap than NQ did to PD-H, which is why 'hoping NQ follows' was a weak reason to hold."
+  },
+  {
+   "label": "TimeFrame 2 · 4h ES/NQ (9:25 AM)",
+   "feedback": "NQ's red 4h zone at ~27,450-27,500 sits under PD-H with PD-EQ at ~27,300. Pre-market wanted this 4h 'ran through'. Price did tag the zone, but no 4h close went through it, so the condition for a bigger hold never confirmed."
+  },
+  {
+   "label": "TimeFrame 3 · 1h ES/NQ (9:25 AM)",
+   "feedback": "The fib (0.5 ~27,375, 0.618/0.705/0.786 ~27,340-27,295) and the red 1h gap at ~27,430-27,500 are drawn well. The OTE is exactly where the 9:44 entry came from, so the entry location matched your HTF map."
+  },
+  {
+   "label": "TimeFrame 4 · 15m ES/NQ (9:26 AM)",
+   "feedback": "Asia high (AS.H ~27,555), LO.H, D OPEN, PD-EQ and the 10:00 line are mapped. AS.H was your written target and it sat almost exactly at the box's ~27,559 target. On ES, AS.L/LO.L were equal lows just below, the 'EQL on ES' you admit you didn't see. That was the short-side liquidity that got taken."
+  }
+ ],
+ "good": [
+  "Entry location was right: OTE 0.618-0.786 at PD-EQ, a V-shape recovery and a 1-min displacement, with the stop under NYAM.L, a real protected low.",
+  "You posted your plan in the xavier Journal at 9:55 AM, while the trade was open, with the reasoning written on the chart.",
+  "You locked out of Lucid at your loss limit, wrote 'i said i need to change so i locked out to follow my rules', and walked away to calm down.",
+  "You named your own blind spot honestly: you were 'to focused on longs' and missed the ES equal lows.",
+  "Gmail shows only marketing today (Alpha Futures, Alpha Funded 'New Flex Sizes'). No new eval or account purchase."
+ ],
+ "fix": [
+  "The entry was ~9:44 AM, before the 10:00 open your own charts mark, and the bullish gap had already failed once at 9:37. Wait for 10:00.",
+  "Your pre-market target was Asia high, and the trade reached it. You saw the 1-min lose momentum and a 15-min close reject, then held for ES's daily gap anyway. Your Nov 30 plan is a fixed 1R unless the DOL is A+. 'Hoping NQ follows' is not A+.",
+  "Yesterday's rule was one account, one entry. You traded two accounts and took a second entry on Alpha because a ~$200 win 'wasnt satisfying'. That second entry is the loss you're angriest about.",
+  "Notion's Account says XFA, the notes say Lucid and Alpha, and the loss amounts ('183', 'around 400') don't match the -$384.50 / -$357 on the screenshots. Log each account's real result.",
+  "There was no morning check-in again. SYNDICATOR has posted nothing since 11/24, and no plan or risk screenshot was posted by hand in the pair channel before 9:30 AM ET.",
+  "'If i had risked heavy on lucid i wouldve banged this trade' and 'i will never hit 5 fig months' are PnL thinking. You're grading the day by money you didn't make instead of by the plan."
+ ],
+ "questions": [
+  {
+   "q": "You wrote that you saw 'us lose momentum on the 1min after hitting asia high' and a 15-min close rejecting. Asia high was your pre-market target. What exactly stopped you from closing there, and what will you do at the target tomorrow?"
+  },
+  {
+   "q": "You said you 'wasnt satisifed w the lik 200 win on the alpha an got to confident an just took a L'. Yesterday's rule was one entry per account. What did the second Alpha entry have that the first one didn't, other than the wish to make the win bigger?"
+  },
+  {
+   "q": "Your chart marks the 10:00 line, and the entry candle is before it. The bullish gap had already been 'completely violated' at 9:37. Why did you treat the 9:44 V-shape as a continuation and not wait for the 10:00 open to confirm?"
+  }
+ ],
+ "discord": {
+  "chartsOpened": "No SYNDICATOR Morning Check-in card for Dec 2. The latest bot cards in the pair channel are from 11/24. Your TradingView bias screenshots are timestamped 9:25-9:26 AM ET.",
+  "plan": "No morning plan posted in the pair channel before 9:30 AM ET. Your only plan post was the 9:55 AM xavier Journal message ('I had both bias today but set conditions for me to adapt… Holding till ES hits the gap'), sent after you were already in the trade.",
+  "risk": "No risk-settings screenshot posted today.",
+  "eod": "No End of Day card for Dec 2, since SYNDICATOR is still down. In the pair channel, Bibz said at 10:34 AM that he passed his eval and at 12:08 PM 'Hopefully these pairs get fixed soon. Need to be accountable fr'. At 3:14 PM you replied 'looks like AB is working on it'.",
+  "match": "Discord and Notion agree on the trade idea (long, the same entry reasons, holding for the ES gap) and on the result (Loss). Neither mentions that two accounts were traded or the second Alpha entry. Those only appear in the TALK and the Tradesea screenshots.",
+  "journalChannel": "'xavier Journal' at 9:55 AM ET (edited): '12/02/2026 - I had both bias today but set conditions for me to adapt on what the market ends up doing. Holding till ES hits the gap', with the 9:53 AM 1-min NQ / 5-min ES long chart. At 12:07 PM ET: 'Loss' with a see-no-evil emoji, and no screenshot."
+ },
+ "reviewedAt": "2026-12-02T21:12:17.874Z"
+}
