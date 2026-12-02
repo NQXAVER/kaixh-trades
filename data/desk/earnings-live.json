@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "at": "2026-12-02T14:25:48Z",
+  "at": "2026-12-02T21:35:07Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -86,16 +86,76 @@
       "company": "Salesforce (CRM)",
       "date": "2026-12-02",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 FY27 results Dec 2 AMC (consensus EPS ~$3.45); key software/AI-agent read for NQ."
+      "status": "reported",
+      "why": "Q3 rev $11.63B (+13% y/y) vs $11.47B est, adj EPS $4.14 vs $3.44 est, cRPO $33.6B +14%; but Q4 rev guide $12.14-12.29B vs $12.34B est and EPS $3.39-3.41 below est",
+      "reaction": "~-10% AH",
+      "sentiment": "Bearish"
     },
     {
       "ticker": "SNOW",
       "company": "Snowflake (SNOW)",
       "date": "2026-12-02",
       "when": "AMC",
+      "status": "reported",
+      "why": "Rev $1.74B vs $1.65B est, product rev $1.68B (+45%, 4th straight acceleration), EPS $0.57 vs $0.60 miss; Q4 product guide $1,719-1,724M vs ~$1,653M est and FY product guide raised to $6.232B",
+      "reaction": "~+10% AH",
+      "sentiment": "Bullish"
+    },
+    {
+      "ticker": "DOCU",
+      "company": "Docusign (DOCU)",
+      "date": "2026-12-03",
+      "when": "AMC",
       "status": "upcoming",
-      "why": "Q3 FY27 results Dec 2 AMC (consensus EPS ~$0.60); AI data/cloud software read."
+      "why": "Q3 FY27 results Thu Dec 3 AMC, call 5:00 PM ET; software read after CRM."
+    },
+    {
+      "ticker": "PATH",
+      "company": "UiPath (PATH)",
+      "date": "2026-12-03",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q3 results Thu Dec 3 AMC, call 5:00 PM ET; AI-agent/automation software read."
+    },
+    {
+      "ticker": "VEEV",
+      "company": "Veeva Systems (VEEV)",
+      "date": "2026-12-03",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Results Thu Dec 3 AMC, call 5:00 PM ET; vertical software read."
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys (SNPS)",
+      "date": "2026-12-08",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Results Tue Dec 8 AMC, call 5:00 PM ET; chip-design/semis read."
+    },
+    {
+      "ticker": "LULU",
+      "company": "lululemon (LULU)",
+      "date": "2026-12-08",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q3 results Tue Dec 8 AMC, call 4:30 PM ET; consumer read in NDX."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom (AVGO)",
+      "date": "2026-12-09",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC."
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe (ADBE)",
+      "date": "2026-12-09",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read."
     }
   ]
 }
