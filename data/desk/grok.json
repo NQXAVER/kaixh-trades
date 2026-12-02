@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-02T14:31:00Z",
-  "pulse": "Nasdaq opens lower as AI/semis selloff continues on MRVL soft guidance and NVDA weakness, while Dow advances and oil stays elevated on ongoing Iran/Hormuz tanker risks.",
-  "bias": "mixed — tech/AI hardware lagging on earnings and China-related headlines offsets Dow strength and elevated oil from geopolitics, with hawkish FOMC hike odds still high.",
+  "at": "2026-12-02T21:29:00Z",
+  "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow and small caps rose on rotation to healthcare and defensives amid firm oil from Iran Hormuz risks and 10Y above 5%.",
+  "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and hawkish FOMC hike odds offset by Dow strength, sector rotation, and elevated oil geopolitics.",
   "items": [
-    "@CHItrader (~9:31 AM ET): Stocks open mixed — Dow +0.2%, S&P -0.1%, Nasdaq -0.4%; MRVL -5.8% on soft Q4 guidance, NVDA -2%, ANT -2.8%",
-    "@mattowentrades (~8:14 AM ET): AI rebound losing steam overnight; NQ -0.5% at ~27,420, ES flat; Iran/Hormuz risks keep oil elevated",
-    "@FirstSquawk (~9:31 AM ET): Nasdaq down 0.40% to 24,701 after open; S&P down 0.08%, Dow up 0.23%",
-    "@Zale (~8:46 PM ET prior): AI bounced Monday but 10Y at 5.06% and oil +4.68% to $86.26 on Hormuz tanker attack",
-    "@StocksIntels (~9:31 AM ET): Brent near $96 after Hormuz tanker mines; Nasdaq futures -1% as Nvidia testimony sinks AI rebound"
+    "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5%",
+    "@Tickeron (~3:50 PM ET): Split tape with Dow +0.85% and Nasdaq near flat; NVDA -3% on DOJ subpoena after Huang admitted chips diverted to China",
+    "@imoDpotato (~4:29 PM ET): Nasdaq -0.45% on AI/semis adjustment, Dow +0.63%; healthcare led rotation, NVDA ~-3% ahead of testimony",
+    "@Newsquawk (~7:33 AM ET): Premarket ES flat NQ -0.5%; NVDA -2% as Huang acknowledges chips to China, MRVL -7.2% on guidance",
+    "@QuasarMarkets (~8:41 AM ET): Oil spikes on Hormuz attacks with Brent near $95, Fed hike >90% priced on strong data, AI trade punishing beats"
   ],
-  "trump": "Trump stated the US is no longer looking for an agreement with Iran 'in any way, shape, or form,' with oil rising on the stance and Hormuz risks.",
-  "watch": "Follow-through on MRVL/NVDA weakness and cash open levels; EIA crude inventories; Iran/Hormuz oil headlines; 10Y yields near 5%; NFP Friday; FOMC Dec 8-9 hike expectations.",
+  "trump": "Trump stated the US is no longer looking for an agreement with Iran in any way, with oil rising on the stance and ongoing Hormuz tanker mine risks.",
+  "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis.",
   "forSite": []
 }
