@@ -1,63 +1,15 @@
 {
-  "date": "2026-12-02",
-  "at": "2026-12-02T14:25:48Z",
-  "pulse": "NQ ~-0.3% into the open, off the overnight lows. Chips are the drag: NVDA -1%+ on the Huang/China-diversion fallout, MRVL -8% and ALAB -10% on the Ethernet scale-up comment. A soft ADP (76k vs ~80k), the Dow bid and GTLB +26% partly offset.",
-  "bias": "mixed \u2014 semis/AI-hardware selling and hawkish Fed calls (Citi now sees Dec + Jan hikes, 10Y near 5%) offset by a softer ADP print, Dow strength and strong software beats; NQ leaning heavy below 27,544.",
+  "at": "2026-12-02T14:31:00Z",
+  "pulse": "Nasdaq opens lower as AI/semis selloff continues on MRVL soft guidance and NVDA weakness, while Dow advances and oil stays elevated on ongoing Iran/Hormuz tanker risks.",
+  "bias": "mixed — tech/AI hardware lagging on earnings and China-related headlines offsets Dow strength and elevated oil from geopolitics, with hawkish FOMC hike odds still high.",
   "items": [
-    "@zerohedge (~8:31 AM ET): ADP private payrolls miss (76k vs ~80k est) with October revised down; pay growth for job-stayers 3.3% y/y \u2014 Mixed NQ",
-    "@zerohedge (~9:22 AM ET): Citi changes Fed forecast, now sees hikes in December AND January \u2014 Bearish NQ",
-    "@FirstSquawk/@DeItaone (~9:08-9:19 AM ET): Huang makes surprise Capitol Hill visit and meets House Intel Dem Himes; Lutnick backs out of Dec 10 Senate chip-export hearing \u2014 Bearish NQ",
-    "@Tickeron (~8:45 AM ET): AI hardware hit premarket after MRVL: ALAB -9.8% as MRVL CEO says customers moved to Ethernet scale-up; MRVL -8%, CRDO -8%, MDB -11%, OKTA -8% vs GTLB +26% \u2014 Bearish NQ",
-    "@DeItaone (~9:03 AM ET): Tesla reportedly in talks with Intel to make its AI chips (The Information) \u2014 Mixed NQ"
+    "@CHItrader (~9:31 AM ET): Stocks open mixed — Dow +0.2%, S&P -0.1%, Nasdaq -0.4%; MRVL -5.8% on soft Q4 guidance, NVDA -2%, ANT -2.8%",
+    "@mattowentrades (~8:14 AM ET): AI rebound losing steam overnight; NQ -0.5% at ~27,420, ES flat; Iran/Hormuz risks keep oil elevated",
+    "@FirstSquawk (~9:31 AM ET): Nasdaq down 0.40% to 24,701 after open; S&P down 0.08%, Dow up 0.23%",
+    "@Zale (~8:46 PM ET prior): AI bounced Monday but 10Y at 5.06% and oil +4.68% to $86.26 on Hormuz tanker attack",
+    "@StocksIntels (~9:31 AM ET): Brent near $96 after Hormuz tanker mines; Nasdaq futures -1% as Nvidia testimony sinks AI rebound"
   ],
-  "trump": "Overnight Trump said the US is no longer seeking an Iran deal: \"We don't think we need an agreement any longer.\" At ~9:09 AM ET, Canada's top trade negotiator said they must take Trump's possible 50% tariffs on Jan 1 seriously. Treasury moved to cut UBL's UAE branches off over Iran transactions (~9:20 AM ET).",
-  "watch": "Cash open 9:30 AM ET (NQ levels 27,300 / 27,544 / 27,140); EIA crude inventories 10:30 AM ET; NVDA/MRVL/ALAB tape and more Huang/Hill headlines; Sanders AI 'national emergency' floor speech today; CRM + SNOW AMC; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-02T12:01:23Z",
-      "pulse": "Nasdaq 100 futures slip about 1% premarket as the AI rebound loses momentum and markets reassess odds of a larger Fed rate hike next week, while oil holds firm near $87 on Hormuz tanker risks and Dow futures edge higher.",
-      "bias": "mixed \u2014 NQ pressure from fading AI bid and rising hike odds is offset by Dow strength and firm oil, keeping risk appetite cautious into ADP data.",
-      "items": [
-        "@InvestJourneyX (~7:10 AM ET): S&P futures -0.28%, Nasdaq -1.07%, Dow +0.25%; Oil $87.7, Gold $3,631; ADP today, NFP Friday \u2014 Mixed NQ",
-        "Reuters (~5:54 AM ET): Nasdaq 100 futures fell 1% as investors paused after AI recovery and reassessed outsized Fed hike odds; Marvell -8.4% on Lumentum deal \u2014 Bearish NQ",
-        "@Khalifa1 (~5:49 AM ET): Futures mixed, Nasdaq-100 -0.85%; semis retreating (MU -3%, MRVL -8%, NVDA -2%); Brent $95.88 on Hormuz tensions \u2014 Bearish NQ",
-        "@TradeOutputApp (~5:41 AM ET): Nasdaq futures fall as AI stocks slide and 10Y Treasury yields cross 5%; NVDA weak on congressional scrutiny \u2014 Bearish NQ",
-        "Benzinga (~5:01 AM ET): Dow futures advance while S&P/Nasdaq decline; Trump hails permitting reform as most significant bipartisan victory \u2014 Mixed NQ"
-      ],
-      "trump": "Trump hails the permitting reform bill as the \u2018most significant bipartisan victory\u2019 after it advances, supporting energy infrastructure and data center buildout.",
-      "watch": "ADP Nonfarm Employment Change at 8:15 AM ET; EIA crude oil inventories 10:30 AM ET; follow-through on MRVL/NVDA weakness and Huang testimony headlines; 10Y yields holding above 5%; Friday NFP; FOMC Dec 8-9 with elevated hike odds.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-02T12:33:51Z",
-      "pulse": "NQ -0.5 to -1% premarket (~27,270) as the 3-day AI rebound stalls on NVDA -2% (Huang admits chips diverted to China, DOJ subpoenas) and MRVL -7% on its Lumentum deal, with 10Y near 5% and Dec 9 hike bets firm; Dow green and strong AMC software beats (GTLB, NTAP) only partly offset.",
-      "bias": "risk-off \u2014 semis/NVDA headline risk plus a hawkish Fed (Reuters poll: all 93 economists see a Dec 9 hike to 4.00-4.25%) and Iran/Hormuz oil risk outweigh Dow rotation and AI earnings beats into ADP.",
-      "items": [
-        "@Newsquawk (~7:33 AM ET): pre-market ES flat, NQ -0.5%, RTY flat; NVDA -2% as Huang acknowledges chips diverted to China; MRVL -7.2% on guide/deal \u2014 Bearish NQ",
-        "@FirstSquawk (~7:22 AM ET): Reuters poll \u2014 all 93 economists see Fed hiking Dec 9 to 4.00-4.25%; 52 of 93 see peak at 4.25-4.50%, risk skewed higher \u2014 Bearish NQ",
-        "@unusual_whales (~6:37 AM ET): Jensen Huang admitted NVDA chips were smuggled into China (FT), after DOJ subpoenas Tue night (~9:35 PM ET) \u2014 Bearish NQ",
-        "@DeItaone (~6:34 AM ET): Iran armed forces chief says if refineries are hit Tehran will retaliate on regional infrastructure 'making closing Hormuz redundant' \u2014 Bearish NQ",
-        "@zerohedge (~7:20 AM ET): Trump gets his permitting overhaul as 46 Democrats cross over \u2014 energy/data-center buildout tailwind \u2014 Mixed NQ"
-      ],
-      "trump": "Trump says the US seeks no agreement with Iran 'in any form' and calls the naval blockade of Iranian oil 'the most successful in history' (overnight); White House hails permitting reform passage as 'the most significant bipartisan victory in decades' (~10:03 PM ET Tue).",
-      "watch": "ADP employment 8:15 AM ET; EIA crude inventories 10:30 AM ET; NVDA/MRVL/AMD at the open; 10Y ~5%; CRM + SNOW AMC tonight; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike priced); Iran/Hormuz headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-02T14:25:48Z",
-      "pulse": "NQ ~-0.3% into the open, off the overnight lows. Chips are the drag: NVDA -1%+ on the Huang/China-diversion fallout, MRVL -8% and ALAB -10% on the Ethernet scale-up comment. A soft ADP (76k vs ~80k), the Dow bid and GTLB +26% partly offset.",
-      "bias": "mixed \u2014 semis/AI-hardware selling and hawkish Fed calls (Citi now sees Dec + Jan hikes, 10Y near 5%) offset by a softer ADP print, Dow strength and strong software beats; NQ leaning heavy below 27,544.",
-      "items": [
-        "@zerohedge (~8:31 AM ET): ADP private payrolls miss (76k vs ~80k est) with October revised down; pay growth for job-stayers 3.3% y/y \u2014 Mixed NQ",
-        "@zerohedge (~9:22 AM ET): Citi changes Fed forecast, now sees hikes in December AND January \u2014 Bearish NQ",
-        "@FirstSquawk/@DeItaone (~9:08-9:19 AM ET): Huang makes surprise Capitol Hill visit and meets House Intel Dem Himes; Lutnick backs out of Dec 10 Senate chip-export hearing \u2014 Bearish NQ",
-        "@Tickeron (~8:45 AM ET): AI hardware hit premarket after MRVL: ALAB -9.8% as MRVL CEO says customers moved to Ethernet scale-up; MRVL -8%, CRDO -8%, MDB -11%, OKTA -8% vs GTLB +26% \u2014 Bearish NQ",
-        "@DeItaone (~9:03 AM ET): Tesla reportedly in talks with Intel to make its AI chips (The Information) \u2014 Mixed NQ"
-      ],
-      "trump": "Overnight Trump said the US is no longer seeking an Iran deal: \"We don't think we need an agreement any longer.\" At ~9:09 AM ET, Canada's top trade negotiator said they must take Trump's possible 50% tariffs on Jan 1 seriously. Treasury moved to cut UBL's UAE branches off over Iran transactions (~9:20 AM ET).",
-      "watch": "Cash open 9:30 AM ET (NQ levels 27,300 / 27,544 / 27,140); EIA crude inventories 10:30 AM ET; NVDA/MRVL/ALAB tape and more Huang/Hill headlines; Sanders AI 'national emergency' floor speech today; CRM + SNOW AMC; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9.",
-      "forSite": []
-    }
-  ]
+  "trump": "Trump stated the US is no longer looking for an agreement with Iran 'in any way, shape, or form,' with oil rising on the stance and Hormuz risks.",
+  "watch": "Follow-through on MRVL/NVDA weakness and cash open levels; EIA crude inventories; Iran/Hormuz oil headlines; 10Y yields near 5%; NFP Friday; FOMC Dec 8-9 hike expectations.",
+  "forSite": []
 }
