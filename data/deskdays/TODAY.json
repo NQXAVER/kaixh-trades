@@ -1,18 +1,18 @@
 {
   "date": "2026-12-01",
   "grok": {
-    "at": "2026-12-01T21:31:47Z",
-    "pulse": "Nasdaq closed +1.3% and S&P +0.8% as AI/chips led a risk-on session with VIX dropping below 20, but oil surged ~4.5-5% on Iran/Hormuz tensions and 10Y yield pushed above 5% after strong ISM 55.4 and JOLTS 7.7M, keeping the tone mixed into FOMC next week.",
-    "bias": "mixed — AI-led equity gains and lower VIX support risk-on flows, offset by oil spike on geopolitical risks, yields >5%, and near-certain Dec FOMC hike.",
+    "at": "2026-12-02T03:06:05Z",
+    "pulse": "NQ futures hold near 27.5k after a strong AI/chips-led close (NDX +1.7%, SOX +4.7%) but AH sell-the-news in MRVL/CRDO/MDB and oil near $86 WTI on Hormuz tanker strikes keep the tone mixed with 10Y ~5%.",
+    "bias": "mixed — AI/semis rebound and lower VIX support risk-on flows, offset by AH earnings selling in chips/software, oil +5% on Iran/Hormuz, and 10Y >5% with Dec 9 FOMC hike heavily priced.",
     "items": [
-      "@RonenTzirin (~4:30 PM ET): Nasdaq 100 +1.7%, S&P +0.8%, SMH +4%, VIX -12.3% to 19.25; 10Y 5.06%, WTI +4.5%; Huang testified, Trump floated NVDA stake — Mixed NQ",
-      "@TickerGrove (~4:30 PM ET): Nasdaq +1.31% to 24,800, S&P +0.81%; semiconductor index +4.71%, AMD +8.4%, oil +4.9% at $86.41 — Mixed NQ",
-      "@TradeCompass5 (~4:30 PM ET): Nasdaq +1.30%, S&P +0.80%; semis led, NVDA +2.5%; S&P reclaimed 200-day MA but indexes below 50-day; yields and oil headwinds — Mixed NQ",
-      "@marketsinfive (~4:31 PM ET): Risk-on mildly; stocks edged up (Nasdaq +1.8%), oil up 4.4%, bitcoin +1.3% — Bullish NQ",
-      "@jinseongeo83473 (~4:31 PM ET): Nasdaq +1.31%, S&P +0.83%; 10Y 5.064%, WTI $86.25 +4.67%; strong data supports but oil/yields worry — Mixed NQ"
+      "@WaferBull (~8:13 PM ET): MRVL beat and raised but -5.7% AH on Lumentum deal overhang — Bearish NQ",
+      "@wlfpkfinance (~8:27 PM ET): CRDO -9.7% AH despite strong rev/EPS beat and lower GM guide — Bearish NQ",
+      "@Nodus42 (~8:19 PM ET): MDB -9.5% AH after beat and raise as growth guides slow — Bearish NQ",
+      "@TickersDotWatch (~8:26 PM ET): GTLB +28% AH on record bookings and guide raise — Mixed NQ",
+      "@FirstSquawk (~8:29 PM ET): oil edges higher on Hormuz tanker strikes (WTI ~$86) after Trump dropped Iran deal — Bearish NQ"
     ],
-    "trump": "Signaled no willingness to return to nuclear deal with Iran amid Hormuz/tanker threats; floated/considering US government equity stake in Nvidia (circulating Semafor reports); Huang testified denying restricted China chip sales.",
-    "watch": "Next session: hold of S&P 200-day MA and NQ strength amid oil/yields; AMC earnings (MRVL, OKTA, MDB, etc.); Wed ADP, Thu ISM services, Fri NFP; FOMC Dec 8-9 with high hike odds; ongoing Iran/Hormuz headlines.",
+    "trump": "Trump ended pursuit of an Iran agreement ('We're not looking for an agreement in any way, shape, or form'), touting the naval blockade; White House ordered Lutnick reverse on Senate testimony over Nvidia controversy.",
+    "watch": "Wed Dec 2: ADP 8:15 AM ET, EIA crude 10:30 AM ET; CRM + SNOW AMC; AH follow-through on MRVL/CRDO/MDB/OKTA; Iran/Hormuz oil headlines; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced).",
     "forSite": []
   }
 }
