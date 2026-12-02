@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "at": "2026-12-02T03:25:45Z",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:33:51Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -48,7 +48,7 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-5% AH",
+      "reaction": "~-5% AH, ~-7% premarket",
       "sentiment": "Bearish",
       "why": "Q3 rev $3.16B (+52% y/y) / adj EPS $1.11 vs $1.10 in line; Q4 guide $3.90B vs ~$3.74B est and FY28 rev seen >$22B, but stock fell ~5-6% AH on the Lumentum acquisition overhang"
     },
