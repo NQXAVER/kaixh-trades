@@ -2,18 +2,18 @@
   "date": "2026-12-01",
   "grok": {
     "date": "2026-12-01",
-    "at": "2026-12-02T01:33:00Z",
-    "pulse": "NQ futures steady near 27.5K after a chip-led ramp (NDX +1.7%, SOX +4.7%), but the AH earnings tape is sell-the-news (MRVL/CRDO/MDB/OKTA all lower on beats) while oil holds near $86 WTI on Hormuz tanker strikes and the 10Y sits ~5%.",
-    "bias": "mixed \u2014 AI capex demand (NVDA CFO: no peak, $2.5T in deals) and the semis rally support NQ, offset by AH earnings selling in AI chips/software, oil +5% on Iran/Hormuz and 10Y ~5% with a Dec 9 hike priced.",
+    "at": "2026-12-02T03:25:45Z",
+    "pulse": "NQ futures slipping ~0.7% overnight (ES -0.25%) as House lawmakers say Huang admitted NVDA chips were diverted to China and DOJ subpoenaed Nvidia, with Iran hitting more Hormuz tankers keeping Brent near $95; offset by the strong chip close (SOX +4.7%) and Nikkei/Kospi strength.",
+    "bias": "risk-off \u2014 NVDA China-diversion/DOJ subpoena headlines are hitting NQ futures overnight, with oil near $95 Brent on Hormuz escalation and SOFR >4% funding stress ahead of a priced Dec 9 hike; the AI capex story and Asia tech bid only partly offset.",
     "items": [
-      "@WaferBull (~8:13 PM ET): MRVL beat and raised (Q4 guide $3.9B vs $3.74B est, FY28 >$22B) but -5.7% AH to ~$146 on the Lumentum deal overhang \u2014 Bearish NQ",
-      "@wlfpkfinance (~8:27 PM ET): CRDO -9.7% AH to $105.62 despite rev $540.2M (+101.5%) and EPS $1.36 vs $1.29; GM guide 65-67% lower \u2014 Bearish NQ",
-      "@Nodus42 (~8:19 PM ET): MDB -9.5% AH after a beat and raise as the Q4 guide slows to +17-18% and Atlas growth steps down to ~26% \u2014 Bearish NQ",
-      "@TickersDotWatch (~8:26 PM ET): GTLB +28% AH (~$61) on record bookings, rev $293.6M +20% and a guide raise; software bid where growth holds \u2014 Mixed NQ",
-      "@FirstSquawk (~8:29 PM ET): oil edges higher in Asia on Middle East risk after Iranian strikes hit 3 Hormuz tankers (WTI ~$86, Brent ~$94.8) and Trump dropped any Iran deal \u2014 Bearish NQ"
+      "@FirstSquawk (~9:25 PM ET): Rep. Meeks says Huang confirmed he was aware of NVDA chip diversion to China; DOJ subpoenas Nvidia in chip-smuggling probes (~9:27 PM) \u2014 Bearish NQ",
+      "@zerohedge (~10:05 PM ET): Nasdaq 100 futures slump 0.7% as lawmakers comment on Huang; @FirstSquawk (~10:01 PM): NQ -0.75%, ES -0.25% \u2014 Bearish NQ",
+      "Reuters/X News (~10:22 PM ET): IRGC Navy says it mined two more tankers off Musandam, attacks widen to tugboats; Brent ~$95 \u2014 Bearish NQ",
+      "@zerohedge (~9:48 PM ET): SOFR tops 4% on month-end squeeze, Fed hiking and buying bills the same week \u2014 Bearish NQ",
+      "@WhiteHouse (~10:03 PM ET): House passes the permitting reform (BAAJA) for energy, power lines and data centers, now headed to Trump \u2014 Mixed NQ"
     ],
-    "trump": "Trump ended pursuit of an Iran agreement (\"We're not looking for an agreement in any way, shape, or form\"), touting the naval blockade; separately the White House ordered Commerce Sec. Lutnick to reverse course on Senate testimony over the Nvidia controversy (@FirstSquawk ~8:31 PM ET).",
-    "watch": "Wed Dec 2: ADP 8:15 AM ET, EIA crude 10:30 AM ET; CRM + SNOW AMC; open follow-through on MRVL/CRDO/MDB/OKTA/CRWD AH moves; Iran/Hormuz oil headlines overnight; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced); US near-24h stock trading starts Dec 6.",
+    "trump": "No new Trump remarks overnight; the White House is celebrating the permitting reform bill (\"most significant bipartisan victory in decades\"). Earlier Trump dropped any Iran deal (\"We're not looking for an agreement in any way, shape, or form\"), and Meeks says the White House advised Huang before his testimony.",
+    "watch": "Wed Dec 2: NVDA headline risk from the Huang testimony/DOJ subpoenas into the open; ADP 8:15 AM ET; EIA crude 10:30 AM ET; CRM + SNOW AMC; follow-through on MRVL/CRDO/MDB/OKTA AH drops and GTLB +28%; Hormuz tanker headlines; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced).",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Trump ended pursuit of an Iran agreement (\"We're not looking for an agreement in any way, shape, or form\"), touting the naval blockade; separately the White House ordered Commerce Sec. Lutnick to reverse course on Senate testimony over the Nvidia controversy (@FirstSquawk ~8:31 PM ET).",
         "watch": "Wed Dec 2: ADP 8:15 AM ET, EIA crude 10:30 AM ET; CRM + SNOW AMC; open follow-through on MRVL/CRDO/MDB/OKTA/CRWD AH moves; Iran/Hormuz oil headlines overnight; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced); US near-24h stock trading starts Dec 6.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-02T03:06:05Z",
+        "pulse": "NQ futures hold near 27.5k after a strong AI/chips-led close (NDX +1.7%, SOX +4.7%) but AH sell-the-news in MRVL/CRDO/MDB and oil near $86 WTI on Hormuz tanker strikes keep the tone mixed with 10Y ~5%.",
+        "bias": "mixed \u2014 AI/semis rebound and lower VIX support risk-on flows, offset by AH earnings selling in chips/software, oil +5% on Iran/Hormuz, and 10Y >5% with Dec 9 FOMC hike heavily priced.",
+        "items": [
+          "@WaferBull (~8:13 PM ET): MRVL beat and raised but -5.7% AH on Lumentum deal overhang \u2014 Bearish NQ",
+          "@wlfpkfinance (~8:27 PM ET): CRDO -9.7% AH despite strong rev/EPS beat and lower GM guide \u2014 Bearish NQ",
+          "@Nodus42 (~8:19 PM ET): MDB -9.5% AH after beat and raise as growth guides slow \u2014 Bearish NQ",
+          "@TickersDotWatch (~8:26 PM ET): GTLB +28% AH on record bookings and guide raise \u2014 Mixed NQ",
+          "@FirstSquawk (~8:29 PM ET): oil edges higher on Hormuz tanker strikes (WTI ~$86) after Trump dropped Iran deal \u2014 Bearish NQ"
+        ],
+        "trump": "Trump ended pursuit of an Iran agreement ('We're not looking for an agreement in any way, shape, or form'), touting the naval blockade; White House ordered Lutnick reverse on Senate testimony over Nvidia controversy.",
+        "watch": "Wed Dec 2: ADP 8:15 AM ET, EIA crude 10:30 AM ET; CRM + SNOW AMC; AH follow-through on MRVL/CRDO/MDB/OKTA; Iran/Hormuz oil headlines; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-02T03:25:45Z",
+        "pulse": "NQ futures slipping ~0.7% overnight (ES -0.25%) as House lawmakers say Huang admitted NVDA chips were diverted to China and DOJ subpoenaed Nvidia, with Iran hitting more Hormuz tankers keeping Brent near $95; offset by the strong chip close (SOX +4.7%) and Nikkei/Kospi strength.",
+        "bias": "risk-off \u2014 NVDA China-diversion/DOJ subpoena headlines are hitting NQ futures overnight, with oil near $95 Brent on Hormuz escalation and SOFR >4% funding stress ahead of a priced Dec 9 hike; the AI capex story and Asia tech bid only partly offset.",
+        "items": [
+          "@FirstSquawk (~9:25 PM ET): Rep. Meeks says Huang confirmed he was aware of NVDA chip diversion to China; DOJ subpoenas Nvidia in chip-smuggling probes (~9:27 PM) \u2014 Bearish NQ",
+          "@zerohedge (~10:05 PM ET): Nasdaq 100 futures slump 0.7% as lawmakers comment on Huang; @FirstSquawk (~10:01 PM): NQ -0.75%, ES -0.25% \u2014 Bearish NQ",
+          "Reuters/X News (~10:22 PM ET): IRGC Navy says it mined two more tankers off Musandam, attacks widen to tugboats; Brent ~$95 \u2014 Bearish NQ",
+          "@zerohedge (~9:48 PM ET): SOFR tops 4% on month-end squeeze, Fed hiking and buying bills the same week \u2014 Bearish NQ",
+          "@WhiteHouse (~10:03 PM ET): House passes the permitting reform (BAAJA) for energy, power lines and data centers, now headed to Trump \u2014 Mixed NQ"
+        ],
+        "trump": "No new Trump remarks overnight; the White House is celebrating the permitting reform bill (\"most significant bipartisan victory in decades\"). Earlier Trump dropped any Iran deal (\"We're not looking for an agreement in any way, shape, or form\"), and Meeks says the White House advised Huang before his testimony.",
+        "watch": "Wed Dec 2: NVDA headline risk from the Huang testimony/DOJ subpoenas into the open; ADP 8:15 AM ET; EIA crude 10:30 AM ET; CRM + SNOW AMC; follow-through on MRVL/CRDO/MDB/OKTA AH drops and GTLB +28%; Hormuz tanker headlines; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 (hike ~94% priced).",
         "forSite": []
       }
     ]
