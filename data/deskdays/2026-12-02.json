@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "grok": {
+    "at": "2026-12-02T01:12:20Z",
+    "pulse": "Nasdaq and S&P closed higher on a third straight AI/semis-led rally with VIX dropping below 20, but oil surged nearly 5% on Iran/Hormuz tanker incidents and blockade threats while 10Y yields rose above 5% and Dec 9 FOMC hike odds remain near 95%.",
+    "bias": "mixed — AI momentum and equity strength support risk-on flows, offset by oil spike on geopolitical escalation, elevated yields, and near-certain Fed hike next week.",
+    "items": [
+      "@Kalshi_Finance (~8:09 PM ET): AI stocks roared to start December with S&P notching first 3-day winning streak; NVDA +~3% on Trump stake idea, AMD +8%, oil +5% on Hormuz, 10Y +13bp to 5%",
+      "@anythinxx (~8:09 PM ET): Trump said 'We're not looking for an agreement in any way, shape, or form' on Iran; same day 3 tankers hit mines in Hormuz, Brent jumped 4.8% to $94.79",
+      "@RatesAndCrypto (~8:11 PM ET): Spot BTC ETFs worst month ever with $6.2B outflows; S&P back above 200-day MA, VIX under 20 for first time since mid-Nov, Dec 9 hike still ~94% priced",
+      "@TheMacroMemo_ (~8:08 PM ET): Oil surged after Iran threatened to block all Gulf crude exports if US keeps halting shipments; WTI +4.9% at $86.41, Brent +4.8% at $94.79",
+      "@AI Investor (~8:05 PM ET): Evening outlook — S&P +0.81% to 7404, NDX +1.69% to 27524; leaders AMD/MU/AVGO, laggards MSFT; ES ~7410 NQ ~27516 AH flat, ADP tomorrow"
+    ],
+    "trump": "Trump on Iran: 'We're not looking for an agreement in any way, shape, or form.' Also earlier floated idea of US government stake in Nvidia.",
+    "watch": "Wed Dec 2: ADP payrolls 8:15 AM ET, EIA crude inventories 10:30 AM; AH/earnings follow-through (CRM, SNOW AMC); Iran/Hormuz oil headlines overnight; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 with high hike odds.",
+    "forSite": []
+  }
+}
