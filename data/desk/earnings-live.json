@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "at": "2026-12-01T21:33:51Z",
+  "at": "2026-12-02T01:33:00Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -18,9 +18,9 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-8% AH",
+      "reaction": "~-10% AH",
       "sentiment": "Bearish",
-      "why": "Rev $540.2M (+101.5% YoY) beat the high end of guide and next-qtr rev guided up ~20%, but GM guide lowered to 65-67% vs 67.6%"
+      "why": "Rev $540.2M (+101.5% y/y) vs ~$532M est, adj EPS $1.36 vs $1.29; Q3 rev guide $645-655M, but GM guide 65-67% below the 67.6% just printed"
     },
     {
       "ticker": "CRWD",
@@ -29,7 +29,8 @@
       "when": "AMC",
       "status": "reported",
       "sentiment": "Mixed",
-      "why": "Rev $1.58B (+28%) beat by ~2%, record net new ARR $419M; also announced all-stock deal to acquire Zscaler (~$43.9B, per X posts) — AH reaction not yet confirmed"
+      "why": "Rev $1.58B (+28%) beat, record net new ARR $419M (+58% y/y) and FY27 NNARR guide raised; all-stock ~$43.9B Zscaler deal supply caps the stock",
+      "reaction": "~-0.6% AH"
     },
     {
       "ticker": "MDB",
@@ -37,8 +38,9 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "sentiment": "Bullish",
-      "why": "Rev $781.7M vs ~$762M est, adj EPS $1.68 vs $1.61 beat; Atlas +29%; Q4 rev guide $814-819M above consensus, FY guide raised to $3.06B high end"
+      "sentiment": "Bearish",
+      "why": "Rev $781.7M vs ~$762M est, adj EPS beat and FY raised, but Q4 guide implies +17-18% growth after +24% and Atlas growth steps down to ~26% from 29%",
+      "reaction": "~-9.5% AH"
     },
     {
       "ticker": "MRVL",
@@ -46,9 +48,9 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-3% AH",
-      "sentiment": "Mixed",
-      "why": "Q3 rev $3.16B (+52% YoY) / adj EPS $1.11 in line; Q4 guide $3.90B vs ~$3.75B est, EPS ~$1.47 vs $1.37; DC sales seen more than doubling YoY; Lumentum deal announced; stock slipped AH anyway"
+      "reaction": "~-5% AH",
+      "sentiment": "Bearish",
+      "why": "Q3 rev $3.16B (+52% y/y) / adj EPS $1.11 vs $1.10 in line; Q4 guide $3.90B vs ~$3.74B est and FY28 rev seen >$22B, but stock fell ~5-6% AH on the Lumentum acquisition overhang"
     },
     {
       "ticker": "OKTA",
@@ -59,6 +61,25 @@
       "reaction": "~-10% AH",
       "sentiment": "Bearish",
       "why": "Rev $834M vs $816M est, adj EPS $1.04 vs $0.93 beat and FY raised, but Q4 EPS guide $0.97-0.99 vs ~$1.03 est missed"
+    },
+    {
+      "ticker": "GTLB",
+      "company": "GitLab (GTLB)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~+28% AH",
+      "sentiment": "Bullish",
+      "why": "Q3 rev $293.6M (+20% y/y) vs ~$282M est, EPS $0.24 vs $0.20, record bookings (net ARR +56%) and guide raised"
+    },
+    {
+      "ticker": "NTAP",
+      "company": "NetApp (NTAP)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "reported",
+      "sentiment": "Bullish",
+      "why": "Q2 rev $2.30B (+35% y/y) vs $2.11B est, adj EPS $2.84 beat, record all-flash $1.48B (+45%) on AI storage demand; FY rev outlook raised"
     },
     {
       "ticker": "CRM",
