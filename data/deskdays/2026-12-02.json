@@ -1,18 +1,18 @@
 {
   "date": "2026-12-02",
   "grok": {
-    "at": "2026-12-02T01:12:20Z",
-    "pulse": "Nasdaq and S&P closed higher on a third straight AI/semis-led rally with VIX dropping below 20, but oil surged nearly 5% on Iran/Hormuz tanker incidents and blockade threats while 10Y yields rose above 5% and Dec 9 FOMC hike odds remain near 95%.",
-    "bias": "mixed — AI momentum and equity strength support risk-on flows, offset by oil spike on geopolitical escalation, elevated yields, and near-certain Fed hike next week.",
+    "at": "2026-12-02T12:01:23Z",
+    "pulse": "Nasdaq 100 futures slip about 1% premarket as the AI rebound loses momentum and markets reassess odds of a larger Fed rate hike next week, while oil holds firm near $87 on Hormuz tanker risks and Dow futures edge higher.",
+    "bias": "mixed \u2014 NQ pressure from fading AI bid and rising hike odds is offset by Dow strength and firm oil, keeping risk appetite cautious into ADP data.",
     "items": [
-      "@Kalshi_Finance (~8:09 PM ET): AI stocks roared to start December with S&P notching first 3-day winning streak; NVDA +~3% on Trump stake idea, AMD +8%, oil +5% on Hormuz, 10Y +13bp to 5%",
-      "@anythinxx (~8:09 PM ET): Trump said 'We're not looking for an agreement in any way, shape, or form' on Iran; same day 3 tankers hit mines in Hormuz, Brent jumped 4.8% to $94.79",
-      "@RatesAndCrypto (~8:11 PM ET): Spot BTC ETFs worst month ever with $6.2B outflows; S&P back above 200-day MA, VIX under 20 for first time since mid-Nov, Dec 9 hike still ~94% priced",
-      "@TheMacroMemo_ (~8:08 PM ET): Oil surged after Iran threatened to block all Gulf crude exports if US keeps halting shipments; WTI +4.9% at $86.41, Brent +4.8% at $94.79",
-      "@AI Investor (~8:05 PM ET): Evening outlook — S&P +0.81% to 7404, NDX +1.69% to 27524; leaders AMD/MU/AVGO, laggards MSFT; ES ~7410 NQ ~27516 AH flat, ADP tomorrow"
+      "@InvestJourneyX (~7:10 AM ET): S&P futures -0.28%, Nasdaq -1.07%, Dow +0.25%; Oil $87.7, Gold $3,631; ADP today, NFP Friday \u2014 Mixed NQ",
+      "Reuters (~5:54 AM ET): Nasdaq 100 futures fell 1% as investors paused after AI recovery and reassessed outsized Fed hike odds; Marvell -8.4% on Lumentum deal \u2014 Bearish NQ",
+      "@Khalifa1 (~5:49 AM ET): Futures mixed, Nasdaq-100 -0.85%; semis retreating (MU -3%, MRVL -8%, NVDA -2%); Brent $95.88 on Hormuz tensions \u2014 Bearish NQ",
+      "@TradeOutputApp (~5:41 AM ET): Nasdaq futures fall as AI stocks slide and 10Y Treasury yields cross 5%; NVDA weak on congressional scrutiny \u2014 Bearish NQ",
+      "Benzinga (~5:01 AM ET): Dow futures advance while S&P/Nasdaq decline; Trump hails permitting reform as most significant bipartisan victory \u2014 Mixed NQ"
     ],
-    "trump": "Trump on Iran: 'We're not looking for an agreement in any way, shape, or form.' Also earlier floated idea of US government stake in Nvidia.",
-    "watch": "Wed Dec 2: ADP payrolls 8:15 AM ET, EIA crude inventories 10:30 AM; AH/earnings follow-through (CRM, SNOW AMC); Iran/Hormuz oil headlines overnight; 10Y vs 5%; Fri NFP; FOMC Dec 8-9 with high hike odds.",
+    "trump": "Trump hails the permitting reform bill as the \u2018most significant bipartisan victory\u2019 after it advances, supporting energy infrastructure and data center buildout.",
+    "watch": "ADP Nonfarm Employment Change at 8:15 AM ET; EIA crude oil inventories 10:30 AM ET; follow-through on MRVL/NVDA weakness and Huang testimony headlines; 10Y yields holding above 5%; Friday NFP; FOMC Dec 8-9 with elevated hike odds.",
     "forSite": []
   }
 }
