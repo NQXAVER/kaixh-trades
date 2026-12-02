@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T21:29:00Z",
+  "at": "2026-12-02T21:35:00Z",
   "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow and small caps rose on rotation to healthcare and defensives amid firm oil from Iran Hormuz risks and 10Y above 5%.",
   "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and hawkish FOMC hike odds offset by Dow strength, sector rotation, and elevated oil geopolitics.",
   "items": [
@@ -10,6 +10,20 @@
     "@QuasarMarkets (~8:41 AM ET): Oil spikes on Hormuz attacks with Brent near $95, Fed hike >90% priced on strong data, AI trade punishing beats"
   ],
   "trump": "Trump stated the US is no longer looking for an agreement with Iran in any way, with oil rising on the stance and ongoing Hormuz tanker mine risks.",
-  "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis.",
-  "forSite": []
+  "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis; CRM/SNOW AH reactions.",
+  "forSite": [],
+  "earnings": [
+    {
+      "ticker": "CRM",
+      "reaction": "-10% AH",
+      "sentiment": "Bearish",
+      "why": "Beat Q3 EPS/rev but Q4 revenue/EPS guide missed consensus, pressuring software complex."
+    },
+    {
+      "ticker": "SNOW",
+      "reaction": "+11% AH",
+      "sentiment": "Bullish",
+      "why": "Product revenue +45% YoY to $1.68B, raised FY product rev guide to 39% growth amid AI demand."
+    }
+  ]
 }
