@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "at": "2026-12-02T12:33:51Z",
+  "at": "2026-12-02T14:25:48Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -18,7 +18,7 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-10% AH",
+      "reaction": "~-10% AH, ~-8% premarket",
       "sentiment": "Bearish",
       "why": "Rev $540.2M (+101.5% y/y) vs ~$532M est, adj EPS $1.36 vs $1.29; Q3 rev guide $645-655M, but GM guide 65-67% below the 67.6% just printed"
     },
@@ -40,7 +40,7 @@
       "status": "reported",
       "sentiment": "Bearish",
       "why": "Rev $781.7M vs ~$762M est, adj EPS beat and FY raised, but Q4 guide implies +17-18% growth after +24% and Atlas growth steps down to ~26% from 29%",
-      "reaction": "~-9.5% AH"
+      "reaction": "~-9.5% AH, ~-11% premarket"
     },
     {
       "ticker": "MRVL",
@@ -48,7 +48,7 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-5% AH, ~-7% premarket",
+      "reaction": "~-5% AH, ~-8% premarket",
       "sentiment": "Bearish",
       "why": "Q3 rev $3.16B (+52% y/y) / adj EPS $1.11 vs $1.10 in line; Q4 guide $3.90B vs ~$3.74B est and FY28 rev seen >$22B, but stock fell ~5-6% AH on the Lumentum acquisition overhang"
     },
@@ -58,7 +58,7 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-10% AH",
+      "reaction": "~-10% AH, ~-8% premarket",
       "sentiment": "Bearish",
       "why": "Rev $834M vs $816M est, adj EPS $1.04 vs $0.93 beat and FY raised, but Q4 EPS guide $0.97-0.99 vs ~$1.03 est missed"
     },
@@ -68,7 +68,7 @@
       "date": "2026-12-01",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~+28% AH",
+      "reaction": "~+28% AH, ~+26% premarket",
       "sentiment": "Bullish",
       "why": "Q3 rev $293.6M (+20% y/y) vs ~$282M est, EPS $0.24 vs $0.20, record bookings (net ARR +56%) and guide raised"
     },

@@ -2,18 +2,18 @@
   "date": "2026-12-02",
   "grok": {
     "date": "2026-12-02",
-    "at": "2026-12-02T12:33:51Z",
-    "pulse": "NQ -0.5 to -1% premarket (~27,270) as the 3-day AI rebound stalls on NVDA -2% (Huang admits chips diverted to China, DOJ subpoenas) and MRVL -7% on its Lumentum deal, with 10Y near 5% and Dec 9 hike bets firm; Dow green and strong AMC software beats (GTLB, NTAP) only partly offset.",
-    "bias": "risk-off \u2014 semis/NVDA headline risk plus a hawkish Fed (Reuters poll: all 93 economists see a Dec 9 hike to 4.00-4.25%) and Iran/Hormuz oil risk outweigh Dow rotation and AI earnings beats into ADP.",
+    "at": "2026-12-02T14:25:48Z",
+    "pulse": "NQ ~-0.3% into the open, off the overnight lows. Chips are the drag: NVDA -1%+ on the Huang/China-diversion fallout, MRVL -8% and ALAB -10% on the Ethernet scale-up comment. A soft ADP (76k vs ~80k), the Dow bid and GTLB +26% partly offset.",
+    "bias": "mixed \u2014 semis/AI-hardware selling and hawkish Fed calls (Citi now sees Dec + Jan hikes, 10Y near 5%) offset by a softer ADP print, Dow strength and strong software beats; NQ leaning heavy below 27,544.",
     "items": [
-      "@Newsquawk (~7:33 AM ET): pre-market ES flat, NQ -0.5%, RTY flat; NVDA -2% as Huang acknowledges chips diverted to China; MRVL -7.2% on guide/deal \u2014 Bearish NQ",
-      "@FirstSquawk (~7:22 AM ET): Reuters poll \u2014 all 93 economists see Fed hiking Dec 9 to 4.00-4.25%; 52 of 93 see peak at 4.25-4.50%, risk skewed higher \u2014 Bearish NQ",
-      "@unusual_whales (~6:37 AM ET): Jensen Huang admitted NVDA chips were smuggled into China (FT), after DOJ subpoenas Tue night (~9:35 PM ET) \u2014 Bearish NQ",
-      "@DeItaone (~6:34 AM ET): Iran armed forces chief says if refineries are hit Tehran will retaliate on regional infrastructure 'making closing Hormuz redundant' \u2014 Bearish NQ",
-      "@zerohedge (~7:20 AM ET): Trump gets his permitting overhaul as 46 Democrats cross over \u2014 energy/data-center buildout tailwind \u2014 Mixed NQ"
+      "@zerohedge (~8:31 AM ET): ADP private payrolls miss (76k vs ~80k est) with October revised down; pay growth for job-stayers 3.3% y/y \u2014 Mixed NQ",
+      "@zerohedge (~9:22 AM ET): Citi changes Fed forecast, now sees hikes in December AND January \u2014 Bearish NQ",
+      "@FirstSquawk/@DeItaone (~9:08-9:19 AM ET): Huang makes surprise Capitol Hill visit and meets House Intel Dem Himes; Lutnick backs out of Dec 10 Senate chip-export hearing \u2014 Bearish NQ",
+      "@Tickeron (~8:45 AM ET): AI hardware hit premarket after MRVL: ALAB -9.8% as MRVL CEO says customers moved to Ethernet scale-up; MRVL -8%, CRDO -8%, MDB -11%, OKTA -8% vs GTLB +26% \u2014 Bearish NQ",
+      "@DeItaone (~9:03 AM ET): Tesla reportedly in talks with Intel to make its AI chips (The Information) \u2014 Mixed NQ"
     ],
-    "trump": "Trump says the US seeks no agreement with Iran 'in any form' and calls the naval blockade of Iranian oil 'the most successful in history' (overnight); White House hails permitting reform passage as 'the most significant bipartisan victory in decades' (~10:03 PM ET Tue).",
-    "watch": "ADP employment 8:15 AM ET; EIA crude inventories 10:30 AM ET; NVDA/MRVL/AMD at the open; 10Y ~5%; CRM + SNOW AMC tonight; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike priced); Iran/Hormuz headlines.",
+    "trump": "Overnight Trump said the US is no longer seeking an Iran deal: \"We don't think we need an agreement any longer.\" At ~9:09 AM ET, Canada's top trade negotiator said they must take Trump's possible 50% tariffs on Jan 1 seriously. Treasury moved to cut UBL's UAE branches off over Iran transactions (~9:20 AM ET).",
+    "watch": "Cash open 9:30 AM ET (NQ levels 27,300 / 27,544 / 27,140); EIA crude inventories 10:30 AM ET; NVDA/MRVL/ALAB tape and more Huang/Hill headlines; Sanders AI 'national emergency' floor speech today; CRM + SNOW AMC; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9.",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +44,21 @@
         ],
         "trump": "Trump says the US seeks no agreement with Iran 'in any form' and calls the naval blockade of Iranian oil 'the most successful in history' (overnight); White House hails permitting reform passage as 'the most significant bipartisan victory in decades' (~10:03 PM ET Tue).",
         "watch": "ADP employment 8:15 AM ET; EIA crude inventories 10:30 AM ET; NVDA/MRVL/AMD at the open; 10Y ~5%; CRM + SNOW AMC tonight; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike priced); Iran/Hormuz headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-02T14:25:48Z",
+        "pulse": "NQ ~-0.3% into the open, off the overnight lows. Chips are the drag: NVDA -1%+ on the Huang/China-diversion fallout, MRVL -8% and ALAB -10% on the Ethernet scale-up comment. A soft ADP (76k vs ~80k), the Dow bid and GTLB +26% partly offset.",
+        "bias": "mixed \u2014 semis/AI-hardware selling and hawkish Fed calls (Citi now sees Dec + Jan hikes, 10Y near 5%) offset by a softer ADP print, Dow strength and strong software beats; NQ leaning heavy below 27,544.",
+        "items": [
+          "@zerohedge (~8:31 AM ET): ADP private payrolls miss (76k vs ~80k est) with October revised down; pay growth for job-stayers 3.3% y/y \u2014 Mixed NQ",
+          "@zerohedge (~9:22 AM ET): Citi changes Fed forecast, now sees hikes in December AND January \u2014 Bearish NQ",
+          "@FirstSquawk/@DeItaone (~9:08-9:19 AM ET): Huang makes surprise Capitol Hill visit and meets House Intel Dem Himes; Lutnick backs out of Dec 10 Senate chip-export hearing \u2014 Bearish NQ",
+          "@Tickeron (~8:45 AM ET): AI hardware hit premarket after MRVL: ALAB -9.8% as MRVL CEO says customers moved to Ethernet scale-up; MRVL -8%, CRDO -8%, MDB -11%, OKTA -8% vs GTLB +26% \u2014 Bearish NQ",
+          "@DeItaone (~9:03 AM ET): Tesla reportedly in talks with Intel to make its AI chips (The Information) \u2014 Mixed NQ"
+        ],
+        "trump": "Overnight Trump said the US is no longer seeking an Iran deal: \"We don't think we need an agreement any longer.\" At ~9:09 AM ET, Canada's top trade negotiator said they must take Trump's possible 50% tariffs on Jan 1 seriously. Treasury moved to cut UBL's UAE branches off over Iran transactions (~9:20 AM ET).",
+        "watch": "Cash open 9:30 AM ET (NQ levels 27,300 / 27,544 / 27,140); EIA crude inventories 10:30 AM ET; NVDA/MRVL/ALAB tape and more Huang/Hill headlines; Sanders AI 'national emergency' floor speech today; CRM + SNOW AMC; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9.",
         "forSite": []
       }
     ]
