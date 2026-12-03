@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-03",
+ "entryUrl": "https://app.notion.com/42b60e8f5c4580cb8ed0df4288d6580f",
+ "summary": "Today's Notion entry says No Trades, and you stuck to that during the NY session. After last night, sitting out was the right call. Your bias screenshots (9:28-9:29 AM ET) show NQ bouncing from the overnight low (~27,012) back up to ~27,305, just above PD-L, and ES missing its pink daily level at 7,309.25 by about 6 points (day low 7,315.50). Your pre-market note admits you didn't know which way it would go, so not trading was honest. The problem is Discord. At 2:10 PM your SYNDICATOR End of Day card for 12/03 says 'Traded last night asia… i got a clean retrace into eq… to short' and marks 'Rules Followed: Yes'. An Asia trade breaks your NY-only rule, and it's the session where your accounts blew last night, so that 'Yes' isn't true. There was also no morning check-in card today.",
+ "trade": "No trade in NY-AM (Notion: No Trades · XFA). Discord EOD card reports a short in last night's Asia session (outside NY, DOL PDL). Gmail shows Alpha 'Hard Breach' emails at ~10:22 and 10:45 PM ET on 12/02, then five 'Your Funded Account Is Here' emails at 11:39 PM ET. No new purchase email dated 12/03 ET.",
+ "rule": "Friday, Dec 4: NY session only, nothing at the 6 PM or 8 PM opens. If you trade, use Lucid only, post the morning check-in with your risk screenshot before 9:30 AM ET, take no entry before 10:00, take one 1R trade, and you're done. If the day isn't clearly A+, log No Trades, which counts as a win.",
+ "screenshots": [
+  {
+   "label": "TimeFrame 1 · Daily ES/NQ (9:28 AM)",
+   "feedback": "ES has the pink daily level at 7,309.25 and a day low of 7,315.50, so it came within ~6 pts and turned. That's the 'edged it' in your pre-market. The red daily zone above sits at ~7,456-7,515. NQ's daily candle has a long lower wick to 27,012 with price back at ~27,305 under PD-EQ. HTF is two-sided: a rejection wick, but still below PD-EQ."
+  },
+  {
+   "label": "TimeFrame 2 · 4h ES/NQ (9:28 AM)",
+   "feedback": "NQ's PD-H/PD-EQ/PD-L box is drawn (~27,612 / ~27,380 / ~27,258), with the red 4h zone hanging below PD-L to ~27,040. The overnight candle ran through PD-L into that zone and closed back near PD-L. You don't have a confirmed 4h direction here, which matches your 'not to sure' pre-market."
+  },
+  {
+   "label": "TimeFrame 3 · 1h ES/NQ (9:28 AM)",
+   "feedback": "On the 1h, NQ swept below PD-L to ~27,060 and printed a strong bullish candle back to ~27,310. ES did the same into ~7,318, just above the 7,309.25 line. This is the 'rejected EQ coming out of the daily gap' you mention in TALK. It's a reaction, not a structure break, so waiting was fine."
+  },
+  {
+   "label": "TimeFrame 4 · 15m ES/NQ (9:29 AM)",
+   "feedback": "Levels are mapped well: NYPM.H, AS.H, LO.H, D OPEN, PD-EQ, PD-L, LO.L and the 10:00 line. London ran the LO.L below PD-L and price was retracing into PD-L / D OPEN at 9:29. Your 'MO just sent us higher' fits that. There was no plan or trigger on the chart, so no trade was the honest outcome."
+  }
+ ],
+ "good": [
+  "You didn't trade the NY session today after blowing the accounts last night. That's what you said you would do for Thursday.",
+  "You filled in Notion with four bias screenshots before the open and wrote an honest 'not to sure what i want to see' instead of forcing a bias.",
+  "In TALK you noticed the 1h EQ rejection out of the daily gap and decided to backtest it instead of trading it live.",
+  "Gmail has no new account or eval purchase email dated 12/03 ET."
+ ],
+ "fix": [
+  "Your End of Day card says 'Traded last night asia' and 'Rules Followed: Yes'. Asia is against your NY-only rule, so it should say No. An accountability card only works if it's honest.",
+  "The Asia trade and last night's blown accounts aren't in Notion. The 12/02 row only covers the NY long. Log last night's session (Asia, the accounts blown, the re-entries) so the journal shows what actually happened.",
+  "No SYNDICATOR Morning Check-in card for you today in pair-dezukai-1bibz. Even on a no-trade day, post the check-in before 9:30 AM ET.",
+  "In chat at 2:50 PM you wrote 'i just needa wait for a rlly good day to size heavy' and 'i gotta make more than i needed too'. That's the same size-up thinking that came before the blow-up. The plan is a fixed 1R, not a heavy day to catch up.",
+  "Five new funded accounts arrived at 11:39 PM ET last night, after the breach emails, even though your rule is to buy only from a payout."
+ ],
+ "questions": [
+  {
+   "q": "Your End of Day card says 'Traded last night asia' and then 'Rules Followed: Yes'. Your rule is NY session only. What made you mark Yes, and what would the card have said if you'd been fully honest?"
+  },
+  {
+   "q": "You told Bibz you 'just needa wait for a rlly good day to size heavy'. Your Nov 30 plan is a fixed 1R ($500). What makes a day 'really good' enough to break that, and how is that different from what you told yourself at the 6 PM and 8 PM opens last night?"
+  },
+  {
+   "q": "You bought five new accounts at 11:39 PM, about an hour after the breach emails. What were you feeling in that hour, and what will you do next time an account blows before you reach for your card?"
+  }
+ ],
+ "discord": {
+  "chartsOpened": "No SYNDICATOR Morning Check-in card for 12/03 in pair-dezukai-1bibz. Your TradingView bias screenshots in Notion are timestamped 9:28-9:29 AM ET.",
+  "plan": "No morning plan posted in Discord before 9:30 AM ET. The Notion pre-market says 'not to sure what i want to see'.",
+  "risk": "No risk-settings screenshot posted today (no morning check-in).",
+  "eod": "End of Day card at 2:10 PM ET for 2026-12-03. Trade Summary: 'Traded last night asia / DOL PDL / asia opened bearish strong momentum… i got a clean retrace into eq coming out of 15min gap to short'. Rules Followed: Yes. Improvement: 'still be patient i need to learn when the day will be probable'. No streak shown. PNL calendar screenshot confirmed at 2:10 PM. Chat: at 2:38 PM Bibz said '36 trading days is awesome bro'. At 2:49-2:50 PM you replied 'yessir i cooked myself tho… i just needa wait for a rlly good day to size heavy'.",
+  "match": "Doesn't match. Notion says No Trades for 12/03 NY, but the EOD card reports an Asia short last night and marks Rules Followed: Yes, though an Asia trade breaks the NY-only rule. The Asia session and the blown accounts aren't in Notion at all.",
+  "journalChannel": "No post in 'xavier Journal' on 12/03. The latest is 12/02 at 12:07 PM ET ('Loss')."
+ },
+ "reviewedAt": "2026-12-03T21:17:06.920Z"
+}
