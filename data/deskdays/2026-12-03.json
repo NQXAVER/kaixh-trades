@@ -1,18 +1,111 @@
 {
   "date": "2026-12-03",
   "grok": {
-    "at": "2026-12-03T21:30:34Z",
-    "pulse": "Nasdaq closed higher on cybersecurity bid from quantum encryption fears that crushed crypto and BTC to ~$52K, while S&P was flat, oil eased ~3%, and markets eye tomorrow's NFP into a priced FOMC hike.",
-    "bias": "mixed — quantum/AI scare rotates into cyber names lifting NQ but hits crypto and risk assets, oil softens on inventories amid ongoing Iran/Hormuz tensions, hike odds elevated for next week.",
+    "date": "2026-12-03",
+    "at": "2026-12-03T21:31:28Z",
+    "pulse": "NQ closed green (Nasdaq Comp +0.34% to 24,773, NDX ~+0.9%, S&P +0.06%) after erasing a ~0.7% morning drop as memory/semis (AMD +7%, MU +6%, SOXX ~+4%) and cyber (PANW/CRWD) ripped on the encryption scare, offset by NVDA -0.8% through Huang's Senate grilling and ~93% Fed-hike odds.",
+    "bias": "mixed \u2014 V-shaped reversal with NDX closing near highs on semis/cyber rotation, but crypto liquidations, NVDA political heat and a near-certain Dec 9 hike into Friday's NFP cap follow-through",
     "items": [
-      "@lvsrcube (~4:29 PM ET): S&P +0.06%, Nasdaq 100 +0.89% near highs; cybersecurity surges on encryption warning, BTC -10.9%, WTI -3.2%",
-      "@AKan99476 (~4:29 PM ET): Dow -0.2% ends 7-day streak, S&P little changed, Nasdaq +0.3%; NVDA slumped on AI cyber threats, crypto tumbled, Salesforce -9%",
-      "@StoicAlphaGB (~4:27 PM ET): Quantum warnings lift PANW/Zscaler +14%; BTC two-year low ~$52K, oil to $84.25, Salesforce weak guide",
-      "@OpLowcountry (~4:29 PM ET): Day 279 US-Iran conflict; oil lower on rising inventories/record US production, BTC -13% on post-quantum push, Huang Senate on China chips",
-      "@ForexFactory (~8:30 AM ET prior): NFP exp 92K vs 165K prior; 25bps hike priced, focus if strong print unlocks 50bps talk"
+      "@FirstSquawk (~4:05 PM ET): Nasdaq +0.33% to 24,769, S&P +0.08% to 7,407, Dow -0.20% to 51,152 (unofficial); VIX ~18.4, 10y ~5.08% \u2014 Mixed NQ",
+      "@FirstSquawk (~3:46 PM ET): FT \u2014 OpenAI/Anthropic findings did NOT compromise RSA-2048 encryption, walking back the NSA warning that crushed BTC (~-14% intraday to ~$52.9K) \u2014 Bullish NQ",
+      "@FirstSquawk (~3:54 PM ET): traders price 93.5% chance of a Dec 9 Fed hike after jobless claims hit lowest since 1969 \u2014 Bearish NQ",
+      "@FirstSquawk (~4:06 PM ET): Rep. Sherman asks DNI to revoke NVDA CEO Huang's security clearance; bipartisan deal to ban Chinese vehicles from US \u2014 Bearish NQ",
+      "AMC software (~4:20 PM ET): DOCU beat/raise ~+4% AH; VEEV beat/raise but ~-8% AH on Q4 profit guide; PATH beat but ~-9% AH on Q4 guide \u2014 Mixed NQ"
     ],
-    "trump": "none",
-    "watch": "November NFP Friday 8:30 AM ET for hike size; FOMC Dec 9 with high 25bps odds; Hormuz/Iran energy headlines; BTC support after quantum scare; NVDA post-Huang testimony.",
-    "forSite": []
+    "trump": "Signed the Bipartisan American Affordability & Jobs Act (permitting reform; data centers must pay their own grid costs) ~1:56 PM ET per @WhiteHouse; says he continues to support NVDA CEO Huang (@unusual_whales ~1:39 PM ET).",
+    "watch": "Fri 8:30 AM ET Nov NFP (hike odds ~93-95% for Dec 9 FOMC); TSLA/SpaceX merger headlines (CNBC: aiming by Christmas); NVDA/Huang Washington fallout (Dec 17 Senate hearing, Lutnick subpoena threat); BTC/crypto liquidation spillover; Iran/Hormuz headlines with WTI $84.36 (-3.0%), Brent $92.94 (-2.5%); next week SNPS & LULU AMC Tue Dec 8, AVGO & ADBE AMC Wed Dec 9.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-03T12:02:00Z",
+        "pulse": "NQ and ES futures soft ~0.6-0.9% premarket as AI/semis lag on NVDA scrutiny ahead of Huang Senate testimony, while oil eases but stays bid on Iran Hormuz tensions with no deal sought.",
+        "bias": "mixed \u2014 AI/NVDA pressure and elevated FOMC hike odds weigh on NQ, offset by oil pullback from highs and Dow resilience into ISM and NFP.",
+        "items": [
+          "@gomarketbeater (~7:00 AM ET): Premarket SPY -0.86%, QQQ -0.64%, SOXX -2.50%, NVDA -2.74%; S&P/Nasdaq futures lower \u2014 Bearish NQ",
+          "@AlphaWolf_Tradr (~7:00 AM ET): NQ ~27,201 under Wed low, Huang Senate Banking 10AM ET, ISM Services 10AM \u2014 Bearish NQ",
+          "@TheAlphaBrief (~7:00 AM ET): Futures softening after Dow streak; Brent ~$93.6 easing, Huang testifies today, payrolls Friday \u2014 Mixed NQ",
+          "Benzinga (~5:18 AM ET): Futures decline as Bessent touts unequivocal success of Operation Economic Outcast on Iran; 10Y ~5% \u2014 Mixed NQ",
+          "@Geo_News_Alert_ (~7:00 AM ET): Hormuz tanker hit risks, NVDA scrutiny intensifies, oil swings on supply headlines \u2014 Bearish NQ"
+        ],
+        "trump": "No fresh posts; prior stance that US is no longer seeking an Iran deal stands, with Bessent declaring Operation Economic Outcast an unequivocal success after 100 days.",
+        "watch": "Huang Senate testimony ~10AM ET; ISM Services PMI 10AM ET; jobless claims; oil/Hormuz headlines; NFP Friday 8:30 AM ET; FOMC Dec 9 with high hike odds.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-03T12:36:15Z",
+        "pulse": "NQ futures extending losses ~-1.3% premarket as NVDA slides ~3.5% into Huang's Senate testimony and a post-quantum encryption scare crashes BTC to 2-yr lows, with only the cyber-stock rip and SNOW beat offsetting.",
+        "bias": "risk-off \u2014 NVDA/China scandal, crypto liquidations (MSTR/COIN) and CRM guide miss hit tech, with DXY at 21-mo highs, 10Y >5% and Dec 9 hike odds; cyber names (NET/PANW/CRWD) and SNOW are the only bids.",
+        "items": [
+          "@DeItaone (~7:32 AM ET): US futures extend losses; NQ -1.3%, ES and Dow -1.2% \u2014 Bearish NQ",
+          "@DeItaone (~7:16 AM ET): NVDA extends losses, -3.5% premarket ahead of Huang's 10 AM Senate hearing; Rep. Mast (6:57 AM) says NVDA-China scandal extends into the Trump admin \u2014 Bearish NQ",
+          "@WatcherGuru (~7:21 AM ET): BTC under $52K, $150M longs liquidated in 10 min after NSA/CISA post-quantum encryption warning; MSTR -19% premarket (@DeItaone 7:15 AM) \u2014 Bearish NQ",
+          "@sssc (~7:20 AM ET): CRM -9% premarket on weak Q4 guide; cyber ripping on PQC push: NET +11.5%, PANW +9%, CRWD +8%; SNOW up on beat \u2014 Mixed NQ",
+          "@DeItaone (~6:11 AM ET): Challenger Nov job cuts 75,321, a 4-yr November high, +5.6% y/y \u2014 Mixed NQ"
+        ],
+        "trump": "none \u2014 no fresh market-moving Trump posts; Rep. Brian Mast says the Nvidia-China controversy extends into the Trump administration, and Lutnick will skip the Dec 10 Senate Banking chip-export hearing.",
+        "watch": "Jobless claims 8:30 AM ET; Huang Senate testimony + ISM Services 10 AM ET; BTC/crypto liquidations; Iran Gulf-energy threats/Hormuz headlines; AMC tonight DOCU, PATH, VEEV; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (25bp hike priced).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-03T14:31:47Z",
+        "pulse": "NQ opens lower with Dow -1% as NVDA (~-3%, ~$152) sinks into Huang's Senate hearing and the post-quantum scare keeps crushing crypto, while a 181K claims beat and Goldman's MU upgrade cushion it.",
+        "bias": "risk-off \u2014 NVDA-China/Trump profit-share allegations, Warren antitrust talk and a $190B crypto wipeout lead, with a ~92% Dec 9 hike priced; strong claims, cyber strength and MU are the offsets.",
+        "items": [
+          "@DeItaone (~9:29 AM ET): Warren raises antitrust concerns over NVDA's market power; Cramer (9:05 AM) says Huang shouldn't 'play dumb'; Dems flag changes in his testimony \u2014 Bearish NQ",
+          "X News (~9:18 AM ET): Rep. Meeks says NVDA counsel told lawmakers Trump sought 50% of H200 China profits, settled at 25% \u2014 Bearish NQ",
+          "@LiveSquawk (~8:31 AM ET): Initial claims 181K vs 192K est (lowest since 1969 per @DeItaone); continuing 1.73M vs 1.708M est \u2014 Mixed NQ",
+          "@DeItaone (~9:15 AM ET): Crypto market cap loses $190B, below $2T after US encryption warning; BTC under $51K (@WatcherGuru 8:00 AM) \u2014 Bearish NQ",
+          "X News (~9:17 AM ET): Goldman upgrades MU to Buy, $1,100 PT on tight DRAM/HBM supply through 2027 \u2014 Bullish NQ"
+        ],
+        "trump": "Trump denied a WaPo report he plans to replace Hegseth (@DeItaone 8:13 AM, calling it fake); Democrats allege his administration sought a 50%, then 25%, cut of NVDA China chip sales.",
+        "watch": "Huang Senate Banking testimony + ISM Services PMI 10 AM ET; BTC/crypto liquidations; Hormuz fighting/Iran energy threats; AMC tonight DOCU, PATH, VEEV; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (~92% hike priced).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-03T14:40:00Z",
+        "pulse": "NQ and ES futures under pressure ~1.2-1.4% as a post-quantum encryption scare crashes crypto (BTC to ~$52K) and NVDA slides ahead of Huang's Senate testimony, with cyber names and a claims beat as offsets.",
+        "bias": "risk-off \u2014 quantum/AI crypto liquidations and NVDA-China scrutiny weigh on tech into FOMC, mildly offset by stronger jobless claims and oil easing from Hormuz highs.",
+        "items": [
+          "@Tickeron (~9:17 AM ET): S&P E-mini -1.3%, Dow -1.2%, NQ -1.4% with VIX +18% as $NVDA -3% premarket into Huang Senate testimony \u2014 Bearish NQ",
+          "@Sancet (~9:37 AM ET): Index down 0.6% while crypto stocks crushed (MSTR -13%, COIN -8.5%); quantum scare viewed as crypto-specific not broad market \u2014 Mixed NQ",
+          "@LiveSquawk / prior (~8:31 AM ET): Initial claims 181K vs 192K est, lowest since 1969 \u2014 Mixed NQ",
+          "@WatcherGuru / prior: BTC under $52K after NSA/big tech post-quantum warning, large liquidations \u2014 Bearish NQ",
+          "Goldman / prior (~9:17 AM ET): MU upgraded to Buy, $1,100 PT on tight HBM/DRAM supply \u2014 Bullish NQ"
+        ],
+        "trump": "none \u2014 no fresh market-moving posts; prior denial of Hegseth replacement and allegations of seeking NVDA China profit share remain in background.",
+        "watch": "Huang Senate Banking testimony and ISM Services PMI 10 AM ET; crypto liquidations and BTC support; Hormuz/Iran energy headlines; NFP Friday 8:30 AM ET; FOMC Dec 8-9 with high hike odds.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-03T21:30:34Z",
+        "pulse": "Nasdaq closed higher on cybersecurity bid from quantum encryption fears that crushed crypto and BTC to ~$52K, while S&P was flat, oil eased ~3%, and markets eye tomorrow's NFP into a priced FOMC hike.",
+        "bias": "mixed \u2014 quantum/AI scare rotates into cyber names lifting NQ but hits crypto and risk assets, oil softens on inventories amid ongoing Iran/Hormuz tensions, hike odds elevated for next week.",
+        "items": [
+          "@lvsrcube (~4:29 PM ET): S&P +0.06%, Nasdaq 100 +0.89% near highs; cybersecurity surges on encryption warning, BTC -10.9%, WTI -3.2%",
+          "@AKan99476 (~4:29 PM ET): Dow -0.2% ends 7-day streak, S&P little changed, Nasdaq +0.3%; NVDA slumped on AI cyber threats, crypto tumbled, Salesforce -9%",
+          "@StoicAlphaGB (~4:27 PM ET): Quantum warnings lift PANW/Zscaler +14%; BTC two-year low ~$52K, oil to $84.25, Salesforce weak guide",
+          "@OpLowcountry (~4:29 PM ET): Day 279 US-Iran conflict; oil lower on rising inventories/record US production, BTC -13% on post-quantum push, Huang Senate on China chips",
+          "@ForexFactory (~8:30 AM ET prior): NFP exp 92K vs 165K prior; 25bps hike priced, focus if strong print unlocks 50bps talk"
+        ],
+        "trump": "none",
+        "watch": "November NFP Friday 8:30 AM ET for hike size; FOMC Dec 9 with high 25bps odds; Hormuz/Iran energy headlines; BTC support after quantum scare; NVDA post-Huang testimony.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-03T21:31:28Z",
+        "pulse": "NQ closed green (Nasdaq Comp +0.34% to 24,773, NDX ~+0.9%, S&P +0.06%) after erasing a ~0.7% morning drop as memory/semis (AMD +7%, MU +6%, SOXX ~+4%) and cyber (PANW/CRWD) ripped on the encryption scare, offset by NVDA -0.8% through Huang's Senate grilling and ~93% Fed-hike odds.",
+        "bias": "mixed \u2014 V-shaped reversal with NDX closing near highs on semis/cyber rotation, but crypto liquidations, NVDA political heat and a near-certain Dec 9 hike into Friday's NFP cap follow-through",
+        "items": [
+          "@FirstSquawk (~4:05 PM ET): Nasdaq +0.33% to 24,769, S&P +0.08% to 7,407, Dow -0.20% to 51,152 (unofficial); VIX ~18.4, 10y ~5.08% \u2014 Mixed NQ",
+          "@FirstSquawk (~3:46 PM ET): FT \u2014 OpenAI/Anthropic findings did NOT compromise RSA-2048 encryption, walking back the NSA warning that crushed BTC (~-14% intraday to ~$52.9K) \u2014 Bullish NQ",
+          "@FirstSquawk (~3:54 PM ET): traders price 93.5% chance of a Dec 9 Fed hike after jobless claims hit lowest since 1969 \u2014 Bearish NQ",
+          "@FirstSquawk (~4:06 PM ET): Rep. Sherman asks DNI to revoke NVDA CEO Huang's security clearance; bipartisan deal to ban Chinese vehicles from US \u2014 Bearish NQ",
+          "AMC software (~4:20 PM ET): DOCU beat/raise ~+4% AH; VEEV beat/raise but ~-8% AH on Q4 profit guide; PATH beat but ~-9% AH on Q4 guide \u2014 Mixed NQ"
+        ],
+        "trump": "Signed the Bipartisan American Affordability & Jobs Act (permitting reform; data centers must pay their own grid costs) ~1:56 PM ET per @WhiteHouse; says he continues to support NVDA CEO Huang (@unusual_whales ~1:39 PM ET).",
+        "watch": "Fri 8:30 AM ET Nov NFP (hike odds ~93-95% for Dec 9 FOMC); TSLA/SpaceX merger headlines (CNBC: aiming by Christmas); NVDA/Huang Washington fallout (Dec 17 Senate hearing, Lutnick subpoena threat); BTC/crypto liquidation spillover; Iran/Hormuz headlines with WTI $84.36 (-3.0%), Brent $92.94 (-2.5%); next week SNPS & LULU AMC Tue Dec 8, AVGO & ADBE AMC Wed Dec 9.",
+        "forSite": []
+      }
+    ]
   }
 }

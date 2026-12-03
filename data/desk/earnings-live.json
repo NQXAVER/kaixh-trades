@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "at": "2026-12-03T14:31:47Z",
+  "at": "2026-12-03T21:31:28Z",
   "items": [
     {
       "ticker": "RBRK",
@@ -106,24 +106,30 @@
       "company": "Docusign (DOCU)",
       "date": "2026-12-03",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 FY27 results Thu Dec 3 AMC, call 5:00 PM ET; software read after CRM."
+      "status": "reported",
+      "why": "Q3 FY27 rev $896.9M vs ~$889M est, adj EPS $1.25 vs $1.18 beat; IAM 17.4% of ARR (from 15.1%), FCF $330.7M; Q4 rev guide $910-912M, outlook raised.",
+      "reaction": "~+4% AH",
+      "sentiment": "Bullish"
     },
     {
       "ticker": "PATH",
       "company": "UiPath (PATH)",
       "date": "2026-12-03",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 results Thu Dec 3 AMC, call 5:00 PM ET; AI-agent/automation software read."
+      "status": "reported",
+      "why": "Q3 rev $461M (+12%) vs ~$443M est, adj EPS $0.21 vs $0.19 beat, op margin 17% vs 3%; Q4 guide (ARR/sales) seen below Street.",
+      "reaction": "~-9% AH (early quotes mixed)",
+      "sentiment": "Mixed"
     },
     {
       "ticker": "VEEV",
       "company": "Veeva Systems (VEEV)",
       "date": "2026-12-03",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Results Thu Dec 3 AMC, call 5:00 PM ET; vertical software read."
+      "status": "reported",
+      "why": "Q3 rev $953.4M (+18%) vs ~$935M est, adj EPS $2.40 vs $2.34 beat; FY27 rev guide raised to $3.714-3.717B, but Q4 profit guide a touch light and clinical software slowing.",
+      "reaction": "~-8% AH",
+      "sentiment": "Mixed"
     },
     {
       "ticker": "SNPS",
