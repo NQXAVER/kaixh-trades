@@ -1,15 +1,153 @@
 {
-  "at": "2026-12-03T01:12:43Z",
-  "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow rose on rotation amid firm oil from Iran Hormuz risks and 10Y above 5% with hawkish FOMC hike odds.",
-  "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and elevated rate hike bets offset by Dow strength, sector rotation, and geopolitically elevated oil.",
+  "date": "2026-12-02",
+  "at": "2026-12-03T01:31:08Z",
+  "pulse": "NQ futures dipped then bid back after CRM sank ~10% AH on a soft Q4 guide, with SNOW's +7% AH beat-and-raise and AI-led Nikkei strength offsetting, while Brent near $96 on Middle East tension and JGB yields at highs cap risk appetite.",
+  "bias": "mixed — AI software split (CRM guide miss vs SNOW raise) after a -0.6% Nasdaq day led by semis, with firm oil and 10Y above 5% keeping a lid on NQ overnight",
   "items": [
-    "@mattowentrades (~8:14 AM ET): AI rebound losing steam overnight; NQ -0.5% at ~27,420, ES flat; Iran/Hormuz risks keep oil elevated — Bearish NQ",
-    "@ChrisNaghibi (~9:35 AM ET): Iran's threats to Gulf oil infrastructure turned Nasdaq and S&P lower and pushed fear gauge up after ADP data; yields rising squeeze growth stocks — Bearish NQ",
-    "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5% — Bearish NQ",
-    "@NDTVProfit (~8:11 PM ET): Oil prices today — Brent crude near $96 as Hormuz attacks intensify despite rising US stockpiles — Mixed NQ",
-    "@xaigorgo (~4:21 PM ET): US markets closed mixed with Nasdaq down 0.45%, S&P off 0.04%, Dow up 0.63%; tech/AI paused on NVDA scrutiny, yields above 5%, Fed hike near-certain — Mixed NQ"
+    "@KleerFinance (~8:28 PM ET): CRM EPS $4.14 vs $3.45 est but Q4 guide low, -10.6% AH; SNOW raised FY to $6.232B, +7.1% AH — Mixed NQ",
+    "@Mayhem4Markets (~8:30 PM ET): Nasdaq futures dropped on CRM's print then got a bid back off the lows — Mixed NQ",
+    "@FirstSquawk (~8:11 PM ET): Crude gains amid heightened Middle East tensions (WSJ); Houthi drone attack in Yemen ~8:09 PM — Bearish NQ",
+    "@FirstSquawk (~8:24 PM ET): Japan 10Y JGB yield up to 2.735%, 30Y to 3.995% — Bearish NQ",
+    "@unusual_whales (~7:58 PM ET): Deutsche Bank says chip trade now tops oil & gas worldwide, surplus money flowing into US stocks; Nikkei +0.3% on AI names (~7:53 PM) — Bullish NQ"
   ],
-  "trump": "Trump stated the US is no longer seeking a deal with Iran, supporting elevated oil on Hormuz tanker mine risks and escalating tensions.",
-  "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 8-9 with high hike odds; oil/Hormuz headlines overnight; follow-through on NVDA/semis and AH earnings like CRM/SNOW.",
-  "forSite": []
+  "trump": "No new market-moving Trump post tonight; WaPo (via @FirstSquawk ~8:07 PM ET) says Trump is sounding out allies on possible successors to Defense Secretary Hegseth. Earlier stance that the US is no longer seeking an Iran deal still keeps oil bid.",
+  "watch": "Overnight: Asia/JGB yields, oil/Hormuz and Houthi headlines; CRM/SNOW follow-through at the open; Thu Dec 3 AMC: DOCU, PATH, VEEV; Huang Senate testimony Thursday; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike odds high).",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-02T12:01:23Z",
+      "pulse": "Nasdaq 100 futures slip about 1% premarket as the AI rebound loses momentum and markets reassess odds of a larger Fed rate hike next week, while oil holds firm near $87 on Hormuz tanker risks and Dow futures edge higher.",
+      "bias": "mixed — NQ pressure from fading AI bid and rising hike odds is offset by Dow strength and firm oil, keeping risk appetite cautious into ADP data.",
+      "items": [
+        "@InvestJourneyX (~7:10 AM ET): S&P futures -0.28%, Nasdaq -1.07%, Dow +0.25%; Oil $87.7, Gold $3,631; ADP today, NFP Friday — Mixed NQ",
+        "Reuters (~5:54 AM ET): Nasdaq 100 futures fell 1% as investors paused after AI recovery and reassessed outsized Fed hike odds; Marvell -8.4% on Lumentum deal — Bearish NQ",
+        "@Khalifa1 (~5:49 AM ET): Futures mixed, Nasdaq-100 -0.85%; semis retreating (MU -3%, MRVL -8%, NVDA -2%); Brent $95.88 on Hormuz tensions — Bearish NQ",
+        "@TradeOutputApp (~5:41 AM ET): Nasdaq futures fall as AI stocks slide and 10Y Treasury yields cross 5%; NVDA weak on congressional scrutiny — Bearish NQ",
+        "Benzinga (~5:01 AM ET): Dow futures advance while S&P/Nasdaq decline; Trump hails permitting reform as most significant bipartisan victory — Mixed NQ"
+      ],
+      "trump": "Trump hails the permitting reform bill as the ‘most significant bipartisan victory’ after it advances, supporting energy infrastructure and data center buildout.",
+      "watch": "ADP Nonfarm Employment Change at 8:15 AM ET; EIA crude oil inventories 10:30 AM ET; follow-through on MRVL/NVDA weakness and Huang testimony headlines; 10Y yields holding above 5%; Friday NFP; FOMC Dec 8-9 with elevated hike odds.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T12:33:51Z",
+      "pulse": "NQ -0.5 to -1% premarket (~27,270) as the 3-day AI rebound stalls on NVDA -2% (Huang admits chips diverted to China, DOJ subpoenas) and MRVL -7% on its Lumentum deal, with 10Y near 5% and Dec 9 hike bets firm; Dow green and strong AMC software beats (GTLB, NTAP) only partly offset.",
+      "bias": "risk-off — semis/NVDA headline risk plus a hawkish Fed (Reuters poll: all 93 economists see a Dec 9 hike to 4.00-4.25%) and Iran/Hormuz oil risk outweigh Dow rotation and AI earnings beats into ADP.",
+      "items": [
+        "@Newsquawk (~7:33 AM ET): pre-market ES flat, NQ -0.5%, RTY flat; NVDA -2% as Huang acknowledges chips diverted to China; MRVL -7.2% on guide/deal — Bearish NQ",
+        "@FirstSquawk (~7:22 AM ET): Reuters poll — all 93 economists see Fed hiking Dec 9 to 4.00-4.25%; 52 of 93 see peak at 4.25-4.50%, risk skewed higher — Bearish NQ",
+        "@unusual_whales (~6:37 AM ET): Jensen Huang admitted NVDA chips were smuggled into China (FT), after DOJ subpoenas Tue night (~9:35 PM ET) — Bearish NQ",
+        "@DeItaone (~6:34 AM ET): Iran armed forces chief says if refineries are hit Tehran will retaliate on regional infrastructure 'making closing Hormuz redundant' — Bearish NQ",
+        "@zerohedge (~7:20 AM ET): Trump gets his permitting overhaul as 46 Democrats cross over — energy/data-center buildout tailwind — Mixed NQ"
+      ],
+      "trump": "Trump says the US seeks no agreement with Iran 'in any form' and calls the naval blockade of Iranian oil 'the most successful in history' (overnight); White House hails permitting reform passage as 'the most significant bipartisan victory in decades' (~10:03 PM ET Tue).",
+      "watch": "ADP employment 8:15 AM ET; EIA crude inventories 10:30 AM ET; NVDA/MRVL/AMD at the open; 10Y ~5%; CRM + SNOW AMC tonight; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike priced); Iran/Hormuz headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T14:25:48Z",
+      "pulse": "NQ ~-0.3% into the open, off the overnight lows. Chips are the drag: NVDA -1%+ on the Huang/China-diversion fallout, MRVL -8% and ALAB -10% on the Ethernet scale-up comment. A soft ADP (76k vs ~80k), the Dow bid and GTLB +26% partly offset.",
+      "bias": "mixed — semis/AI-hardware selling and hawkish Fed calls (Citi now sees Dec + Jan hikes, 10Y near 5%) offset by a softer ADP print, Dow strength and strong software beats; NQ leaning heavy below 27,544.",
+      "items": [
+        "@zerohedge (~8:31 AM ET): ADP private payrolls miss (76k vs ~80k est) with October revised down; pay growth for job-stayers 3.3% y/y — Mixed NQ",
+        "@zerohedge (~9:22 AM ET): Citi changes Fed forecast, now sees hikes in December AND January — Bearish NQ",
+        "@FirstSquawk/@DeItaone (~9:08-9:19 AM ET): Huang makes surprise Capitol Hill visit and meets House Intel Dem Himes; Lutnick backs out of Dec 10 Senate chip-export hearing — Bearish NQ",
+        "@Tickeron (~8:45 AM ET): AI hardware hit premarket after MRVL: ALAB -9.8% as MRVL CEO says customers moved to Ethernet scale-up; MRVL -8%, CRDO -8%, MDB -11%, OKTA -8% vs GTLB +26% — Bearish NQ",
+        "@DeItaone (~9:03 AM ET): Tesla reportedly in talks with Intel to make its AI chips (The Information) — Mixed NQ"
+      ],
+      "trump": "Overnight Trump said the US is no longer seeking an Iran deal: \"We don't think we need an agreement any longer.\" At ~9:09 AM ET, Canada's top trade negotiator said they must take Trump's possible 50% tariffs on Jan 1 seriously. Treasury moved to cut UBL's UAE branches off over Iran transactions (~9:20 AM ET).",
+      "watch": "Cash open 9:30 AM ET (NQ levels 27,300 / 27,544 / 27,140); EIA crude inventories 10:30 AM ET; NVDA/MRVL/ALAB tape and more Huang/Hill headlines; Sanders AI 'national emergency' floor speech today; CRM + SNOW AMC; Huang Senate testimony Thu; NFP Fri 8:30 AM ET; FOMC Dec 8-9.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T14:31:00Z",
+      "pulse": "Nasdaq opens lower as AI/semis selloff continues on MRVL soft guidance and NVDA weakness, while Dow advances and oil stays elevated on ongoing Iran/Hormuz tanker risks.",
+      "bias": "mixed — tech/AI hardware lagging on earnings and China-related headlines offsets Dow strength and elevated oil from geopolitics, with hawkish FOMC hike odds still high.",
+      "items": [
+        "@CHItrader (~9:31 AM ET): Stocks open mixed — Dow +0.2%, S&P -0.1%, Nasdaq -0.4%; MRVL -5.8% on soft Q4 guidance, NVDA -2%, ANT -2.8%",
+        "@mattowentrades (~8:14 AM ET): AI rebound losing steam overnight; NQ -0.5% at ~27,420, ES flat; Iran/Hormuz risks keep oil elevated",
+        "@FirstSquawk (~9:31 AM ET): Nasdaq down 0.40% to 24,701 after open; S&P down 0.08%, Dow up 0.23%",
+        "@Zale (~8:46 PM ET prior): AI bounced Monday but 10Y at 5.06% and oil +4.68% to $86.26 on Hormuz tanker attack",
+        "@StocksIntels (~9:31 AM ET): Brent near $96 after Hormuz tanker mines; Nasdaq futures -1% as Nvidia testimony sinks AI rebound"
+      ],
+      "trump": "Trump stated the US is no longer looking for an agreement with Iran 'in any way, shape, or form,' with oil rising on the stance and Hormuz risks.",
+      "watch": "Follow-through on MRVL/NVDA weakness and cash open levels; EIA crude inventories; Iran/Hormuz oil headlines; 10Y yields near 5%; NFP Friday; FOMC Dec 8-9 hike expectations.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T21:29:00Z",
+      "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow and small caps rose on rotation to healthcare and defensives amid firm oil from Iran Hormuz risks and 10Y above 5%.",
+      "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and hawkish FOMC hike odds offset by Dow strength, sector rotation, and elevated oil geopolitics.",
+      "items": [
+        "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5%",
+        "@Tickeron (~3:50 PM ET): Split tape with Dow +0.85% and Nasdaq near flat; NVDA -3% on DOJ subpoena after Huang admitted chips diverted to China",
+        "@imoDpotato (~4:29 PM ET): Nasdaq -0.45% on AI/semis adjustment, Dow +0.63%; healthcare led rotation, NVDA ~-3% ahead of testimony",
+        "@Newsquawk (~7:33 AM ET): Premarket ES flat NQ -0.5%; NVDA -2% as Huang acknowledges chips to China, MRVL -7.2% on guidance",
+        "@QuasarMarkets (~8:41 AM ET): Oil spikes on Hormuz attacks with Brent near $95, Fed hike >90% priced on strong data, AI trade punishing beats"
+      ],
+      "trump": "Trump stated the US is no longer looking for an agreement with Iran in any way, with oil rising on the stance and ongoing Hormuz tanker mine risks.",
+      "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T21:35:00Z",
+      "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow and small caps rose on rotation to healthcare and defensives amid firm oil from Iran Hormuz risks and 10Y above 5%.",
+      "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and hawkish FOMC hike odds offset by Dow strength, sector rotation, and elevated oil geopolitics.",
+      "items": [
+        "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5%",
+        "@Tickeron (~3:50 PM ET): Split tape with Dow +0.85% and Nasdaq near flat; NVDA -3% on DOJ subpoena after Huang admitted chips diverted to China",
+        "@imoDpotato (~4:29 PM ET): Nasdaq -0.45% on AI/semis adjustment, Dow +0.63%; healthcare led rotation, NVDA ~-3% ahead of testimony",
+        "@Newsquawk (~7:33 AM ET): Premarket ES flat NQ -0.5%; NVDA -2% as Huang acknowledges chips to China, MRVL -7.2% on guidance",
+        "@QuasarMarkets (~8:41 AM ET): Oil spikes on Hormuz attacks with Brent near $95, Fed hike >90% priced on strong data, AI trade punishing beats"
+      ],
+      "trump": "Trump stated the US is no longer looking for an agreement with Iran in any way, with oil rising on the stance and ongoing Hormuz tanker mine risks.",
+      "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis; CRM/SNOW AH reactions.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-02T21:35:07Z",
+      "pulse": "NQ closed ~-0.6% (Comp -0.43% at 24,694.55) as semis sank (SOXX -2.55%, NVDA -3%) on the Huang China-diversion/DOJ and Senate revenue-disclosure headlines, while the Dow (+0.70%, 7th straight gain) and healthcare rotation kept the S&P flat; AH CRM -10% on a soft Q4 guide is offset by SNOW +10%.",
+      "bias": "mixed — chips/AI hardware under regulatory pressure, CRM guide miss and 10Y back above 5% weigh on NQ, offset by firm breadth (64% of S&P green), VIX down to ~18.3 and a strong SNOW print; NQ ~27,360 heading into Huang Thu and NFP Fri.",
+      "items": [
+        "@FirstSquawk (~4:14 PM ET): Nasdaq unofficially closes -105.50 (-0.43%) at 24,694.55, S&P flat at 7,403.96, Dow +357 (+0.70%); @lvsrcube: semis -2.5%, VIX -5% to 18.29, oil +1.2%, 10Y back above 5% — Bearish NQ",
+        "@LiveSquawk (~4:03 PM ET): $CRM Q3 rev $11.63B vs $11.47B est, adj EPS $4.14 vs $3.44, but Q4 rev guide $12.14-12.29B vs $12.34B and EPS $3.39-3.41 below est; stock ~-10% AH — Bearish NQ",
+        "@AlphaGenIQ/@QualCompounders (~4:28 PM ET): $SNOW rev $1.74B vs $1.65B est (product +45%), EPS $0.57 vs $0.60 miss, Q4 product guide $1,719-1,724M vs ~$1,653M; ~+10-11% AH — Bullish NQ",
+        "@LiveSquawk (~4:24 PM ET): Nvidia's revenue disclosures probed by key Senate Democrats (BBG); @unusual_whales (~2:28 PM ET): Warren/Wyden question whether NVDA changed reporting to hide suspect chip sales — Bearish NQ",
+        "@LiveSquawk (~3:49 PM ET): Iran hitting ships and US drones as Hormuz fighting escalates (NYT); LNG tanker hit near Khasab, oil +1.2% — Bearish NQ"
+      ],
+      "trump": "USTR Greer (~4:28-4:29 PM ET): average tariff on China is ~25% and could rise by 20 percentage points under Section 301, adding that \"markets have already priced this in.\" Earlier, Trump's stance that the US no longer needs an Iran deal stands as Hormuz fighting escalates; the White House touted 100 days of Treasury's 'Operation Economic Outcast' against Iran (~2:50 PM ET).",
+      "watch": "CRM + SNOW calls 5:00 PM ET; NVDA AH tape and more Senate/DOJ headlines; Huang Senate testimony Thu; DOCU, PATH, VEEV, IOT AMC Thu; NFP Fri 8:30 AM ET; SNPS + LULU AMC Tue Dec 8; FOMC Dec 8-9 (hike odds high); AVGO + ADBE AMC Wed Dec 9; oil/Hormuz headlines overnight.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-03T01:12:43Z",
+      "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow rose on rotation amid firm oil from Iran Hormuz risks and 10Y above 5% with hawkish FOMC hike odds.",
+      "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and elevated rate hike bets offset by Dow strength, sector rotation, and geopolitically elevated oil.",
+      "items": [
+        "@mattowentrades (~8:14 AM ET): AI rebound losing steam overnight; NQ -0.5% at ~27,420, ES flat; Iran/Hormuz risks keep oil elevated — Bearish NQ",
+        "@ChrisNaghibi (~9:35 AM ET): Iran's threats to Gulf oil infrastructure turned Nasdaq and S&P lower and pushed fear gauge up after ADP data; yields rising squeeze growth stocks — Bearish NQ",
+        "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5% — Bearish NQ",
+        "@NDTVProfit (~8:11 PM ET): Oil prices today — Brent crude near $96 as Hormuz attacks intensify despite rising US stockpiles — Mixed NQ",
+        "@xaigorgo (~4:21 PM ET): US markets closed mixed with Nasdaq down 0.45%, S&P off 0.04%, Dow up 0.63%; tech/AI paused on NVDA scrutiny, yields above 5%, Fed hike near-certain — Mixed NQ"
+      ],
+      "trump": "Trump stated the US is no longer seeking a deal with Iran, supporting elevated oil on Hormuz tanker mine risks and escalating tensions.",
+      "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 8-9 with high hike odds; oil/Hormuz headlines overnight; follow-through on NVDA/semis and AH earnings like CRM/SNOW.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-03T01:31:08Z",
+      "pulse": "NQ futures dipped then bid back after CRM sank ~10% AH on a soft Q4 guide, with SNOW's +7% AH beat-and-raise and AI-led Nikkei strength offsetting, while Brent near $96 on Middle East tension and JGB yields at highs cap risk appetite.",
+      "bias": "mixed — AI software split (CRM guide miss vs SNOW raise) after a -0.6% Nasdaq day led by semis, with firm oil and 10Y above 5% keeping a lid on NQ overnight",
+      "items": [
+        "@KleerFinance (~8:28 PM ET): CRM EPS $4.14 vs $3.45 est but Q4 guide low, -10.6% AH; SNOW raised FY to $6.232B, +7.1% AH — Mixed NQ",
+        "@Mayhem4Markets (~8:30 PM ET): Nasdaq futures dropped on CRM's print then got a bid back off the lows — Mixed NQ",
+        "@FirstSquawk (~8:11 PM ET): Crude gains amid heightened Middle East tensions (WSJ); Houthi drone attack in Yemen ~8:09 PM — Bearish NQ",
+        "@FirstSquawk (~8:24 PM ET): Japan 10Y JGB yield up to 2.735%, 30Y to 3.995% — Bearish NQ",
+        "@unusual_whales (~7:58 PM ET): Deutsche Bank says chip trade now tops oil & gas worldwide, surplus money flowing into US stocks; Nikkei +0.3% on AI names (~7:53 PM) — Bullish NQ"
+      ],
+      "trump": "No new market-moving Trump post tonight; WaPo (via @FirstSquawk ~8:07 PM ET) says Trump is sounding out allies on possible successors to Defense Secretary Hegseth. Earlier stance that the US is no longer seeking an Iran deal still keeps oil bid.",
+      "watch": "Overnight: Asia/JGB yields, oil/Hormuz and Houthi headlines; CRM/SNOW follow-through at the open; Thu Dec 3 AMC: DOCU, PATH, VEEV; Huang Senate testimony Thursday; NFP Fri 8:30 AM ET; FOMC Dec 8-9 (hike odds high).",
+      "forSite": []
+    }
+  ]
 }
