@@ -1,18 +1,18 @@
 {
   "date": "2026-12-03",
   "grok": {
-    "at": "2026-12-03T03:08:14Z",
-    "pulse": "Nasdaq futures gain while Dow and S&P futures slip as Huang's congressional testimony and the Fed decision set the tone, with AI leadership holding amid elevated oil from Iran Hormuz threats and Trump not seeking a deal.",
-    "bias": "mixed — AI/Nasdaq resilience on leadership holding offsets broader risk-off wait on Fed hike odds and firm oil from Iran geopolitics.",
+    "at": "2026-12-03T12:02:00Z",
+    "pulse": "NQ and ES futures soft ~0.6-0.9% premarket as AI/semis lag on NVDA scrutiny ahead of Huang Senate testimony, while oil eases but stays bid on Iran Hormuz tensions with no deal sought.",
+    "bias": "mixed — AI/NVDA pressure and elevated FOMC hike odds weigh on NQ, offset by oil pullback from highs and Dow resilience into ISM and NFP.",
     "items": [
-      "@stock_duty (~10:04 PM ET): Dow and S&P futures slip while Nasdaq futures gain as Huang's congressional testimony and the Fed decision set the tone; AI leadership holding, broader risk waiting on Fed.",
-      "@Xkrontasaurus (~10:06 PM ET): Tehran threatens if Iran can't export oil no Gulf state will; navy plans crushing response, Trump isn't looking for a deal; oil higher second day after build.",
-      "@DemandorSupply (~10:06 PM ET): US close Dow +0.63% at 51,257, S&P -0.04% at 7,401, Nasdaq -0.45% at 24,689; Brent $95.56, WTI $86.99.",
-      "@officialmcprime (~10:06 PM ET): Nasdaq pauses as Nvidia dents AI confidence; WTI rebound capped by big EIA build.",
-      "@bennydoda01 (~10:04 PM ET): Anthropic is eating OpenAI’s lunch, and Wall Street has finally seen the bill."
+      "@gomarketbeater (~7:00 AM ET): Premarket SPY -0.86%, QQQ -0.64%, SOXX -2.50%, NVDA -2.74%; S&P/Nasdaq futures lower — Bearish NQ",
+      "@AlphaWolf_Tradr (~7:00 AM ET): NQ ~27,201 under Wed low, Huang Senate Banking 10AM ET, ISM Services 10AM — Bearish NQ",
+      "@TheAlphaBrief (~7:00 AM ET): Futures softening after Dow streak; Brent ~$93.6 easing, Huang testifies today, payrolls Friday — Mixed NQ",
+      "Benzinga (~5:18 AM ET): Futures decline as Bessent touts unequivocal success of Operation Economic Outcast on Iran; 10Y ~5% — Mixed NQ",
+      "@Geo_News_Alert_ (~7:00 AM ET): Hormuz tanker hit risks, NVDA scrutiny intensifies, oil swings on supply headlines — Bearish NQ"
     ],
-    "trump": "Trump isn't looking for a deal with Iran, keeping oil bid on Hormuz threats and escalating tensions.",
-    "watch": "Huang Senate testimony Thursday; overnight Asia and oil/Hormuz headlines; NFP Friday 8:30 AM ET; FOMC Dec 8-9 with high hike odds; follow-through on Nasdaq futures and AI names.",
+    "trump": "No fresh posts; prior stance that US is no longer seeking an Iran deal stands, with Bessent declaring Operation Economic Outcast an unequivocal success after 100 days.",
+    "watch": "Huang Senate testimony ~10AM ET; ISM Services PMI 10AM ET; jobless claims; oil/Hormuz headlines; NFP Friday 8:30 AM ET; FOMC Dec 9 with high hike odds.",
     "forSite": []
   }
 }
