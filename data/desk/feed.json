@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:43:25Z",
+  "updatedAt": "2026-12-03T11:57:04Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -127,9 +127,9 @@
     {
       "id": "mw-live",
       "label": "MarketWatch",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     },
     {
       "id": "mw-top",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "fc9e908585746",
+      "headline": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+      "publishedAt": "2026-12-03T11:36:48Z",
+      "time": "Thu 6:36 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "fc3273b5f935e",
       "headline": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
@@ -306,18 +318,6 @@
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
       "publishedAt": "2026-11-30T12:00:00Z",
       "time": "Mon 7:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f50ef17fdfa12",
-      "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-      "publishedAt": "2026-11-30T10:58:32Z",
-      "time": "Mon 5:58 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -528,12 +528,24 @@
       "auto": true
     },
     {
-      "id": "f5812281bbf8a",
-      "headline": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
-      "publishedAt": "2026-12-02T21:37:38Z",
-      "time": "Wed 4:37 PM",
+      "id": "fbef6a49d2a9b",
+      "headline": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-03T11:16:00Z",
+      "time": "Thu 6:16 AM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f12cf7c3067c4",
+      "headline": "Why Salesforce’s stock is falling hard in the wake of earnings",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-03T10:38:00Z",
+      "time": "Thu 5:38 AM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -544,20 +556,32 @@
       "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "publishedAt": "2026-12-02T21:12:07Z",
-      "time": "Wed 4:12 PM",
+      "publishedAt": "2026-12-03T09:16:06Z",
+      "time": "Thu 4:16 AM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
       "auto": true
     },
     {
-      "id": "fbef6a49d2a9b",
-      "headline": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-02T21:10:00Z",
-      "time": "Wed 4:10 PM",
+      "id": "f0ec6fe83dffe",
+      "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+      "publishedAt": "2026-12-03T03:16:56Z",
+      "time": "Wed 10:16 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f5812281bbf8a",
+      "headline": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "publishedAt": "2026-12-02T21:37:38Z",
+      "time": "Wed 4:37 PM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -600,6 +624,66 @@
       "auto": true
     },
     {
+      "id": "ff0fb7e66fb7d",
+      "headline": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "time": "Thu 4:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fc39865b9020d",
+      "headline": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
+      "publishedAt": "2026-12-03T08:30:00Z",
+      "time": "Thu 3:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fcbc181f2ff13",
+      "headline": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
+      "publishedAt": "2026-12-03T01:00:00Z",
+      "time": "Wed 8:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fb19af9231fd6",
+      "headline": "Decision on Rosebank oil field likely to be pushed into next year",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T22:37:03Z",
+      "time": "Wed 5:37 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f6c23bfd24e10",
+      "headline": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
+      "publishedAt": "2026-12-02T22:00:00Z",
+      "time": "Wed 5:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "ff1dd901ceafa",
       "headline": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
       "source": "OilPrice",
@@ -624,18 +708,6 @@
       "auto": true
     },
     {
-      "id": "fb19af9231fd6",
-      "headline": "Decision on Rosebank oil field likely to be pushed into next year",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T17:11:36Z",
-      "time": "Wed 12:11 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f2839b94a02c8",
       "headline": "Oil Prices Climb Despite Crude Inventory Build",
       "source": "OilPrice",
@@ -648,49 +720,13 @@
       "auto": true
     },
     {
-      "id": "f5734653e572c",
-      "headline": "Japan Boosts Coal Power Output Due to High LNG Prices",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Boosts-Coal-Power-Output-Due-to-High-LNG-Prices.html",
-      "publishedAt": "2026-12-02T14:30:00Z",
-      "time": "Wed 9:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f85d0306ec69b",
-      "headline": "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html",
-      "publishedAt": "2026-12-02T10:25:00Z",
-      "time": "Wed 5:25 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd0f5bc53dcf0",
-      "headline": "Kenya Launches Oil Production After Nearly 15 Years of Waiting",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html",
-      "publishedAt": "2026-12-02T08:00:00Z",
-      "time": "Wed 3:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6eb7b474bb42",
-      "headline": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
-      "publishedAt": "2026-12-02T01:00:00Z",
-      "time": "Tue 8:00 PM",
-      "section": "energy",
+      "id": "f88c74058ec2e",
+      "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-03T01:05:00Z",
+      "time": "Wed 8:05 PM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
@@ -702,18 +738,6 @@
       "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
       "publishedAt": "2026-12-02T21:20:04Z",
       "time": "Wed 4:20 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f88c74058ec2e",
-      "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-02T21:17:00Z",
-      "time": "Wed 4:17 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
@@ -738,18 +762,6 @@
       "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
       "publishedAt": "2026-12-01T18:10:24Z",
       "time": "Tue 1:10 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fa1a63a203e72",
-      "headline": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-30T22:29:00Z",
-      "time": "Mon 5:29 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
