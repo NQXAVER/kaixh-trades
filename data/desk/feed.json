@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:13:31Z",
+  "updatedAt": "2026-12-04T07:43:36Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -127,9 +127,9 @@
     {
       "id": "mw-live",
       "label": "MarketWatch",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 400: Bad Request"
+      "ok": true,
+      "items": 10,
+      "error": null
     },
     {
       "id": "mw-top",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "f20eed2057653",
+      "headline": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+      "publishedAt": "2026-12-04T06:57:20Z",
+      "time": "Fri 1:57 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f744c474e61a4",
+      "headline": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "publishedAt": "2026-12-04T05:22:45Z",
+      "time": "Fri 12:22 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f15c860e60c7b",
       "headline": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "fb4f24644f22a",
-      "headline": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Shrug-Off-Renewed-Military-Escalation-in-the-Strait-of-Hormuz.html",
-      "publishedAt": "2026-12-01T15:00:00Z",
-      "time": "Tue 10:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fe81a290f9c36",
-      "headline": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
-      "publishedAt": "2026-12-01T06:00:00Z",
-      "time": "Tue 1:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f4657c0e2007a",
       "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "source": "CNBC",
@@ -360,15 +360,15 @@
       "auto": true
     },
     {
-      "id": "f50a695cb0f90",
-      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "id": "f3c7d16a0e998",
+      "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "publishedAt": "2026-11-30T06:43:14Z",
-      "time": "Mon 1:43 AM",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "publishedAt": "2026-12-04T06:03:37Z",
+      "time": "Fri 1:03 AM",
       "section": "fed",
-      "impact": "High",
-      "lean": "risk-off",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -376,8 +376,8 @@
       "headline": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-      "publishedAt": "2026-12-03T21:13:16Z",
-      "time": "Thu 4:13 PM",
+      "publishedAt": "2026-12-04T04:52:09Z",
+      "time": "Thu 11:52 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -528,6 +528,30 @@
       "auto": true
     },
     {
+      "id": "f155e77984c3a",
+      "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-04T02:34:00Z",
+      "time": "Thu 9:34 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fdf6936ff1153",
+      "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "publishedAt": "2026-12-04T01:49:17Z",
+      "time": "Thu 8:49 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f0ec6fe83dffe",
       "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
       "source": "CNBC",
@@ -588,6 +612,18 @@
       "auto": true
     },
     {
+      "id": "f659c5454591e",
+      "headline": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+      "publishedAt": "2026-12-04T05:45:00Z",
+      "time": "Fri 12:45 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fc73cbbe7c054",
       "headline": "Gulf Oil Exports Plunge as Glut Talk Grows",
       "source": "OilPrice",
@@ -609,6 +645,30 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f8f47a9550d37",
+      "headline": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "publishedAt": "2026-12-04T05:24:06Z",
+      "time": "Fri 12:24 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f444b3a8fc108",
+      "headline": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
+      "publishedAt": "2026-12-04T01:00:00Z",
+      "time": "Thu 8:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -672,37 +732,13 @@
       "auto": true
     },
     {
-      "id": "ff0fb7e66fb7d",
-      "headline": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
-      "publishedAt": "2026-12-03T09:30:00Z",
-      "time": "Thu 4:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fc39865b9020d",
-      "headline": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
-      "publishedAt": "2026-12-03T08:30:00Z",
-      "time": "Thu 3:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fcbc181f2ff13",
-      "headline": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
-      "publishedAt": "2026-12-03T01:00:00Z",
-      "time": "Wed 8:00 PM",
-      "section": "energy",
+      "id": "f57337a07e2a3",
+      "headline": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "publishedAt": "2026-12-04T07:42:44Z",
+      "time": "Fri 2:42 AM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
