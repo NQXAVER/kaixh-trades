@@ -1,19 +1,18 @@
 {
   "date": "2026-12-04",
   "grok": {
-    "date": "2026-12-04",
-    "at": "2026-12-04T14:34:44Z",
-    "pulse": "NQ gapped down ~1.6% at the open (Nasdaq 24,383) as NVDA slid ~7% premarket on a Semafor report it will delay today's 10-Q, piling onto the WSJ OpenAI revenue-miss hit to chips; the only offset is a shock -6K Nov payrolls print that weakens the hike case, though hike odds still sit ~95%.",
-    "bias": "risk-off \u2014 NVDA 10-Q delay plus OpenAI revenue miss are hitting AI/semis leadership (NQ -1.7% vs ES -0.5% premarket), and the weak NFP hasn't moved the ~95% Dec 9 hike pricing, so no Fed relief bid yet",
+    "at": "2026-12-04T21:19:00Z",
+    "pulse": "Nasdaq and S&P closed sharply lower Friday as AI/chip stocks tumbled on OpenAI revenue miss and NVDA 10-Q delay rumors, amplified by a shock -6k November payrolls print, with QQQ -2.6% and equal-weight holding flat ahead of next week's FOMC.",
+    "bias": "risk-off \u2014 AI/chip selloff and soft NFP drove tech lower with no immediate Fed relief as hike odds stay elevated, though equal-weight held flat and defensives rose",
     "items": [
-      "@DeItaone (~7:01 AM ET): Chip stocks slide premarket as WSJ says OpenAI hit ~$50B annualized revenue in Nov, short of goals; NVDA/AMD/ORCL pressured \u2014 Bearish NQ",
-      "@LiveSquawk (~8:35 AM ET): Nov NFP -6K (est +90K), private +6K (est 89K), Sep revised to 3K; unemployment 4.0% (est 4.1%) \u2014 Mixed NQ",
-      "@DeItaone (~8:39 AM ET): Fed hike odds hold ~95% despite the shock jobs miss \u2014 Bearish NQ",
-      "@DeItaone (~9:00 AM ET): NVDA expected to delay its 10-Q filing (Semafor); shares -7% premarket, NQ futures extend to -1.74% \u2014 Bearish NQ",
-      "@FirstSquawk (~9:33 AM ET): Open: Nasdaq -1.58% to 24,383, S&P -0.85%, Dow +0.07% \u2014 Bearish NQ"
+      "@optionkobo (~4:19 PM ET): Chips took the hit today on soft Nov jobs + AI jitters; SPY 728.08 -1.5%, QQQ 654.41 -2.6%",
+      "@TheLocusAlpha (~4:19 PM ET): Payrolls fell 6,000 in November vs +86k est; unemployment 4.0%; front-end yields faded after initial drop",
+      "@aiinvestor2 (~4:18 PM ET): SPY closed under 200/20-day, QQQ -2.64%, VIX 21.5; heavy tech/AI liquidation, negative gamma",
+      "@RonenTzirin (~4:17 PM ET): NVDA lost $283B, Nasdaq 100 -2.7% to 26,876; chips led, average stock barely moved",
+      "@BTMgelsy (~4:18 PM ET): S&P -1.5%, Nasdaq -2.4%, Dow -0.8%; Nov payrolls -6K, NVDA -8% on 10-Q delay, ORCL -9.5%"
     ],
-    "trump": "Trump (~8:41 AM ET) said Nvidia's next chip is \"far better than Blackwell\" and (~8:50 AM ET per @WatcherGuru) that Jensen Huang should keep running Nvidia: \"Personally, I don't want to lose him\"; also said a China/North Korea leaders summit is coming (\"we'll be meeting\"). Supportive talk, but it hasn't stopped NVDA's 10-Q slide.",
-    "watch": "Any NVDA statement on the 10-Q delay and its reason; OpenAI/ORCL/AI-capex headlines; Fed speakers after the -6K NFP; Iran/Hormuz oil headlines; Dec 8 SNPS/LULU AMC; Dec 9 FOMC (~95% hike priced) with AVGO/ADBE AMC the same day.",
+    "trump": "Trump at TSMC groundbreaking said chipmakers have two years to build in America then tariffs go to 200%; claimed US growth could reach 20% if Fed cut rates and that the Fed has the 'inflation yips'.",
+    "watch": "FOMC decision Wed Dec 9 (hike still heavily priced); CPI Thu Dec 10; NVDA 10-Q filing resolution or delay confirmation; AI/OpenAI headlines; oil/Iran Hormuz developments.",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +43,21 @@
         ],
         "trump": "Trump (~8:41 AM ET) said Nvidia's next chip is \"far better than Blackwell\" and (~8:50 AM ET per @WatcherGuru) that Jensen Huang should keep running Nvidia: \"Personally, I don't want to lose him\"; also said a China/North Korea leaders summit is coming (\"we'll be meeting\"). Supportive talk, but it hasn't stopped NVDA's 10-Q slide.",
         "watch": "Any NVDA statement on the 10-Q delay and its reason; OpenAI/ORCL/AI-capex headlines; Fed speakers after the -6K NFP; Iran/Hormuz oil headlines; Dec 8 SNPS/LULU AMC; Dec 9 FOMC (~95% hike priced) with AVGO/ADBE AMC the same day.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-04T21:19:00Z",
+        "pulse": "Nasdaq and S&P closed sharply lower Friday as AI/chip stocks tumbled on OpenAI revenue miss and NVDA 10-Q delay rumors, amplified by a shock -6k November payrolls print, with QQQ -2.6% and equal-weight holding flat ahead of next week's FOMC.",
+        "bias": "risk-off \u2014 AI/chip selloff and soft NFP drove tech lower with no immediate Fed relief as hike odds stay elevated, though equal-weight held flat and defensives rose",
+        "items": [
+          "@optionkobo (~4:19 PM ET): Chips took the hit today on soft Nov jobs + AI jitters; SPY 728.08 -1.5%, QQQ 654.41 -2.6%",
+          "@TheLocusAlpha (~4:19 PM ET): Payrolls fell 6,000 in November vs +86k est; unemployment 4.0%; front-end yields faded after initial drop",
+          "@aiinvestor2 (~4:18 PM ET): SPY closed under 200/20-day, QQQ -2.64%, VIX 21.5; heavy tech/AI liquidation, negative gamma",
+          "@RonenTzirin (~4:17 PM ET): NVDA lost $283B, Nasdaq 100 -2.7% to 26,876; chips led, average stock barely moved",
+          "@BTMgelsy (~4:18 PM ET): S&P -1.5%, Nasdaq -2.4%, Dow -0.8%; Nov payrolls -6K, NVDA -8% on 10-Q delay, ORCL -9.5%"
+        ],
+        "trump": "Trump at TSMC groundbreaking said chipmakers have two years to build in America then tariffs go to 200%; claimed US growth could reach 20% if Fed cut rates and that the Fed has the 'inflation yips'.",
+        "watch": "FOMC decision Wed Dec 9 (hike still heavily priced); CPI Thu Dec 10; NVDA 10-Q filing resolution or delay confirmation; AI/OpenAI headlines; oil/Iran Hormuz developments.",
         "forSite": []
       }
     ]
