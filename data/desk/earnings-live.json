@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "at": "2026-12-04T14:34:44Z",
+  "at": "2026-12-04T21:33:57Z",
   "items": [
     {
       "ticker": "CRDO",
@@ -98,7 +98,7 @@
       "when": "AMC",
       "status": "reported",
       "why": "Q3 FY27 rev $896.9M vs ~$889M est, adj EPS $1.25 vs $1.18 beat; IAM 17.4% of ARR (from 15.1%), FCF $330.7M; Q4 rev guide $910-912M, outlook raised.",
-      "reaction": "~+4% AH",
+      "reaction": "~+4% AH Thu, ~+15% Fri close",
       "sentiment": "Bullish"
     },
     {
@@ -152,6 +152,14 @@
       "when": "AMC",
       "status": "upcoming",
       "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read."
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco (COST)",
+      "date": "2026-12-10",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Results Thu Dec 10 AMC, call 5:00 PM ET; consumer/NDX weight, same day as CPI."
     }
   ]
 }
