@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:57:04Z",
+  "updatedAt": "2026-12-04T01:13:31Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -86,7 +86,7 @@
       "id": "eia",
       "label": "EIA",
       "ok": true,
-      "items": 14,
+      "items": 15,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "error": null
     },
     {
@@ -204,6 +204,42 @@
   ],
   "items": [
     {
+      "id": "f15c860e60c7b",
+      "headline": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "time": "Thu 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fd44600b7c5f2",
+      "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
+      "publishedAt": "2026-12-03T23:38:42Z",
+      "time": "Thu 6:38 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f6209a6cbe0dd",
+      "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+      "source": "UN News - Global perspective Human stories",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "time": "Thu 7:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fc9e908585746",
       "headline": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
       "source": "CNBC",
@@ -288,39 +324,15 @@
       "auto": true
     },
     {
-      "id": "ffdee681734ee",
-      "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "id": "f4657c0e2007a",
+      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-      "publishedAt": "2026-12-01T04:06:48Z",
-      "time": "Mon 11:06 PM",
-      "section": "war",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "publishedAt": "2026-12-03T22:50:01Z",
+      "time": "Thu 5:50 PM",
+      "section": "fed",
       "impact": "High",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb40594788c13",
-      "headline": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Signals-Readiness-for-Ceasefire-as-Pressure-Mounts-on-Putin.html",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "time": "Mon 10:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f4b73e0b883d0",
-      "headline": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-      "source": "UN News - Global perspective Human stories",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "time": "Mon 7:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
       "auto": true
     },
     {
@@ -357,6 +369,18 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f5ab421c602fa",
+      "headline": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+      "publishedAt": "2026-12-03T21:13:16Z",
+      "time": "Thu 4:13 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -408,26 +432,14 @@
       "auto": true
     },
     {
-      "id": "f1fcafe85f6c1",
-      "headline": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-      "publishedAt": "2026-12-01T01:00:00Z",
-      "time": "Mon 8:00 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f86c8bc6cd9a0",
-      "headline": "10-year Treasury yield steady on final November trading day as markets await jobs data",
+      "id": "f5fca591847ba",
+      "headline": "The big November jobs report will be released Friday. Here's what to expect",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
-      "publishedAt": "2026-11-30T21:05:59Z",
-      "time": "Mon 4:05 PM",
-      "section": "fed",
-      "impact": "Medium",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "publishedAt": "2026-12-03T21:28:10Z",
+      "time": "Thu 4:28 PM",
+      "section": "econ",
+      "impact": "High",
       "lean": null,
       "auto": true
     },
@@ -492,18 +504,6 @@
       "auto": true
     },
     {
-      "id": "fd81b5fc870c7",
-      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-      "publishedAt": "2026-11-30T22:00:35Z",
-      "time": "Mon 5:00 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f96f490ff1cd8",
       "headline": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
       "source": "CNBC",
@@ -524,6 +524,18 @@
       "time": "Tue 7:45 AM",
       "section": "tech",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0ec6fe83dffe",
+      "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+      "publishedAt": "2026-12-03T14:07:48Z",
+      "time": "Thu 9:07 AM",
+      "section": "tech",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -564,18 +576,6 @@
       "auto": true
     },
     {
-      "id": "f0ec6fe83dffe",
-      "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
-      "publishedAt": "2026-12-03T03:16:56Z",
-      "time": "Wed 10:16 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f5812281bbf8a",
       "headline": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
       "source": "CNBC",
@@ -585,18 +585,6 @@
       "section": "tech",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6cfa5dee55cf",
-      "headline": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-      "publishedAt": "2026-12-01T21:33:05Z",
-      "time": "Tue 4:33 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": "risk-on",
       "auto": true
     },
     {
@@ -621,6 +609,66 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fc21ed25a79b9",
+      "headline": "The Permian's Next Oil Boom Lies Deeper",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "time": "Thu 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f8bf7a3d1dfc3",
+      "headline": "Britain Moves to Ban New North Sea Oil Licenses",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
+      "publishedAt": "2026-12-03T23:00:00Z",
+      "time": "Thu 6:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fd5ad3bf9906b",
+      "headline": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "time": "Thu 12:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f5cae922b8d69",
+      "headline": "European Gas Prices Tumble 4.5% as LNG Flows Rise",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html",
+      "publishedAt": "2026-12-03T15:30:00Z",
+      "time": "Thu 10:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f9a0cf37a13e6",
+      "headline": "Natural gas generation set summer record as renewables gained market share",
+      "source": "EIA",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "time": "Thu 9:00 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -660,66 +708,6 @@
       "auto": true
     },
     {
-      "id": "fb19af9231fd6",
-      "headline": "Decision on Rosebank oil field likely to be pushed into next year",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T22:37:03Z",
-      "time": "Wed 5:37 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6c23bfd24e10",
-      "headline": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
-      "publishedAt": "2026-12-02T22:00:00Z",
-      "time": "Wed 5:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff1dd901ceafa",
-      "headline": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
-      "publishedAt": "2026-12-02T20:00:00Z",
-      "time": "Wed 3:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f247efb2c444d",
-      "headline": "New Canadian Pipeline Would Export LNG from the Beaufort Sea",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/New-Canadian-Pipeline-Would-Export-LNG-from-the-Beaufort-Sea.html",
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "time": "Wed 2:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2839b94a02c8",
-      "headline": "Oil Prices Climb Despite Crude Inventory Build",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html",
-      "publishedAt": "2026-12-02T15:39:00Z",
-      "time": "Wed 10:39 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f88c74058ec2e",
       "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
       "source": "MarketWatch",
@@ -750,18 +738,6 @@
       "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
       "publishedAt": "2026-12-02T17:39:37Z",
       "time": "Wed 12:39 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd39275dbdeee",
-      "headline": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-      "publishedAt": "2026-12-01T18:10:24Z",
-      "time": "Tue 1:10 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
