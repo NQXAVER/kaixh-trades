@@ -1,0 +1,97 @@
+{
+ "weekStart": "2026-11-30",
+ "weekEnd": "2026-12-04",
+ "updatedAt": "2026-12-04T21:47:14Z",
+ "note": "Friday's (Dec 4) review was in. NY executions with charts: Mon Nov 30 paper long (~0.4R, lockout day), Tue Dec 1 short +1R, Wed Dec 2 long loss, Fri Dec 4 short +1.52R; Thu Dec 3 was no NY trade. The Dec 3 Asia short (1.86R) and the Dec 2 night blow-up of all 7 accounts were outside NY and aren't picks.",
+ "best": {
+  "date": "2026-12-04",
+  "title": "NFP-day short off the double bearish SMT, cut at the internal low",
+  "result": "Win 1.52R (~120 pts)",
+  "trade": "Short · NY-AM (entry ~9:35-9:40 AM ET, before 10:00) · XFA, copied to all Alpha accounts + Lucid · entry 27,228.75 · stop 27,307.25 (above the SMT'd lower NYAM high, under the ~27,333 NFP high) · target 27,109.75 (internal low); price kept falling to NYAM.L ~27,047",
+  "reasoning": "PRE MARKET: \"I really want to see us continue lower because ES almost took out PDL and hit their daily UMG.\"\nEntry type: \"Double bearish SMT · 1hr rejection midpoint · OTE respected · 1min displacement after losing momentum.\" Stop: \"SMT'd high that lost momentum after sweeping the internal high and rejected the 1hr midpoint.\"\nDOL: \"Internal low. I did want to hold to the external high [low], but I guess mentally I couldn't withstand it.\"\nTALK: \"I secured my winning day on the Alpha accs, good start. Now it's on pace with the main acc that needs winning days. I executed this across all accs.\"\nEmotions before: \"Calm.\" During: \"Nervous.\" After: \"Happy, just hope we hit our winning day on the accs on Alpha, because I trailed aggressive on Lucid. Did not feel like getting BE, I just secured the day.\"\nAB's feedback (as you logged it): \"AB didn't review today's executions, but he did talk about which trades were good to take, and I took both of them.\"",
+  "feedback": "This was your cleanest read of the week and the highest R you took in New York. The plan was written and posted in the 9:26 AM check-in (shorts until ES hits its daily gap), the daily and 4h agreed, and you waited for the actual model: NQ put in a lower high around 27,300 under the 8:30 NFP high (~27,333) while ES split for the double bearish SMT, price stalled in the 1h rejection-block midpoint and OTE, and you only sold 27,228.75 after the 1min displaced. The stop at 27,307.25 sat above the SMT'd high, a protected level and not a random number. 1.52R into the internal low at 27,109.75 is a good trade by any standard.\nTwo things keep it from being a perfect week-maker. First, the exit came from nerves, not the chart: your written DOL was ES's daily gap / the external low, and NQ ran another ~60 pts to NYAM.L (~27,047) right after you closed. Decide before entry whether it's a fixed 1R, the internal low, or the DOL, and write the condition that would make you close early. Second, the process around it: the entry came before 10:00, and you copied it to every Alpha account plus Lucid when Thursday's plan was Lucid only. It worked today, but copying everything is the exact setup that turns one bad idea into a blown set. Same trade, one account, and it's a 10/10. (The Dec 3 Asia short at 1.86R isn't counted here: it was outside your NY-only rule.)",
+  "good": [
+   "Plan posted in the 9:26 AM check-in with the risk screenshot, and the trade matched it: shorts toward ES's daily gap.",
+   "A+ entry model: double bearish SMT under the ~27,333 NFP high, 1h rejection-block midpoint, OTE, then a 1min displacement before selling 27,228.75.",
+   "Stop 27,307.25 above the SMT'd high, a protected level.",
+   "Pre-market prep mapped every level price reacted to (LO.L ~26,940, PD-EQ, PD-L, the 1h 0.5-0.618 on ES ~7,383-7,392).",
+   "No new prop-firm purchase today."
+  ],
+  "fix": [
+   "Closed at the internal low (27,109.75) out of fear ('did not feel like getting BE') when the written DOL was ES's daily gap; NQ went another ~60 pts to NYAM.L ~27,047.",
+   "Copied the short to all Alpha accounts + Lucid when the plan was Lucid only. One account per idea.",
+   "Entry ~9:35-9:40 AM, before the 10:00 open on NFP day. Decide whether the 'nothing before 10:00' rule stays and write it down.",
+   "End of Day card said 'Rules Followed: Yes' over an Asia trade and copy-trading. If the honest answer is No, write No."
+  ],
+  "screenshots": [
+   {
+    "label": "Execution 1 · 1min NQ/ES (9:48 AM)",
+    "src": "data/weekly/2026-11-30/best-1.png",
+    "note": "Lower high ~27,300 under the NFP high (~27,333) with the SMT, entry 27,228.75, stop 27,307.25, target 27,109.75 = 1.52R, and price kept going to NYAM.L ~27,047 after you closed."
+   },
+   {
+    "label": "TimeFrame 2 · 4h ES/NQ (9:28 AM)",
+    "src": "data/weekly/2026-11-30/best-2.png",
+    "note": "NQ under PD-EQ (~27,390) after the sharp drop from PD-H, ES back near its 0.5 / PD-EQ (~7,383): the 4h favoured continuation lower."
+   },
+   {
+    "label": "TimeFrame 3 · 1h ES/NQ (9:28 AM)",
+    "src": "data/weekly/2026-11-30/best-3.png",
+    "note": "ES stalled in the 0.5-0.618 of the 1h leg (~7,383-7,392), the '1hr rejection midpoint' in your entry type, and those were the levels price reacted to at 9:35."
+   },
+   {
+    "label": "TimeFrame 4 · 15m ES/NQ (9:28 AM)",
+    "src": "data/weekly/2026-11-30/best-4.png",
+    "note": "Every session level was mapped (AS.H, LO.H, LO.L ~26,940, D OPEN, PD-EQ, PD-L, 10:00), and the 15m close rejecting the NFP spike to ~27,300 was your confirmation."
+   }
+  ]
+ },
+ "worst": {
+  "date": "2026-12-02",
+  "title": "Good V-shape long, held past Asia high for ES's gap, then a second entry on two accounts",
+  "result": "Loss · -1R stop-out on 2 accounts (-$384.50 and -$357, ≈ -$741.50 ≈ -3R at $250 standard risk)",
+  "trade": "Long · NY-AM (entry ~9:44 AM ET, before 10:00) · Notion says XFA; screenshots show two Tradesea accounts (LTF050…PRO002 and TS-146454) · entry ~27,407.50 · stop ~27,304.75 (under NYAM.L / 0.786) · target ~27,559.50 (NYAM.H / Asia high, ~1.48R), then held for ES's daily UMG ~7,456.75 · plus a second Alpha entry after a ~$200 win",
+  "reasoning": "PRE MARKET: \"I want to see this 4hr get ran through, because ES has a daily UMG above and we're not that far away from it, or this bearish SMT holds us lower to PDL on NQ. But looking at HTF we're still respecting lows, so continuation higher to Asia high.\"\nEntry type: \"1hr bullish gap holding · lows getting respected on the HTF · OTE rejected · 1min lost momentum · BEAUTIFUL V-shape recovery.\" Stop: \"Low respecting 1hr.\"\nTALK: \"Missed this trade, I hesitated, wasn't prepared for an entry like this because of the big 1min bullish gap we created, but we completely violated it by displacing back down. ES has REH, I'm holding. I still feel confident, but of course I'm still nervous a bit. This time I accepted my risk, if I lose it's fine, I just lock out. I thought we would've went higher, I had so much conviction on the long to the UMG daily gap on ES, but I was wrong and I feel sad. I locked out of my Lucid, not the Alpha yet, as I got one more trade… I said I need to change, so I locked out to follow my rules on Lucid… Small errors like these make me tilt horribly and I need to change that and just move on, stop acting on it based off of emotions, because I will never hit 5 fig months with this bad discipline. I need to learn how to be wrong and that's OK… I did see the 15min close rejecting, I did see us lose momentum on the 1min after hitting Asia high, and I got confident seeing EQH on ES to hold, but I did not see the EQL on ES as well. I was too focused on longs when we had shorts building up confluences… I wasn't satisfied with the like 200 win on the Alpha and got too confident and just took an L.\"\nEmotions before: \"Calm.\" During: \"Confident.\" After: \"Annoyed. I went on a walk, left my room to calm myself down.\"\nAB's feedback (as you logged it): \"He said that was a good V-shape recovery indeed, there was a lot of supporting confluences so taking longs there 100% makes sense… after taking out Asia highs things can get a little wicked… maybe get a little earlier entry on the breakout, but that's just nitpicking, stop was protected.\"",
+  "feedback": "The idea itself was fine, and AB said the same. NQ swept NYAM.L into the 0.618-0.786 OTE at PD-EQ, made the V-shape recovery, displaced on the 1min, and your stop at ~27,304.75 was under a real protected low. What turned a good long into the worst day of the week was everything after the entry. You bought ~27,407.50 around 9:44, before the 10:00 line on your own chart, and your written target was Asia high, which sat right at the box's ~27,559.50. By 9:53 you were about +1R and price reached ~27,550 near 10:00. Then the plan changed to 'hold till ES hits the daily UMG hoping NQ follows': you saw the 1min lose momentum and the 15min close reject, held anyway, and it round-tripped to ~27,250 by 10:30. Your Nov 30 plan is a fixed 1R unless the DOL is A+, and hoping NQ follows ES isn't A+. On top of that it ran on two accounts, and the second Alpha entry came because a ~$200 win 'wasn't satisfying'. That's the one you were angriest about, and it's PnL talking, not the chart.\nCredit where it's due: you locked out of Lucid at your limit and walked away. Hold on to that. The part that cost the most this week isn't on this card, though. That same night you traded the 6 PM and 8 PM ET opens, outside the NY session, and kept re-entering while tilted until all 7 prop accounts were gone. It isn't journaled with charts, so it isn't the pick here, but it's the same chain as this morning: a target you didn't respect, more than one account, then trading to win it back. The fix is boring on purpose: NY only, close the platform at 4 PM, one account written in the morning check-in, nothing before 10:00, exit decided before entry. When a loss stings, the next step is the lockout, not another entry.",
+  "good": [
+   "Entry location was right: OTE 0.618-0.786 at PD-EQ, a V-shape recovery and a 1min displacement, with the stop ~27,304.75 under NYAM.L, a protected low.",
+   "Plan posted in the xavier Journal at 9:55 AM while the trade was open, with the reasoning on the chart.",
+   "Locked out of Lucid at the loss limit ('i said i need to change so i locked out to follow my rules') and walked away to calm down.",
+   "Named the blind spot honestly: too focused on longs, missed the ES equal lows."
+  ],
+  "fix": [
+   "Entry ~9:44 AM, before the 10:00 open, after the 1min bullish gap had already failed once at 9:37. Wait for 10:00.",
+   "Target was Asia high (~27,555) and price reached it; you saw the 1min lose momentum and the 15min close reject, then held for ES's daily gap anyway. Fixed 1R unless the DOL is A+.",
+   "Traded two accounts and took a second Alpha entry because a ~$200 win 'wasn't satisfying'. One account, one entry.",
+   "Notion says XFA and '183' / 'around 400', but the screenshots show -$384.50 and -$357. Log each account's real result.",
+   "That night: 6 PM / 8 PM ET opens outside NY, tilted re-entries, all 7 accounts blown, then 5 new accounts bought at 11:39 PM ET instead of only from a payout."
+  ],
+  "screenshots": [
+   {
+    "label": "Execution 1 · 1min NQ + 5min ES (9:37 AM)",
+    "src": "data/weekly/2026-11-30/worst-1.png",
+    "note": "The big 1min bullish gap around ~27,397.75 was already violated down to ~27,339 by 9:37, so the 9:44 long was a reversal inside a range before 10:00, not a clean continuation."
+   },
+   {
+    "label": "Execution 2 · Tradesea MNQ 1min, LTF050…PRO002 (11:34 AM)",
+    "src": "data/weekly/2026-11-30/worst-2.png",
+    "note": "RPnL -$384.50 and the account locked as you said it would be, after price round-tripped from ~27,550 at 10:00 to ~27,250 by 10:30."
+   },
+   {
+    "label": "Execution 3 · Tradesea MNQ 1min, TS-146454 (11:34 AM)",
+    "src": "data/weekly/2026-11-30/worst-3.png",
+    "note": "RPnL -$357 on the second account after a ~$200 win first: two accounts red is the opposite of the one-account rule, and it doesn't match the '183 loss' in Notion."
+   },
+   {
+    "label": "TimeFrame 2 · 4h ES/NQ (9:25 AM)",
+    "src": "data/weekly/2026-11-30/worst-4.png",
+    "note": "NQ's red 4h zone at ~27,450-27,500 sat under PD-H with PD-EQ ~27,300; price tagged it but no 4h close went through, so the condition for a bigger hold never confirmed."
+   },
+   {
+    "label": "TimeFrame 4 · 15m ES/NQ (9:26 AM)",
+    "src": "data/weekly/2026-11-30/worst-5.png",
+    "note": "AS.H (~27,555) was your written target and sat right at the box's ~27,559 target, and ES's AS.L/LO.L equal lows just below were the short-side liquidity that got taken."
+   }
+  ]
+ }
+}
