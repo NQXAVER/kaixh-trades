@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "grok": {
-    "at": "2026-12-02T21:29:00Z",
-    "pulse": "Nasdaq closed lower as AI/semis sold off on NVDA weakness from Huang's China chip diversion testimony and DOJ probe, while Dow and small caps rose on rotation to healthcare and defensives amid firm oil from Iran Hormuz risks and 10Y above 5%.",
-    "bias": "mixed — tech/AI hardware risk-off on regulatory headlines and hawkish FOMC hike odds offset by Dow strength, sector rotation, and elevated oil geopolitics.",
+    "at": "2026-12-04T03:05:22Z",
+    "pulse": "Overnight Nasdaq futures dropped ~1.5% after a WSJ report that OpenAI missed Q4 revenue targets with annualized revenue stuck near $50B, following Thursday's mixed close where Nasdaq edged up on semis/cyber while Dow slipped, oil eased near $84 amid Iran dynamics, and Fed hike odds approached 100% into Friday's NFP.",
+    "bias": "risk-off — AI growth stall headlines pressured futures, high 10Y yields near 5.08%, fully priced December FOMC hike, and residual Hormuz/Iran oil risks offset prior session tech resilience.",
     "items": [
-      "@lvsrcube (~4:29 PM ET): Market close — Dow +0.6%, Russell +0.6%, Nasdaq -0.6%, S&P flat; semis -2.5%, VIX to 18.29, oil +1.2%, 10Y above 5%",
-      "@Tickeron (~3:50 PM ET): Split tape with Dow +0.85% and Nasdaq near flat; NVDA -3% on DOJ subpoena after Huang admitted chips diverted to China",
-      "@imoDpotato (~4:29 PM ET): Nasdaq -0.45% on AI/semis adjustment, Dow +0.63%; healthcare led rotation, NVDA ~-3% ahead of testimony",
-      "@Newsquawk (~7:33 AM ET): Premarket ES flat NQ -0.5%; NVDA -2% as Huang acknowledges chips to China, MRVL -7.2% on guidance",
-      "@QuasarMarkets (~8:41 AM ET): Oil spikes on Hormuz attacks with Brent near $95, Fed hike >90% priced on strong data, AI trade punishing beats"
+      "@PremarketPost (~10:02 PM ET): Futures turned lower on WSJ OpenAI annualized revenue ~$50B flat vs September and ~20% below target; NQ futures -1.4% ahead of 8:30 AM ET NFP",
+      "@iWish_2zmun (~10:05 PM ET): OpenAI trailing internal Q4 targets at $50B annualized, adding pressure on AI trade; Nasdaq futures slipping after the report",
+      "@AG_Alerts (~10:04 PM ET): Nasdaq-100 futures -1.8%; Bitcoin at $52.2K amid the AI revenue miss",
+      "@shyam_anjaria (~10:03 PM ET): US overnight mixed after close — S&P +0.06%, Nasdaq +0.34%, Dow -0.2%; 10Y 5.08%, jobless claims 181k, payrolls next",
+      "@XTexchange (~10:04 PM ET): US stocks closed mixed Dec 3: S&P +0.06%, Dow -0.20%; CrowdStrike/PANW +13% on AI encryption concerns; claims fell to 181k"
     ],
-    "trump": "Trump stated the US is no longer looking for an agreement with Iran in any way, with oil rising on the stance and ongoing Hormuz tanker mine risks.",
-    "watch": "Huang Senate testimony Thursday; NFP Friday 8:30 AM ET; FOMC Dec 9 hike decision with ~90% odds of 25bp; oil/Hormuz headlines; 10Y yields near 5%; follow-through on NVDA/semis.",
+    "trump": "none",
+    "watch": "Fri 8:30 AM ET Nov NFP (consensus ~90k) to confirm hike path; Dec 9 FOMC with near-100% 25bp hike priced; OpenAI/AI capex sentiment and NVDA fallout; Iran/Hormuz oil headlines; 10Y yields near 5.1%.",
     "forSite": []
   }
 }

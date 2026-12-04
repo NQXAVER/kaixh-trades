@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-04T01:10:39Z",
-  "pulse": "Nasdaq closed higher with NDX +0.89% and S&P +0.07% on a semis and cyber rotation after a morning dip, while oil fell ~3% to $84.36 amid Iran tanker issues and crypto crashed on a quantum encryption scare, with ~93% odds of a Dec 9 Fed hike into Friday's NFP.",
-  "bias": "mixed — NQ recovered on AMD/MU/cyber strength and Huang hearing relief, but high yields near 5.1%, hike pricing, ongoing Hormuz tensions and BTC weakness cap upside ahead of payrolls.",
+  "at": "2026-12-04T03:05:22Z",
+  "pulse": "Overnight Nasdaq futures dropped ~1.5% after a WSJ report that OpenAI missed Q4 revenue targets with annualized revenue stuck near $50B, following Thursday's mixed close where Nasdaq edged up on semis/cyber while Dow slipped, oil eased near $84 amid Iran dynamics, and Fed hike odds approached 100% into Friday's NFP.",
+  "bias": "risk-off — AI growth stall headlines pressured futures, high 10Y yields near 5.08%, fully priced December FOMC hike, and residual Hormuz/Iran oil risks offset prior session tech resilience.",
   "items": [
-    "@GLSEquity (~8:09 PM ET): Markets at close - S&P +0.07% to 7,406, Nasdaq 100 +0.89%, oil -3.1%, VIX 18.4; tech led, crypto down 8%",
-    "@aiinvestor2 (~8:03 PM ET): Evening outlook - SPY +0.04% after flush, QQQ +0.89% on semis (AMD +7%, MU +6%), cyber ripped on PQC warning, BTC to 2yr low",
-    "@Mulana_intern (~8:09 PM ET): Tech recovers during Huang hearing - NVDA pared 3.7% drop to -0.76%, Nasdaq 100 +0.89%, S&P +0.06%",
-    "@FirstSquawk (~2:32 PM ET): US crude oil futures fall $2.63 or 3.02% to settle at $84.36 a barrel",
-    "@ekwufinance (~10:05 AM ET): Oil keeps plunging as Iran keeps blowing up tankers; open interest at lowest since 2024, liquidity drying up"
+    "@PremarketPost (~10:02 PM ET): Futures turned lower on WSJ OpenAI annualized revenue ~$50B flat vs September and ~20% below target; NQ futures -1.4% ahead of 8:30 AM ET NFP",
+    "@iWish_2zmun (~10:05 PM ET): OpenAI trailing internal Q4 targets at $50B annualized, adding pressure on AI trade; Nasdaq futures slipping after the report",
+    "@AG_Alerts (~10:04 PM ET): Nasdaq-100 futures -1.8%; Bitcoin at $52.2K amid the AI revenue miss",
+    "@shyam_anjaria (~10:03 PM ET): US overnight mixed after close — S&P +0.06%, Nasdaq +0.34%, Dow -0.2%; 10Y 5.08%, jobless claims 181k, payrolls next",
+    "@XTexchange (~10:04 PM ET): US stocks closed mixed Dec 3: S&P +0.06%, Dow -0.20%; CrowdStrike/PANW +13% on AI encryption concerns; claims fell to 181k"
   ],
   "trump": "none",
-  "watch": "Fri 8:30 AM ET Nov NFP (consensus ~90-92k) for hike size confirmation; Dec 9 FOMC with ~92% 25bp hike priced; Iran/Hormuz oil headlines; BTC support after quantum scare; NVDA post-Senate fallout.",
+  "watch": "Fri 8:30 AM ET Nov NFP (consensus ~90k) to confirm hike path; Dec 9 FOMC with near-100% 25bp hike priced; OpenAI/AI capex sentiment and NVDA fallout; Iran/Hormuz oil headlines; 10Y yields near 5.1%.",
   "forSite": []
 }
