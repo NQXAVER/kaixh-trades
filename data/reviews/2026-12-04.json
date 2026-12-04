@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-04",
+ "entryUrl": "https://app.notion.com/42c60e8f5c4580a78e7ed6e30aeafdda",
+ "summary": "This morning's NY trade was good. You waited for the double bearish SMT under the NFP high and the 1h rejection-block midpoint, shorted 27,228.75 with your stop at 27,307.25, and took 119 points (1.52R) at the internal low. Your morning check-in went in at 9:26 AM with the risk screenshot, and your pre-market bias (lower, toward ES's daily gap) was right. The day was not clean, though. Last night at about 9:30 PM you traded the Asia session on an Alpha account 'to practice risking heavy', and this morning you copied the short to every account. Yesterday's plan for today was Lucid only and nothing outside NY. Your 1:32 PM End of Day card still says 'Rules Followed: Yes'.",
+ "trade": "Short · NY-AM (entry ~9:35-9:40 AM ET, before 10:00) · XFA, copied to all Alpha accounts + Lucid · Win 1.52R / ~120 pts · entry 27,228.75, stop 27,307.25 (78.5 pts, above the SMT'd lower NYAM high, under the ~27,333 NFP high), target 27,109.75 (internal low); price kept falling to the NYAM low (~27,047) right after. Also: Asia short on one Alpha account on the night of 12/03 (separate Notion row, Win).",
+ "rule": "Monday, Dec 7: NY session only. Close the platform at 4 PM and do not open it at 6 PM or 8 PM. One account plan written in the morning check-in (which account and why), no copy-trading. Keep your stop at a structural high and hold to the written DOL unless that level breaks. If the 'Rules Followed' answer would be No, write No.",
+ "screenshots": [
+  {
+   "label": "Execution 1 · 1min NQ/ES (9:48 AM)",
+   "feedback": "Clean entry. NQ put in a lower high (~27,300) under the 8:30 NFP high (~27,333, the SMT line you drew), stalled in the 0.618-0.786 of the swing, and displaced. Entry 27,228.75, stop 27,307.25, target 27,109.75 is exactly 1.52R, which matches your RR. The stop sits just above the SMT'd high. That's protected, but it's under the NFP high, so a sweep of 27,333 would have taken you out. Price ran straight through your target to NYAM.L (~27,047), so the full move was ~180 pts and you took ~120. Your notes 'BE when ES or NQ hits the external low' and 'nervous bc i dont like losing' explain the early exit."
+  },
+  {
+   "label": "TimeFrame 1 · Daily ES/NQ (9:28 AM)",
+   "feedback": "ES at 7,369 under its red daily zone (~7,456-7,515), with the pink daily gap level at 7,309.25 below. That matches your 'ES almost took out PDL and hit the daily UMG' pre-market. NQ at 27,165 sits inside the prior day's range (PD-H ~27,790 / PD-L ~27,070), with the pink 26,760.25 level well below. The daily picture supported shorts toward the lows."
+  },
+  {
+   "label": "TimeFrame 2 · 4h ES/NQ (9:28 AM)",
+   "feedback": "ES fib drawn from the high to PD-L, with price back near 0.5 / PD-EQ (~7,383) and a dashed projection lower. NQ is under PD-EQ (~27,390) after a sharp drop from PD-H. You were right that the 4h favoured continuation lower."
+  },
+  {
+   "label": "TimeFrame 3 · 1h ES/NQ (9:28 AM)",
+   "feedback": "ES retraced into the 0.5-0.618 of the 1h leg (~7,383-7,392) and stalled. That's the '1hr rejection midpoint' from your Entry type. NQ wicked up toward ~27,250 inside the PD-L/PD-EQ range. It was good preparation, and the levels you marked here are the ones price reacted to at 9:35."
+  },
+  {
+   "label": "TimeFrame 4 · 15m ES/NQ (9:28 AM)",
+   "feedback": "Session levels are all mapped: AS.H, LO.H, LO.L, D OPEN, PD-EQ, PD-L and the 10:00 line. NQ swept LO.L (~26,940) overnight, then spiked on NFP back up to ~27,300 before pulling to 27,173. The 15m close rejecting from that spike is the confirmation you mention in your Discord journal post. It was a well-prepared morning."
+  }
+ ],
+ "good": [
+  "Morning check-in at 9:26 AM ET, before the 9:30 deadline, with the risk screenshot confirmed and a clear plan ('shorts till ES hits the daily UMG'). Your direction matched that plan.",
+  "Entry model was A+: double bearish SMT under the NFP high, 1h rejection-block midpoint, OTE, and 1min displacement after momentum slowed. Stop above the SMT'd high, not a random number.",
+  "You logged last night's Asia trade as its own Notion row instead of hiding it, which was one of yesterday's fixes.",
+  "No new prop-firm purchase email today, only Alpha promo and 'left in your cart' emails. You didn't buy."
+ ],
+ "fix": [
+  "Asia trade on the night of 12/03 (Discord journal post at 9:33 PM ET). Your rule is NY session only, and that's the same window where the 7 accounts blew on 12/02. 'Practicing risking heavy' outside NY is the exact thing to stop.",
+  "You executed this morning's short 'across all accs' (Alpha copy + Lucid). Yesterday's plan was Lucid only and one account, and AB told you to trade two Alpha accounts max at a time. Copying everything is how one bad trade becomes a blown set.",
+  "End of Day card at 1:32 PM says 'Rules Followed: Yes' even though it describes the Asia trade and the copy-trading. That's the second day in a row the card says Yes over an Asia trade.",
+  "You closed at the internal low out of fear ('i was to pussy to hold', 'did not feel like getting BE') when your written DOL was ES's daily gap below. Price went another ~60 pts to NYAM.L right after. The plan and the exit didn't match.",
+  "Entry came around 9:35-9:40 AM, before 10:00, on NFP day. It worked, but it was also on yesterday's 'nothing before 10:00' list. Decide if that rule stays and write it down."
+ ],
+ "questions": [
+  {
+   "q": "You wrote 'i decided to not copy trade all XFA's an leave one out to practice risking heavy' and took it during Asia. Why does practicing heavy risk have to happen outside the NY session, when you said NY-only after blowing 7 accounts there two nights ago?"
+  },
+  {
+   "q": "Your EOD card describes the Asia trade and copying every Alpha account, then says 'Rules Followed: Yes'. Which rules were you grading yourself on when you clicked Yes?"
+  },
+  {
+   "q": "Your DOL was ES's daily gap, but you closed at the internal low because you 'did not feel like getting BE'. What would have had to be true on the chart for you to hold to the external low, and was any of it missing at 9:46?"
+  },
+  {
+   "q": "Your EOD card says you now hold 6 Alpha funded accounts and 1 Lucid. How many will you actually trade on Monday, and what's the rule that stops you from copying them all?"
+  }
+ ],
+ "discord": {
+  "chartsOpened": "Morning Check-in submitted at 9:26 AM ET (bot prompt 8:30 AM, reminder 9:15 AM). Charts opened: 9:07 AM. On time.",
+  "plan": "'i just want shorts till ES hits the daily UMG'. Direction matched the short you took. The exit at the internal low fell short of that target.",
+  "risk": "Risk-settings screenshot posted at 9:26 AM ET and confirmed by the bot.",
+  "eod": "End of Day card at 1:32 PM ET. Streak: 1 days. Rules Followed: Yes. Summary: 6 Alpha funded + 1 Lucid; 'took one alpha account to trade solo… made the full balance on the acc last night shorting in asia'; NYAM short closed early 'securing 120pts'. Improvement: hold trades instead of letting LTF fear close them, and 'i copy traded my alpha… but tradesea glitched my accounts so only the leader won'.",
+  "match": "Partly. The NY short, 120 pts and early exit match Notion and the 1min chart. 'Rules Followed: Yes' does not match: the same card describes an Asia trade (NY-only rule) and copying all Alpha accounts, after yesterday's plan of Lucid only.",
+  "journalChannel": "xavier Journal at 9:50 AM ET: 'Super bearish coming into day i only wanted shorts… I Closed early when we put in a bullish smt ig i was to pussy to hold… I wanted to hold till ES hits daily UMG below' with the execution screenshot. Previous post, 12/03 at 9:33 PM ET: 'i decided to not copy trade all XFA's an leave one out to practice risking heavy… took this trade during asia targeting 4hr UMG'."
+ },
+ "reviewedAt": "2026-12-04T21:12:11.195Z"
+}
