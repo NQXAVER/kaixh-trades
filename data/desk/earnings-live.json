@@ -1,76 +1,7 @@
 {
-  "date": "2026-12-04",
-  "at": "2026-12-05T03:31:21Z",
+  "date": "2026-12-05",
+  "at": "2026-12-05T12:34:34Z",
   "items": [
-    {
-      "ticker": "CRDO",
-      "company": "Credo Technology (CRDO)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~-10% AH, ~-8% premarket",
-      "sentiment": "Bearish",
-      "why": "Rev $540.2M (+101.5% y/y) vs ~$532M est, adj EPS $1.36 vs $1.29; Q3 rev guide $645-655M, but GM guide 65-67% below the 67.6% just printed"
-    },
-    {
-      "ticker": "CRWD",
-      "company": "CrowdStrike (CRWD)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "sentiment": "Mixed",
-      "why": "Rev $1.58B (+28%) beat, record net new ARR $419M (+58% y/y) and FY27 NNARR guide raised; all-stock ~$43.9B Zscaler deal supply caps the stock",
-      "reaction": "~-0.6% AH"
-    },
-    {
-      "ticker": "GTLB",
-      "company": "GitLab (GTLB)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~+28% AH, ~+26% premarket",
-      "sentiment": "Bullish",
-      "why": "Q3 rev $293.6M (+20% y/y) vs ~$282M est, EPS $0.24 vs $0.20, record bookings (net ARR +56%) and guide raised"
-    },
-    {
-      "ticker": "MDB",
-      "company": "MongoDB (MDB)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "sentiment": "Bearish",
-      "why": "Rev $781.7M vs ~$762M est, adj EPS beat and FY raised, but Q4 guide implies +17-18% growth after +24% and Atlas growth steps down to ~26% from 29%",
-      "reaction": "~-9.5% AH, ~-11% premarket"
-    },
-    {
-      "ticker": "MRVL",
-      "company": "Marvell Technology (MRVL)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~-5% AH, ~-8% premarket",
-      "sentiment": "Bearish",
-      "why": "Q3 rev $3.16B (+52% y/y) / adj EPS $1.11 vs $1.10 in line; Q4 guide $3.90B vs ~$3.74B est and FY28 rev seen >$22B, but stock fell ~5-6% AH on the Lumentum acquisition overhang"
-    },
-    {
-      "ticker": "NTAP",
-      "company": "NetApp (NTAP)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "sentiment": "Bullish",
-      "why": "Q2 rev $2.30B (+35% y/y) vs $2.11B est, adj EPS $2.84 beat, record all-flash $1.48B (+45%) on AI storage demand; FY rev outlook raised"
-    },
-    {
-      "ticker": "OKTA",
-      "company": "Okta (OKTA)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~-10% AH, ~-8% premarket",
-      "sentiment": "Bearish",
-      "why": "Rev $834M vs $816M est, adj EPS $1.04 vs $0.93 beat and FY raised, but Q4 EPS guide $0.97-0.99 vs ~$1.03 est missed"
-    },
     {
       "ticker": "CRM",
       "company": "Salesforce (CRM)",
