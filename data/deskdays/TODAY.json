@@ -1,18 +1,18 @@
 {
   "date": "2026-12-04",
   "grok": {
-    "at": "2026-12-04T14:47:00Z",
-    "pulse": "NQ/Nasdaq remains under pressure (~-1.5%) at the open on OpenAI's WSJ revenue miss (~$50B annualized, flat and 20% short of Q4 target) and NVDA 10-Q delay fears, offset by a shock Nov NFP of -6k (vs +90k est) that sparked rotation into non-AI names and a green Dow while chips bleed.",
-    "bias": "mixed — risk-off in AI/semis leadership (NQ lagging ES, SOXX/NVDA -5-7%) but broader rotation and soft NFP have limited the selloff and left hike odds still high (~90%+) ahead of next week's FOMC",
+    "at": "2026-12-05T01:09:00Z",
+    "pulse": "Nasdaq closed sharply lower Friday (Nasdaq -2.4%, NQ leading) as AI/chip stocks tumbled on WSJ OpenAI revenue miss and NVDA 10-Q delay concerns, with a shock -6k NFP print and oil lower despite Iran Hormuz headlines; hike odds remain elevated ahead of next week's FOMC.",
+    "bias": "risk-off — AI/semis liquidation and sticky hike pricing outweigh the soft jobs print and lower yields, with BTC crash and weekend Gulf risks adding pressure.",
     "items": [
-      "@StreetSignals (~9:46 AM ET): Bell rings split screen — Nasdaq -1.4%, S&P -0.8%, Dow +0.1%; AI bleeding on OpenAI miss + Semafor NVDA 10-Q delay; chips can't catch a break",
-      "@TradingPio2024 (~9:47 AM ET): Opening Bell — Nov payrolls -6k vs +86k; OpenAI missed Q4 rev; 368/502 stocks up = rotation not broad selloff; Dow green, Nasdaq bleeding, SOXX -5.6% NVDA -6.4% while AI users (META +3%) fly",
-      "@BullTheoryio (~9:42 AM ET): NFP -6k (est +90k), unemp 4.0% (lowest ~2yrs), wages 0.2%; gives Fed less hawkish reason but Dec hike still ~90% priced amid sticky inflation",
-      "@CharlesXAdkins (~9:44 AM ET): AI is today's risk story; Nasdaq futures slid on OpenAI revenue stall; Iran says Hormuz stays closed yet oil fell",
-      "@Error404Brain (~9:47 AM ET): OpenAI missed revenue target while carrying ~$750B compute commitments; futures and KOSPI reacted hard — load-bearing for the AI trade"
+      "@aiinvestor2 (~7:50 PM ET): Evening outlook — SPY 728.08 (-1.50%), QQQ 654.41 (-2.64%); AI/chips led lower (NVDA -7.8%, AMD -8%, CRWV -12%); drivers: -6k NFP, OpenAI miss, BTC under 50k",
+      "@MrMessenger (~1:08 AM ET): Nasdaq -2.37% to 24,186.78, S&P -1.47% to 7,297; SOX heavy; OpenAI Q4 miss + NVDA 10-Q delay fears; Fed hike odds still >94% for Dec 9",
+      "@attu_invest (~1:08 AM ET): US close — Dow -0.77%, S&P -1.47%, Nasdaq -2.37%, SOX -5.68%; NFP -6k vs +90k; AI concerns dominant",
+      "@IshanTanna1 (~1:08 AM ET): Global bites — US lost 6k jobs Nov (unemp to 4.0%); oil lower amid Hormuz disruptions; FTSE hit 11k on defensives",
+      "@Bobdog1922 (~1:08 AM ET): 2026 recap vibe — Iran war, AI boom/bust weekly, rate hikes, BTC smashed, yet earnings strong and PE low"
     ],
-    "trump": "Trump recently backed Jensen Huang keeping the Nvidia helm (\"don't want to lose him\") and praised next chip vs Blackwell, but also expects Warsh to argue for hikes on strong data while preferring cuts; support hasn't stopped NVDA's slide.",
-    "watch": "Continuation of post-NFP rotation vs AI fade into the close; any NVDA confirmation/clarification on 10-Q delay; Michigan sentiment at 10 AM ET; Iran/Hormuz oil headlines (Brent ~90 despite mine claims); Dec 8-9 FOMC with hike still heavily priced.",
+    "trump": "Trump expects Fed Chair Kevin Warsh to argue for rate hikes on strong data but prefers cuts; has spoken on Iran peace deal possibilities and chip onshoring.",
+    "watch": "Sun 6 PM ET Globex reopen and 23h trading start; weekend Iran/Hormuz/BTC; Wed Dec 9 FOMC (hike ~95% priced) + Warsh presser; NVDA 10-Q by Dec 9; Thu CPI; oil reaction to Gulf headlines.",
     "forSite": []
   }
 }
