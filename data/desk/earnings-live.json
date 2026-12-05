@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "at": "2026-12-05T01:28:53Z",
+  "at": "2026-12-05T03:31:21Z",
   "items": [
     {
       "ticker": "CRDO",
@@ -23,6 +23,16 @@
       "reaction": "~-0.6% AH"
     },
     {
+      "ticker": "GTLB",
+      "company": "GitLab (GTLB)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~+28% AH, ~+26% premarket",
+      "sentiment": "Bullish",
+      "why": "Q3 rev $293.6M (+20% y/y) vs ~$282M est, EPS $0.24 vs $0.20, record bookings (net ARR +56%) and guide raised"
+    },
+    {
       "ticker": "MDB",
       "company": "MongoDB (MDB)",
       "date": "2026-12-01",
@@ -43,6 +53,15 @@
       "why": "Q3 rev $3.16B (+52% y/y) / adj EPS $1.11 vs $1.10 in line; Q4 guide $3.90B vs ~$3.74B est and FY28 rev seen >$22B, but stock fell ~5-6% AH on the Lumentum acquisition overhang"
     },
     {
+      "ticker": "NTAP",
+      "company": "NetApp (NTAP)",
+      "date": "2026-12-01",
+      "when": "AMC",
+      "status": "reported",
+      "sentiment": "Bullish",
+      "why": "Q2 rev $2.30B (+35% y/y) vs $2.11B est, adj EPS $2.84 beat, record all-flash $1.48B (+45%) on AI storage demand; FY rev outlook raised"
+    },
+    {
       "ticker": "OKTA",
       "company": "Okta (OKTA)",
       "date": "2026-12-01",
@@ -51,25 +70,6 @@
       "reaction": "~-10% AH, ~-8% premarket",
       "sentiment": "Bearish",
       "why": "Rev $834M vs $816M est, adj EPS $1.04 vs $0.93 beat and FY raised, but Q4 EPS guide $0.97-0.99 vs ~$1.03 est missed"
-    },
-    {
-      "ticker": "GTLB",
-      "company": "GitLab (GTLB)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~+28% AH, ~+26% premarket",
-      "sentiment": "Bullish",
-      "why": "Q3 rev $293.6M (+20% y/y) vs ~$282M est, EPS $0.24 vs $0.20, record bookings (net ARR +56%) and guide raised"
-    },
-    {
-      "ticker": "NTAP",
-      "company": "NetApp (NTAP)",
-      "date": "2026-12-01",
-      "when": "AMC",
-      "status": "reported",
-      "sentiment": "Bullish",
-      "why": "Q2 rev $2.30B (+35% y/y) vs $2.11B est, adj EPS $2.84 beat, record all-flash $1.48B (+45%) on AI storage demand; FY rev outlook raised"
     },
     {
       "ticker": "CRM",
@@ -122,14 +122,6 @@
       "sentiment": "Mixed"
     },
     {
-      "ticker": "SNPS",
-      "company": "Synopsys (SNPS)",
-      "date": "2026-12-08",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Results Tue Dec 8 AMC, call 5:00 PM ET; chip-design/semis read."
-    },
-    {
       "ticker": "LULU",
       "company": "lululemon (LULU)",
       "date": "2026-12-08",
@@ -138,12 +130,12 @@
       "why": "Q3 results Tue Dec 8 AMC, call 4:30 PM ET; consumer read in NDX."
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom (AVGO)",
-      "date": "2026-12-09",
+      "ticker": "SNPS",
+      "company": "Synopsys (SNPS)",
+      "date": "2026-12-08",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC."
+      "why": "Results Tue Dec 8 AMC, call 5:00 PM ET; chip-design/semis read."
     },
     {
       "ticker": "ADBE",
@@ -152,6 +144,14 @@
       "when": "AMC",
       "status": "upcoming",
       "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read."
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom (AVGO)",
+      "date": "2026-12-09",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC."
     },
     {
       "ticker": "COST",

@@ -2,18 +2,18 @@
   "date": "2026-12-04",
   "grok": {
     "date": "2026-12-04",
-    "at": "2026-12-05T01:28:53Z",
-    "pulse": "NQ heads into the weekend heavy after Friday's ~2.5% Nasdaq-100 drop (QQQ ~$655), driven by the WSJ OpenAI Q4 revenue-miss AI scare and NVDA filing-delay worries; a soft -6k NFP and a Friday bond rally cushion it a little, but a US F-16 incident near Hormuz and a $250B crypto wipeout keep risk appetite thin.",
-    "bias": "risk-off — AI-monetization fears (OpenAI miss, NVDA 10-Q delay, Huang testimony headlines) plus Hormuz military headlines and a crypto rout outweigh the soft-jobs/lower-yields offset going into Wed FOMC",
+    "at": "2026-12-05T03:31:21Z",
+    "pulse": "NQ set to reopen Sunday under pressure after Friday's ~2.5% Nasdaq-100 drop, with the evening adding fresh NVDA headline risk (FT on the delayed 10-Q, CBS report that Lutnick's team stalled chip-smuggling probes) and a Bitcoin crash below $42K; the only offset is a report that Iran asked the UK to broker peace talks with Trump.",
+    "bias": "risk-off — NVDA governance/filing headlines, AI-monetization fears and a record crypto liquidation dominate going into Wed FOMC (hike ~95%+ priced); Iran peace-feeler headlines are the main upside risk for the Sunday open",
     "items": [
-      "Reuters/news (~7:25 PM ET): QQQ closed down >2.5% near $655, extending the correction from the Oct 6 ~$763 peak; SPY closed below its 200-day after the weak jobs print — Bearish NQ",
-      "@FirstSquawk (~8:23-8:26 PM ET): F-16 incident near the Strait of Hormuz, pilot rescued by a US drone boat (WSJ); Trump says the cause is unknown, 'could be a hit or plane issue' — Bearish NQ",
-      "@WatcherGuru (~8:08 PM ET): $250B wiped from crypto market cap today (BTC broke below $50K intraday); HOOD/crypto-equities hit — Bearish NQ",
-      "@zerohedge (~7:23 PM / ~8:25 PM ET): House Foreign Affairs posted then deleted Jensen Huang's closed-door testimony transcript; 'contradictory testimony' story adds NVDA headline risk — Bearish NQ",
-      "@FirstSquawk (~7:55 PM ET): TSMC maintains its $265B Arizona investment commitment — Mixed NQ"
+      "@zerohedge (~8:50 PM ET): Bitcoin crashes below $42K in the second-biggest liquidation on record; BVIV (BTC implied vol) hit a record 146.56 at ~6:56 PM ET — Bearish NQ (MSTR/COIN/HOOD risk-off spillover)",
+      "@FirstSquawk (~9:56 PM ET): FT says the delayed Nvidia filing sparks new questions about the semiconductor industry group — Bearish NQ",
+      "@unusual_whales (~9:58 PM ET): CBS reports Lutnick and deputies impeded dozens of probes into Nvidia chip smuggling to China; Rep. Ro Khanna calls for Lutnick's impeachment (~10:15 PM ET) — Bearish NQ (NVDA/export-control headline risk)",
+      "@unusual_whales (~8:58-9:31 PM ET): Huang Senate/House testimony headlines (Warren questioning him under oath on chip tracking; Huang admits 'serious personal mistakes') — Bearish NQ",
+      "News (~10:29 PM ET): Iran asked UK national security adviser Jonathan Powell to mediate peace talks with Trump after Arab efforts stalled — Bullish NQ (oil/Hormuz de-escalation)"
     ],
-    "trump": "Says the Iran blockade 'delivered significant results' and the conflict dates to 1979 (@FirstSquawk ~7:57 PM ET); asserts US control of Venezuela's oil, 'We have Venezuela' (~7:54 PM); on the F-16 near Hormuz: cause unknown, 'could be a hit or plane issue', pilot is fine (~8:23 PM). Trump Media moved $25M to meet a margin call on a $200M Blockchain.com loan (Reuters via @FirstSquawk ~8:24 PM).",
-    "watch": "Weekend Iran/Hormuz (F-16 cause), BTC below $50K; Sun 6 PM ET Globex reopen; 23-hour Nasdaq/NYSE Arca sessions start (9 PM-4 AM ET overnight); NVDA delayed 10-Q due by ~Dec 8-9; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC (hike heavily priced) + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
+    "trump": "No new market-moving Trump remarks since the ~8:23 PM ET F-16 comments (cause unknown, 'could be a hit or plane issue', pilot fine). @WhiteHouse ~9:17 PM ET only a John Wayne Peak renaming. Policy angle: CBS report that Commerce Sec. Lutnick's team stalled Nvidia chip-smuggling probes, with Democrats calling for his impeachment.",
+    "watch": "Weekend: Iran-UK peace mediation, Hormuz/F-16 cause, BTC below $42K (MSTR/COIN Monday); Sun 6 PM ET Globex reopen; NVDA delayed 10-Q due ~Dec 8-9; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
     "forSite": [],
     "reports": [
       {
@@ -119,6 +119,36 @@
         ],
         "trump": "Says the Iran blockade 'delivered significant results' and the conflict dates to 1979 (@FirstSquawk ~7:57 PM ET); asserts US control of Venezuela's oil, 'We have Venezuela' (~7:54 PM); on the F-16 near Hormuz: cause unknown, 'could be a hit or plane issue', pilot is fine (~8:23 PM). Trump Media moved $25M to meet a margin call on a $200M Blockchain.com loan (Reuters via @FirstSquawk ~8:24 PM).",
         "watch": "Weekend Iran/Hormuz (F-16 cause), BTC below $50K; Sun 6 PM ET Globex reopen; 23-hour Nasdaq/NYSE Arca sessions start (9 PM-4 AM ET overnight); NVDA delayed 10-Q due by ~Dec 8-9; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC (hike heavily priced) + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-05T03:05:01Z",
+        "pulse": "Nasdaq closed sharply lower Friday (~-2.4%) as AI/chip stocks tumbled on WSJ OpenAI Q4 revenue miss and NVDA 10-Q delay fears, amplified by a shock -6k NFP print and weekend Hormuz F-16 incident headlines while oil slid and BTC crashed below 50k.",
+        "bias": "risk-off — AI/semis liquidation, soft jobs, crypto rout and Gulf military risks outweigh lower yields and sticky high FOMC hike odds heading into the weekend.",
+        "items": [
+          "@FirstSquawk (~8:23 PM ET): US F-16 incident near Strait of Hormuz, pilot rescued by US drone boat (WSJ); Trump says cause unknown, could be hit or plane issue — Bearish NQ",
+          "@WatcherGuru (~8:08 PM ET): $250B wiped from crypto market cap, BTC broke below $50K; HOOD and crypto-equities hit — Bearish NQ",
+          "@zerohedge (~8:25 PM ET): House Foreign Affairs posted then deleted Jensen Huang closed-door testimony; contradictory testimony adds NVDA headline risk — Bearish NQ",
+          "BLS/news (~8:30 AM ET): Nov NFP -6k vs +90k est, unemployment 4.0%; revisions -78k prior months — Mixed NQ",
+          "@FirstSquawk (~7:57 PM ET): Trump says Iran blockade delivered significant results; conflict dates to 1979 — Mixed oil/NQ"
+        ],
+        "trump": "Trump says Iran blockade delivered significant results and conflict dates to 1979; on F-16 near Hormuz cause unknown (could be hit or plane issue), pilot fine; expects Warsh to argue for rate hikes on strong data but prefers cuts; Trump Media moved $25M for margin call on BTC loan.",
+        "watch": "Weekend Iran/Hormuz (F-16 cause, mines, tankers), BTC under $50K; Sun 6 PM ET Globex reopen and 23h trading; NVDA 10-Q resolution; Wed Dec 9 FOMC (hike ~95% priced) + Warsh; Thu CPI; oil reaction to Gulf headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-05T03:31:21Z",
+        "pulse": "NQ set to reopen Sunday under pressure after Friday's ~2.5% Nasdaq-100 drop, with the evening adding fresh NVDA headline risk (FT on the delayed 10-Q, CBS report that Lutnick's team stalled chip-smuggling probes) and a Bitcoin crash below $42K; the only offset is a report that Iran asked the UK to broker peace talks with Trump.",
+        "bias": "risk-off — NVDA governance/filing headlines, AI-monetization fears and a record crypto liquidation dominate going into Wed FOMC (hike ~95%+ priced); Iran peace-feeler headlines are the main upside risk for the Sunday open",
+        "items": [
+          "@zerohedge (~8:50 PM ET): Bitcoin crashes below $42K in the second-biggest liquidation on record; BVIV (BTC implied vol) hit a record 146.56 at ~6:56 PM ET — Bearish NQ (MSTR/COIN/HOOD risk-off spillover)",
+          "@FirstSquawk (~9:56 PM ET): FT says the delayed Nvidia filing sparks new questions about the semiconductor industry group — Bearish NQ",
+          "@unusual_whales (~9:58 PM ET): CBS reports Lutnick and deputies impeded dozens of probes into Nvidia chip smuggling to China; Rep. Ro Khanna calls for Lutnick's impeachment (~10:15 PM ET) — Bearish NQ (NVDA/export-control headline risk)",
+          "@unusual_whales (~8:58-9:31 PM ET): Huang Senate/House testimony headlines (Warren questioning him under oath on chip tracking; Huang admits 'serious personal mistakes') — Bearish NQ",
+          "News (~10:29 PM ET): Iran asked UK national security adviser Jonathan Powell to mediate peace talks with Trump after Arab efforts stalled — Bullish NQ (oil/Hormuz de-escalation)"
+        ],
+        "trump": "No new market-moving Trump remarks since the ~8:23 PM ET F-16 comments (cause unknown, 'could be a hit or plane issue', pilot fine). @WhiteHouse ~9:17 PM ET only a John Wayne Peak renaming. Policy angle: CBS report that Commerce Sec. Lutnick's team stalled Nvidia chip-smuggling probes, with Democrats calling for his impeachment.",
+        "watch": "Weekend: Iran-UK peace mediation, Hormuz/F-16 cause, BTC below $42K (MSTR/COIN Monday); Sun 6 PM ET Globex reopen; NVDA delayed 10-Q due ~Dec 8-9; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
         "forSite": []
       }
     ]
