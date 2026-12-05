@@ -2,18 +2,18 @@
   "date": "2026-12-05",
   "grok": {
     "date": "2026-12-05",
-    "at": "2026-12-05T12:34:34Z",
-    "pulse": "Weekend tape: NQ closed Friday ~-2.4% (Nasdaq Comp 24,186.78) on NVDA's delayed 10-Q/material-weakness disclosure, the OpenAI revenue miss and a -6K payrolls print, and overnight adds Hormuz escalation (F-16 downed, tanker hit off UAE) and BTC back under $42K; the offset is Iran's peace feeler via the UK and Saudi deep-cutting Jan OSPs (oil supply ample).",
-    "bias": "risk-off \u2014 NVDA governance overhang, AI-monetization doubts and Hormuz/F-16 escalation into Sunday's 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran-UK mediation is the main upside risk",
+    "at": "2026-12-05T14:26:26Z",
+    "pulse": "Weekend premarket positioning: NQ still carries Friday's ~-2.4% NVDA/AI-led drop into Sunday's reopen, with Hormuz escalation (IRGC claims seizure of a US drone boat, more tankers hit off Fujairah) and BTC weakness the fresh negatives, while Araghchi's 'war or diplomacy, the US can decide' line at the Doha Forum keeps a de-escalation path open.",
+    "bias": "risk-off \u2014 NVDA governance overhang and Hormuz/tanker escalation into Sun 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran diplomacy signals (Doha Forum, UK mediation) are the upside risk",
     "items": [
-      "@FirstSquawk (~11:43 PM ET Fri): NVDA details control deficiencies (info-sharing across org), withdraws reliance on FY26 ICFR conclusion, reviewing Taiwan controlled-product shipments vs US rules; says past financials accurate \u2014 Bearish NQ",
-      "@unusual_whales (~1:43 AM ET): WaPo \u2014 US F-16 down near Strait of Hormuz, Pentagon suspects Iranian SAM; Iran's Mehr claims shoot-down, pilot rescued \u2014 Bearish NQ (CL/geopolitical risk)",
-      "@FirstSquawk (~5:24 AM ET): UKMTO \u2014 oil tanker hit by unknown projectile docking east of Dibba, UAE; Houthis hit Saudi Farasan port pier (~3:42 AM ET) \u2014 Bearish NQ",
-      "@FirstSquawk (~2:26 AM ET): Saudi sets Jan Arab Light OSP to Asia at -$8/bbl vs Oman/Dubai \u2014 Mixed NQ (soft crude caps oil spike, but signals weak demand)",
-      "@WatcherGuru (~7:29 AM ET): Bitcoin crashes under $42,000 \u2014 Bearish NQ (MSTR/COIN/HOOD risk-off spillover)"
+      "News (~8:35 AM ET): IRGC Navy claims it seized a US Saronic Corsair unmanned vessel on Iran's Hormozgan coast near the Strait of Hormuz \u2014 Bearish NQ (CL/geopolitical risk)",
+      "News (~9:05 AM ET): Multiple oil tankers struck by projectiles east of Fujairah over Dec 4-5, one on fire 18nm offshore \u2014 Bearish NQ (oil supply risk)",
+      "@DeItaone (~8:50-8:51 AM ET): Iran FM Araghchi: Tehran prepared for a new war or diplomacy, 'the US can decide'; can return to diplomacy if US agrees to Iran's measures \u2014 Mixed NQ",
+      "@FirstSquawk (~9:01 AM ET): Araghchi says Iran in contact with Saudi officials and the Houthis, trying to broker peace between them \u2014 Bullish NQ (Red Sea/Gulf de-escalation)",
+      "@zerohedge (~8:55 AM ET): Citi says NVDA alone is half of next year's S&P earnings growth (S&P 8,300 target) \u2014 Mixed NQ (concentration risk while NVDA's 10-Q is delayed)"
     ],
-    "trump": "Trump named UN Amb. Michael Waltz as White House press secretary from Jan 1 (@WhiteHouse ~11:22 PM ET) \u2014 not market-moving. No new tariff/Fed/Iran remarks overnight; Iran asked UK's Jonathan Powell to broker peace talks with the Trump administration.",
-    "watch": "Weekend: Hormuz/F-16 fallout, Iran-UK mediation, BTC <$42K; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
+    "trump": "No new Trump posts or market-moving remarks since the Waltz press-secretary announcement (~11:22 PM ET Fri). Iran's Araghchi put the ball in Washington's court: 'the US can decide' between war and diplomacy.",
+    "watch": "Weekend: Hormuz (drone-boat seizure, tanker strikes, F-16), Doha Forum/Iran-UK mediation, BTC; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
     "forSite": [],
     "reports": [
       {
@@ -29,6 +29,21 @@
         ],
         "trump": "Trump named UN Amb. Michael Waltz as White House press secretary from Jan 1 (@WhiteHouse ~11:22 PM ET) \u2014 not market-moving. No new tariff/Fed/Iran remarks overnight; Iran asked UK's Jonathan Powell to broker peace talks with the Trump administration.",
         "watch": "Weekend: Hormuz/F-16 fallout, Iran-UK mediation, BTC <$42K; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-05T14:26:26Z",
+        "pulse": "Weekend premarket positioning: NQ still carries Friday's ~-2.4% NVDA/AI-led drop into Sunday's reopen, with Hormuz escalation (IRGC claims seizure of a US drone boat, more tankers hit off Fujairah) and BTC weakness the fresh negatives, while Araghchi's 'war or diplomacy, the US can decide' line at the Doha Forum keeps a de-escalation path open.",
+        "bias": "risk-off \u2014 NVDA governance overhang and Hormuz/tanker escalation into Sun 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran diplomacy signals (Doha Forum, UK mediation) are the upside risk",
+        "items": [
+          "News (~8:35 AM ET): IRGC Navy claims it seized a US Saronic Corsair unmanned vessel on Iran's Hormozgan coast near the Strait of Hormuz \u2014 Bearish NQ (CL/geopolitical risk)",
+          "News (~9:05 AM ET): Multiple oil tankers struck by projectiles east of Fujairah over Dec 4-5, one on fire 18nm offshore \u2014 Bearish NQ (oil supply risk)",
+          "@DeItaone (~8:50-8:51 AM ET): Iran FM Araghchi: Tehran prepared for a new war or diplomacy, 'the US can decide'; can return to diplomacy if US agrees to Iran's measures \u2014 Mixed NQ",
+          "@FirstSquawk (~9:01 AM ET): Araghchi says Iran in contact with Saudi officials and the Houthis, trying to broker peace between them \u2014 Bullish NQ (Red Sea/Gulf de-escalation)",
+          "@zerohedge (~8:55 AM ET): Citi says NVDA alone is half of next year's S&P earnings growth (S&P 8,300 target) \u2014 Mixed NQ (concentration risk while NVDA's 10-Q is delayed)"
+        ],
+        "trump": "No new Trump posts or market-moving remarks since the Waltz press-secretary announcement (~11:22 PM ET Fri). Iran's Araghchi put the ball in Washington's court: 'the US can decide' between war and diplomacy.",
+        "watch": "Weekend: Hormuz (drone-boat seizure, tanker strikes, F-16), Doha Forum/Iran-UK mediation, BTC; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
         "forSite": []
       }
     ]
