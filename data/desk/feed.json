@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:47:08Z",
+  "updatedAt": "2026-12-05T00:44:35Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -360,6 +360,30 @@
       "auto": true
     },
     {
+      "id": "f57993c9a7ad8",
+      "headline": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "publishedAt": "2026-12-04T21:30:00Z",
+      "time": "Fri 4:30 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f700dd24e24fc",
+      "headline": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-04T21:11:46Z",
+      "time": "Fri 4:11 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fe6f45e21bdd9",
       "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
       "source": "CNBC",
@@ -402,42 +426,6 @@
       "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
       "publishedAt": "2026-12-04T04:52:10Z",
       "time": "Thu 11:52 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fecfb546ee5e2",
-      "headline": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-02T00:30:00Z",
-      "time": "Tue 7:30 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4c78eeeba9d0",
-      "headline": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "publishedAt": "2026-12-01T21:00:00Z",
-      "time": "Tue 4:00 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fbb63a5f33a44",
-      "headline": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html",
-      "publishedAt": "2026-12-01T18:00:00Z",
-      "time": "Tue 1:00 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -660,18 +648,6 @@
       "auto": true
     },
     {
-      "id": "f5812281bbf8a",
-      "headline": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
-      "publishedAt": "2026-12-02T21:37:38Z",
-      "time": "Wed 4:37 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f8b0f7e516682",
       "headline": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
       "source": "OilPrice",
@@ -717,6 +693,18 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1c8bab87f3e0",
+      "headline": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+      "publishedAt": "2026-12-04T18:32:00Z",
+      "time": "Fri 1:32 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -780,24 +768,12 @@
       "auto": true
     },
     {
-      "id": "f8f47a9550d37",
-      "headline": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-      "publishedAt": "2026-12-04T05:24:06Z",
-      "time": "Fri 12:24 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f3b5c3a51749d",
       "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "publishedAt": "2026-12-04T17:33:51Z",
-      "time": "Fri 12:33 PM",
+      "publishedAt": "2026-12-04T22:04:37Z",
+      "time": "Fri 5:04 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
@@ -846,18 +822,6 @@
       "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
       "publishedAt": "2026-12-03T01:05:00Z",
       "time": "Wed 8:05 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f446f2376ed77",
-      "headline": "The 'VIX' just did something it hasn't done in 40 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-      "publishedAt": "2026-12-02T21:20:04Z",
-      "time": "Wed 4:20 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
