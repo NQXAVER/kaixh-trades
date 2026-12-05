@@ -1,18 +1,18 @@
 {
   "date": "2026-12-04",
   "grok": {
-    "at": "2026-12-05T01:09:00Z",
-    "pulse": "Nasdaq closed sharply lower Friday (Nasdaq -2.4%, NQ leading) as AI/chip stocks tumbled on WSJ OpenAI revenue miss and NVDA 10-Q delay concerns, with a shock -6k NFP print and oil lower despite Iran Hormuz headlines; hike odds remain elevated ahead of next week's FOMC.",
-    "bias": "risk-off — AI/semis liquidation and sticky hike pricing outweigh the soft jobs print and lower yields, with BTC crash and weekend Gulf risks adding pressure.",
+    "at": "2026-12-05T03:05:01Z",
+    "pulse": "Nasdaq closed sharply lower Friday (~-2.4%) as AI/chip stocks tumbled on WSJ OpenAI Q4 revenue miss and NVDA 10-Q delay fears, amplified by a shock -6k NFP print and weekend Hormuz F-16 incident headlines while oil slid and BTC crashed below 50k.",
+    "bias": "risk-off — AI/semis liquidation, soft jobs, crypto rout and Gulf military risks outweigh lower yields and sticky high FOMC hike odds heading into the weekend.",
     "items": [
-      "@aiinvestor2 (~7:50 PM ET): Evening outlook — SPY 728.08 (-1.50%), QQQ 654.41 (-2.64%); AI/chips led lower (NVDA -7.8%, AMD -8%, CRWV -12%); drivers: -6k NFP, OpenAI miss, BTC under 50k",
-      "@MrMessenger (~1:08 AM ET): Nasdaq -2.37% to 24,186.78, S&P -1.47% to 7,297; SOX heavy; OpenAI Q4 miss + NVDA 10-Q delay fears; Fed hike odds still >94% for Dec 9",
-      "@attu_invest (~1:08 AM ET): US close — Dow -0.77%, S&P -1.47%, Nasdaq -2.37%, SOX -5.68%; NFP -6k vs +90k; AI concerns dominant",
-      "@IshanTanna1 (~1:08 AM ET): Global bites — US lost 6k jobs Nov (unemp to 4.0%); oil lower amid Hormuz disruptions; FTSE hit 11k on defensives",
-      "@Bobdog1922 (~1:08 AM ET): 2026 recap vibe — Iran war, AI boom/bust weekly, rate hikes, BTC smashed, yet earnings strong and PE low"
+      "@FirstSquawk (~8:23 PM ET): US F-16 incident near Strait of Hormuz, pilot rescued by US drone boat (WSJ); Trump says cause unknown, could be hit or plane issue — Bearish NQ",
+      "@WatcherGuru (~8:08 PM ET): $250B wiped from crypto market cap, BTC broke below $50K; HOOD and crypto-equities hit — Bearish NQ",
+      "@zerohedge (~8:25 PM ET): House Foreign Affairs posted then deleted Jensen Huang closed-door testimony; contradictory testimony adds NVDA headline risk — Bearish NQ",
+      "BLS/news (~8:30 AM ET): Nov NFP -6k vs +90k est, unemployment 4.0%; revisions -78k prior months — Mixed NQ",
+      "@FirstSquawk (~7:57 PM ET): Trump says Iran blockade delivered significant results; conflict dates to 1979 — Mixed oil/NQ"
     ],
-    "trump": "Trump expects Fed Chair Kevin Warsh to argue for rate hikes on strong data but prefers cuts; has spoken on Iran peace deal possibilities and chip onshoring.",
-    "watch": "Sun 6 PM ET Globex reopen and 23h trading start; weekend Iran/Hormuz/BTC; Wed Dec 9 FOMC (hike ~95% priced) + Warsh presser; NVDA 10-Q by Dec 9; Thu CPI; oil reaction to Gulf headlines.",
+    "trump": "Trump says Iran blockade delivered significant results and conflict dates to 1979; on F-16 near Hormuz cause unknown (could be hit or plane issue), pilot fine; expects Warsh to argue for rate hikes on strong data but prefers cuts; Trump Media moved $25M for margin call on BTC loan.",
+    "watch": "Weekend Iran/Hormuz (F-16 cause, mines, tankers), BTC under $50K; Sun 6 PM ET Globex reopen and 23h trading; NVDA 10-Q resolution; Wed Dec 9 FOMC (hike ~95% priced) + Warsh; Thu CPI; oil reaction to Gulf headlines.",
     "forSite": []
   }
 }
