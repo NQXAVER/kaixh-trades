@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:44:35Z",
+  "updatedAt": "2026-12-05T07:46:08Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,66 @@
     }
   ],
   "items": [
+    {
+      "id": "fbd2dc5f8e4df",
+      "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "publishedAt": "2026-12-05T05:28:55Z",
+      "time": "Sat 12:28 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fcdc4684c5954",
+      "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-05T04:16:28Z",
+      "time": "Fri 11:16 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "ffbeb52591032",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T03:57:42Z",
+      "time": "Fri 10:57 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f8c8c518779ab",
+      "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "publishedAt": "2026-12-05T02:14:48Z",
+      "time": "Fri 9:14 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fcad63c997fbc",
+      "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "time": "Fri 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f54eaad1d1dc1",
       "headline": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
@@ -258,66 +318,6 @@
       "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
       "publishedAt": "2026-12-04T06:57:20Z",
       "time": "Fri 1:57 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f744c474e61a4",
-      "headline": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "publishedAt": "2026-12-04T05:22:45Z",
-      "time": "Fri 12:22 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f15c860e60c7b",
-      "headline": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "time": "Thu 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fd44600b7c5f2",
-      "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-      "publishedAt": "2026-12-03T23:38:42Z",
-      "time": "Thu 6:38 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f6209a6cbe0dd",
-      "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "source": "UN News - Global perspective Human stories",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "time": "Thu 7:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fc9e908585746",
-      "headline": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-      "publishedAt": "2026-12-03T11:36:48Z",
-      "time": "Thu 6:36 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -810,18 +810,6 @@
       "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
       "publishedAt": "2026-12-04T07:42:44Z",
       "time": "Fri 2:42 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f88c74058ec2e",
-      "headline": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-03T01:05:00Z",
-      "time": "Wed 8:05 PM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
