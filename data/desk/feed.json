@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:46:08Z",
+  "updatedAt": "2026-12-05T17:59:17Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "ffbeb52591032",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T12:28:39Z",
+      "time": "Sat 7:28 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fdbe2f38dcc7a",
+      "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+      "publishedAt": "2026-12-05T12:15:49Z",
+      "time": "Sat 7:15 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fbd2dc5f8e4df",
       "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
       "source": "Al Jazeera",
@@ -222,18 +246,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
       "publishedAt": "2026-12-05T04:16:28Z",
       "time": "Fri 11:16 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "ffbeb52591032",
-      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T03:57:42Z",
-      "time": "Fri 10:57 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f20eed2057653",
-      "headline": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-      "publishedAt": "2026-12-04T06:57:20Z",
-      "time": "Fri 1:57 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f8bce960b5525",
       "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "source": "BBC",
@@ -345,18 +345,6 @@
       "section": "fed",
       "impact": "High",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4de6f8333910",
-      "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "publishedAt": "2026-12-01T11:23:18Z",
-      "time": "Tue 6:23 AM",
-      "section": "fed",
-      "impact": "High",
-      "lean": "mixed",
       "auto": true
     },
     {
@@ -540,36 +528,12 @@
       "auto": true
     },
     {
-      "id": "f58703f90221f",
-      "headline": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "publishedAt": "2026-12-02T16:28:19Z",
-      "time": "Wed 11:28 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f96f490ff1cd8",
       "headline": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
       "publishedAt": "2026-12-02T00:42:10Z",
       "time": "Tue 7:42 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff593ad916c25",
-      "headline": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
-      "publishedAt": "2026-12-01T12:45:01Z",
-      "time": "Tue 7:45 AM",
       "section": "tech",
       "impact": "High",
       "lean": null,
@@ -594,54 +558,6 @@
       "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
       "publishedAt": "2026-12-04T01:49:17Z",
       "time": "Thu 8:49 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0ec6fe83dffe",
-      "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
-      "publishedAt": "2026-12-03T14:07:48Z",
-      "time": "Thu 9:07 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fbef6a49d2a9b",
-      "headline": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-03T11:16:00Z",
-      "time": "Thu 6:16 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f12cf7c3067c4",
-      "headline": "Why Salesforce’s stock is falling hard in the wake of earnings",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-03T10:38:00Z",
-      "time": "Thu 5:38 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0870d150e03f",
-      "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "publishedAt": "2026-12-03T09:16:06Z",
-      "time": "Thu 4:16 AM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -678,18 +594,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
       "publishedAt": "2026-12-02T21:00:00Z",
       "time": "Wed 4:00 PM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "ff3cad3ca9952",
-      "headline": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html",
-      "publishedAt": "2026-12-01T16:15:00Z",
-      "time": "Tue 11:15 AM",
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
