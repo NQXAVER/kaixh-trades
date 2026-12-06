@@ -1,17 +1,17 @@
 {
   "date": "2026-12-06",
-  "at": "2026-12-06T12:35:08Z",
-  "pulse": "Sunday pre-reopen: NQ heads into the 6 PM ET Globex open with fresh Gulf oil risk as Iran-linked tanker attacks spread off Fujairah (the UAE's Hormuz bypass), stacking an oil bid on top of Friday's Nasdaq -2.4% AI/NVDA-led drop; only offsets are Brent's Friday dip and a fully priced 25bp FOMC hike.",
-  "bias": "risk-off — tanker strikes off Fujairah/Hormuz threaten the UAE bypass route and lift CL risk premium into the reopen, after Friday's tech liquidation and with a 25bp Dec 9 hike priced",
+  "at": "2026-12-06T14:27:15Z",
+  "pulse": "Sunday premarket-reopen setup: NQ still leans heavy into the 6 PM ET Globex open as a fresh UKMTO tanker hit off Khor Fakkan extends the Gulf shipping attacks onto the UAE's Hormuz bypass, after Friday's Nasdaq -2.4% AI/NVDA drop; offsets are Qatar's upbeat Iran-mediation comments and a crypto short squeeze lifting BTC back to $47K.",
+  "bias": "risk-off — repeated tanker strikes off Fujairah/Khor Fakkan plus Iran's Hormuz NOTAMs keep a CL risk premium into the reopen, with a 25bp Dec 9 hike priced; Qatar's diplomacy talk is the only real offset",
   "items": [
-    "@FirstSquawk (~6:09 AM ET): Iranian Navy says an oil tanker hit a mine and caught fire after entering a restricted area east of the Strait of Hormuz — Bearish NQ (oil risk)",
-    "Al Jazeera via @aurabora_invest (~6:32 AM ET): UKMTO counts four tanker incidents off Fujairah and Dibba Fri-Sat, 3 crew hospitalized after attack on anchored tanker — Bearish NQ (CL bid)",
-    "@FirstSquawk (~6:51 AM ET): Saudi Arabia intercepts two Houthi drones launched toward its southern region — Bearish NQ (Gulf escalation)",
-    "X News (~7:06 AM ET): Iran targets multiple tankers near Fujairah and eastern Hormuz incl. Indian VLCC Desh Viraat; fire put out, no injuries — Bearish NQ (oil risk)",
-    "@zerohedge (~7:10 AM ET): Europe moves to choke off Russian gasoline/diesel imports as 40 nations target the shadow fleet — Mixed NQ (product prices up)"
+    "X News (~6:22 AM ET): Iran issues NOTAMs for Hormuz and Gulf of Oman through Jan 10, warning of naval ops, air-defense readiness and GNSS interference — Bearish NQ (oil risk)",
+    "@WatcherGuru (~7:45 AM ET): BTC surges to $47K as $115M of shorts liquidated in 15 min — Mixed NQ (weekend risk tone)",
+    "@FirstSquawk (~8:18 AM ET): UKMTO says a stationary tanker was hit by an unidentified projectile 13nm east of Khor Fakkan, UAE; crew safe — Bearish NQ (CL bid)",
+    "@FirstSquawk (~9:01-9:04 AM ET): Qatar PM says progress so far 'can serve as a basis for a final agreement' but notes Hormuz insecurity and supply disruptions — Mixed NQ",
+    "@zerohedge (~9:10 AM ET): Gold finds a bid as Goldman and UBS see crypto positioning wiped clean — Mixed NQ"
   ],
-  "trump": "Nothing new from Trump's own account overnight; CIA chief says Trump is practicing 'strategic patience' and doesn't need an Iran deal, while Iran says no final decision on the peace deal Trump touted.",
-  "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on Fujairah tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+  "trump": "Nothing new from Trump's own account this morning; Qatar's PM says Trump 'does not hesitate to reach out to his opponents and gives diplomacy a chance', and the CIA chief says Trump doesn't need an Iran deal.",
+  "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on UAE tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "Nothing new from Trump's own account overnight; CIA chief says Trump is practicing 'strategic patience' and doesn't need an Iran deal, while Iran says no final decision on the peace deal Trump touted.",
       "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on Fujairah tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T14:27:15Z",
+      "pulse": "Sunday premarket-reopen setup: NQ still leans heavy into the 6 PM ET Globex open as a fresh UKMTO tanker hit off Khor Fakkan extends the Gulf shipping attacks onto the UAE's Hormuz bypass, after Friday's Nasdaq -2.4% AI/NVDA drop; offsets are Qatar's upbeat Iran-mediation comments and a crypto short squeeze lifting BTC back to $47K.",
+      "bias": "risk-off — repeated tanker strikes off Fujairah/Khor Fakkan plus Iran's Hormuz NOTAMs keep a CL risk premium into the reopen, with a 25bp Dec 9 hike priced; Qatar's diplomacy talk is the only real offset",
+      "items": [
+        "X News (~6:22 AM ET): Iran issues NOTAMs for Hormuz and Gulf of Oman through Jan 10, warning of naval ops, air-defense readiness and GNSS interference — Bearish NQ (oil risk)",
+        "@WatcherGuru (~7:45 AM ET): BTC surges to $47K as $115M of shorts liquidated in 15 min — Mixed NQ (weekend risk tone)",
+        "@FirstSquawk (~8:18 AM ET): UKMTO says a stationary tanker was hit by an unidentified projectile 13nm east of Khor Fakkan, UAE; crew safe — Bearish NQ (CL bid)",
+        "@FirstSquawk (~9:01-9:04 AM ET): Qatar PM says progress so far 'can serve as a basis for a final agreement' but notes Hormuz insecurity and supply disruptions — Mixed NQ",
+        "@zerohedge (~9:10 AM ET): Gold finds a bid as Goldman and UBS see crypto positioning wiped clean — Mixed NQ"
+      ],
+      "trump": "Nothing new from Trump's own account this morning; Qatar's PM says Trump 'does not hesitate to reach out to his opponents and gives diplomacy a chance', and the CIA chief says Trump doesn't need an Iran deal.",
+      "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on UAE tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
       "forSite": []
     }
   ]
