@@ -2,18 +2,18 @@
   "date": "2026-12-05",
   "grok": {
     "date": "2026-12-05",
-    "at": "2026-12-06T01:34:09Z",
-    "pulse": "Saturday-night tape: NQ still carries Friday's NVDA-led selloff (S&P -1.47% to 7,297) into Sunday's 6 PM ET reopen, with Iran owning the five Fujairah tanker hits, a blast at Iran's Jask port and Axios reporting Trump allies fear the Nvidia crisis could escalate politically, offset only by Doha Forum diplomacy and CoreWeave's oversubscribed $4.3B AI loan.",
-    "bias": "risk-off \u2014 NVDA governance/political overhang, Hormuz/Fujairah tanker strikes keeping CL bid and a $9B weekly crypto liquidation weigh into the Sun 6 PM ET reopen and Wed FOMC; Doha regional talks and CTA year-end buying are the upside risks",
+    "at": "2026-12-06T03:31:00Z",
+    "pulse": "Next-week setup: NQ heads into Sunday's 6 PM ET reopen still weighed by Friday's NVDA-led selloff (S&P -1.47%) and the Hormuz/Fujairah tanker strikes keeping CL bid, while a US intel chief's 'Iran will have no oil revenue by month-end' and Hezbollah mobilization add geopolitical heat; offsets are Trump's 'strategic patience' on Iran and CoreWeave's oversubscribed AI loan.",
+    "bias": "risk-off \u2014 NVDA overhang (congressional China scrutiny, delayed 10-Q), Hormuz oil risk and Hezbollah mobilization into the Sun reopen and Wed 2 PM ET FOMC; Trump 'strategic patience' on Iran and CTA year-end buying are the upside risks",
     "items": [
-      "@FirstSquawk (~7:21 PM ET): Trump allies fear fallout from the Nvidia crisis could escalate into impeachment/removal proceedings (Axios) \u2014 Bearish NQ (NVDA/political overhang)",
-      "@FirstSquawk (~7:20 PM ET): Blast reported in Iranian port city of Jask, Hormozgan Province; Iran claims the 5 Fujairah tanker strikes (2.5-3.7M bpd transfers disrupted, News ~8:31 PM ET) \u2014 Bearish NQ (CL bid into reopen)",
-      "@WatcherGuru (~4:35 PM ET): Over $9B liquidated from crypto this week ($6.9B longs, $2.2B shorts) \u2014 Bearish NQ (risk appetite)",
-      "@FirstSquawk (~7:28 PM ET): Saudi joins Egypt, Qatar, Pakistan, Turkey and Iran in FM talks in Doha on regional developments \u2014 Mixed NQ (de-escalation hope)",
-      "News (~5:44 PM ET): CoreWeave lands $4.3B delayed-draw term loan at SOFR+300, IG rated, >$10B orders \u2014 Bullish NQ (AI capex funding)"
+      "@FirstSquawk (~9:32 PM ET): US intel chief says Iran will have no oil revenue by end of month; US has located Iran's enriched uranium (~9:36 PM ET) \u2014 Bearish NQ (oil/escalation risk)",
+      "@FirstSquawk (~9:34 PM ET): US intel chief says Trump is exercising 'strategic patience' with Iran \u2014 Mixed NQ (lowers near-term strike risk)",
+      "@zerohedge (~9:30 PM ET): Hezbollah chief announces start of mobilization amid Beirut clashes \u2014 Bearish NQ (geopolitical risk)",
+      "@unusual_whales (~9:46 PM ET): Under the new permitting law, data centers must pay their own grid costs; utilities can't pass them to other customers \u2014 Mixed NQ (faster permits vs higher AI capex costs)",
+      "News (~10:16 PM ET): Lawmakers grill Jensen Huang on Nvidia export-control compliance and China ties \u2014 Bearish NQ (NVDA overhang)"
     ],
-    "trump": "Nothing on tariffs, the Fed or Iran tonight. Trump called the Nidal Hasan execution 'a delivery of justice' (~7:35 PM ET) and named Mike Waltz the next White House Press Secretary (@WhiteHouse ~5:17 PM ET); not market-moving. Watch the Axios report on allies' fears over the Nvidia crisis.",
-    "watch": "Weekend: Hormuz/Fujairah and Jask headlines, Doha Forum Iran talks, BTC/crypto liquidations; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q and Lutnick Senate scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
+    "trump": "No new tariff or Fed remarks. Trump signed the Bipartisan American Affordability and Jobs Act (permitting reviews cut from 4+ to ~2 years; data centers pay their own grid costs, @unusual_whales ~9:01/9:46 PM ET). Per the US intel chief (Al Arabiya ~9:34 PM ET), Trump is showing 'strategic patience' with Iran.",
+    "watch": "Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET): gap risk on Hormuz/Fujairah, Jask, Hezbollah headlines; NVDA delayed 10-Q and Huang/Lutnick scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
     "forSite": [],
     "reports": [
       {
@@ -74,6 +74,21 @@
         ],
         "trump": "Nothing on tariffs, the Fed or Iran tonight. Trump called the Nidal Hasan execution 'a delivery of justice' (~7:35 PM ET) and named Mike Waltz the next White House Press Secretary (@WhiteHouse ~5:17 PM ET); not market-moving. Watch the Axios report on allies' fears over the Nvidia crisis.",
         "watch": "Weekend: Hormuz/Fujairah and Jask headlines, Doha Forum Iran talks, BTC/crypto liquidations; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q and Lutnick Senate scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-06T03:31:00Z",
+        "pulse": "Next-week setup: NQ heads into Sunday's 6 PM ET reopen still weighed by Friday's NVDA-led selloff (S&P -1.47%) and the Hormuz/Fujairah tanker strikes keeping CL bid, while a US intel chief's 'Iran will have no oil revenue by month-end' and Hezbollah mobilization add geopolitical heat; offsets are Trump's 'strategic patience' on Iran and CoreWeave's oversubscribed AI loan.",
+        "bias": "risk-off \u2014 NVDA overhang (congressional China scrutiny, delayed 10-Q), Hormuz oil risk and Hezbollah mobilization into the Sun reopen and Wed 2 PM ET FOMC; Trump 'strategic patience' on Iran and CTA year-end buying are the upside risks",
+        "items": [
+          "@FirstSquawk (~9:32 PM ET): US intel chief says Iran will have no oil revenue by end of month; US has located Iran's enriched uranium (~9:36 PM ET) \u2014 Bearish NQ (oil/escalation risk)",
+          "@FirstSquawk (~9:34 PM ET): US intel chief says Trump is exercising 'strategic patience' with Iran \u2014 Mixed NQ (lowers near-term strike risk)",
+          "@zerohedge (~9:30 PM ET): Hezbollah chief announces start of mobilization amid Beirut clashes \u2014 Bearish NQ (geopolitical risk)",
+          "@unusual_whales (~9:46 PM ET): Under the new permitting law, data centers must pay their own grid costs; utilities can't pass them to other customers \u2014 Mixed NQ (faster permits vs higher AI capex costs)",
+          "News (~10:16 PM ET): Lawmakers grill Jensen Huang on Nvidia export-control compliance and China ties \u2014 Bearish NQ (NVDA overhang)"
+        ],
+        "trump": "No new tariff or Fed remarks. Trump signed the Bipartisan American Affordability and Jobs Act (permitting reviews cut from 4+ to ~2 years; data centers pay their own grid costs, @unusual_whales ~9:01/9:46 PM ET). Per the US intel chief (Al Arabiya ~9:34 PM ET), Trump is showing 'strategic patience' with Iran.",
+        "watch": "Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET): gap risk on Hormuz/Fujairah, Jask, Hezbollah headlines; NVDA delayed 10-Q and Huang/Lutnick scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
         "forSite": []
       }
     ]
