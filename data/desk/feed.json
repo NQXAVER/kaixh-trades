@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:05:29Z",
+  "updatedAt": "2026-12-06T07:33:28Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -523,42 +523,6 @@
       "publishedAt": "2026-12-04T10:44:59Z",
       "time": "Fri 5:44 AM",
       "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f96f490ff1cd8",
-      "headline": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-      "publishedAt": "2026-12-02T00:42:10Z",
-      "time": "Tue 7:42 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f155e77984c3a",
-      "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-04T02:34:00Z",
-      "time": "Thu 9:34 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fdf6936ff1153",
-      "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-      "publishedAt": "2026-12-04T01:49:17Z",
-      "time": "Thu 8:49 PM",
-      "section": "tech",
       "impact": "Medium",
       "lean": null,
       "auto": true
