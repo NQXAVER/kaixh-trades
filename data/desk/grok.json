@@ -1,44 +1,44 @@
 {
   "date": "2026-12-05",
-  "at": "2026-12-05T21:26:58Z",
-  "pulse": "Weekend tape: NQ carries Friday's -2.37% Nasdaq / NVDA ~-8% (late 10-Q, material weaknesses) drop into Sunday's reopen, with fresh Saturday hits from five more tankers struck in eastern Hormuz/Fujairah, an OpenAI-Anthropic crypto-weakness disclosure and BTC flushing to ~$41-42K, offset only by Goldman's CTA year-end squeeze call and Trump's TSMC Arizona groundbreaking.",
-  "bias": "risk-off — NVDA governance overhang, Hormuz tanker strikes keeping CL bid and a BTC/crypto liquidation wave weigh into Sun 6 PM ET reopen and Wed FOMC (hike priced); CTA buying and Iran de-escalation talk at the Doha Forum are the upside risks",
+  "at": "2026-12-06T01:34:09Z",
+  "pulse": "Saturday-night tape: NQ still carries Friday's NVDA-led selloff (S&P -1.47% to 7,297) into Sunday's 6 PM ET reopen, with Iran owning the five Fujairah tanker hits, a blast at Iran's Jask port and Axios reporting Trump allies fear the Nvidia crisis could escalate politically, offset only by Doha Forum diplomacy and CoreWeave's oversubscribed $4.3B AI loan.",
+  "bias": "risk-off \u2014 NVDA governance/political overhang, Hormuz/Fujairah tanker strikes keeping CL bid and a $9B weekly crypto liquidation weigh into the Sun 6 PM ET reopen and Wed FOMC; Doha regional talks and CTA year-end buying are the upside risks",
   "items": [
-    "@DeItaone (~12:25 PM ET): Anthropic & OpenAI say unreleased models found weaknesses in internet cryptography; safeguards raised, US gov't notified, own migration pulled to 1H27 — Bearish NQ (cyber/crypto risk, BTC flush)",
-    "@zerohedge (~2:59 PM ET): IRGC says five more oil tankers exploded in eastern Hormuz Saturday; Fujairah halts berthing (News ~4:16 PM ET) — Bearish NQ (CL bid into Sun reopen)",
-    "@WatcherGuru (~1:46 PM ET): Spot BTC ETFs -$1.25B net outflows in 48h; BTC slid below $42K with ~$2B liquidated in an hour (News ~3:31 PM ET) — Bearish NQ (risk appetite)",
-    "@WhiteHouse (~3:40 PM ET): Trump breaks ground on TSMC's new Arizona chip fab — Bullish NQ (semis onshoring)",
-    "@zerohedge (~4:20 PM ET): Goldman: CTAs buy 'regardless', won't take much to squeeze stocks into year-end; Iran now says F-16 downing was friendly fire, 'not us' — Mixed NQ"
+    "@FirstSquawk (~7:21 PM ET): Trump allies fear fallout from the Nvidia crisis could escalate into impeachment/removal proceedings (Axios) \u2014 Bearish NQ (NVDA/political overhang)",
+    "@FirstSquawk (~7:20 PM ET): Blast reported in Iranian port city of Jask, Hormozgan Province; Iran claims the 5 Fujairah tanker strikes (2.5-3.7M bpd transfers disrupted, News ~8:31 PM ET) \u2014 Bearish NQ (CL bid into reopen)",
+    "@WatcherGuru (~4:35 PM ET): Over $9B liquidated from crypto this week ($6.9B longs, $2.2B shorts) \u2014 Bearish NQ (risk appetite)",
+    "@FirstSquawk (~7:28 PM ET): Saudi joins Egypt, Qatar, Pakistan, Turkey and Iran in FM talks in Doha on regional developments \u2014 Mixed NQ (de-escalation hope)",
+    "News (~5:44 PM ET): CoreWeave lands $4.3B delayed-draw term loan at SOFR+300, IG rated, >$10B orders \u2014 Bullish NQ (AI capex funding)"
   ],
-  "trump": "Broke ground on TSMC's new Arizona fab ('The chips that power the world. Made in America.' — @WhiteHouse ~3:40 PM ET) and signed the Bipartisan American Affordability and Jobs Act (NEPA permitting reform, ~3:11 PM ET). No new tariff, Fed or Iran remarks; Truth Social posts on Carville not market-moving.",
-  "watch": "Weekend: Hormuz/Fujairah tanker strikes, Doha Forum Iran talks, BTC ~$41-42K; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX annual reconstitution announcement; ORCL Mon Dec 14 AMC.",
+  "trump": "Nothing on tariffs, the Fed or Iran tonight. Trump called the Nidal Hasan execution 'a delivery of justice' (~7:35 PM ET) and named Mike Waltz the next White House Press Secretary (@WhiteHouse ~5:17 PM ET); not market-moving. Watch the Axios report on allies' fears over the Nvidia crisis.",
+  "watch": "Weekend: Hormuz/Fujairah and Jask headlines, Doha Forum Iran talks, BTC/crypto liquidations; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q and Lutnick Senate scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
   "forSite": [],
   "reports": [
     {
       "at": "2026-12-05T12:34:34Z",
       "pulse": "Weekend tape: NQ closed Friday ~-2.4% (Nasdaq Comp 24,186.78) on NVDA's delayed 10-Q/material-weakness disclosure, the OpenAI revenue miss and a -6K payrolls print, and overnight adds Hormuz escalation (F-16 downed, tanker hit off UAE) and BTC back under $42K; the offset is Iran's peace feeler via the UK and Saudi deep-cutting Jan OSPs (oil supply ample).",
-      "bias": "risk-off — NVDA governance overhang, AI-monetization doubts and Hormuz/F-16 escalation into Sunday's 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran-UK mediation is the main upside risk",
+      "bias": "risk-off \u2014 NVDA governance overhang, AI-monetization doubts and Hormuz/F-16 escalation into Sunday's 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran-UK mediation is the main upside risk",
       "items": [
-        "@FirstSquawk (~11:43 PM ET Fri): NVDA details control deficiencies (info-sharing across org), withdraws reliance on FY26 ICFR conclusion, reviewing Taiwan controlled-product shipments vs US rules; says past financials accurate — Bearish NQ",
-        "@unusual_whales (~1:43 AM ET): WaPo — US F-16 down near Strait of Hormuz, Pentagon suspects Iranian SAM; Iran's Mehr claims shoot-down, pilot rescued — Bearish NQ (CL/geopolitical risk)",
-        "@FirstSquawk (~5:24 AM ET): UKMTO — oil tanker hit by unknown projectile docking east of Dibba, UAE; Houthis hit Saudi Farasan port pier (~3:42 AM ET) — Bearish NQ",
-        "@FirstSquawk (~2:26 AM ET): Saudi sets Jan Arab Light OSP to Asia at -$8/bbl vs Oman/Dubai — Mixed NQ (soft crude caps oil spike, but signals weak demand)",
-        "@WatcherGuru (~7:29 AM ET): Bitcoin crashes under $42,000 — Bearish NQ (MSTR/COIN/HOOD risk-off spillover)"
+        "@FirstSquawk (~11:43 PM ET Fri): NVDA details control deficiencies (info-sharing across org), withdraws reliance on FY26 ICFR conclusion, reviewing Taiwan controlled-product shipments vs US rules; says past financials accurate \u2014 Bearish NQ",
+        "@unusual_whales (~1:43 AM ET): WaPo \u2014 US F-16 down near Strait of Hormuz, Pentagon suspects Iranian SAM; Iran's Mehr claims shoot-down, pilot rescued \u2014 Bearish NQ (CL/geopolitical risk)",
+        "@FirstSquawk (~5:24 AM ET): UKMTO \u2014 oil tanker hit by unknown projectile docking east of Dibba, UAE; Houthis hit Saudi Farasan port pier (~3:42 AM ET) \u2014 Bearish NQ",
+        "@FirstSquawk (~2:26 AM ET): Saudi sets Jan Arab Light OSP to Asia at -$8/bbl vs Oman/Dubai \u2014 Mixed NQ (soft crude caps oil spike, but signals weak demand)",
+        "@WatcherGuru (~7:29 AM ET): Bitcoin crashes under $42,000 \u2014 Bearish NQ (MSTR/COIN/HOOD risk-off spillover)"
       ],
-      "trump": "Trump named UN Amb. Michael Waltz as White House press secretary from Jan 1 (@WhiteHouse ~11:22 PM ET) — not market-moving. No new tariff/Fed/Iran remarks overnight; Iran asked UK's Jonathan Powell to broker peace talks with the Trump administration.",
+      "trump": "Trump named UN Amb. Michael Waltz as White House press secretary from Jan 1 (@WhiteHouse ~11:22 PM ET) \u2014 not market-moving. No new tariff/Fed/Iran remarks overnight; Iran asked UK's Jonathan Powell to broker peace talks with the Trump administration.",
       "watch": "Weekend: Hormuz/F-16 fallout, Iran-UK mediation, BTC <$42K; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
       "forSite": []
     },
     {
       "at": "2026-12-05T14:26:26Z",
       "pulse": "Weekend premarket positioning: NQ still carries Friday's ~-2.4% NVDA/AI-led drop into Sunday's reopen, with Hormuz escalation (IRGC claims seizure of a US drone boat, more tankers hit off Fujairah) and BTC weakness the fresh negatives, while Araghchi's 'war or diplomacy, the US can decide' line at the Doha Forum keeps a de-escalation path open.",
-      "bias": "risk-off — NVDA governance overhang and Hormuz/tanker escalation into Sun 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran diplomacy signals (Doha Forum, UK mediation) are the upside risk",
+      "bias": "risk-off \u2014 NVDA governance overhang and Hormuz/tanker escalation into Sun 6 PM ET reopen and Wed FOMC (hike ~96% priced); Iran diplomacy signals (Doha Forum, UK mediation) are the upside risk",
       "items": [
-        "News (~8:35 AM ET): IRGC Navy claims it seized a US Saronic Corsair unmanned vessel on Iran's Hormozgan coast near the Strait of Hormuz — Bearish NQ (CL/geopolitical risk)",
-        "News (~9:05 AM ET): Multiple oil tankers struck by projectiles east of Fujairah over Dec 4-5, one on fire 18nm offshore — Bearish NQ (oil supply risk)",
-        "@DeItaone (~8:50-8:51 AM ET): Iran FM Araghchi: Tehran prepared for a new war or diplomacy, 'the US can decide'; can return to diplomacy if US agrees to Iran's measures — Mixed NQ",
-        "@FirstSquawk (~9:01 AM ET): Araghchi says Iran in contact with Saudi officials and the Houthis, trying to broker peace between them — Bullish NQ (Red Sea/Gulf de-escalation)",
-        "@zerohedge (~8:55 AM ET): Citi says NVDA alone is half of next year's S&P earnings growth (S&P 8,300 target) — Mixed NQ (concentration risk while NVDA's 10-Q is delayed)"
+        "News (~8:35 AM ET): IRGC Navy claims it seized a US Saronic Corsair unmanned vessel on Iran's Hormozgan coast near the Strait of Hormuz \u2014 Bearish NQ (CL/geopolitical risk)",
+        "News (~9:05 AM ET): Multiple oil tankers struck by projectiles east of Fujairah over Dec 4-5, one on fire 18nm offshore \u2014 Bearish NQ (oil supply risk)",
+        "@DeItaone (~8:50-8:51 AM ET): Iran FM Araghchi: Tehran prepared for a new war or diplomacy, 'the US can decide'; can return to diplomacy if US agrees to Iran's measures \u2014 Mixed NQ",
+        "@FirstSquawk (~9:01 AM ET): Araghchi says Iran in contact with Saudi officials and the Houthis, trying to broker peace between them \u2014 Bullish NQ (Red Sea/Gulf de-escalation)",
+        "@zerohedge (~8:55 AM ET): Citi says NVDA alone is half of next year's S&P earnings growth (S&P 8,300 target) \u2014 Mixed NQ (concentration risk while NVDA's 10-Q is delayed)"
       ],
       "trump": "No new Trump posts or market-moving remarks since the Waltz press-secretary announcement (~11:22 PM ET Fri). Iran's Araghchi put the ball in Washington's court: 'the US can decide' between war and diplomacy.",
       "watch": "Weekend: Hormuz (drone-boat seizure, tanker strikes, F-16), Doha Forum/Iran-UK mediation, BTC; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC.",
@@ -47,16 +47,31 @@
     {
       "at": "2026-12-05T21:26:58Z",
       "pulse": "Weekend tape: NQ carries Friday's -2.37% Nasdaq / NVDA ~-8% (late 10-Q, material weaknesses) drop into Sunday's reopen, with fresh Saturday hits from five more tankers struck in eastern Hormuz/Fujairah, an OpenAI-Anthropic crypto-weakness disclosure and BTC flushing to ~$41-42K, offset only by Goldman's CTA year-end squeeze call and Trump's TSMC Arizona groundbreaking.",
-      "bias": "risk-off — NVDA governance overhang, Hormuz tanker strikes keeping CL bid and a BTC/crypto liquidation wave weigh into Sun 6 PM ET reopen and Wed FOMC (hike priced); CTA buying and Iran de-escalation talk at the Doha Forum are the upside risks",
+      "bias": "risk-off \u2014 NVDA governance overhang, Hormuz tanker strikes keeping CL bid and a BTC/crypto liquidation wave weigh into Sun 6 PM ET reopen and Wed FOMC (hike priced); CTA buying and Iran de-escalation talk at the Doha Forum are the upside risks",
       "items": [
-        "@DeItaone (~12:25 PM ET): Anthropic & OpenAI say unreleased models found weaknesses in internet cryptography; safeguards raised, US gov't notified, own migration pulled to 1H27 — Bearish NQ (cyber/crypto risk, BTC flush)",
-        "@zerohedge (~2:59 PM ET): IRGC says five more oil tankers exploded in eastern Hormuz Saturday; Fujairah halts berthing (News ~4:16 PM ET) — Bearish NQ (CL bid into Sun reopen)",
-        "@WatcherGuru (~1:46 PM ET): Spot BTC ETFs -$1.25B net outflows in 48h; BTC slid below $42K with ~$2B liquidated in an hour (News ~3:31 PM ET) — Bearish NQ (risk appetite)",
-        "@WhiteHouse (~3:40 PM ET): Trump breaks ground on TSMC's new Arizona chip fab — Bullish NQ (semis onshoring)",
-        "@zerohedge (~4:20 PM ET): Goldman: CTAs buy 'regardless', won't take much to squeeze stocks into year-end; Iran now says F-16 downing was friendly fire, 'not us' — Mixed NQ"
+        "@DeItaone (~12:25 PM ET): Anthropic & OpenAI say unreleased models found weaknesses in internet cryptography; safeguards raised, US gov't notified, own migration pulled to 1H27 \u2014 Bearish NQ (cyber/crypto risk, BTC flush)",
+        "@zerohedge (~2:59 PM ET): IRGC says five more oil tankers exploded in eastern Hormuz Saturday; Fujairah halts berthing (News ~4:16 PM ET) \u2014 Bearish NQ (CL bid into Sun reopen)",
+        "@WatcherGuru (~1:46 PM ET): Spot BTC ETFs -$1.25B net outflows in 48h; BTC slid below $42K with ~$2B liquidated in an hour (News ~3:31 PM ET) \u2014 Bearish NQ (risk appetite)",
+        "@WhiteHouse (~3:40 PM ET): Trump breaks ground on TSMC's new Arizona chip fab \u2014 Bullish NQ (semis onshoring)",
+        "@zerohedge (~4:20 PM ET): Goldman: CTAs buy 'regardless', won't take much to squeeze stocks into year-end; Iran now says F-16 downing was friendly fire, 'not us' \u2014 Mixed NQ"
       ],
-      "trump": "Broke ground on TSMC's new Arizona fab ('The chips that power the world. Made in America.' — @WhiteHouse ~3:40 PM ET) and signed the Bipartisan American Affordability and Jobs Act (NEPA permitting reform, ~3:11 PM ET). No new tariff, Fed or Iran remarks; Truth Social posts on Carville not market-moving.",
+      "trump": "Broke ground on TSMC's new Arizona fab ('The chips that power the world. Made in America.' \u2014 @WhiteHouse ~3:40 PM ET) and signed the Bipartisan American Affordability and Jobs Act (NEPA permitting reform, ~3:11 PM ET). No new tariff, Fed or Iran remarks; Truth Social posts on Carville not market-moving.",
       "watch": "Weekend: Hormuz/Fujairah tanker strikes, Doha Forum Iran talks, BTC ~$41-42K; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q within 5-day extension; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX annual reconstitution announcement; ORCL Mon Dec 14 AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T01:34:09Z",
+      "pulse": "Saturday-night tape: NQ still carries Friday's NVDA-led selloff (S&P -1.47% to 7,297) into Sunday's 6 PM ET reopen, with Iran owning the five Fujairah tanker hits, a blast at Iran's Jask port and Axios reporting Trump allies fear the Nvidia crisis could escalate politically, offset only by Doha Forum diplomacy and CoreWeave's oversubscribed $4.3B AI loan.",
+      "bias": "risk-off \u2014 NVDA governance/political overhang, Hormuz/Fujairah tanker strikes keeping CL bid and a $9B weekly crypto liquidation weigh into the Sun 6 PM ET reopen and Wed FOMC; Doha regional talks and CTA year-end buying are the upside risks",
+      "items": [
+        "@FirstSquawk (~7:21 PM ET): Trump allies fear fallout from the Nvidia crisis could escalate into impeachment/removal proceedings (Axios) \u2014 Bearish NQ (NVDA/political overhang)",
+        "@FirstSquawk (~7:20 PM ET): Blast reported in Iranian port city of Jask, Hormozgan Province; Iran claims the 5 Fujairah tanker strikes (2.5-3.7M bpd transfers disrupted, News ~8:31 PM ET) \u2014 Bearish NQ (CL bid into reopen)",
+        "@WatcherGuru (~4:35 PM ET): Over $9B liquidated from crypto this week ($6.9B longs, $2.2B shorts) \u2014 Bearish NQ (risk appetite)",
+        "@FirstSquawk (~7:28 PM ET): Saudi joins Egypt, Qatar, Pakistan, Turkey and Iran in FM talks in Doha on regional developments \u2014 Mixed NQ (de-escalation hope)",
+        "News (~5:44 PM ET): CoreWeave lands $4.3B delayed-draw term loan at SOFR+300, IG rated, >$10B orders \u2014 Bullish NQ (AI capex funding)"
+      ],
+      "trump": "Nothing on tariffs, the Fed or Iran tonight. Trump called the Nidal Hasan execution 'a delivery of justice' (~7:35 PM ET) and named Mike Waltz the next White House Press Secretary (@WhiteHouse ~5:17 PM ET); not market-moving. Watch the Axios report on allies' fears over the Nvidia crisis.",
+      "watch": "Weekend: Hormuz/Fujairah and Jask headlines, Doha Forum Iran talks, BTC/crypto liquidations; Sun 6 PM ET Globex reopen (Nasdaq 23-hour trading starts Sun 9 PM ET); NVDA delayed 10-Q and Lutnick Senate scrutiny; Tue Dec 8 SNPS, LULU AMC; Wed Dec 9 2 PM ET FOMC + AVGO, ADBE AMC; Thu Dec 10 CPI 8:30 AM ET, COST AMC; Fri Dec 11 NDX reconstitution announcement; ORCL Mon Dec 14 AMC.",
       "forSite": []
     }
   ]
