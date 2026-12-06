@@ -1,27 +1,7 @@
 {
-  "date": "2026-12-05",
-  "at": "2026-12-06T03:31:00Z",
+  "date": "2026-12-06",
+  "at": "2026-12-06T12:35:08Z",
   "items": [
-    {
-      "ticker": "CRM",
-      "company": "Salesforce (CRM)",
-      "date": "2026-12-02",
-      "when": "AMC",
-      "status": "reported",
-      "why": "Q3 rev $11.63B (+13%) vs $11.46B est, adj EPS $4.14 vs ~$3.45 est, cRPO +14% to $33.6B; Q4 rev guide $12.14-12.29B below ~$12.34B est (growth slowing to 8-10%), FY barely raised",
-      "reaction": "~-10.7% AH, ~-9% premarket",
-      "sentiment": "Bearish"
-    },
-    {
-      "ticker": "SNOW",
-      "company": "Snowflake (SNOW)",
-      "date": "2026-12-02",
-      "when": "AMC",
-      "status": "reported",
-      "why": "Q3 rev $1.74B (+43% y/y) vs ~$1.65B est, product rev $1.68B (+45%) accelerating; FY product guide raised to $6.232B, expanded Microsoft/Azure AI partnership",
-      "reaction": "~+8% AH, ~+5-7% premarket",
-      "sentiment": "Bullish"
-    },
     {
       "ticker": "DOCU",
       "company": "Docusign (DOCU)",

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "grok": {
+    "date": "2026-12-06",
+    "at": "2026-12-06T12:35:08Z",
+    "pulse": "Sunday pre-reopen: NQ heads into the 6 PM ET Globex open with fresh Gulf oil risk as Iran-linked tanker attacks spread off Fujairah (the UAE's Hormuz bypass), stacking an oil bid on top of Friday's Nasdaq -2.4% AI/NVDA-led drop; only offsets are Brent's Friday dip and a fully priced 25bp FOMC hike.",
+    "bias": "risk-off — tanker strikes off Fujairah/Hormuz threaten the UAE bypass route and lift CL risk premium into the reopen, after Friday's tech liquidation and with a 25bp Dec 9 hike priced",
+    "items": [
+      "@FirstSquawk (~6:09 AM ET): Iranian Navy says an oil tanker hit a mine and caught fire after entering a restricted area east of the Strait of Hormuz — Bearish NQ (oil risk)",
+      "Al Jazeera via @aurabora_invest (~6:32 AM ET): UKMTO counts four tanker incidents off Fujairah and Dibba Fri-Sat, 3 crew hospitalized after attack on anchored tanker — Bearish NQ (CL bid)",
+      "@FirstSquawk (~6:51 AM ET): Saudi Arabia intercepts two Houthi drones launched toward its southern region — Bearish NQ (Gulf escalation)",
+      "X News (~7:06 AM ET): Iran targets multiple tankers near Fujairah and eastern Hormuz incl. Indian VLCC Desh Viraat; fire put out, no injuries — Bearish NQ (oil risk)",
+      "@zerohedge (~7:10 AM ET): Europe moves to choke off Russian gasoline/diesel imports as 40 nations target the shadow fleet — Mixed NQ (product prices up)"
+    ],
+    "trump": "Nothing new from Trump's own account overnight; CIA chief says Trump is practicing 'strategic patience' and doesn't need an Iran deal, while Iran says no final decision on the peace deal Trump touted.",
+    "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on Fujairah tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-06T12:01:04Z",
+        "pulse": "Sunday tape: NQ and ES head into the 6 PM ET Globex reopen and Nasdaq’s new 23-hour session with mixed Iran signals—Trump’s peace-deal claims versus Tehran’s lack of a final decision—after Friday’s Nasdaq -2.4% AI/NVDA-led drop, while oil eases on Hormuz hopes ahead of Wednesday’s priced-in FOMC hike.",
+        "bias": "mixed — Iran diplomacy and softer crude offset Friday’s tech liquidation and high FOMC hike odds into the reopen",
+        "items": [
+          "@KJPsydney (~6:39 AM ET): Trump keeping economic pressure on Iran via Qatar mediators; Hormuz tanker volumes still low after F-16 incident and claimed tanker fires — Mixed NQ (oil risk premium)",
+          "@DeFi_Machine (~6:00 AM ET): FOMC Wednesday 25bp hike >94% priced despite -6k NFP; CPI Thursday; Broadcom/Adobe earnings — Mixed NQ",
+          "@idbb1 (~6:00 AM ET): Friday close S&P -1.5% to 7,297, Nasdaq -2.4%, VIX 21.7; WTI $83.2, Brent $91.6 — Bearish NQ",
+          "News (~early AM ET): Iran says no final decision on Trump-touted peace deal as oil eases on de-escalation hopes — Mixed NQ",
+          "@bitfunded (~5:53 AM ET): Nasdaq 23/5 trading starts Sunday 9 PM ET — Neutral NQ (liquidity watch)"
+        ],
+        "trump": "none",
+        "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET): Iran/Hormuz headlines and oil reaction; Wed Dec 9 2 PM ET FOMC rate decision + projections + Warsh; Thu Dec 10 8:30 AM ET CPI; NVDA 10-Q status.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-06T12:35:08Z",
+        "pulse": "Sunday pre-reopen: NQ heads into the 6 PM ET Globex open with fresh Gulf oil risk as Iran-linked tanker attacks spread off Fujairah (the UAE's Hormuz bypass), stacking an oil bid on top of Friday's Nasdaq -2.4% AI/NVDA-led drop; only offsets are Brent's Friday dip and a fully priced 25bp FOMC hike.",
+        "bias": "risk-off — tanker strikes off Fujairah/Hormuz threaten the UAE bypass route and lift CL risk premium into the reopen, after Friday's tech liquidation and with a 25bp Dec 9 hike priced",
+        "items": [
+          "@FirstSquawk (~6:09 AM ET): Iranian Navy says an oil tanker hit a mine and caught fire after entering a restricted area east of the Strait of Hormuz — Bearish NQ (oil risk)",
+          "Al Jazeera via @aurabora_invest (~6:32 AM ET): UKMTO counts four tanker incidents off Fujairah and Dibba Fri-Sat, 3 crew hospitalized after attack on anchored tanker — Bearish NQ (CL bid)",
+          "@FirstSquawk (~6:51 AM ET): Saudi Arabia intercepts two Houthi drones launched toward its southern region — Bearish NQ (Gulf escalation)",
+          "X News (~7:06 AM ET): Iran targets multiple tankers near Fujairah and eastern Hormuz incl. Indian VLCC Desh Viraat; fire put out, no injuries — Bearish NQ (oil risk)",
+          "@zerohedge (~7:10 AM ET): Europe moves to choke off Russian gasoline/diesel imports as 40 nations target the shadow fleet — Mixed NQ (product prices up)"
+        ],
+        "trump": "Nothing new from Trump's own account overnight; CIA chief says Trump is practicing 'strategic patience' and doesn't need an Iran deal, while Iran says no final decision on the peace deal Trump touted.",
+        "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on Fujairah tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+        "forSite": []
+      }
+    ]
+  }
+}
