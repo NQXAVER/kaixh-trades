@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "at": "2026-12-06T14:27:15Z",
+  "at": "2026-12-06T21:29:52Z",
   "items": [
     {
       "ticker": "DOCU",
@@ -54,7 +54,7 @@
       "date": "2026-12-09",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read."
+      "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read. Consensus EPS ~$6.33, rev ~$6.83B (MarketBeat)."
     },
     {
       "ticker": "AVGO",
@@ -62,7 +62,7 @@
       "date": "2026-12-09",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC."
+      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC. Consensus EPS ~$3.83, rev ~$34.88B (MarketBeat)."
     },
     {
       "ticker": "COST",
@@ -70,7 +70,7 @@
       "date": "2026-12-10",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Results Thu Dec 10 AMC, call 5:00 PM ET; consumer/NDX weight, same day as CPI."
+      "why": "Results Thu Dec 10 AMC, call 5:00 PM ET; consumer/NDX weight, same day as CPI. Consensus EPS ~$4.89, rev ~$74.73B (MarketBeat)."
     }
   ]
 }

@@ -1,15 +1,108 @@
 {
-  "at": "2026-12-06T21:28:00Z",
-  "pulse": "Sunday Globex setup mixed as Iran peace-deal hopes and SpaceX IPO lift futures and ease oil, offsetting Friday's Nasdaq -2.4% AI/NVDA selloff on OpenAI revenue miss and weak NFP ahead of priced FOMC hike.",
-  "bias": "mixed — Iran diplomacy and softer crude support risk appetite into reopen while AI profitability doubts and hawkish Fed expectations weigh on NQ/ES",
+  "date": "2026-12-06",
+  "at": "2026-12-06T21:29:52Z",
+  "pulse": "NQ heads into the 6 PM Globex reopen on the back foot after Friday's NVDA-led Nasdaq -2.37% AI selloff, with fresh Gulf tanker strikes adding oil risk, partly offset by DOJ clearing Nvidia/Huang and Trump pushing for a 'giant' Fed cut.",
+  "bias": "mixed — easing NVDA legal overhang and Trump dovish pressure vs Gulf of Oman tanker escalation, a ~97%-priced 25bp FOMC hike Wed and CPI Thu",
   "items": [
-    "@Lcxxx_Lee (~4:24 PM ET): Friday S&P -1.47% to 7,297, Nasdaq -2.37%, NVDA -7.8% on OpenAI revenue miss and delayed filing — Bearish NQ",
-    "News (~Sun PM ET): US futures modestly higher (NQ +0.1%, ES +0.25%) on SpaceX IPO debut and Trump Iran deal hopes; oil falls on de-escalation — Mixed NQ",
-    "Marketsunrise (~Sun): Expected 25bp Fed hike Wednesday with focus on 2027 dot plot after weak NFP -6k; AI selloff tests rebound — Mixed NQ",
-    "@RyanAFournier (~4:27 PM ET): CENTCOM confirms US F-16 downed by friendly fire near Hormuz, not Iran — Mixed (de-escalation signal)",
-    "Investing.com (~Sun): Futures steady after initial gains trimmed by Iran no-final-decision signals — Mixed NQ"
+    "@FirstSquawk (~3:16 PM ET): CENTCOM says US aircraft disabled Iran-linked LPG tanker M/T Fogas in Gulf of Oman (blockade enforcement); 5th tanker incident near Fujairah in ~24h — Bearish NQ",
+    "@unusual_whales (~1:12 PM ET): AG Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes; Trump (~3:01 PM): \"I saw nothing criminal... I'd like to see the hearings end\" — Bullish NQ",
+    "@WatcherGuru (~10:17 AM ET): Trump calls for a \"giant\" Fed rate cut, says \"there is no real inflation, there is deflation\" vs FOMC expected to hike Wed — Mixed NQ",
+    "@zerohedge (~3:30 PM ET): Morgan Stanley PB: hedge funds dumped even more hyperscalers into the bounce, 'still no chase' — Bearish NQ",
+    "@unusual_whales (~11:01 AM ET): Nasdaq/NYSE Arca start 23-hour trading 9 PM ET tonight, Sun-Fri; thinner overnight cash liquidity — Mixed NQ"
   ],
-  "trump": "Trump said a US-Iran agreement to end conflict and reopen Strait of Hormuz could be signed this weekend; Iran has not confirmed final decision.",
-  "watch": "Sunday 6 PM ET Globex reopen and Nasdaq 23-hour session for Iran/oil reaction and thin liquidity; SpaceX IPO trading debut; Wednesday FOMC 25bp hike + dot plot; Thursday CPI; NVDA filing.",
-  "forSite": []
+  "trump": "Called for a \"giant\" Fed rate cut and said \"there is no real inflation, there is deflation\" (~10:17 AM ET); on Nvidia: \"Nvidia is all about Jensen... I saw nothing criminal, certainly. I'd like to see the hearings end\" (~3:01 PM ET); Truth Social warning to terrorists: \"we will find you and we will kill you\" (~1:17 PM ET).",
+  "watch": "Sun 6 PM ET Globex reopen (Gulf tanker/oil reaction); 9 PM ET Nasdaq 23-hour session starts; Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike to 4.00-4.25% ~97% priced, Warsh presser, dots) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI (~3.7% y/y exp) + COST AMC; ORCL Mon Dec 14 AMC.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-06T12:01:04Z",
+      "pulse": "Sunday tape: NQ and ES head into the 6 PM ET Globex reopen and Nasdaq’s new 23-hour session with mixed Iran signals—Trump’s peace-deal claims versus Tehran’s lack of a final decision—after Friday’s Nasdaq -2.4% AI/NVDA-led drop, while oil eases on Hormuz hopes ahead of Wednesday’s priced-in FOMC hike.",
+      "bias": "mixed — Iran diplomacy and softer crude offset Friday’s tech liquidation and high FOMC hike odds into the reopen",
+      "items": [
+        "@KJPsydney (~6:39 AM ET): Trump keeping economic pressure on Iran via Qatar mediators; Hormuz tanker volumes still low after F-16 incident and claimed tanker fires — Mixed NQ (oil risk premium)",
+        "@DeFi_Machine (~6:00 AM ET): FOMC Wednesday 25bp hike >94% priced despite -6k NFP; CPI Thursday; Broadcom/Adobe earnings — Mixed NQ",
+        "@idbb1 (~6:00 AM ET): Friday close S&P -1.5% to 7,297, Nasdaq -2.4%, VIX 21.7; WTI $83.2, Brent $91.6 — Bearish NQ",
+        "News (~early AM ET): Iran says no final decision on Trump-touted peace deal as oil eases on de-escalation hopes — Mixed NQ",
+        "@bitfunded (~5:53 AM ET): Nasdaq 23/5 trading starts Sunday 9 PM ET — Neutral NQ (liquidity watch)"
+      ],
+      "trump": "none",
+      "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET): Iran/Hormuz headlines and oil reaction; Wed Dec 9 2 PM ET FOMC rate decision + projections + Warsh; Thu Dec 10 8:30 AM ET CPI; NVDA 10-Q status.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T12:35:08Z",
+      "pulse": "Sunday pre-reopen: NQ heads into the 6 PM ET Globex open with fresh Gulf oil risk as Iran-linked tanker attacks spread off Fujairah (the UAE's Hormuz bypass), stacking an oil bid on top of Friday's Nasdaq -2.4% AI/NVDA-led drop; only offsets are Brent's Friday dip and a fully priced 25bp FOMC hike.",
+      "bias": "risk-off — tanker strikes off Fujairah/Hormuz threaten the UAE bypass route and lift CL risk premium into the reopen, after Friday's tech liquidation and with a 25bp Dec 9 hike priced",
+      "items": [
+        "@FirstSquawk (~6:09 AM ET): Iranian Navy says an oil tanker hit a mine and caught fire after entering a restricted area east of the Strait of Hormuz — Bearish NQ (oil risk)",
+        "Al Jazeera via @aurabora_invest (~6:32 AM ET): UKMTO counts four tanker incidents off Fujairah and Dibba Fri-Sat, 3 crew hospitalized after attack on anchored tanker — Bearish NQ (CL bid)",
+        "@FirstSquawk (~6:51 AM ET): Saudi Arabia intercepts two Houthi drones launched toward its southern region — Bearish NQ (Gulf escalation)",
+        "X News (~7:06 AM ET): Iran targets multiple tankers near Fujairah and eastern Hormuz incl. Indian VLCC Desh Viraat; fire put out, no injuries — Bearish NQ (oil risk)",
+        "@zerohedge (~7:10 AM ET): Europe moves to choke off Russian gasoline/diesel imports as 40 nations target the shadow fleet — Mixed NQ (product prices up)"
+      ],
+      "trump": "Nothing new from Trump's own account overnight; CIA chief says Trump is practicing 'strategic patience' and doesn't need an Iran deal, while Iran says no final decision on the peace deal Trump touted.",
+      "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on Fujairah tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T14:27:15Z",
+      "pulse": "Sunday premarket-reopen setup: NQ still leans heavy into the 6 PM ET Globex open as a fresh UKMTO tanker hit off Khor Fakkan extends the Gulf shipping attacks onto the UAE's Hormuz bypass, after Friday's Nasdaq -2.4% AI/NVDA drop; offsets are Qatar's upbeat Iran-mediation comments and a crypto short squeeze lifting BTC back to $47K.",
+      "bias": "risk-off — repeated tanker strikes off Fujairah/Khor Fakkan plus Iran's Hormuz NOTAMs keep a CL risk premium into the reopen, with a 25bp Dec 9 hike priced; Qatar's diplomacy talk is the only real offset",
+      "items": [
+        "X News (~6:22 AM ET): Iran issues NOTAMs for Hormuz and Gulf of Oman through Jan 10, warning of naval ops, air-defense readiness and GNSS interference — Bearish NQ (oil risk)",
+        "@WatcherGuru (~7:45 AM ET): BTC surges to $47K as $115M of shorts liquidated in 15 min — Mixed NQ (weekend risk tone)",
+        "@FirstSquawk (~8:18 AM ET): UKMTO says a stationary tanker was hit by an unidentified projectile 13nm east of Khor Fakkan, UAE; crew safe — Bearish NQ (CL bid)",
+        "@FirstSquawk (~9:01-9:04 AM ET): Qatar PM says progress so far 'can serve as a basis for a final agreement' but notes Hormuz insecurity and supply disruptions — Mixed NQ",
+        "@zerohedge (~9:10 AM ET): Gold finds a bid as Goldman and UBS see crypto positioning wiped clean — Mixed NQ"
+      ],
+      "trump": "Nothing new from Trump's own account this morning; Qatar's PM says Trump 'does not hesitate to reach out to his opponents and gives diplomacy a chance', and the CIA chief says Trump doesn't need an Iran deal.",
+      "watch": "Sun 6 PM ET Globex reopen (CL/Brent gap on UAE tanker strikes); Nasdaq 23-hour session starts 9 PM ET; Tue Dec 8 LULU/SNPS AMC; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + ADBE/AVGO AMC; Thu Dec 10 8:30 AM ET CPI + COST AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T14:30:00Z",
+      "pulse": "Sunday Globex reopen setup: NQ and ES lean mixed-to-heavy after Friday's Nasdaq -2.4% AI/NVDA-led drop on OpenAI revenue miss and weak NFP, with Iran peace-deal hopes versus tanker incidents and Hormuz risks, oil steady, and a fully priced FOMC hike ahead of SpaceX IPO and 23-hour trading start.",
+      "bias": "mixed — Iran diplomacy offsets and weak jobs data counter AI unwind plus priced-in Fed hike into the Sunday reopen",
+      "items": [
+        "@AI Investor (~7:50 PM Fri ET): Friday close SPY -1.5% to 728, QQQ -2.64%, NVDA -7.8% on delayed filing/material weaknesses; NFP -6K, VIX 21.67, WTI 83 — Bearish NQ",
+        "Investing.com (~early Sun ET): US stock futures steady amid mixed Iran signals; NQ futures -0.3% to ~29,385, ES -0.1%; SpaceX $75B IPO trading debut on tap — Mixed NQ",
+        "@CaptainJackson_1 (~8:04 AM ET): Friday S&P -1.5% to 7,297, Nasdaq -2.4% to 24,187; NVDA -7.8% after material weaknesses disclosure — Bearish NQ",
+        "News (~Sun AM ET): Trump touted Iran peace deal; Iran says no final decision, oil eases on de-escalation hopes — Mixed NQ (CL risk)",
+        "@MargoMDesigns (~8:46 PM Fri ET): 10Y >5%, Fed hike priced, AI complex cracking, BTC under 42K, 23/5 equity trading launches Sunday night ahead of FOMC/CPI — Risk-off NQ"
+      ],
+      "trump": "Trump said Thursday a deal with Iran had been reached and a final document could be signed soon; Iran has not confirmed a final decision.",
+      "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET) for Iran/oil reaction and thin liquidity; SpaceX IPO debut; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + Warsh; Thu CPI; NVDA 10-Q.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T21:28:00Z",
+      "pulse": "Sunday Globex setup mixed as Iran peace-deal hopes and SpaceX IPO lift futures and ease oil, offsetting Friday's Nasdaq -2.4% AI/NVDA selloff on OpenAI revenue miss and weak NFP ahead of priced FOMC hike.",
+      "bias": "mixed — Iran diplomacy and softer crude support risk appetite into reopen while AI profitability doubts and hawkish Fed expectations weigh on NQ/ES",
+      "items": [
+        "@Lcxxx_Lee (~4:24 PM ET): Friday S&P -1.47% to 7,297, Nasdaq -2.37%, NVDA -7.8% on OpenAI revenue miss and delayed filing — Bearish NQ",
+        "News (~Sun PM ET): US futures modestly higher (NQ +0.1%, ES +0.25%) on SpaceX IPO debut and Trump Iran deal hopes; oil falls on de-escalation — Mixed NQ",
+        "Marketsunrise (~Sun): Expected 25bp Fed hike Wednesday with focus on 2027 dot plot after weak NFP -6k; AI selloff tests rebound — Mixed NQ",
+        "@RyanAFournier (~4:27 PM ET): CENTCOM confirms US F-16 downed by friendly fire near Hormuz, not Iran — Mixed (de-escalation signal)",
+        "Investing.com (~Sun): Futures steady after initial gains trimmed by Iran no-final-decision signals — Mixed NQ"
+      ],
+      "trump": "Trump said a US-Iran agreement to end conflict and reopen Strait of Hormuz could be signed this weekend; Iran has not confirmed final decision.",
+      "watch": "Sunday 6 PM ET Globex reopen and Nasdaq 23-hour session for Iran/oil reaction and thin liquidity; SpaceX IPO trading debut; Wednesday FOMC 25bp hike + dot plot; Thursday CPI; NVDA filing.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-06T21:29:52Z",
+      "pulse": "NQ heads into the 6 PM Globex reopen on the back foot after Friday's NVDA-led Nasdaq -2.37% AI selloff, with fresh Gulf tanker strikes adding oil risk, partly offset by DOJ clearing Nvidia/Huang and Trump pushing for a 'giant' Fed cut.",
+      "bias": "mixed — easing NVDA legal overhang and Trump dovish pressure vs Gulf of Oman tanker escalation, a ~97%-priced 25bp FOMC hike Wed and CPI Thu",
+      "items": [
+        "@FirstSquawk (~3:16 PM ET): CENTCOM says US aircraft disabled Iran-linked LPG tanker M/T Fogas in Gulf of Oman (blockade enforcement); 5th tanker incident near Fujairah in ~24h — Bearish NQ",
+        "@unusual_whales (~1:12 PM ET): AG Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes; Trump (~3:01 PM): \"I saw nothing criminal... I'd like to see the hearings end\" — Bullish NQ",
+        "@WatcherGuru (~10:17 AM ET): Trump calls for a \"giant\" Fed rate cut, says \"there is no real inflation, there is deflation\" vs FOMC expected to hike Wed — Mixed NQ",
+        "@zerohedge (~3:30 PM ET): Morgan Stanley PB: hedge funds dumped even more hyperscalers into the bounce, 'still no chase' — Bearish NQ",
+        "@unusual_whales (~11:01 AM ET): Nasdaq/NYSE Arca start 23-hour trading 9 PM ET tonight, Sun-Fri; thinner overnight cash liquidity — Mixed NQ"
+      ],
+      "trump": "Called for a \"giant\" Fed rate cut and said \"there is no real inflation, there is deflation\" (~10:17 AM ET); on Nvidia: \"Nvidia is all about Jensen... I saw nothing criminal, certainly. I'd like to see the hearings end\" (~3:01 PM ET); Truth Social warning to terrorists: \"we will find you and we will kill you\" (~1:17 PM ET).",
+      "watch": "Sun 6 PM ET Globex reopen (Gulf tanker/oil reaction); 9 PM ET Nasdaq 23-hour session starts; Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike to 4.00-4.25% ~97% priced, Warsh presser, dots) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI (~3.7% y/y exp) + COST AMC; ORCL Mon Dec 14 AMC.",
+      "forSite": []
+    }
+  ]
 }
