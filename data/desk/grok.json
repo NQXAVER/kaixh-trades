@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-06T14:30:00Z",
-  "pulse": "Sunday Globex reopen setup: NQ and ES lean mixed-to-heavy after Friday's Nasdaq -2.4% AI/NVDA-led drop on OpenAI revenue miss and weak NFP, with Iran peace-deal hopes versus tanker incidents and Hormuz risks, oil steady, and a fully priced FOMC hike ahead of SpaceX IPO and 23-hour trading start.",
-  "bias": "mixed — Iran diplomacy offsets and weak jobs data counter AI unwind plus priced-in Fed hike into the Sunday reopen",
+  "at": "2026-12-06T21:28:00Z",
+  "pulse": "Sunday Globex setup mixed as Iran peace-deal hopes and SpaceX IPO lift futures and ease oil, offsetting Friday's Nasdaq -2.4% AI/NVDA selloff on OpenAI revenue miss and weak NFP ahead of priced FOMC hike.",
+  "bias": "mixed — Iran diplomacy and softer crude support risk appetite into reopen while AI profitability doubts and hawkish Fed expectations weigh on NQ/ES",
   "items": [
-    "@AI Investor (~7:50 PM Fri ET): Friday close SPY -1.5% to 728, QQQ -2.64%, NVDA -7.8% on delayed filing/material weaknesses; NFP -6K, VIX 21.67, WTI 83 — Bearish NQ",
-    "Investing.com (~early Sun ET): US stock futures steady amid mixed Iran signals; NQ futures -0.3% to ~29,385, ES -0.1%; SpaceX $75B IPO trading debut on tap — Mixed NQ",
-    "@CaptainJackson_1 (~8:04 AM ET): Friday S&P -1.5% to 7,297, Nasdaq -2.4% to 24,187; NVDA -7.8% after material weaknesses disclosure — Bearish NQ",
-    "News (~Sun AM ET): Trump touted Iran peace deal; Iran says no final decision, oil eases on de-escalation hopes — Mixed NQ (CL risk)",
-    "@MargoMDesigns (~8:46 PM Fri ET): 10Y >5%, Fed hike priced, AI complex cracking, BTC under 42K, 23/5 equity trading launches Sunday night ahead of FOMC/CPI — Risk-off NQ"
+    "@Lcxxx_Lee (~4:24 PM ET): Friday S&P -1.47% to 7,297, Nasdaq -2.37%, NVDA -7.8% on OpenAI revenue miss and delayed filing — Bearish NQ",
+    "News (~Sun PM ET): US futures modestly higher (NQ +0.1%, ES +0.25%) on SpaceX IPO debut and Trump Iran deal hopes; oil falls on de-escalation — Mixed NQ",
+    "Marketsunrise (~Sun): Expected 25bp Fed hike Wednesday with focus on 2027 dot plot after weak NFP -6k; AI selloff tests rebound — Mixed NQ",
+    "@RyanAFournier (~4:27 PM ET): CENTCOM confirms US F-16 downed by friendly fire near Hormuz, not Iran — Mixed (de-escalation signal)",
+    "Investing.com (~Sun): Futures steady after initial gains trimmed by Iran no-final-decision signals — Mixed NQ"
   ],
-  "trump": "Trump said Thursday a deal with Iran had been reached and a final document could be signed soon; Iran has not confirmed a final decision.",
-  "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET) for Iran/oil reaction and thin liquidity; SpaceX IPO debut; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + Warsh; Thu CPI; NVDA 10-Q.",
+  "trump": "Trump said a US-Iran agreement to end conflict and reopen Strait of Hormuz could be signed this weekend; Iran has not confirmed final decision.",
+  "watch": "Sunday 6 PM ET Globex reopen and Nasdaq 23-hour session for Iran/oil reaction and thin liquidity; SpaceX IPO trading debut; Wednesday FOMC 25bp hike + dot plot; Thursday CPI; NVDA filing.",
   "forSite": []
 }
