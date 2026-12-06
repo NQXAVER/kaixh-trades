@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:59:17Z",
+  "updatedAt": "2026-12-06T00:05:29Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -204,12 +204,36 @@
   ],
   "items": [
     {
+      "id": "f2fafba091091",
+      "headline": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "publishedAt": "2026-12-05T23:34:18Z",
+      "time": "Sat 6:34 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fdf3f342ac3aa",
+      "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "publishedAt": "2026-12-05T22:16:18Z",
+      "time": "Sat 5:16 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "ffbeb52591032",
       "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T12:28:39Z",
-      "time": "Sat 7:28 AM",
+      "publishedAt": "2026-12-05T19:04:15Z",
+      "time": "Sat 2:04 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -294,30 +318,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
       "publishedAt": "2026-12-04T15:12:00Z",
       "time": "Fri 10:12 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f8a97a4478797",
-      "headline": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-      "publishedAt": "2026-12-04T15:00:00Z",
-      "time": "Fri 10:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f33286be69c8a",
-      "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
-      "publishedAt": "2026-12-04T12:02:10Z",
-      "time": "Fri 7:02 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
