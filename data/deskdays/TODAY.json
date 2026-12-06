@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "grok": {
-    "at": "2026-12-05T03:05:01Z",
-    "pulse": "Nasdaq closed sharply lower Friday (~-2.4%) as AI/chip stocks tumbled on WSJ OpenAI Q4 revenue miss and NVDA 10-Q delay fears, amplified by a shock -6k NFP print and weekend Hormuz F-16 incident headlines while oil slid and BTC crashed below 50k.",
-    "bias": "risk-off — AI/semis liquidation, soft jobs, crypto rout and Gulf military risks outweigh lower yields and sticky high FOMC hike odds heading into the weekend.",
+    "at": "2026-12-06T12:01:04Z",
+    "pulse": "Sunday tape: NQ and ES head into the 6 PM ET Globex reopen and Nasdaq’s new 23-hour session with mixed Iran signals—Trump’s peace-deal claims versus Tehran’s lack of a final decision—after Friday’s Nasdaq -2.4% AI/NVDA-led drop, while oil eases on Hormuz hopes ahead of Wednesday’s priced-in FOMC hike.",
+    "bias": "mixed — Iran diplomacy and softer crude offset Friday’s tech liquidation and high FOMC hike odds into the reopen",
     "items": [
-      "@FirstSquawk (~8:23 PM ET): US F-16 incident near Strait of Hormuz, pilot rescued by US drone boat (WSJ); Trump says cause unknown, could be hit or plane issue — Bearish NQ",
-      "@WatcherGuru (~8:08 PM ET): $250B wiped from crypto market cap, BTC broke below $50K; HOOD and crypto-equities hit — Bearish NQ",
-      "@zerohedge (~8:25 PM ET): House Foreign Affairs posted then deleted Jensen Huang closed-door testimony; contradictory testimony adds NVDA headline risk — Bearish NQ",
-      "BLS/news (~8:30 AM ET): Nov NFP -6k vs +90k est, unemployment 4.0%; revisions -78k prior months — Mixed NQ",
-      "@FirstSquawk (~7:57 PM ET): Trump says Iran blockade delivered significant results; conflict dates to 1979 — Mixed oil/NQ"
+      "@KJPsydney (~6:39 AM ET): Trump keeping economic pressure on Iran via Qatar mediators; Hormuz tanker volumes still low after F-16 incident and claimed tanker fires — Mixed NQ (oil risk premium)",
+      "@DeFi_Machine (~6:00 AM ET): FOMC Wednesday 25bp hike >94% priced despite -6k NFP; CPI Thursday; Broadcom/Adobe earnings — Mixed NQ",
+      "@idbb1 (~6:00 AM ET): Friday close S&P -1.5% to 7,297, Nasdaq -2.4%, VIX 21.7; WTI $83.2, Brent $91.6 — Bearish NQ",
+      "News (~early AM ET): Iran says no final decision on Trump-touted peace deal as oil eases on de-escalation hopes — Mixed NQ",
+      "@bitfunded (~5:53 AM ET): Nasdaq 23/5 trading starts Sunday 9 PM ET — Neutral NQ (liquidity watch)"
     ],
-    "trump": "Trump says Iran blockade delivered significant results and conflict dates to 1979; on F-16 near Hormuz cause unknown (could be hit or plane issue), pilot fine; expects Warsh to argue for rate hikes on strong data but prefers cuts; Trump Media moved $25M for margin call on BTC loan.",
-    "watch": "Weekend Iran/Hormuz (F-16 cause, mines, tankers), BTC under $50K; Sun 6 PM ET Globex reopen and 23h trading; NVDA 10-Q resolution; Wed Dec 9 FOMC (hike ~95% priced) + Warsh; Thu CPI; oil reaction to Gulf headlines.",
+    "trump": "none",
+    "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET): Iran/Hormuz headlines and oil reaction; Wed Dec 9 2 PM ET FOMC rate decision + projections + Warsh; Thu Dec 10 8:30 AM ET CPI; NVDA 10-Q status.",
     "forSite": []
   }
 }
