@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:33:28Z",
+  "updatedAt": "2026-12-06T17:52:20Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -134,9 +134,9 @@
     {
       "id": "mw-top",
       "label": "MarketWatch",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     },
     {
       "id": "npr-biz",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "f382e1d727844",
+      "headline": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+      "publishedAt": "2026-12-06T13:40:49Z",
+      "time": "Sun 8:40 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f9f9470f9c9e0",
+      "headline": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "publishedAt": "2026-12-06T13:05:38Z",
+      "time": "Sun 8:05 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "f2fafba091091",
       "headline": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
@@ -294,30 +318,6 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
       "publishedAt": "2026-12-05T00:00:00Z",
       "time": "Fri 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f54eaad1d1dc1",
-      "headline": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
-      "publishedAt": "2026-12-04T16:44:00Z",
-      "time": "Fri 11:44 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fa9e908bc8ad6",
-      "headline": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
-      "publishedAt": "2026-12-04T15:12:00Z",
-      "time": "Fri 10:12 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -468,6 +468,18 @@
       "auto": true
     },
     {
+      "id": "ffc2df40fe8dd",
+      "headline": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "publishedAt": "2026-12-05T12:00:26Z",
+      "time": "Sat 7:00 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f0d8e0a635b2c",
       "headline": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
       "source": "New York Times",
@@ -576,66 +588,6 @@
       "auto": true
     },
     {
-      "id": "f306d38b40043",
-      "headline": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
-      "publishedAt": "2026-12-04T17:00:00Z",
-      "time": "Fri 12:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fa0939d1d7c05",
-      "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-      "publishedAt": "2026-12-04T15:15:11Z",
-      "time": "Fri 10:15 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fac54e77e1afe",
-      "headline": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
-      "publishedAt": "2026-12-04T12:30:00Z",
-      "time": "Fri 7:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2372c1fc659b",
-      "headline": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
-      "publishedAt": "2026-12-04T09:00:00Z",
-      "time": "Fri 4:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd443f6f364d3",
-      "headline": "Argentina Targets Four More Firms Over Falklands Oil Development",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Targets-Four-More-Firms-Over-Falklands-Oil-Development.html",
-      "publishedAt": "2026-12-04T07:45:00Z",
-      "time": "Fri 2:45 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f3b5c3a51749d",
       "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
       "source": "CNBC",
@@ -645,42 +597,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f4d4802547208",
-      "headline": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-      "publishedAt": "2026-12-04T15:19:13Z",
-      "time": "Fri 10:19 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f55f6cf513be4",
-      "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-      "publishedAt": "2026-12-04T15:02:30Z",
-      "time": "Fri 10:02 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f57337a07e2a3",
-      "headline": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "publishedAt": "2026-12-04T07:42:44Z",
-      "time": "Fri 2:42 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
