@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:52:20Z",
+  "updatedAt": "2026-12-07T00:14:00Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "f5a4c4eb71e16",
+      "headline": "Houthi drone strikes iconic Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+      "publishedAt": "2026-12-06T20:24:16Z",
+      "time": "Sun 3:24 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f382e1d727844",
       "headline": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "fcad63c997fbc",
-      "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "id": "f4ae05499879a",
+      "headline": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-      "publishedAt": "2026-12-05T00:00:00Z",
-      "time": "Fri 7:00 PM",
-      "section": "war",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "publishedAt": "2026-12-06T23:28:36Z",
+      "time": "Sun 6:28 PM",
+      "section": "fed",
       "impact": "High",
-      "lean": "risk-off",
+      "lean": "risk-on",
       "auto": true
     },
     {
@@ -564,39 +576,15 @@
       "auto": true
     },
     {
-      "id": "fc73cbbe7c054",
-      "headline": "Gulf Oil Exports Plunge as Glut Talk Grows",
+      "id": "fc74c654ac904",
+      "headline": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
       "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-      "publishedAt": "2026-12-02T21:00:00Z",
-      "time": "Wed 4:00 PM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f1c8bab87f3e0",
-      "headline": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-      "publishedAt": "2026-12-04T18:32:00Z",
-      "time": "Fri 1:32 PM",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+      "publishedAt": "2026-12-06T22:00:00Z",
+      "time": "Sun 5:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3b5c3a51749d",
-      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "publishedAt": "2026-12-04T22:04:37Z",
-      "time": "Fri 5:04 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-off",
       "auto": true
     }
   ]
