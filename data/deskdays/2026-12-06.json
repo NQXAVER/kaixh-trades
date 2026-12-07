@@ -2,18 +2,18 @@
   "date": "2026-12-06",
   "grok": {
     "date": "2026-12-06",
-    "at": "2026-12-06T21:29:52Z",
-    "pulse": "NQ heads into the 6 PM Globex reopen on the back foot after Friday's NVDA-led Nasdaq -2.37% AI selloff, with fresh Gulf tanker strikes adding oil risk, partly offset by DOJ clearing Nvidia/Huang and Trump pushing for a 'giant' Fed cut.",
-    "bias": "mixed — easing NVDA legal overhang and Trump dovish pressure vs Gulf of Oman tanker escalation, a ~97%-priced 25bp FOMC hike Wed and CPI Thu",
+    "at": "2026-12-07T01:32:37Z",
+    "pulse": "NQ is selling off at the Sunday Globex reopen, down about 0.8-1.1% with the Asia AI and chip trade cracking (TAIEX -5%, KOSPI -2%, LG Energy halting global output after a cyberattack). That gives back the early bounce, and the only offsets are flat oil and PBOC liquidity.",
+    "bias": "risk-off — Asia semis rout (Taiwan -5%), hyperscaler CDS at fresh wides, and NSA AI-research curbs, all ahead of Wednesday's expected 25bp FOMC hike and AVGO AMC; oil is steady and isn't adding pressure",
     "items": [
-      "@FirstSquawk (~3:16 PM ET): CENTCOM says US aircraft disabled Iran-linked LPG tanker M/T Fogas in Gulf of Oman (blockade enforcement); 5th tanker incident near Fujairah in ~24h — Bearish NQ",
-      "@unusual_whales (~1:12 PM ET): AG Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes; Trump (~3:01 PM): \"I saw nothing criminal... I'd like to see the hearings end\" — Bullish NQ",
-      "@WatcherGuru (~10:17 AM ET): Trump calls for a \"giant\" Fed rate cut, says \"there is no real inflation, there is deflation\" vs FOMC expected to hike Wed — Mixed NQ",
-      "@zerohedge (~3:30 PM ET): Morgan Stanley PB: hedge funds dumped even more hyperscalers into the bounce, 'still no chase' — Bearish NQ",
-      "@unusual_whales (~11:01 AM ET): Nasdaq/NYSE Arca start 23-hour trading 9 PM ET tonight, Sun-Fri; thinner overnight cash liquidity — Mixed NQ"
+      "@FirstSquawk (~8:08 PM ET): US tech futures deepen losses, NQ -1.1%, ES -0.5% (from -0.8%/-0.45% at ~8:13 PM ET); Sunday bounce erased — Bearish NQ",
+      "@zerohedge (~8:14 PM ET): Taiwan TAIEX -5% to 38,911; @FirstSquawk (~8:08 PM ET): KOSPI -2%, Nikkei -0.5%; AI/chip supply chain selling — Bearish NQ",
+      "@FirstSquawk (~8:03 PM ET): LG Energy Solution halts all South Korean and international plants after Dec 6 cyberattacks — Bearish NQ",
+      "@zerohedge (~6:30 PM ET): hyperscaler CDS blow out to fresh wides as semis flash a 'death cross', BTIG says sell the strength; (~7:30 PM ET) China's CXMT mass-producing HBM — Bearish NQ",
+      "@unusual_whales (~5:51 PM ET): Reuters says NSA weighing sweeping restrictions on AI-powered cryptography research at Google/OpenAI/Anthropic; @FirstSquawk (~8:00 PM ET): Taiwan and US probe AI server shipments to China — Bearish NQ"
     ],
-    "trump": "Called for a \"giant\" Fed rate cut and said \"there is no real inflation, there is deflation\" (~10:17 AM ET); on Nvidia: \"Nvidia is all about Jensen... I saw nothing criminal, certainly. I'd like to see the hearings end\" (~3:01 PM ET); Truth Social warning to terrorists: \"we will find you and we will kill you\" (~1:17 PM ET).",
-    "watch": "Sun 6 PM ET Globex reopen (Gulf tanker/oil reaction); 9 PM ET Nasdaq 23-hour session starts; Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike to 4.00-4.25% ~97% priced, Warsh presser, dots) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI (~3.7% y/y exp) + COST AMC; ORCL Mon Dec 14 AMC.",
+    "trump": "Nothing new since the afternoon report: he called for a \"giant\" Fed rate cut earlier today (\"there is no real inflation, there is deflation\") and said \"I saw nothing criminal\" on Nvidia/Huang. Tonight CBS reports DOJ has a criminal probe into Alice Huang (@zerohedge ~6:45 PM ET, @LiveSquawk ~6:38 PM ET), an Nvidia headline risk.",
+    "watch": "9 PM ET Nasdaq/NYSE Arca 23-hour session starts; Asia close and the 3 AM ET Europe open (Euro Stoxx futures -0.6%); Mon 8 AM ET Tucker Carlson interview with Iran FM Araghchi (oil/Iran headlines); Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike expected) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI + COST AMC.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "Called for a \"giant\" Fed rate cut and said \"there is no real inflation, there is deflation\" (~10:17 AM ET); on Nvidia: \"Nvidia is all about Jensen... I saw nothing criminal, certainly. I'd like to see the hearings end\" (~3:01 PM ET); Truth Social warning to terrorists: \"we will find you and we will kill you\" (~1:17 PM ET).",
         "watch": "Sun 6 PM ET Globex reopen (Gulf tanker/oil reaction); 9 PM ET Nasdaq 23-hour session starts; Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike to 4.00-4.25% ~97% priced, Warsh presser, dots) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI (~3.7% y/y exp) + COST AMC; ORCL Mon Dec 14 AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-07T01:11:20Z",
+        "pulse": "X pulse shows Asian semis tumbling on AI profitability and FOMC hike fears after Friday's Nasdaq selloff, with NQ/ES futures mixed as Trump demands a giant rate cut amid ongoing Iran oil tensions and unverified Hormuz claims.",
+        "bias": "mixed — Asian tech liquidation and ~96% priced 25bp FOMC hike vs Trump dovish pressure and lingering Iran deal hopes",
+        "items": [
+          "@tim54386 (~8:10 PM ET): Asian stocks tumbling — Taiwan Weighted -3.91%, TSMC -3.32%, KOSPI -1.15%, Samsung/SK Hynix lower as global semi selloff intensifies on AI and Fed concerns",
+          "@x_MrXvn (~8:10 PM ET): Trump escalates pressure for a \"GIANT\" Fed rate cut citing dead housing market, deflation, and debt relief ahead of expected hike",
+          "@AtlDigest (~8:08 PM ET): CIA chief Ratcliffe says Iran will have no oil income for first time in 47 years by month's end as Washington bets on blockade",
+          "@joveg8 (~8:06 PM ET): Iran's military claims unverified oil tanker hit sea mine and caught fire east of Strait of Hormuz",
+          "@Coffee__Capital (~8:08 PM ET): Fed hike this week is no secret but more firms now expect 2027 cuts after Iran war flipped the rates playbook"
+        ],
+        "trump": "Demanding a giant Fed rate cut, arguing US rates are far too high with no real inflation (only deflation), housing market is dead, and lower rates would slash debt interest costs; spoke with Warsh and expects him to still push for a hike.",
+        "watch": "Asian open reaction to intensifying semi/AI selloff; overnight NQ/ES Globex levels and oil response to Iran headlines; Wednesday FOMC 25bp hike decision + dot plot/Warsh presser; Thursday Nov CPI.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-07T01:32:37Z",
+        "pulse": "NQ is selling off at the Sunday Globex reopen, down about 0.8-1.1% with the Asia AI and chip trade cracking (TAIEX -5%, KOSPI -2%, LG Energy halting global output after a cyberattack). That gives back the early bounce, and the only offsets are flat oil and PBOC liquidity.",
+        "bias": "risk-off — Asia semis rout (Taiwan -5%), hyperscaler CDS at fresh wides, and NSA AI-research curbs, all ahead of Wednesday's expected 25bp FOMC hike and AVGO AMC; oil is steady and isn't adding pressure",
+        "items": [
+          "@FirstSquawk (~8:08 PM ET): US tech futures deepen losses, NQ -1.1%, ES -0.5% (from -0.8%/-0.45% at ~8:13 PM ET); Sunday bounce erased — Bearish NQ",
+          "@zerohedge (~8:14 PM ET): Taiwan TAIEX -5% to 38,911; @FirstSquawk (~8:08 PM ET): KOSPI -2%, Nikkei -0.5%; AI/chip supply chain selling — Bearish NQ",
+          "@FirstSquawk (~8:03 PM ET): LG Energy Solution halts all South Korean and international plants after Dec 6 cyberattacks — Bearish NQ",
+          "@zerohedge (~6:30 PM ET): hyperscaler CDS blow out to fresh wides as semis flash a 'death cross', BTIG says sell the strength; (~7:30 PM ET) China's CXMT mass-producing HBM — Bearish NQ",
+          "@unusual_whales (~5:51 PM ET): Reuters says NSA weighing sweeping restrictions on AI-powered cryptography research at Google/OpenAI/Anthropic; @FirstSquawk (~8:00 PM ET): Taiwan and US probe AI server shipments to China — Bearish NQ"
+        ],
+        "trump": "Nothing new since the afternoon report: he called for a \"giant\" Fed rate cut earlier today (\"there is no real inflation, there is deflation\") and said \"I saw nothing criminal\" on Nvidia/Huang. Tonight CBS reports DOJ has a criminal probe into Alice Huang (@zerohedge ~6:45 PM ET, @LiveSquawk ~6:38 PM ET), an Nvidia headline risk.",
+        "watch": "9 PM ET Nasdaq/NYSE Arca 23-hour session starts; Asia close and the 3 AM ET Europe open (Euro Stoxx futures -0.6%); Mon 8 AM ET Tucker Carlson interview with Iran FM Araghchi (oil/Iran headlines); Tue Dec 8 AMC LULU, SNPS; Wed Dec 9 2 PM ET FOMC (25bp hike expected) + AVGO/ADBE AMC; Thu Dec 10 8:30 AM ET Nov CPI + COST AMC.",
         "forSite": []
       }
     ]
