@@ -1,48 +1,15 @@
 {
-  "date": "2026-12-07",
-  "at": "2026-12-07T12:32:46Z",
-  "pulse": "NQ is about -0.8% premarket (QQQ) and lagging ES, which is roughly flat to -0.3%. Semis are the drag: Nvidia's export-compliance review and filing-delay worries hit TSMC and the Taiex (-5%), Citi cut NVDA's target, and TSLA is -8% to -10% after the SpaceX merger talks ended. The offsets are Morgan Stanley's Wilson calling the correction over, the BIS saying the AI selloff is orderly, and heavy call buying into a year-end melt-up.",
-  "bias": "risk-off — NVDA/TSMC semis weakness plus a TSLA -9% gap weigh on NDX weight into Wed FOMC (25bp hike ~95% priced) and Thu CPI; MS bullish call and DOJ clearing Nvidia of criminal wrongdoing are the cushions",
+  "at": "2026-12-07T14:28:00Z",
+  "pulse": "NQ/Nasdaq futures down ~1% premarket on NVDA/TSLA AI weakness and delayed 10-Q, ES softer ~0.5%, Dow flat as traders eye expected 25bp Fed hike Wednesday amid steady oil on Iran risks.",
+  "bias": "risk-off — tech/AI selloff and priced-in Fed hike weigh on NQ, with limited offsets from non-tech stability and oil premium",
   "items": [
-    "@WatcherGuru (~7:17 AM ET): $TSLA down 10% to $371 premarket after ending merger talks with SpaceX over valuation (SEC filing, @LiveSquawk ~6:47 AM) — Bearish NQ",
-    "@DeItaone (~6:29 AM ET): Citi cuts NVDA target to $190 from $240; @zerohedge (~6:55 AM) WSJ says Nvidia may have to revise historical financials over Megaspeed dealings; Taiex -5%, TSMC -5% on the NVDA AI-server export review — Bearish NQ",
-    "@DeItaone (~6:03 AM ET): Nasdaq 100 futures extend losses, last down 0.5% (ES, Dow -0.1% at ~4:08 AM per @FirstSquawk) — Bearish NQ",
-    "@DeItaone (~7:09 AM ET): Morgan Stanley's Wilson says the correction has likely ended, most bullish on US stocks since April; BIS (~7:00 AM) sees no disorderly AI selloff — Bullish NQ",
-    "@FirstSquawk (~3:28 AM ET): Iran says Pakistan and Qatar are still mediating with the US, while weekend IRGC tanker strikes near Fujairah keep oil risk elevated — Mixed NQ"
+    "@tim54386 (~9:28 AM ET): Nasdaq futures -1.1%, S&P -0.42%, NVDA -5.4%, TSLA -8.4% ahead of open with Fed hike expected",
+    "@_DeepHill_ (~9:28 AM ET): Futures S&P -0.5%, Nasdaq 100 -1.2%, Dow flat; ~95% odds Fed hike Wed despite Trump 'giant' cut call",
+    "@RonenTzirin (~9:28 AM ET): NVDA and TSLA dragging futures lower, Fed week starting, Trump demands giant rate cut while market prices hike",
+    "@Frenchie_ (~9:28 AM ET): Wall Street under pressure from NVDA 10-Q delay, TSLA merger end, Fed hike priced, semis lagging",
+    "Reuters (~6:00 AM ET): S&P/Dow futures drift as investors reassess AI trade before Fed meet, Nasdaq down on semis"
   ],
-  "trump": "Nothing new overnight. He has been calling for a \"giant\" Fed rate cut ahead of this week's FOMC. @WhiteHouse posted \"No plan to pump the brakes.\" at ~10:15 PM ET Sunday. Separately, Reuters (via @unusual_whales ~2:27 AM) reports Trump Media sent $25M to Blockchain.com after a margin call on its bitcoin-backed loans.",
-  "watch": "Today: 8 AM ET Tucker Carlson interview with Iran FM Araghchi (oil/Iran); 9:30 AM cash open, watch NVDA/TSM/TSLA and the SOXX; Iran tanker/Hormuz headlines. Tue Dec 8 AMC LULU, SNPS. Wed Dec 9 2 PM ET FOMC (25bp hike ~95% priced) + AVGO/ADBE AMC. Thu Dec 10 8:30 AM ET Nov CPI + COST AMC.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-07T12:00:43Z",
-      "pulse": "Monday Globex shows NQ futures lagging ES after Friday's sharp AI/NVDA-led Nasdaq -2.4% drop, with tech under pressure from filing delays and profitability doubts ahead of Wednesday's expected 25bp FOMC hike, while oil firms near $93 on fresh Iran tanker attacks near Hormuz.",
-      "bias": "mixed — AI/tech liquidation and priced Fed hike weigh on NQ/ES risk appetite, partially offset by oil geopolitical premium and relative strength in non-tech sectors",
-      "items": [
-        "@TaticcaM (~6:38 AM ET): AI tech sell pressure not relieved, NASDAQ futures relatively weak vs Dow/S&P, focus on FOMC decision and NVIDIA news",
-        "@funding4trdrs (~7:00 AM ET): Pre-market alerts for ES/NQ after Friday AI selloff from NVDA 10-Q delay and -6k jobs, eyeing Wednesday FOMC and Thursday CPI",
-        "@truemagic68 (~5:50 AM ET): Friday equities downbeat with AI stocks and Nvidia under pressure, oil $93, FOMC Wednesday, opening calls negative",
-        "Reuters (~5:25 AM ET): S&P/Dow futures drift muted, Nasdaq 100 E-minis down 0.33% as investors reassess AI trade before Fed meet",
-        "Market desks (~early AM ET): Brent crude rises ~$1.50 to ~$93 on tanker attacks near Fujairah/Hormuz amid ongoing Iran tensions"
-      ],
-      "trump": "none",
-      "watch": "Wednesday Dec 9 FOMC 25bp hike decision, 2027 dots and Warsh presser tone; Thursday Nov CPI; Nvidia/AI headline risks including filing issues; oil/Iran Hormuz tanker attack developments and any deal signals.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-07T12:32:46Z",
-      "pulse": "NQ is about -0.8% premarket (QQQ) and lagging ES, which is roughly flat to -0.3%. Semis are the drag: Nvidia's export-compliance review and filing-delay worries hit TSMC and the Taiex (-5%), Citi cut NVDA's target, and TSLA is -8% to -10% after the SpaceX merger talks ended. The offsets are Morgan Stanley's Wilson calling the correction over, the BIS saying the AI selloff is orderly, and heavy call buying into a year-end melt-up.",
-      "bias": "risk-off — NVDA/TSMC semis weakness plus a TSLA -9% gap weigh on NDX weight into Wed FOMC (25bp hike ~95% priced) and Thu CPI; MS bullish call and DOJ clearing Nvidia of criminal wrongdoing are the cushions",
-      "items": [
-        "@WatcherGuru (~7:17 AM ET): $TSLA down 10% to $371 premarket after ending merger talks with SpaceX over valuation (SEC filing, @LiveSquawk ~6:47 AM) — Bearish NQ",
-        "@DeItaone (~6:29 AM ET): Citi cuts NVDA target to $190 from $240; @zerohedge (~6:55 AM) WSJ says Nvidia may have to revise historical financials over Megaspeed dealings; Taiex -5%, TSMC -5% on the NVDA AI-server export review — Bearish NQ",
-        "@DeItaone (~6:03 AM ET): Nasdaq 100 futures extend losses, last down 0.5% (ES, Dow -0.1% at ~4:08 AM per @FirstSquawk) — Bearish NQ",
-        "@DeItaone (~7:09 AM ET): Morgan Stanley's Wilson says the correction has likely ended, most bullish on US stocks since April; BIS (~7:00 AM) sees no disorderly AI selloff — Bullish NQ",
-        "@FirstSquawk (~3:28 AM ET): Iran says Pakistan and Qatar are still mediating with the US, while weekend IRGC tanker strikes near Fujairah keep oil risk elevated — Mixed NQ"
-      ],
-      "trump": "Nothing new overnight. He has been calling for a \"giant\" Fed rate cut ahead of this week's FOMC. @WhiteHouse posted \"No plan to pump the brakes.\" at ~10:15 PM ET Sunday. Separately, Reuters (via @unusual_whales ~2:27 AM) reports Trump Media sent $25M to Blockchain.com after a margin call on its bitcoin-backed loans.",
-      "watch": "Today: 8 AM ET Tucker Carlson interview with Iran FM Araghchi (oil/Iran); 9:30 AM cash open, watch NVDA/TSM/TSLA and the SOXX; Iran tanker/Hormuz headlines. Tue Dec 8 AMC LULU, SNPS. Wed Dec 9 2 PM ET FOMC (25bp hike ~95% priced) + AVGO/ADBE AMC. Thu Dec 10 8:30 AM ET Nov CPI + COST AMC.",
-      "forSite": []
-    }
-  ]
+  "trump": "Calling for a 'giant' Fed rate cut ahead of Wednesday FOMC, per recent posts and reports.",
+  "watch": "Wednesday FOMC 25bp hike decision and Warsh comments; Thursday CPI; NVDA 10-Q filing and AI chip reaction; oil/Iran Hormuz developments; Broadcom earnings.",
+  "forSite": []
 }
