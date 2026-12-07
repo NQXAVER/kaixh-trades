@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-07",
+  "entryUrl": "https://app.notion.com/42f60e8f5c45806ab681c6254d747c07",
+  "summary": "Today was a red NY day, and the cause was rushing, not your read. Your bias was right: you wanted 'retrace an continue lower', and NQ did fall from the ~26,668 NYAM high to ~26,415 by 11:40 AM. You shorted at about 9:50 AM, before 10:00 and before price reached the HTF EQ / 1hr gap you knew you wanted. You cut that trade in drawdown, then shorted again from EQ at about 10:30 and cut that one too. The stop on that second trade was never touched, and price then ran through your target area. That ended the day at about -$642, and you locked out, which was the right call. The night before (Sunday 12/06) you also traded an Asia short on XFA, so the NY-only rule and Friday's 'no 6 PM / 8 PM' rule were both broken before Monday's open.",
+  "trade": "Short x2 · NY-AM · XFA · Loss (~-$642 total). Trade 1 (~9:50 AM, before 10:00): entry ~26,549.50, stop ~26,641, target ~26,414.75 (NYAM low); closed in drawdown by 9:59 AM. Trade 2 (~10:30 AM, off HTF EQ + 1hr bearish gap): entry ~26,578, stop ~26,642.75, target ~26,390.75; closed manually at a loss, stop not hit, price later reached ~26,415. Also: Sunday 12/06 Asia short on XFA (separate Notion row, Win 6.11R).",
+  "rule": "Tuesday: no entry before 10:00 AM, and only once price has tagged the level you named in pre-market (HTF EQ / 1hr gap). Put the stop above the NYAM high (the protected high), not under it. Once the order is in, the stop and target stay where they are unless a 1min candle closes through structure. If the first trade loses, you are done for the day. The platform stays closed after 4 PM, with no 6 PM or 8 PM opens.",
+  "screenshots": [
+    {
+      "label": "TimeFrame 1 · 1h ES/NQ (9:32 AM)",
+      "feedback": "NQ at 26,416 after a ~500-pt overnight sell-off (-1.89%), with ES at 7,241 under its PD-L. You drew a fib from the ~26,900 1h swing high to the overnight low. That puts the 0.618-0.786 premium around 26,760-26,820, well above where you ended up shorting. The 1h context supported shorts, but it also said to wait for a real retrace."
+    },
+    {
+      "label": "TimeFrame 2 · 15min ES/NQ (9:32 AM)",
+      "feedback": "Clear HTF bearish leg from AS.H / LO.H down to NYAM.L, with the 0.5-0.786 band marked at ~26,730-26,800 and D OPEN above. Your own levels showed the EQ of the whole leg was far above price at 9:32. That is exactly what you wrote in TALK: 'i knew we didnt hit EQ of the entire bearish leg'."
+    },
+    {
+      "label": "Execution 1 · 1min NQ/ES (9:56 AM)",
+      "feedback": "Short drawn at ~26,549.50, stop ~26,641, target ~26,414.75 (the 9:30 NYAM low), so about 91 pts of risk for about 135 pts of reward (~1.5R). The fib is a small 1min swing, not the HTF leg. The stop sits under the pink NYAM high line (~26,670), so it is not protecting the real high. By 10:10 price swept up to ~26,668, so this stop would have been taken anyway. You closed it in drawdown before then (Discord post at 9:59 AM). The entry came before 10:00, and your Discord note admits it: 'i even told my self to wait for 10am but i didnt want to miss the move'."
+    },
+    {
+      "label": "Execution 2 · 1min NQ/ES (12:04 PM)",
+      "feedback": "This was the better trade. NQ swept the NYAM high (~26,668) after 10:00, failed and displaced, and your short at ~26,578 came from the area you actually wanted. The stop is ~26,642.75, above the lower high but still under the 26,668 sweep high. The target is ~26,390.75. After entry the highest print was ~26,595 (around 10:50), so your stop was never threatened. Price then traded down to ~26,415 by about 11:40, which is well past 1R (~26,513). The exit was emotional, not technical. You'd already cut one trade and were annoyed, so you didn't trust this one."
+    }
+  ],
+  "good": [
+    "Morning check-in at 9:19 AM ET (charts opened 9:18), well before the 9:30 deadline, with the risk-settings screenshot confirmed at 9:20. The plan 'hold the bearish leg' matched the direction you traded.",
+    "Directional read was right. The bearish leg held, and NQ ran from the ~26,668 NYAM high to ~26,415.",
+    "Trade 2 was the setup you described: HTF EQ + 1hr bearish gap, a sweep of the high, double bearish SMT, and 1min displacement.",
+    "You locked out after two losses instead of revenge trading. You also wrote 'Rules Followed: NO' on the End of Day card, which is an honest card.",
+    "TALK is honest and specific ('did not wait an took the 1st entry', 'wait for the goods one'). The self-diagnosis is correct."
+  ],
+  "fix": [
+    "Trade 1 was taken before 10:00 and before the HTF EQ. You knew both and entered anyway out of FOMO. No 10:00 AM, no level = no trade.",
+    "Stops on both trades sat under the NYAM high (~26,670) instead of above it. Trade 1's stop would have been swept by the 10:10 high.",
+    "Trade 2: you exited a valid trade manually while the stop was untouched, and price then went past 1R. If you can't sit through drawdown on an A setup, the size is too big for your nerves. Cut the contracts, not the trade.",
+    "Your Discord post says you were chasing 'winning days' for the payout. Chasing the payout is PNL focus, and it is the same pattern that blew the 7 accounts. Go back to 'just execute my setup, go for the ez 250'.",
+    "Sunday 12/06 Asia trade on XFA. It won 6.11R, but it broke the NY-only rule and Friday's written rule (no 6 PM / 8 PM opens). A winning rule-break is the most dangerous kind, because it teaches you the rule is optional."
+  ],
+  "questions": [
+    {
+      "q": "On Discord at 9:59 you wrote 'i even told my self to wait for 10am but i didnt want to miss the move'. Price gave you a cleaner short at ~10:30 anyway. What exactly were you afraid of missing at 9:50?"
+    },
+    {
+      "q": "You wrote that if it was a good setup 'i would be managing it properly'. But trade 2 was the setup you'd been waiting for, and you still couldn't hold it, with the stop never touched. Was the problem the setup, or the drawdown left over from trade 1?"
+    },
+    {
+      "q": "Sunday night you traded Asia and it won 6.11R, a day after writing 'no 6 PM / 8 PM'. How much did that Sunday win feed today's 'rushing to get winning days'?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "Morning Check-in submitted at 9:19 AM ET (bot prompt 8:30 AM, reminder 9:15 AM). Charts opened: 9:18. On time. Streak: 1 days.",
+    "plan": "'im expecting us to hold the bearish leg'. Direction matched both shorts, and the leg did hold. Your chat at 9:21 AM said 'im tryna have 0 tilt days this week'.",
+    "risk": "Risk-settings screenshot posted at 9:20 AM ET and confirmed by the bot ('your morning check-in for 2026-12-07 is complete').",
+    "eod": "End of Day card at 11:31 AM ET. Streak: 2 days. Rules Followed: NO. Summary: 'Undisciplined im rushing trying to get winning days… took one L than a 2nd L i locked myself out bc i dont wanna tilt'. Improvement: 'wait for the trade listen to myself stop feeling FOMO'. Account screenshot posted at 11:32 AM.",
+    "match": "Yes. 'Rules Followed: NO', the two losses and the lockout match Notion (Loss, -$642) and the charts. The card does not mention the Sunday-night Asia trade.",
+    "journalChannel": "xavier Journal at 9:59 AM ET: 'I tried to go for my winning days but ended up not controlling my emotions… i even told my self to wait for 10am but i didnt want to miss the move now i took this trade closed in DD', with the 9:56 AM execution screenshot."
+  },
+  "reviewedAt": "2026-12-07T21:18:24.069Z"
+}
