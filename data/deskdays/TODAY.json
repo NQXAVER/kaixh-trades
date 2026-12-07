@@ -1,18 +1,18 @@
 {
   "date": "2026-12-06",
   "grok": {
-    "at": "2026-12-07T01:11:20Z",
-    "pulse": "X pulse shows Asian semis tumbling on AI profitability and FOMC hike fears after Friday's Nasdaq selloff, with NQ/ES futures mixed as Trump demands a giant rate cut amid ongoing Iran oil tensions and unverified Hormuz claims.",
-    "bias": "mixed — Asian tech liquidation and ~96% priced 25bp FOMC hike vs Trump dovish pressure and lingering Iran deal hopes",
+    "at": "2026-12-07T03:04:59Z",
+    "pulse": "Sunday night Globex shows NQ and ES futures mixed-to-soft after Friday's AI/NVDA-led Nasdaq -2.4% selloff, with Asia chip weakness and priced-in FOMC hike offset by softer oil on Trump's Iran deal hopes.",
+    "bias": "mixed — Friday tech liquidation and ~25bp Fed hike priced Wednesday weigh on NQ/ES, but oil softness from Iran peace signals and some futures relief provide partial offset",
     "items": [
-      "@tim54386 (~8:10 PM ET): Asian stocks tumbling — Taiwan Weighted -3.91%, TSMC -3.32%, KOSPI -1.15%, Samsung/SK Hynix lower as global semi selloff intensifies on AI and Fed concerns",
-      "@x_MrXvn (~8:10 PM ET): Trump escalates pressure for a \"GIANT\" Fed rate cut citing dead housing market, deflation, and debt relief ahead of expected hike",
-      "@AtlDigest (~8:08 PM ET): CIA chief Ratcliffe says Iran will have no oil income for first time in 47 years by month's end as Washington bets on blockade",
-      "@joveg8 (~8:06 PM ET): Iran's military claims unverified oil tanker hit sea mine and caught fire east of Strait of Hormuz",
-      "@Coffee__Capital (~8:08 PM ET): Fed hike this week is no secret but more firms now expect 2027 cuts after Iran war flipped the rates playbook"
+      "@CNBC (~8:50 PM ET): Nasdaq futures fall as traders eye tech trade and wait for Fed; S&P futures -0.23%, NQ -0.36%",
+      "@InstantNews73 (~6:00 PM ET): Lean modestly bullish on NQ with spec longs building and Friday MOC buying strong, but hawkish Fed or CPI beat flips bias",
+      "@Sekiro100x (~10:11 PM ET): AI complex still broken after Nvidia filing delay and testimony; soft oil tape near 83 takes heat off inflation; equity bounce looks thin",
+      "@FirstSquawk / Asia desks (~8 PM ET): Taiwan/KOSPI semis tumbling on AI profitability and Fed concerns after Friday US selloff",
+      "Market notes (~evening ET): Trump demanding giant rate cut vs futures pricing hike; oil easing on Iran Hormuz reopen hopes"
     ],
-    "trump": "Demanding a giant Fed rate cut, arguing US rates are far too high with no real inflation (only deflation), housing market is dead, and lower rates would slash debt interest costs; spoke with Warsh and expects him to still push for a hike.",
-    "watch": "Asian open reaction to intensifying semi/AI selloff; overnight NQ/ES Globex levels and oil response to Iran headlines; Wednesday FOMC 25bp hike decision + dot plot/Warsh presser; Thursday Nov CPI.",
+    "trump": "Demanding a giant Fed rate cut citing no real inflation (only deflation), dead housing market, and debt relief, while claiming Iran deal to end conflict and reopen Strait of Hormuz could be signed soon; market prices 25bp hike Wednesday.",
+    "watch": "Wednesday FOMC 25bp hike decision + 2027 dots and Warsh presser tone; Thursday Nov CPI; Nvidia/AI headline risks and Iran deal progress impacting oil; overnight Globex levels and Asia open reaction.",
     "forSite": []
   }
 }
