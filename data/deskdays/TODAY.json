@@ -1,18 +1,18 @@
 {
   "date": "2026-12-06",
   "grok": {
-    "at": "2026-12-06T14:30:00Z",
-    "pulse": "Sunday Globex reopen setup: NQ and ES lean mixed-to-heavy after Friday's Nasdaq -2.4% AI/NVDA-led drop on OpenAI revenue miss and weak NFP, with Iran peace-deal hopes versus tanker incidents and Hormuz risks, oil steady, and a fully priced FOMC hike ahead of SpaceX IPO and 23-hour trading start.",
-    "bias": "mixed — Iran diplomacy offsets and weak jobs data counter AI unwind plus priced-in Fed hike into the Sunday reopen",
+    "at": "2026-12-07T01:11:20Z",
+    "pulse": "X pulse shows Asian semis tumbling on AI profitability and FOMC hike fears after Friday's Nasdaq selloff, with NQ/ES futures mixed as Trump demands a giant rate cut amid ongoing Iran oil tensions and unverified Hormuz claims.",
+    "bias": "mixed — Asian tech liquidation and ~96% priced 25bp FOMC hike vs Trump dovish pressure and lingering Iran deal hopes",
     "items": [
-      "@AI Investor (~7:50 PM Fri ET): Friday close SPY -1.5% to 728, QQQ -2.64%, NVDA -7.8% on delayed filing/material weaknesses; NFP -6K, VIX 21.67, WTI 83 — Bearish NQ",
-      "Investing.com (~early Sun ET): US stock futures steady amid mixed Iran signals; NQ futures -0.3% to ~29,385, ES -0.1%; SpaceX $75B IPO trading debut on tap — Mixed NQ",
-      "@CaptainJackson_1 (~8:04 AM ET): Friday S&P -1.5% to 7,297, Nasdaq -2.4% to 24,187; NVDA -7.8% after material weaknesses disclosure — Bearish NQ",
-      "News (~Sun AM ET): Trump touted Iran peace deal; Iran says no final decision, oil eases on de-escalation hopes — Mixed NQ (CL risk)",
-      "@MargoMDesigns (~8:46 PM Fri ET): 10Y >5%, Fed hike priced, AI complex cracking, BTC under 42K, 23/5 equity trading launches Sunday night ahead of FOMC/CPI — Risk-off NQ"
+      "@tim54386 (~8:10 PM ET): Asian stocks tumbling — Taiwan Weighted -3.91%, TSMC -3.32%, KOSPI -1.15%, Samsung/SK Hynix lower as global semi selloff intensifies on AI and Fed concerns",
+      "@x_MrXvn (~8:10 PM ET): Trump escalates pressure for a \"GIANT\" Fed rate cut citing dead housing market, deflation, and debt relief ahead of expected hike",
+      "@AtlDigest (~8:08 PM ET): CIA chief Ratcliffe says Iran will have no oil income for first time in 47 years by month's end as Washington bets on blockade",
+      "@joveg8 (~8:06 PM ET): Iran's military claims unverified oil tanker hit sea mine and caught fire east of Strait of Hormuz",
+      "@Coffee__Capital (~8:08 PM ET): Fed hike this week is no secret but more firms now expect 2027 cuts after Iran war flipped the rates playbook"
     ],
-    "trump": "Trump said Thursday a deal with Iran had been reached and a final document could be signed soon; Iran has not confirmed a final decision.",
-    "watch": "Sun 6 PM ET Globex reopen and Nasdaq 23-hour session start (9 PM ET) for Iran/oil reaction and thin liquidity; SpaceX IPO debut; Wed Dec 9 2 PM ET FOMC (25bp hike priced) + Warsh; Thu CPI; NVDA 10-Q.",
+    "trump": "Demanding a giant Fed rate cut, arguing US rates are far too high with no real inflation (only deflation), housing market is dead, and lower rates would slash debt interest costs; spoke with Warsh and expects him to still push for a hike.",
+    "watch": "Asian open reaction to intensifying semi/AI selloff; overnight NQ/ES Globex levels and oil response to Iran headlines; Wednesday FOMC 25bp hike decision + dot plot/Warsh presser; Thursday Nov CPI.",
     "forSite": []
   }
 }
