@@ -1,18 +1,18 @@
 {
   "date": "2026-12-07",
   "grok": {
-    "at": "2026-12-07T12:00:43Z",
-    "pulse": "Monday Globex shows NQ futures lagging ES after Friday's sharp AI/NVDA-led Nasdaq -2.4% drop, with tech under pressure from filing delays and profitability doubts ahead of Wednesday's expected 25bp FOMC hike, while oil firms near $93 on fresh Iran tanker attacks near Hormuz.",
-    "bias": "mixed — AI/tech liquidation and priced Fed hike weigh on NQ/ES risk appetite, partially offset by oil geopolitical premium and relative strength in non-tech sectors",
+    "at": "2026-12-08T01:09:34Z",
+    "pulse": "Nasdaq and S&P closed lower on Monday with NQ lagging on AI/semis and Tesla weakness from merger collapse and NVDA filing issues, ahead of Wednesday's expected 25bp Fed hike, while oil settled lower despite Iran tanker claims.",
+    "bias": "risk-off — AI growth doubts, NVDA/TSLA specific drag, and hawkish Fed pricing outweigh any residual oil geopolitics or non-tech stability",
     "items": [
-      "@TaticcaM (~6:38 AM ET): AI tech sell pressure not relieved, NASDAQ futures relatively weak vs Dow/S&P, focus on FOMC decision and NVIDIA news",
-      "@funding4trdrs (~7:00 AM ET): Pre-market alerts for ES/NQ after Friday AI selloff from NVDA 10-Q delay and -6k jobs, eyeing Wednesday FOMC and Thursday CPI",
-      "@truemagic68 (~5:50 AM ET): Friday equities downbeat with AI stocks and Nvidia under pressure, oil $93, FOMC Wednesday, opening calls negative",
-      "Reuters (~5:25 AM ET): S&P/Dow futures drift muted, Nasdaq 100 E-minis down 0.33% as investors reassess AI trade before Fed meet",
-      "Market desks (~early AM ET): Brent crude rises ~$1.50 to ~$93 on tanker attacks near Fujairah/Hormuz amid ongoing Iran tensions"
+      "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as recovering Middle East exports outweigh tanker attack concerns, WTI down 1.9% to $81.59, Brent to $89.89",
+      "@zerohedge (~7:00 PM ET): Iran has claimed four tankers struck over several hours on Monday",
+      "@PennyStockInc (~8:08 PM ET): Market Mood Monday close — Tesla fell 10%+ as SpaceX merger talks ended, S&P -1.02%, Nasdaq -1.49%, Nvidia -5%+ after filing delay; Fed two-day meeting begins tomorrow",
+      "@tim54386 (~8:09 PM ET): Asian markets on edge from Wall Street tech selloff — Nasdaq -1.49%, S&P -1.02%, Semiconductor Index -3.96%, Nvidia -5.70%",
+      "@gmc_signals (~8:08 PM ET): Macro pulse shows S&P fell ~1.08% with tech the heaviest weight, VIX 23.42, lean toward growth scare over stagflation"
     ],
     "trump": "none",
-    "watch": "Wednesday Dec 9 FOMC 25bp hike decision, 2027 dots and Warsh presser tone; Thursday Nov CPI; Nvidia/AI headline risks including filing issues; oil/Iran Hormuz tanker attack developments and any deal signals.",
+    "watch": "Tuesday open reaction to Monday's tech-led close and Asian follow-through; start of FOMC two-day meeting; any further NVDA/AI or Iran/Hormuz headlines; LULU and SNPS after close",
     "forSite": []
   }
 }
