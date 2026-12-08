@@ -2,18 +2,18 @@
   "date": "2026-12-07",
   "grok": {
     "date": "2026-12-07",
-    "at": "2026-12-07T21:28:46Z",
-    "pulse": "NQ closed weak (NDX ~-1.6%, SPX ~-1.0%, VIX ~23) on an Nvidia governance/China-chip overhang and AI-capex doubts, with only Iran's 'deal on the table' talk and softer NY Fed inflation expectations offsetting into Wednesday's expected Fed hike.",
-    "bias": "risk-off — NVDA headline risk (2020 China deal, delayed 10-Q, GC testimony), Bloomberg's neocloud capex cut and a ~96% priced 25bp Fed hike outweigh softer inflation expectations",
+    "at": "2026-12-08T01:33:04Z",
+    "pulse": "NQ futures drifting slightly lower overnight (NQ ~-0.03%, ES ~-0.1% near 7,222) after Monday's tech-led drop (Nasdaq -1.49%, S&P -1.02%, SOX ~-4%, NVDA ~-5.7%, TSLA -10%+ on SpaceX merger talks ending) as AI-capex and NVDA overhang plus a priced 25bp Fed hike Wed weigh; only offsets are lower oil (WTI $81.59) and softer inflation expectations.",
+    "bias": "risk-off — AI/semis selling is spilling into Asia (Nikkei -1.4%, KOSPI -1%, Hynix -2.4%) and the market still expects a 25bp hike Wed under Warsh, outweighing a third straight oil decline and Trump's push against hikes",
     "items": [
-      "@unusual_whales (~4:15 PM ET): House releases NVDA GC Tim Teter transcript — 'I don't know what Jensen was thinking' on devices to China; NVDA ~-7% day on 2020 China-deal reports — Bearish NQ",
-      "@zerohedge (~2:55 PM ET): Bloomberg Intelligence slashes neocloud capex ~$0.5T, 2030 Big 3 capacity cut to 9.7GW from 13GW — Bearish NQ",
-      "@FirstSquawk (~3:20 PM ET): UKMTO — LNG tanker struck by unknown projectile outbound in Strait of Hormuz; Araghchi (~3:33 PM) says Iran wants a deal but is ready to fight — Mixed NQ",
-      "Reuters/X News (~4:21 PM ET): NY Fed Nov SCE — 1y inflation expectations 3.5% from 3.9%, 3y 3.2% from 3.3% — Bullish NQ",
-      "@WatcherGuru (~2:01 PM ET): VP Vance says Jensen Huang is not being investigated; AG Blanche also defended NVDA earlier — Mixed NQ"
+      "@FirstSquawk (~7:29 PM ET): Asian equities extend losses after Wall St retreat, Nasdaq underperformed on tech concerns, TSLA slid on end of SpaceX merger talks; KOSPI opens with steep losses on NVDA/AI worries (~7:54 PM) — Bearish NQ",
+      "@newsinvesting (~7:46 PM ET): US futures extend Monday losses on AI-spending concerns and expected Fed hike — NQ -0.03%, ES -0.11% — Bearish NQ",
+      "@FirstSquawk (~7:42 PM ET): Oil falls for a 3rd session as Mideast exports recover, WTI -1.9% to $81.59, Brent -1.9% to $89.89, despite Iran claiming 4 tankers struck (@zerohedge ~7:00 PM) — Mixed NQ",
+      "@FirstSquawk (~7:48 PM ET): Trump signals displeasure over the possibility of a Fed rate hike — Mixed NQ",
+      "@zerohedge (~8:29 PM ET): Meta ends confidentiality pacts for data-center projects (NYT) — Mixed NQ (AI capex scrutiny)"
     ],
-    "trump": "Weekend posts demanding a 'giant' Fed rate cut ('no real inflation'), but the market still prices a ~96% chance of a 25bp hike Wednesday under Warsh; no new market-moving Trump post today.",
-    "watch": "Tue Dec 8: LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Ongoing: NVDA 10-Q/China-deal headlines, Hormuz/Iran tanker incidents.",
+    "trump": "Trump signaled displeasure over a possible Fed hike (~7:48 PM ET) after demanding a 'giant' rate cut earlier (~5:32 PM ET); also said no money for Ukraine, Japan and South Korea if the government shuts down (~7:44 PM ET). Market still prices a 25bp hike Wed.",
+    "watch": "Overnight: Asia chip follow-through (Samsung/Hynix), NVDA headlines (CEO/10-Q/China deal), Iran/Hormuz tanker news. Tue Dec 8: FOMC day 1, LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "Weekend posts demanding a 'giant' Fed rate cut ('no real inflation'), but the market still prices a ~96% chance of a 25bp hike Wednesday under Warsh; no new market-moving Trump post today.",
         "watch": "Tue Dec 8: LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Ongoing: NVDA 10-Q/China-deal headlines, Hormuz/Iran tanker incidents.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-08T01:09:34Z",
+        "pulse": "Nasdaq and S&P closed lower on Monday with NQ lagging on AI/semis and Tesla weakness from merger collapse and NVDA filing issues, ahead of Wednesday's expected 25bp Fed hike, while oil settled lower despite Iran tanker claims.",
+        "bias": "risk-off — AI growth doubts, NVDA/TSLA specific drag, and hawkish Fed pricing outweigh any residual oil geopolitics or non-tech stability",
+        "items": [
+          "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as recovering Middle East exports outweigh tanker attack concerns, WTI down 1.9% to $81.59, Brent to $89.89",
+          "@zerohedge (~7:00 PM ET): Iran has claimed four tankers struck over several hours on Monday",
+          "@PennyStockInc (~8:08 PM ET): Market Mood Monday close — Tesla fell 10%+ as SpaceX merger talks ended, S&P -1.02%, Nasdaq -1.49%, Nvidia -5%+ after filing delay; Fed two-day meeting begins tomorrow",
+          "@tim54386 (~8:09 PM ET): Asian markets on edge from Wall Street tech selloff — Nasdaq -1.49%, S&P -1.02%, Semiconductor Index -3.96%, Nvidia -5.70%",
+          "@gmc_signals (~8:08 PM ET): Macro pulse shows S&P fell ~1.08% with tech the heaviest weight, VIX 23.42, lean toward growth scare over stagflation"
+        ],
+        "trump": "none",
+        "watch": "Tuesday open reaction to Monday's tech-led close and Asian follow-through; start of FOMC two-day meeting; any further NVDA/AI or Iran/Hormuz headlines; LULU and SNPS after close",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-08T01:33:04Z",
+        "pulse": "NQ futures drifting slightly lower overnight (NQ ~-0.03%, ES ~-0.1% near 7,222) after Monday's tech-led drop (Nasdaq -1.49%, S&P -1.02%, SOX ~-4%, NVDA ~-5.7%, TSLA -10%+ on SpaceX merger talks ending) as AI-capex and NVDA overhang plus a priced 25bp Fed hike Wed weigh; only offsets are lower oil (WTI $81.59) and softer inflation expectations.",
+        "bias": "risk-off — AI/semis selling is spilling into Asia (Nikkei -1.4%, KOSPI -1%, Hynix -2.4%) and the market still expects a 25bp hike Wed under Warsh, outweighing a third straight oil decline and Trump's push against hikes",
+        "items": [
+          "@FirstSquawk (~7:29 PM ET): Asian equities extend losses after Wall St retreat, Nasdaq underperformed on tech concerns, TSLA slid on end of SpaceX merger talks; KOSPI opens with steep losses on NVDA/AI worries (~7:54 PM) — Bearish NQ",
+          "@newsinvesting (~7:46 PM ET): US futures extend Monday losses on AI-spending concerns and expected Fed hike — NQ -0.03%, ES -0.11% — Bearish NQ",
+          "@FirstSquawk (~7:42 PM ET): Oil falls for a 3rd session as Mideast exports recover, WTI -1.9% to $81.59, Brent -1.9% to $89.89, despite Iran claiming 4 tankers struck (@zerohedge ~7:00 PM) — Mixed NQ",
+          "@FirstSquawk (~7:48 PM ET): Trump signals displeasure over the possibility of a Fed rate hike — Mixed NQ",
+          "@zerohedge (~8:29 PM ET): Meta ends confidentiality pacts for data-center projects (NYT) — Mixed NQ (AI capex scrutiny)"
+        ],
+        "trump": "Trump signaled displeasure over a possible Fed hike (~7:48 PM ET) after demanding a 'giant' rate cut earlier (~5:32 PM ET); also said no money for Ukraine, Japan and South Korea if the government shuts down (~7:44 PM ET). Market still prices a 25bp hike Wed.",
+        "watch": "Overnight: Asia chip follow-through (Samsung/Hynix), NVDA headlines (CEO/10-Q/China deal), Iran/Hormuz tanker news. Tue Dec 8: FOMC day 1, LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC.",
         "forSite": []
       }
     ]
