@@ -1,17 +1,17 @@
 {
   "date": "2026-12-08",
-  "at": "2026-12-08T12:27:35Z",
-  "pulse": "NQ bouncing ~+0.7% premarket off Monday's AI rout as NVDA/AMD/MU lead a chip rebound, offset by fresh Hormuz tanker-mine headlines (oil +1%) and caution into Wednesday's expected Fed hike.",
-  "bias": "mixed — chips rebounding overnight and Trump defending NVDA, but a 25bp FOMC hike Wed, NVDA 10-Q uncertainty and Hormuz oil risk cap the bounce",
+  "at": "2026-12-08T14:31:48Z",
+  "pulse": "NQ green premarket (+0.4% by 9:15 AM ET) as dip buyers return to NVDA/semis after Monday's -1.5% Nasdaq rout, offset by Bloomberg's 40% neocloud capex forecast cut, fresh Hormuz sanctions and caution into Wednesday's FOMC.",
+  "bias": "mixed — chip bounce and productivity data support the open, but AI-capex doubts, 10Y near 4.99%, Brent ~$90 and a Wed Fed decision cap upside",
   "items": [
-    "Reuters (~6:05 AM ET): US futures edge up as AI names recover — NVDA +1.4% PM after -16% in 4 sessions, AMD +2.6%, INTC +2.2%, MU +1.8%; NQ ~+0.4-0.9% — Bullish NQ",
-    "@FirstSquawk (~6:31 AM ET): Trump slams senators for causing 'damage' to Nvidia, lauds Sen. Cruz for 'pushing back' — Bullish NQ",
-    "@unusual_whales (~6:37 AM ET): Semafor — NVDA racing to file delayed 10-Q by Wed deadline, some board members wary of rushing (@WatcherGuru 9:30 PM ET flagged possible re-delay) — Mixed NQ",
-    "X News (~7:12 AM ET): Iranian state media says 3 tankers hit mines in Strait of Hormuz, Qatar LNG carrier struck; oil ~+1% — Bearish NQ",
-    "Bloomberg Intelligence (~7:23 AM ET): neocloud capex forecast cut 40% to $754.8B for 2027-30 on financing/power/permitting delays — Bearish NQ"
+    "@newsinvesting (~9:30 AM ET): by 9:15 ET ES +0.3%, NQ +0.4%, Dow +0.2% as bargain hunters return to battered AI/semis — Bullish NQ",
+    "@Briefingcom (~9:17 AM ET): buy-the-dip lifting $NVDA and AI names, stronger productivity data, but AI-spend worries and Fed loom — Mixed NQ",
+    "@FirstSquawk (~9:14 AM ET): US Treasury sanctions Iranian-oil shipping network, blocks 2 tankers trying to break Hormuz blockade — Bearish NQ",
+    "Bloomberg Intelligence (~7:23 AM ET): neocloud capex forecast cut 40% to $754.8B (2027-30) on financing, power, permitting delays — Bearish NQ",
+    "@WatcherGuru (~8:03 AM ET): Morgan Stanley CIO Mike Wilson says November marked the start of a new bull market — Bullish NQ"
   ],
-  "trump": "Trump criticized senators for causing 'damage' to Nvidia and praised Sen. Cruz for 'pushing back' on the criticism (via @FirstSquawk ~6:31 AM ET).",
-  "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision (25bp hike expected) + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; Huang before House Intelligence Committee; COST AMC. Ongoing: Iran/Hormuz tanker headlines.",
+  "trump": "Trump admin finalized a rule opening the $15T retirement market to private credit/PE/alternatives (@DeItaone ~9:10 AM ET); no new tariff or Fed remarks this morning.",
+  "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; COST AMC. Ongoing: Iran/Hormuz tanker headlines, 10Y ~5%.",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "Trump criticized senators for causing 'damage' to Nvidia and praised Sen. Cruz for 'pushing back' on the criticism (via @FirstSquawk ~6:31 AM ET).",
       "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision (25bp hike expected) + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; Huang before House Intelligence Committee; COST AMC. Ongoing: Iran/Hormuz tanker headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-08T14:31:48Z",
+      "pulse": "NQ green premarket (+0.4% by 9:15 AM ET) as dip buyers return to NVDA/semis after Monday's -1.5% Nasdaq rout, offset by Bloomberg's 40% neocloud capex forecast cut, fresh Hormuz sanctions and caution into Wednesday's FOMC.",
+      "bias": "mixed — chip bounce and productivity data support the open, but AI-capex doubts, 10Y near 4.99%, Brent ~$90 and a Wed Fed decision cap upside",
+      "items": [
+        "@newsinvesting (~9:30 AM ET): by 9:15 ET ES +0.3%, NQ +0.4%, Dow +0.2% as bargain hunters return to battered AI/semis — Bullish NQ",
+        "@Briefingcom (~9:17 AM ET): buy-the-dip lifting $NVDA and AI names, stronger productivity data, but AI-spend worries and Fed loom — Mixed NQ",
+        "@FirstSquawk (~9:14 AM ET): US Treasury sanctions Iranian-oil shipping network, blocks 2 tankers trying to break Hormuz blockade — Bearish NQ",
+        "Bloomberg Intelligence (~7:23 AM ET): neocloud capex forecast cut 40% to $754.8B (2027-30) on financing, power, permitting delays — Bearish NQ",
+        "@WatcherGuru (~8:03 AM ET): Morgan Stanley CIO Mike Wilson says November marked the start of a new bull market — Bullish NQ"
+      ],
+      "trump": "Trump admin finalized a rule opening the $15T retirement market to private credit/PE/alternatives (@DeItaone ~9:10 AM ET); no new tariff or Fed remarks this morning.",
+      "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; COST AMC. Ongoing: Iran/Hormuz tanker headlines, 10Y ~5%.",
       "forSite": []
     }
   ]
