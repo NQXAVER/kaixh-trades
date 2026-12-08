@@ -1,15 +1,168 @@
 {
-  "at": "2026-12-08T03:04:49Z",
-  "pulse": "NQ and ES futures are holding near Monday's tech-led lower close (S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04) as AI growth doubts, NVDA 10-Q/control overhang and TSLA SpaceX merger collapse persist ahead of Wednesday's expected 25bp FOMC hike, with only lower oil (WTI $81.59, third straight decline) as a mild offset despite Iran tanker claims.",
-  "bias": "risk-off — AI/semis selling and priced-in Fed hike outweigh recovering Mideast oil exports and any residual Trump push against higher rates",
+  "date": "2026-12-07",
+  "at": "2026-12-08T03:32:37Z",
+  "pulse": "NQ futures bounced overnight (NQ +0.5% per @FirstSquawk ~9:33 PM ET) as NVDA spiked on a Semafor report that its finance team aims to file the delayed 10-Q Wednesday, after Monday's tech rout (Nasdaq -1.49%, SOX ~-4%); offsets are that some NVDA directors want another delay and a 25bp Fed hike is still expected Wed.",
+  "bias": "mixed — the NVDA 10-Q relief bid and Asia recovering from its lows are lifting NQ, but the filing could still slip, Goldman's CTA buying estimate collapsed 88%, and Wednesday's expected Fed hike caps the bounce",
   "items": [
-    "@marketsday (~10:03 PM ET): U.S. equities closed lower Monday — S&P 500 -1.02% to 7,222.54, Nasdaq Composite -1.49% to 23,826.04, Dow -0.67% — weighed by broad tech/AI losses ahead of Fed; XLK ~-2.1% on NVDA filing/control scrutiny and weakness in CRWV/MU/SNDK/ALAB",
-    "@newsinvesting (~7:46 PM ET): U.S. stock futures extended Monday’s losses on persistent AI-spending concerns and expected Fed hike — Nasdaq 100 futures -0.03%, S&P 500 futures -0.11%",
-    "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as Mideast exports recover, WTI -1.9% to $81.59, Brent -1.9% to $89.89 despite Iran claims of four tankers struck",
-    "@FirstSquawk (~7:48 PM ET): Trump signals displeasure over the possibility of a Fed rate hike",
-    "@marketsday / desks (~late ET): Cybersecurity (PANW/FTNT) bucked the tech pullback while markets adjust to Nasdaq’s expanded 23-hour trading schedule"
+    "@zerohedge (~9:27 PM ET): Semafor — NVDA finance team expects to file quarterly report Wed; changes could include risk disclosures; NVDA spikes overnight (~9:31 PM) — Bullish NQ",
+    "@WatcherGuru (~9:30 PM ET): NVDA board members consider delaying the quarterly filing again over financial-reporting concerns (Semafor) — Bearish NQ",
+    "@FirstSquawk (~9:33 PM ET): Nasdaq 100 futures rise 0.51% — Bullish NQ",
+    "@LiveSquawk (~9:33 PM ET): China Nov trade surplus $117.5B (est $120.7B), exports +30.2% y/y (est 31.0%), imports +41.8% — Mixed NQ",
+    "@zerohedge (~10:00 PM ET): Goldman's CTA buying estimate for the S&P collapses 88% in one session as hedge funds refuse to 'play offense' — Bearish NQ"
   ],
-  "trump": "Trump signaled displeasure over a possible Fed rate hike (~7:48 PM ET) after earlier calls for a giant cut; markets still price ~95-96% odds of a 25bp hike Wednesday under Chair Warsh.",
-  "watch": "Tue Dec 8 open and any Asia chip follow-through; start of FOMC two-day meeting; LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET decision + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Ongoing: NVDA 10-Q filing (target Wednesday), Iran/Hormuz headlines.",
-  "forSite": []
+  "trump": "Threatened a global troop pullback if Democrats force a shutdown Friday ('Forced to move our troops', via @zerohedge ~9:20 PM ET), after signaling displeasure over a possible Fed hike earlier this evening.",
+  "watch": "Tue Dec 8: FOMC day 1; NVDA 10-Q / board headlines; Iran/Hormuz tanker news; LULU & SNPS AMC. Wed Dec 9: NVDA filing target, FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Fri: government shutdown deadline.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-07T12:00:43Z",
+      "pulse": "Monday Globex shows NQ futures lagging ES after Friday's sharp AI/NVDA-led Nasdaq -2.4% drop, with tech under pressure from filing delays and profitability doubts ahead of Wednesday's expected 25bp FOMC hike, while oil firms near $93 on fresh Iran tanker attacks near Hormuz.",
+      "bias": "mixed — AI/tech liquidation and priced Fed hike weigh on NQ/ES risk appetite, partially offset by oil geopolitical premium and relative strength in non-tech sectors",
+      "items": [
+        "@TaticcaM (~6:38 AM ET): AI tech sell pressure not relieved, NASDAQ futures relatively weak vs Dow/S&P, focus on FOMC decision and NVIDIA news",
+        "@funding4trdrs (~7:00 AM ET): Pre-market alerts for ES/NQ after Friday AI selloff from NVDA 10-Q delay and -6k jobs, eyeing Wednesday FOMC and Thursday CPI",
+        "@truemagic68 (~5:50 AM ET): Friday equities downbeat with AI stocks and Nvidia under pressure, oil $93, FOMC Wednesday, opening calls negative",
+        "Reuters (~5:25 AM ET): S&P/Dow futures drift muted, Nasdaq 100 E-minis down 0.33% as investors reassess AI trade before Fed meet",
+        "Market desks (~early AM ET): Brent crude rises ~$1.50 to ~$93 on tanker attacks near Fujairah/Hormuz amid ongoing Iran tensions"
+      ],
+      "trump": "none",
+      "watch": "Wednesday Dec 9 FOMC 25bp hike decision, 2027 dots and Warsh presser tone; Thursday Nov CPI; Nvidia/AI headline risks including filing issues; oil/Iran Hormuz tanker attack developments and any deal signals.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-07T12:32:46Z",
+      "pulse": "NQ is about -0.8% premarket (QQQ) and lagging ES, which is roughly flat to -0.3%. Semis are the drag: Nvidia's export-compliance review and filing-delay worries hit TSMC and the Taiex (-5%), Citi cut NVDA's target, and TSLA is -8% to -10% after the SpaceX merger talks ended. The offsets are Morgan Stanley's Wilson calling the correction over, the BIS saying the AI selloff is orderly, and heavy call buying into a year-end melt-up.",
+      "bias": "risk-off — NVDA/TSMC semis weakness plus a TSLA -9% gap weigh on NDX weight into Wed FOMC (25bp hike ~95% priced) and Thu CPI; MS bullish call and DOJ clearing Nvidia of criminal wrongdoing are the cushions",
+      "items": [
+        "@WatcherGuru (~7:17 AM ET): $TSLA down 10% to $371 premarket after ending merger talks with SpaceX over valuation (SEC filing, @LiveSquawk ~6:47 AM) — Bearish NQ",
+        "@DeItaone (~6:29 AM ET): Citi cuts NVDA target to $190 from $240; @zerohedge (~6:55 AM) WSJ says Nvidia may have to revise historical financials over Megaspeed dealings; Taiex -5%, TSMC -5% on the NVDA AI-server export review — Bearish NQ",
+        "@DeItaone (~6:03 AM ET): Nasdaq 100 futures extend losses, last down 0.5% (ES, Dow -0.1% at ~4:08 AM per @FirstSquawk) — Bearish NQ",
+        "@DeItaone (~7:09 AM ET): Morgan Stanley's Wilson says the correction has likely ended, most bullish on US stocks since April; BIS (~7:00 AM) sees no disorderly AI selloff — Bullish NQ",
+        "@FirstSquawk (~3:28 AM ET): Iran says Pakistan and Qatar are still mediating with the US, while weekend IRGC tanker strikes near Fujairah keep oil risk elevated — Mixed NQ"
+      ],
+      "trump": "Nothing new overnight. He has been calling for a \"giant\" Fed rate cut ahead of this week's FOMC. @WhiteHouse posted \"No plan to pump the brakes.\" at ~10:15 PM ET Sunday. Separately, Reuters (via @unusual_whales ~2:27 AM) reports Trump Media sent $25M to Blockchain.com after a margin call on its bitcoin-backed loans.",
+      "watch": "Today: 8 AM ET Tucker Carlson interview with Iran FM Araghchi (oil/Iran); 9:30 AM cash open, watch NVDA/TSM/TSLA and the SOXX; Iran tanker/Hormuz headlines. Tue Dec 8 AMC LULU, SNPS. Wed Dec 9 2 PM ET FOMC (25bp hike ~95% priced) + AVGO/ADBE AMC. Thu Dec 10 8:30 AM ET Nov CPI + COST AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-07T14:28:00Z",
+      "pulse": "NQ/Nasdaq futures down ~1% premarket on NVDA/TSLA AI weakness and delayed 10-Q, ES softer ~0.5%, Dow flat as traders eye expected 25bp Fed hike Wednesday amid steady oil on Iran risks.",
+      "bias": "risk-off — tech/AI selloff and priced-in Fed hike weigh on NQ, with limited offsets from non-tech stability and oil premium",
+      "items": [
+        "@tim54386 (~9:28 AM ET): Nasdaq futures -1.1%, S&P -0.42%, NVDA -5.4%, TSLA -8.4% ahead of open with Fed hike expected",
+        "@_DeepHill_ (~9:28 AM ET): Futures S&P -0.5%, Nasdaq 100 -1.2%, Dow flat; ~95% odds Fed hike Wed despite Trump 'giant' cut call",
+        "@RonenTzirin (~9:28 AM ET): NVDA and TSLA dragging futures lower, Fed week starting, Trump demands giant rate cut while market prices hike",
+        "@Frenchie_ (~9:28 AM ET): Wall Street under pressure from NVDA 10-Q delay, TSLA merger end, Fed hike priced, semis lagging",
+        "Reuters (~6:00 AM ET): S&P/Dow futures drift as investors reassess AI trade before Fed meet, Nasdaq down on semis"
+      ],
+      "trump": "Calling for a 'giant' Fed rate cut ahead of Wednesday FOMC, per recent posts and reports.",
+      "watch": "Wednesday FOMC 25bp hike decision and Warsh comments; Thursday CPI; NVDA 10-Q filing and AI chip reaction; oil/Iran Hormuz developments; Broadcom earnings.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-07T14:35:19Z",
+      "pulse": "NQ opened ~-1.3% (Nasdaq 23,882) with NVDA -6.6% on its delayed 10-Q/board probe and TSLA -8% after the SpaceX merger talks collapsed, plus memory names (MU/SNDK) hit by Bernstein's 'memory peak' call; the only offsets are a flat Dow, AG Blanche saying there's no evidence NVDA broke the law, and Morgan Stanley calling a post-FOMC buy-the-dip.",
+      "bias": "risk-off — NVDA governance/export-control overhang (10-Q delay, Taiwan compliance review, TSMC -5%) drags semis and Mag7 into Wednesday's priced-in 25bp hike, with Trump's 'giant cut' call not changing Fed pricing",
+      "items": [
+        "@FirstSquawk (~9:34 AM ET): Nasdaq -1.26% at 23,881.86 after the open, S&P -0.58% at 7,254.97, Dow +0.10% — Bearish NQ",
+        "@DeItaone (~9:32 AM ET): NVDA falls 6.6% at the open after dropping 7.7% last week; Baird cut PT to $154 from $200 (~7:34 AM) — Bearish NQ",
+        "@zerohedge (~8:27 AM ET): TSLA -8% premarket after Tesla and SpaceX terminated merger talks over valuation — Bearish NQ",
+        "@zerohedge (~9:15 AM ET): MU and SNDK plunge as Bernstein calls the memory peak days after Goldman said Buy — Bearish NQ (semis)",
+        "X News (~9:29 AM ET): AG Blanche says no evidence NVDA violated US criminal law; probes target third-party chip smugglers — Mixed NQ"
+      ],
+      "trump": "Trump is demanding a 'giant' Fed rate cut, saying there's no real inflation but deflation and the housing market is 'dead' (X News ~9:14 AM ET), days before an expected 25bp hike; nothing else market-moving from his or the White House account this morning.",
+      "watch": "NVDA/semis follow-through and any 10-Q/board-probe headlines; Wed Dec 9 FOMC (25bp hike to 4.00-4.25% expected, 2 PM ET statement / 2:30 PM presser); Thu CPI 8:30 AM ET; LULU, SNPS AMC Tue Dec 8; ADBE, AVGO AMC Wed Dec 9; COST AMC Thu Dec 10; Iran/Hormuz and Houthi oil headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-07T21:17:00Z",
+      "pulse": "Nasdaq and S&P closed lower on Monday with NQ lagging on AI/semis and Tesla weakness ahead of Wednesday's expected Fed 25bp hike, while oil remains elevated amid Iran tensions.",
+      "bias": "risk-off — AI growth doubts, NVDA/TSLA specific drag, and hawkish Fed pricing outweigh any oil premium or non-tech stability",
+      "items": [
+        "@oobiewpb (~4:16 PM ET): SPX closed 7,222.54 down 1.03%, QQQ 644.16 down 1.57%, broke Friday lows",
+        "@PROPHI_CH (~4:16 PM ET): S&P 7,222.54 -1.02%, Nasdaq 100 26,454 -1.64%, VIX 23.26 +7.34%",
+        "@EncoreEye1 (~4:16 PM ET): SPX down 1.02% at 7,222.54 held 7,200 put wall, VIX to 23.27 on Fed week caution",
+        "@3FinanWolverine (~4:12 PM ET): Nasdaq -1.5% close, TSLA -10.4% on SpaceX talks end, NVDA -5.7% on delayed 10-Q",
+        "@Xpress_24_7 (~4:16 PM ET): WTI crude -0.58% as stocks weakness fuels risk-off pressure on energy"
+      ],
+      "trump": "Trump continues demanding a 'giant' Fed rate cut with no real inflation, but markets price >95% odds of 25bp hike Wednesday.",
+      "watch": "Wednesday FOMC 25bp hike decision and Warsh presser tone; Thursday CPI; NVDA 10-Q filing deadline; oil/Iran Hormuz developments; continued AI/semis reaction.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-07T21:28:46Z",
+      "pulse": "NQ closed weak (NDX ~-1.6%, SPX ~-1.0%, VIX ~23) on an Nvidia governance/China-chip overhang and AI-capex doubts, with only Iran's 'deal on the table' talk and softer NY Fed inflation expectations offsetting into Wednesday's expected Fed hike.",
+      "bias": "risk-off — NVDA headline risk (2020 China deal, delayed 10-Q, GC testimony), Bloomberg's neocloud capex cut and a ~96% priced 25bp Fed hike outweigh softer inflation expectations",
+      "items": [
+        "@unusual_whales (~4:15 PM ET): House releases NVDA GC Tim Teter transcript — 'I don't know what Jensen was thinking' on devices to China; NVDA ~-7% day on 2020 China-deal reports — Bearish NQ",
+        "@zerohedge (~2:55 PM ET): Bloomberg Intelligence slashes neocloud capex ~$0.5T, 2030 Big 3 capacity cut to 9.7GW from 13GW — Bearish NQ",
+        "@FirstSquawk (~3:20 PM ET): UKMTO — LNG tanker struck by unknown projectile outbound in Strait of Hormuz; Araghchi (~3:33 PM) says Iran wants a deal but is ready to fight — Mixed NQ",
+        "Reuters/X News (~4:21 PM ET): NY Fed Nov SCE — 1y inflation expectations 3.5% from 3.9%, 3y 3.2% from 3.3% — Bullish NQ",
+        "@WatcherGuru (~2:01 PM ET): VP Vance says Jensen Huang is not being investigated; AG Blanche also defended NVDA earlier — Mixed NQ"
+      ],
+      "trump": "Weekend posts demanding a 'giant' Fed rate cut ('no real inflation'), but the market still prices a ~96% chance of a 25bp hike Wednesday under Warsh; no new market-moving Trump post today.",
+      "watch": "Tue Dec 8: LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Ongoing: NVDA 10-Q/China-deal headlines, Hormuz/Iran tanker incidents.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-08T01:09:34Z",
+      "pulse": "Nasdaq and S&P closed lower on Monday with NQ lagging on AI/semis and Tesla weakness from merger collapse and NVDA filing issues, ahead of Wednesday's expected 25bp Fed hike, while oil settled lower despite Iran tanker claims.",
+      "bias": "risk-off — AI growth doubts, NVDA/TSLA specific drag, and hawkish Fed pricing outweigh any residual oil geopolitics or non-tech stability",
+      "items": [
+        "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as recovering Middle East exports outweigh tanker attack concerns, WTI down 1.9% to $81.59, Brent to $89.89",
+        "@zerohedge (~7:00 PM ET): Iran has claimed four tankers struck over several hours on Monday",
+        "@PennyStockInc (~8:08 PM ET): Market Mood Monday close — Tesla fell 10%+ as SpaceX merger talks ended, S&P -1.02%, Nasdaq -1.49%, Nvidia -5%+ after filing delay; Fed two-day meeting begins tomorrow",
+        "@tim54386 (~8:09 PM ET): Asian markets on edge from Wall Street tech selloff — Nasdaq -1.49%, S&P -1.02%, Semiconductor Index -3.96%, Nvidia -5.70%",
+        "@gmc_signals (~8:08 PM ET): Macro pulse shows S&P fell ~1.08% with tech the heaviest weight, VIX 23.42, lean toward growth scare over stagflation"
+      ],
+      "trump": "none",
+      "watch": "Tuesday open reaction to Monday's tech-led close and Asian follow-through; start of FOMC two-day meeting; any further NVDA/AI or Iran/Hormuz headlines; LULU and SNPS after close",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-08T01:33:04Z",
+      "pulse": "NQ futures drifting slightly lower overnight (NQ ~-0.03%, ES ~-0.1% near 7,222) after Monday's tech-led drop (Nasdaq -1.49%, S&P -1.02%, SOX ~-4%, NVDA ~-5.7%, TSLA -10%+ on SpaceX merger talks ending) as AI-capex and NVDA overhang plus a priced 25bp Fed hike Wed weigh; only offsets are lower oil (WTI $81.59) and softer inflation expectations.",
+      "bias": "risk-off — AI/semis selling is spilling into Asia (Nikkei -1.4%, KOSPI -1%, Hynix -2.4%) and the market still expects a 25bp hike Wed under Warsh, outweighing a third straight oil decline and Trump's push against hikes",
+      "items": [
+        "@FirstSquawk (~7:29 PM ET): Asian equities extend losses after Wall St retreat, Nasdaq underperformed on tech concerns, TSLA slid on end of SpaceX merger talks; KOSPI opens with steep losses on NVDA/AI worries (~7:54 PM) — Bearish NQ",
+        "@newsinvesting (~7:46 PM ET): US futures extend Monday losses on AI-spending concerns and expected Fed hike — NQ -0.03%, ES -0.11% — Bearish NQ",
+        "@FirstSquawk (~7:42 PM ET): Oil falls for a 3rd session as Mideast exports recover, WTI -1.9% to $81.59, Brent -1.9% to $89.89, despite Iran claiming 4 tankers struck (@zerohedge ~7:00 PM) — Mixed NQ",
+        "@FirstSquawk (~7:48 PM ET): Trump signals displeasure over the possibility of a Fed rate hike — Mixed NQ",
+        "@zerohedge (~8:29 PM ET): Meta ends confidentiality pacts for data-center projects (NYT) — Mixed NQ (AI capex scrutiny)"
+      ],
+      "trump": "Trump signaled displeasure over a possible Fed hike (~7:48 PM ET) after demanding a 'giant' rate cut earlier (~5:32 PM ET); also said no money for Ukraine, Japan and South Korea if the government shuts down (~7:44 PM ET). Market still prices a 25bp hike Wed.",
+      "watch": "Overnight: Asia chip follow-through (Samsung/Hynix), NVDA headlines (CEO/10-Q/China deal), Iran/Hormuz tanker news. Tue Dec 8: FOMC day 1, LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-08T03:04:49Z",
+      "pulse": "NQ and ES futures are holding near Monday's tech-led lower close (S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04) as AI growth doubts, NVDA 10-Q/control overhang and TSLA SpaceX merger collapse persist ahead of Wednesday's expected 25bp FOMC hike, with only lower oil (WTI $81.59, third straight decline) as a mild offset despite Iran tanker claims.",
+      "bias": "risk-off — AI/semis selling and priced-in Fed hike outweigh recovering Mideast oil exports and any residual Trump push against higher rates",
+      "items": [
+        "@marketsday (~10:03 PM ET): U.S. equities closed lower Monday — S&P 500 -1.02% to 7,222.54, Nasdaq Composite -1.49% to 23,826.04, Dow -0.67% — weighed by broad tech/AI losses ahead of Fed; XLK ~-2.1% on NVDA filing/control scrutiny and weakness in CRWV/MU/SNDK/ALAB",
+        "@newsinvesting (~7:46 PM ET): U.S. stock futures extended Monday’s losses on persistent AI-spending concerns and expected Fed hike — Nasdaq 100 futures -0.03%, S&P 500 futures -0.11%",
+        "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as Mideast exports recover, WTI -1.9% to $81.59, Brent -1.9% to $89.89 despite Iran claims of four tankers struck",
+        "@FirstSquawk (~7:48 PM ET): Trump signals displeasure over the possibility of a Fed rate hike",
+        "@marketsday / desks (~late ET): Cybersecurity (PANW/FTNT) bucked the tech pullback while markets adjust to Nasdaq’s expanded 23-hour trading schedule"
+      ],
+      "trump": "Trump signaled displeasure over a possible Fed rate hike (~7:48 PM ET) after earlier calls for a giant cut; markets still price ~95-96% odds of a 25bp hike Wednesday under Chair Warsh.",
+      "watch": "Tue Dec 8 open and any Asia chip follow-through; start of FOMC two-day meeting; LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET decision + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Ongoing: NVDA 10-Q filing (target Wednesday), Iran/Hormuz headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-08T03:32:37Z",
+      "pulse": "NQ futures bounced overnight (NQ +0.5% per @FirstSquawk ~9:33 PM ET) as NVDA spiked on a Semafor report that its finance team aims to file the delayed 10-Q Wednesday, after Monday's tech rout (Nasdaq -1.49%, SOX ~-4%); offsets are that some NVDA directors want another delay and a 25bp Fed hike is still expected Wed.",
+      "bias": "mixed — the NVDA 10-Q relief bid and Asia recovering from its lows are lifting NQ, but the filing could still slip, Goldman's CTA buying estimate collapsed 88%, and Wednesday's expected Fed hike caps the bounce",
+      "items": [
+        "@zerohedge (~9:27 PM ET): Semafor — NVDA finance team expects to file quarterly report Wed; changes could include risk disclosures; NVDA spikes overnight (~9:31 PM) — Bullish NQ",
+        "@WatcherGuru (~9:30 PM ET): NVDA board members consider delaying the quarterly filing again over financial-reporting concerns (Semafor) — Bearish NQ",
+        "@FirstSquawk (~9:33 PM ET): Nasdaq 100 futures rise 0.51% — Bullish NQ",
+        "@LiveSquawk (~9:33 PM ET): China Nov trade surplus $117.5B (est $120.7B), exports +30.2% y/y (est 31.0%), imports +41.8% — Mixed NQ",
+        "@zerohedge (~10:00 PM ET): Goldman's CTA buying estimate for the S&P collapses 88% in one session as hedge funds refuse to 'play offense' — Bearish NQ"
+      ],
+      "trump": "Threatened a global troop pullback if Democrats force a shutdown Friday ('Forced to move our troops', via @zerohedge ~9:20 PM ET), after signaling displeasure over a possible Fed hike earlier this evening.",
+      "watch": "Tue Dec 8: FOMC day 1; NVDA 10-Q / board headlines; Iran/Hormuz tanker news; LULU & SNPS AMC. Wed Dec 9: NVDA filing target, FOMC 2:00 PM ET + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET, COST AMC. Fri: government shutdown deadline.",
+      "forSite": []
+    }
+  ]
 }
