@@ -1,18 +1,18 @@
 {
   "date": "2026-12-08",
   "grok": {
-    "at": "2026-12-08T12:01:21Z",
-    "pulse": "NQ and ES futures rebounding premarket (NQ ~+0.7-0.8%, ES ~+0.4%) on AI/NVDA dip-buying after Monday's tech rout, as FOMC begins its two-day meeting with a 25bp hike priced for Wednesday amid persistent Iran/Hormuz oil risks.",
-    "bias": "mixed — AI recovery bid and lower oil supporting futures bounce, but hawkish Fed pricing, NVDA filing overhang, and geopolitical tanker risks keep conviction limited",
+    "at": "2026-12-08T14:37:18Z",
+    "pulse": "NQ and ES futures green (NQ ~+0.6-0.8%, ES ~+0.4%) on AI/NVDA dip-buying after Monday's rout as FOMC two-day meeting begins with ~95-98% odds of 25bp hike Wednesday, while oil firm on Hormuz/Iran headlines.",
+    "bias": "mixed — AI recovery and futures bounce lean risk-on into the open, but hawkish Fed pricing, NVDA filing uncertainty and persistent Iran oil risks limit conviction",
     "items": [
-      "@Trueballer37 (~3:55 AM ET): Futures green (NQ +0.8%, ES +0.4%) on dip-buying after two days of AI-led selling; NVDA rebounds ~2%",
-      "@traderkim71 (~5:15 AM ET): Tuesday morning briefing — US index futures rebounding, Nasdaq-100 +0.77%, S&P +0.37%; 10Y ~5.00-5.01%, WTI ~$82, FOMC day 1 with ~95% hike odds",
-      "@TheLongView_R (~7:00 AM ET): Premarket AI infrastructure and semis higher — NVDA +2.16%, AMD +2.87%, QQQ +0.68%, SPY +0.45%; TSLA still -1.8%",
-      "@algoswamp (~7:00 AM ET): NVDA up ~1.4% premarket after >16% loss over last four sessions; S&P futures +0.30%, Nasdaq +0.44% ahead of Fed",
-      "Bessent / desks (~early AM ET): Treasury Sec flags Iran oil revenue could reach zero by end of December; Iran signals Hormuz diplomacy openness but readiness to fight"
+      "@Trueballer37 (~3:55 AM ET): Futures green (NQ +0.8%, ES +0.4%) on dip-buying after AI-led selling; NVDA rebounds ~2%",
+      "@gonzo719 (~8:22 AM ET): NQ +0.6% as AI bounces, Fed decision tomorrow, oil up on Hormuz",
+      "Reuters (~5:06 AM ET): Futures up Dow 0.12%, S&P 0.30%, Nasdaq 0.44%; NVDA +1.4% PM after -16% in 4 sessions ahead of Fed",
+      "Benzinga/Bessent (~early AM ET): Bessent flags Iran oil revenue to zero by month-end; Iran signals Hormuz offer",
+      "@foxburg12 (~8:46 AM ET): Premarket ES +0.4%, NQ +0.7%; NVDA +1.6%, WTI $82.3 (+1%), 10Y 5.00%, Fed 25bp ~95% priced"
     ],
     "trump": "none",
-    "watch": "Today: cash open reaction to futures bounce and AI recovery; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET decision + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu: CPI 8:30 AM ET. Ongoing: NVDA 10-Q filing and Iran/Hormuz headlines.",
+    "watch": "Cash open reaction to AI bounce; FOMC day 1. Wed: FOMC decision 2PM ET + Warsh presser, NVDA 10-Q, AVGO/ADBE. Thu: CPI. Ongoing Hormuz/Iran oil and 10Y ~5%.",
     "forSite": []
   }
 }
