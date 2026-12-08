@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-08T14:37:18Z",
-  "pulse": "NQ and ES futures green (NQ ~+0.6-0.8%, ES ~+0.4%) on AI/NVDA dip-buying after Monday's rout as FOMC two-day meeting begins with ~95-98% odds of 25bp hike Wednesday, while oil firm on Hormuz/Iran headlines.",
-  "bias": "mixed — AI recovery and futures bounce lean risk-on into the open, but hawkish Fed pricing, NVDA filing uncertainty and persistent Iran oil risks limit conviction",
+  "at": "2026-12-08T21:22:00Z",
+  "pulse": "US indices closed higher (Dow +0.6%, S&P +0.5%, Nasdaq +0.8%) on large-tech and AI software/security rebound after Monday's selloff, as FOMC two-day meeting begins with 25bp hike fully priced and oil firm near $82 on Iran/Hormuz risks.",
+  "bias": "mixed — cash session risk-on from AI software rotation and index bounce, but weak semis, 10Y ~5%, FOMC dots risk and Iran oil geopolitics keep conviction limited",
   "items": [
-    "@Trueballer37 (~3:55 AM ET): Futures green (NQ +0.8%, ES +0.4%) on dip-buying after AI-led selling; NVDA rebounds ~2%",
-    "@gonzo719 (~8:22 AM ET): NQ +0.6% as AI bounces, Fed decision tomorrow, oil up on Hormuz",
-    "Reuters (~5:06 AM ET): Futures up Dow 0.12%, S&P 0.30%, Nasdaq 0.44%; NVDA +1.4% PM after -16% in 4 sessions ahead of Fed",
-    "Benzinga/Bessent (~early AM ET): Bessent flags Iran oil revenue to zero by month-end; Iran signals Hormuz offer",
-    "@foxburg12 (~8:46 AM ET): Premarket ES +0.4%, NQ +0.7%; NVDA +1.6%, WTI $82.3 (+1%), 10Y 5.00%, Fed 25bp ~95% priced"
+    "@observer_zero_ (~4:21 PM ET): Indices rebound Dow +0.6% S&P +0.5% Nasdaq +0.8% led by large tech; semis lag, FOMC not yet out",
+    "@ohheyyang (~4:21 PM ET): MSFT +4.1% on Bloomberg AI model limits news, outran the tape; Fed decision Wednesday",
+    "@ymkh0314 (~4:20 PM ET): Software/security led (FTNT +9%, DDOG +8%, MSFT +4%); SOX -0.65% continuing fall, VIX 21.7, 10Y ~5%",
+    "Scott Bessent (earlier): Iran will lose ALL oil income by end of month for first time in 47 years under Trump; score USA 2B barrels vs Iran zero",
+    "Trump/Truth Social (today): Defended Nvidia as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang"
   ],
-  "trump": "none",
-  "watch": "Cash open reaction to AI bounce; FOMC day 1. Wed: FOMC decision 2PM ET + Warsh presser, NVDA 10-Q, AVGO/ADBE. Thu: CPI. Ongoing Hormuz/Iran oil and 10Y ~5%.",
+  "trump": "Defended Nvidia on Truth Social calling it (was!) the most important company in the world while supporting Sen. Cruz against critics of Huang; previously intervened to reinstate Huang as CEO.",
+  "watch": "Wed 2PM ET FOMC decision + Warsh presser and 2027 dots; NVDA delayed 10-Q filing; oil/Iran Hormuz and Bessent zero-revenue claim; Thu CPI. Watch semis vs AI software rotation.",
   "forSite": []
 }
