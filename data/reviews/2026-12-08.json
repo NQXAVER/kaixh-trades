@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "entryUrl": "https://app.notion.com/43060e8f5c45805f8ce6c585ecdd2a47",
+  "summary": "Today was a red NY day, and the loss came from how you managed the trade, not from your read. You woke up at 10:00, filed the Discord check-in late, then shorted NQ at about 10:58 AM from 26,558 off the 5min/OTE rejection and the bearish SMT. Price went your way to about 26,485, roughly 1.3R in profit. Then momentum died, which is exactly the condition where you'd told yourself 'BE or TP'. You didn't move the stop. Price rejected the lows, came back up through 26,613.25 and stopped you out for -$333. Bias, level and stop placement were fine. Ignoring your own management rule turned a breakeven-or-better trade into a full loss.",
+  "trade": "Short · NY-AM (entry ~10:58 AM) · XFA · Loss (-$333). Entry 26,558.00, stop 26,613.25 (55.25 pts, above the SMT / 5min OTE high), target 26,349.00 (PDL, 3.78R). Max favorable ~26,485 (~1.3R) before price reversed into the stop.",
+  "rule": "Wednesday: file the Discord morning check-in by 9:15 AM, so set the alarm for 8:30. In the trade, if price reaches 1R and then a 1min close shows momentum is gone (you write 'BE or TP'), move the stop to breakeven within that candle. No 'having faith'. One trade, then you're done.",
+  "screenshots": [
+    {
+      "label": "Execution 1 · 1min ES/NQ (11:06 AM)",
+      "feedback": "Short box from 26,558.00, stop 26,613.25, target 26,349.00 (just under PD-L at ~26,373), which is 55.25 pts of risk for 209 pts and matches your 3.78 RR. The stop sits above the pink SMT lower high and the 0.618 retrace of the leg from the ~26,668 high, so it is protected. The entry candle is around 10:58 AM, well after 10:00. That's a late-morning entry after the main 10:00 move had already run from the 10:00 high down to NYAM.L. At 11:06 NQ is 26,495 and sitting right on NYAM.L, while ES is tapping its own NYAM.L at 7,213. That was the decision point. Both indices were on a support level after a fast leg, and that's where 'BE or TP' should have turned into an action."
+    }
+  ],
+  "good": [
+    "Directional read and level were right. You shorted the OTE / 5min retrace with a bearish SMT, in line with 'shorts to PDL' from pre-market.",
+    "The stop was above the SMT high that formed the setup, not inside the range. Placement was correct.",
+    "You entered after 10:00, not before, which was Monday's main failure.",
+    "The risk was $333, a defined single-trade loss with no revenge entry afterward in Notion.",
+    "Your TALK is honest: 'i just dont listen or change when price tells me it wont continue' is the exact problem."
+  ],
+  "fix": [
+    "You set a management rule ('BE or TP') and then overrode it with 'faith'. A trade at ~1.3R that ends as a full 1R loss is a 2.3R swing given back.",
+    "When NQ and ES both sit on NYAM.L after a fast leg, that is not the moment to hope for PDL. Either take partials there or move the stop to BE.",
+    "You woke up at 10:00 and Discord logged a 'Skipped morning check-in' warning at 9:30. The check-in was filed late at 10:04 with 'i woke up late' as the plan. One more skip and it starts counting strikes.",
+    "You had no real pre-market. You checked charts on your phone right at the open and traded ~an hour later. Without your levels marked before 9:30, a late-morning entry is a lower-quality trade.",
+    "Pre-market says you'd have shorted higher 'on the copy accs' if you'd risked properly. Don't let that regret push you toward bigger size or copying onto more accounts tomorrow."
+  ],
+  "questions": [
+    {
+      "q": "You wrote 'i said BE or TP' and then kept the original stop because you 'had faith on us going lower'. What did you see on the chart at ~26,485 that justified faith over the rule you'd already set?"
+    },
+    {
+      "q": "Both NQ and ES were sitting on NYAM.L in your 11:06 screenshot. If you'd been looking at someone else's chart with that picture, would you have told them to hold for PDL or protect the trade?"
+    },
+    {
+      "q": "You woke up at 10:00 and still traded within the hour. Was this a planned A setup, or a trade to make up for the move you missed on the copy accounts?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "No check-in by 9:30. SYNDICATOR posted 'Skipped morning check-in' (warning, strikes 0/3) at 9:30 AM ET. Late check-in filed at 10:04 AM ET. Charts opened: '10am'. Streak: 2 days.",
+    "plan": "Psychological plan: 'i woke up late'. There was no actual plan, though Notion pre-market says 'shorts to PDL', which matches the short you took.",
+    "risk": "Risk/account screenshot (phone, balance ~ $54,371) posted at 10:04 AM ET and confirmed by the bot ('morning check-in for 2026-12-08 is complete').",
+    "eod": "End of Day prompt posted at 11:00 AM ET. Not submitted as of ~4:30 PM ET (deadline 12:00 AM ET).",
+    "match": "Partly. The late check-in matches Notion's 'woke up at 10am'. With no End of Day card yet, there's nothing to compare against the -$333 loss. No chat with Bibz today.",
+    "journalChannel": "Nothing posted in the xavier Journal today. The latest post is from Dec 7 at 9:59 AM."
+  },
+  "reviewedAt": "2026-12-08T21:12:45.364Z"
+}
