@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:03:24Z",
+  "updatedAt": "2026-12-08T11:00:24Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f8be352ab8451",
+      "headline": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+      "publishedAt": "2026-12-08T09:15:00Z",
+      "time": "Tue 4:15 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f4719bda28a81",
       "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
       "source": "CNBC",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "f382e1d727844",
-      "headline": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-      "publishedAt": "2026-12-06T13:40:49Z",
-      "time": "Sun 8:40 AM",
-      "section": "war",
+      "id": "f42f50f17dda6",
+      "headline": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "publishedAt": "2026-12-08T10:00:01Z",
+      "time": "Tue 5:00 AM",
+      "section": "fed",
       "impact": "High",
-      "lean": "risk-off",
+      "lean": null,
       "auto": true
     },
     {
@@ -356,6 +368,18 @@
       "time": "Fri 8:25 AM",
       "section": "fed",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0532b71f0540",
+      "headline": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "publishedAt": "2026-12-08T09:26:48Z",
+      "time": "Tue 4:26 AM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -552,6 +576,18 @@
       "auto": true
     },
     {
+      "id": "fc68d4ea4005d",
+      "headline": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html",
+      "publishedAt": "2026-12-08T10:30:00Z",
+      "time": "Tue 5:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f8d7434427092",
       "headline": "Qatar LNG Squeeze to Extend into 2029",
       "source": "OilPrice",
@@ -606,18 +642,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html",
       "publishedAt": "2026-12-07T16:30:00Z",
       "time": "Mon 11:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f96afbcc358c9",
-      "headline": "The Oil Lesson Warren Buffett Wrote in 1979",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Lesson-Warren-Buffett-Wrote-in-1979.html",
-      "publishedAt": "2026-12-07T16:00:00Z",
-      "time": "Mon 11:00 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
