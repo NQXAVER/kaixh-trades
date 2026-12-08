@@ -1,22 +1,26 @@
 {
   "date": "2026-12-08",
-  "at": "2026-12-08T14:31:48Z",
+  "at": "2026-12-08T21:30:34Z",
   "items": [
     {
       "ticker": "LULU",
       "company": "lululemon (LULU)",
       "date": "2026-12-08",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q3 results Tue Dec 8 AMC, call 4:30 PM ET; consumer read in NDX."
+      "status": "reported",
+      "reaction": "-5% AH",
+      "sentiment": "Bearish",
+      "why": "Q3 EPS $1.74 vs ~99c est (incl ~$0.56 tariff refunds), rev $2.34B (-9% y/y) vs ~$2.31B est; comps ex-FX -14% (Americas -19%); FY EPS guide cut to $9.34-9.59; exiting footwear."
     },
     {
       "ticker": "SNPS",
       "company": "Synopsys (SNPS)",
       "date": "2026-12-08",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Results Tue Dec 8 AMC, call 5:00 PM ET; chip-design/semis read."
+      "status": "reported",
+      "reaction": "+6-8% AH",
+      "sentiment": "Bullish",
+      "why": "Q4 rev $2.61B (+16% y/y) vs ~$2.56B est, adj EPS $4.42 vs ~$4.12 est; record ~$14B backlog (+$3B q/q); Q1 guide EPS $5.24-5.30 vs $4.47 est, rev $2.83-2.88B vs $2.64B est."
     },
     {
       "ticker": "ADBE",

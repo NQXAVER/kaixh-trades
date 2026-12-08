@@ -2,18 +2,18 @@
   "date": "2026-12-08",
   "grok": {
     "date": "2026-12-08",
-    "at": "2026-12-08T14:31:48Z",
-    "pulse": "NQ green premarket (+0.4% by 9:15 AM ET) as dip buyers return to NVDA/semis after Monday's -1.5% Nasdaq rout, offset by Bloomberg's 40% neocloud capex forecast cut, fresh Hormuz sanctions and caution into Wednesday's FOMC.",
-    "bias": "mixed — chip bounce and productivity data support the open, but AI-capex doubts, 10Y near 4.99%, Brent ~$90 and a Wed Fed decision cap upside",
+    "at": "2026-12-08T21:30:34Z",
+    "pulse": "NQ firmed into the cash close (NDX +0.9%, Comp +0.86% to 24,032, S&P +0.5%) on a software/cyber bounce (MSFT +4%, FTNT +9.6%) while SOX slipped -0.65% and breadth stayed weak, with SNPS +6-8% AH on a big guide and LULU -5% AH as a minor drag into Wed's FOMC hike.",
+    "bias": "mixed — tech-led relief rally, VIX -7% to ~21.6 and a strong SNPS guide lean risk-on, but semis lagging on the NVDA/Megaspeed export case, 10Y at 5.00% and a fully priced 25bp hike plus dots/CPI risk cap conviction",
     "items": [
-      "@newsinvesting (~9:30 AM ET): by 9:15 ET ES +0.3%, NQ +0.4%, Dow +0.2% as bargain hunters return to battered AI/semis — Bullish NQ",
-      "@Briefingcom (~9:17 AM ET): buy-the-dip lifting $NVDA and AI names, stronger productivity data, but AI-spend worries and Fed loom — Mixed NQ",
-      "@FirstSquawk (~9:14 AM ET): US Treasury sanctions Iranian-oil shipping network, blocks 2 tankers trying to break Hormuz blockade — Bearish NQ",
-      "Bloomberg Intelligence (~7:23 AM ET): neocloud capex forecast cut 40% to $754.8B (2027-30) on financing, power, permitting delays — Bearish NQ",
-      "@WatcherGuru (~8:03 AM ET): Morgan Stanley CIO Mike Wilson says November marked the start of a new bull market — Bullish NQ"
+      "@FirstSquawk (~4:02 PM ET): Nasdaq unofficially +0.86% to 24,032, S&P +0.52% to 7,260, Dow +0.66% — Bullish NQ",
+      "@ChipThesis (~4:25 PM ET): SOX -0.65%; NVDA -0.8%, AMD -2.3%, MU -1.9%, TSM -0.9%, AVGO +0.6% — money rotated chips to software — Mixed NQ",
+      "@LiveSquawk (~4:08 PM ET): $SNPS Q4 rev $2.61B +16% y/y, adj EPS $4.42; Q1 guide EPS $5.24-5.30 (est $4.47), rev $2.83-2.88B (est $2.64B); stock ~+6-8% AH — Bullish NQ",
+      "@LiveSquawk (~4:07 PM ET): $LULU Q3 EPS $1.74 (est 99c, incl ~$0.56 tariff refunds), comps ex-FX -14% (Americas -19%), FY EPS guide cut to $9.34-9.59; ~-5% AH — Bearish NQ",
+      "@FirstSquawk (~3:21 PM ET): Sen. Warren expects 3 chip export-control measures to ride the must-pass defense bill after the NVDA scandal — Bearish NQ"
     ],
-    "trump": "Trump admin finalized a rule opening the $15T retirement market to private credit/PE/alternatives (@DeItaone ~9:10 AM ET); no new tariff or Fed remarks this morning.",
-    "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; COST AMC. Ongoing: Iran/Hormuz tanker headlines, 10Y ~5%.",
+    "trump": "No new market-moving Trump post this afternoon; earlier today he defended Nvidia on Truth Social as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang.",
+    "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM presser/dots; Wed AMC AVGO and ADBE (calls 5:00 PM ET); NVDA delayed 10-Q; Thu 8:30 AM ET CPI, Thu AMC COST; oil/Iran-Hormuz headlines.",
     "forSite": [],
     "reports": [
       {
@@ -59,6 +59,51 @@
         ],
         "trump": "Trump admin finalized a rule opening the $15T retirement market to private credit/PE/alternatives (@DeItaone ~9:10 AM ET); no new tariff or Fed remarks this morning.",
         "watch": "Today: 9:30 AM ET cash open — does the chip bounce hold; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: NVDA 10-Q deadline; FOMC 2:00 PM ET decision + presser 2:30 PM ET; AVGO & ADBE AMC. Thu Dec 10: CPI 8:30 AM ET; COST AMC. Ongoing: Iran/Hormuz tanker headlines, 10Y ~5%.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-08T14:37:18Z",
+        "pulse": "NQ and ES futures green (NQ ~+0.6-0.8%, ES ~+0.4%) on AI/NVDA dip-buying after Monday's rout as FOMC two-day meeting begins with ~95-98% odds of 25bp hike Wednesday, while oil firm on Hormuz/Iran headlines.",
+        "bias": "mixed — AI recovery and futures bounce lean risk-on into the open, but hawkish Fed pricing, NVDA filing uncertainty and persistent Iran oil risks limit conviction",
+        "items": [
+          "@Trueballer37 (~3:55 AM ET): Futures green (NQ +0.8%, ES +0.4%) on dip-buying after AI-led selling; NVDA rebounds ~2%",
+          "@gonzo719 (~8:22 AM ET): NQ +0.6% as AI bounces, Fed decision tomorrow, oil up on Hormuz",
+          "Reuters (~5:06 AM ET): Futures up Dow 0.12%, S&P 0.30%, Nasdaq 0.44%; NVDA +1.4% PM after -16% in 4 sessions ahead of Fed",
+          "Benzinga/Bessent (~early AM ET): Bessent flags Iran oil revenue to zero by month-end; Iran signals Hormuz offer",
+          "@foxburg12 (~8:46 AM ET): Premarket ES +0.4%, NQ +0.7%; NVDA +1.6%, WTI $82.3 (+1%), 10Y 5.00%, Fed 25bp ~95% priced"
+        ],
+        "trump": "none",
+        "watch": "Cash open reaction to AI bounce; FOMC day 1. Wed: FOMC decision 2PM ET + Warsh presser, NVDA 10-Q, AVGO/ADBE. Thu: CPI. Ongoing Hormuz/Iran oil and 10Y ~5%.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-08T21:22:00Z",
+        "pulse": "US indices closed higher (Dow +0.6%, S&P +0.5%, Nasdaq +0.8%) on large-tech and AI software/security rebound after Monday's selloff, as FOMC two-day meeting begins with 25bp hike fully priced and oil firm near $82 on Iran/Hormuz risks.",
+        "bias": "mixed — cash session risk-on from AI software rotation and index bounce, but weak semis, 10Y ~5%, FOMC dots risk and Iran oil geopolitics keep conviction limited",
+        "items": [
+          "@observer_zero_ (~4:21 PM ET): Indices rebound Dow +0.6% S&P +0.5% Nasdaq +0.8% led by large tech; semis lag, FOMC not yet out",
+          "@ohheyyang (~4:21 PM ET): MSFT +4.1% on Bloomberg AI model limits news, outran the tape; Fed decision Wednesday",
+          "@ymkh0314 (~4:20 PM ET): Software/security led (FTNT +9%, DDOG +8%, MSFT +4%); SOX -0.65% continuing fall, VIX 21.7, 10Y ~5%",
+          "Scott Bessent (earlier): Iran will lose ALL oil income by end of month for first time in 47 years under Trump; score USA 2B barrels vs Iran zero",
+          "Trump/Truth Social (today): Defended Nvidia as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang"
+        ],
+        "trump": "Defended Nvidia on Truth Social calling it (was!) the most important company in the world while supporting Sen. Cruz against critics of Huang; previously intervened to reinstate Huang as CEO.",
+        "watch": "Wed 2PM ET FOMC decision + Warsh presser and 2027 dots; NVDA delayed 10-Q filing; oil/Iran Hormuz and Bessent zero-revenue claim; Thu CPI. Watch semis vs AI software rotation.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-08T21:30:34Z",
+        "pulse": "NQ firmed into the cash close (NDX +0.9%, Comp +0.86% to 24,032, S&P +0.5%) on a software/cyber bounce (MSFT +4%, FTNT +9.6%) while SOX slipped -0.65% and breadth stayed weak, with SNPS +6-8% AH on a big guide and LULU -5% AH as a minor drag into Wed's FOMC hike.",
+        "bias": "mixed — tech-led relief rally, VIX -7% to ~21.6 and a strong SNPS guide lean risk-on, but semis lagging on the NVDA/Megaspeed export case, 10Y at 5.00% and a fully priced 25bp hike plus dots/CPI risk cap conviction",
+        "items": [
+          "@FirstSquawk (~4:02 PM ET): Nasdaq unofficially +0.86% to 24,032, S&P +0.52% to 7,260, Dow +0.66% — Bullish NQ",
+          "@ChipThesis (~4:25 PM ET): SOX -0.65%; NVDA -0.8%, AMD -2.3%, MU -1.9%, TSM -0.9%, AVGO +0.6% — money rotated chips to software — Mixed NQ",
+          "@LiveSquawk (~4:08 PM ET): $SNPS Q4 rev $2.61B +16% y/y, adj EPS $4.42; Q1 guide EPS $5.24-5.30 (est $4.47), rev $2.83-2.88B (est $2.64B); stock ~+6-8% AH — Bullish NQ",
+          "@LiveSquawk (~4:07 PM ET): $LULU Q3 EPS $1.74 (est 99c, incl ~$0.56 tariff refunds), comps ex-FX -14% (Americas -19%), FY EPS guide cut to $9.34-9.59; ~-5% AH — Bearish NQ",
+          "@FirstSquawk (~3:21 PM ET): Sen. Warren expects 3 chip export-control measures to ride the must-pass defense bill after the NVDA scandal — Bearish NQ"
+        ],
+        "trump": "No new market-moving Trump post this afternoon; earlier today he defended Nvidia on Truth Social as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang.",
+        "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM presser/dots; Wed AMC AVGO and ADBE (calls 5:00 PM ET); NVDA delayed 10-Q; Thu 8:30 AM ET CPI, Thu AMC COST; oil/Iran-Hormuz headlines.",
         "forSite": []
       }
     ]
