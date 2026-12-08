@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "grok": {
-    "at": "2026-12-08T01:09:34Z",
-    "pulse": "Nasdaq and S&P closed lower on Monday with NQ lagging on AI/semis and Tesla weakness from merger collapse and NVDA filing issues, ahead of Wednesday's expected 25bp Fed hike, while oil settled lower despite Iran tanker claims.",
-    "bias": "risk-off — AI growth doubts, NVDA/TSLA specific drag, and hawkish Fed pricing outweigh any residual oil geopolitics or non-tech stability",
+    "at": "2026-12-08T12:01:21Z",
+    "pulse": "NQ and ES futures rebounding premarket (NQ ~+0.7-0.8%, ES ~+0.4%) on AI/NVDA dip-buying after Monday's tech rout, as FOMC begins its two-day meeting with a 25bp hike priced for Wednesday amid persistent Iran/Hormuz oil risks.",
+    "bias": "mixed — AI recovery bid and lower oil supporting futures bounce, but hawkish Fed pricing, NVDA filing overhang, and geopolitical tanker risks keep conviction limited",
     "items": [
-      "@FirstSquawk (~7:42 PM ET): Oil falls for a third straight session as recovering Middle East exports outweigh tanker attack concerns, WTI down 1.9% to $81.59, Brent to $89.89",
-      "@zerohedge (~7:00 PM ET): Iran has claimed four tankers struck over several hours on Monday",
-      "@PennyStockInc (~8:08 PM ET): Market Mood Monday close — Tesla fell 10%+ as SpaceX merger talks ended, S&P -1.02%, Nasdaq -1.49%, Nvidia -5%+ after filing delay; Fed two-day meeting begins tomorrow",
-      "@tim54386 (~8:09 PM ET): Asian markets on edge from Wall Street tech selloff — Nasdaq -1.49%, S&P -1.02%, Semiconductor Index -3.96%, Nvidia -5.70%",
-      "@gmc_signals (~8:08 PM ET): Macro pulse shows S&P fell ~1.08% with tech the heaviest weight, VIX 23.42, lean toward growth scare over stagflation"
+      "@Trueballer37 (~3:55 AM ET): Futures green (NQ +0.8%, ES +0.4%) on dip-buying after two days of AI-led selling; NVDA rebounds ~2%",
+      "@traderkim71 (~5:15 AM ET): Tuesday morning briefing — US index futures rebounding, Nasdaq-100 +0.77%, S&P +0.37%; 10Y ~5.00-5.01%, WTI ~$82, FOMC day 1 with ~95% hike odds",
+      "@TheLongView_R (~7:00 AM ET): Premarket AI infrastructure and semis higher — NVDA +2.16%, AMD +2.87%, QQQ +0.68%, SPY +0.45%; TSLA still -1.8%",
+      "@algoswamp (~7:00 AM ET): NVDA up ~1.4% premarket after >16% loss over last four sessions; S&P futures +0.30%, Nasdaq +0.44% ahead of Fed",
+      "Bessent / desks (~early AM ET): Treasury Sec flags Iran oil revenue could reach zero by end of December; Iran signals Hormuz diplomacy openness but readiness to fight"
     ],
     "trump": "none",
-    "watch": "Tuesday open reaction to Monday's tech-led close and Asian follow-through; start of FOMC two-day meeting; any further NVDA/AI or Iran/Hormuz headlines; LULU and SNPS after close",
+    "watch": "Today: cash open reaction to futures bounce and AI recovery; FOMC day 1; LULU & SNPS AMC. Wed Dec 9: FOMC 2:00 PM ET decision + Warsh presser 2:30 PM ET, AVGO & ADBE AMC. Thu: CPI 8:30 AM ET. Ongoing: NVDA 10-Q filing and Iran/Hormuz headlines.",
     "forSite": []
   }
 }
