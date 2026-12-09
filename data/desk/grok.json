@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "at": "2026-12-09T14:32:51Z",
+  "at": "2026-12-09T21:08:00Z",
   "pulse": "NQ opened soft (Nasdaq Comp -0.44% at 23,920 at 9:31 ET) into a 2 PM ET FOMC with a 25bp hike priced, with NVDA's 10-Q deadline as the AI overhang; a ~2-4% premarket NVDA bounce and flat overnight futures cushion the downside.",
   "bias": "mixed — hawkish Fed hike risk and NVDA filing overhang lean bearish, but futures recovered off premarket lows and NVDA is bid into its 10-Q deadline; expect chop until 2 PM.",
   "items": [
@@ -13,6 +13,14 @@
   "trump": "Trump posted Tuesday evening that U.S. rates are the highest among major economies and cuts could lift GDP to 20-25%; aide Natalie Harp emailed Fed governors pushing for cuts ahead of the expected hike.",
   "watch": "2:00 PM ET FOMC decision + SEP/dots, 2:30 PM Warsh presser; NVDA 10-Q by 5:30 PM ET; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; COST Thu AMC; Iran/Hormuz headlines (WTI ~$81, Brent ~$89).",
   "forSite": [],
+  "earnings": [
+    {
+      "ticker": "ADBE",
+      "reaction": "-6.8% AH",
+      "sentiment": "Bearish",
+      "why": "Double beat on Q4 (rev ~$6.87B vs $6.83B, EPS $6.38 vs $6.33) but FY27 revenue guidance $27.9-28.1B below ~$29B consensus and ARR growth guided to ~3%, pressuring NQ software/tech."
+    }
+  ],
   "reports": [
     {
       "at": "2026-12-09T12:01:05Z",
