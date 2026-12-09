@@ -2,18 +2,18 @@
   "date": "2026-12-08",
   "grok": {
     "date": "2026-12-08",
-    "at": "2026-12-08T21:30:34Z",
-    "pulse": "NQ firmed into the cash close (NDX +0.9%, Comp +0.86% to 24,032, S&P +0.5%) on a software/cyber bounce (MSFT +4%, FTNT +9.6%) while SOX slipped -0.65% and breadth stayed weak, with SNPS +6-8% AH on a big guide and LULU -5% AH as a minor drag into Wed's FOMC hike.",
-    "bias": "mixed — tech-led relief rally, VIX -7% to ~21.6 and a strong SNPS guide lean risk-on, but semis lagging on the NVDA/Megaspeed export case, 10Y at 5.00% and a fully priced 25bp hike plus dots/CPI risk cap conviction",
+    "at": "2026-12-09T01:36:03Z",
+    "pulse": "NQ futures sit just below Tuesday's software-led bounce (NDX +0.9%, SOX -0.6%) as Asia chips slip (Samsung -2%, SK Hynix -2%) and an in-line China CPI/hot PPI land, with the tape coiled into Wednesday's priced-in 25bp Fed hike.",
+    "bias": "mixed — software/MSFT relief and Trump pressure for cuts lean risk-on, but a fully priced hike with January now a coin toss, 2Y at 4.83%, weak Asia semis and Iran/Saudi geopolitical headlines cap upside",
     "items": [
-      "@FirstSquawk (~4:02 PM ET): Nasdaq unofficially +0.86% to 24,032, S&P +0.52% to 7,260, Dow +0.66% — Bullish NQ",
-      "@ChipThesis (~4:25 PM ET): SOX -0.65%; NVDA -0.8%, AMD -2.3%, MU -1.9%, TSM -0.9%, AVGO +0.6% — money rotated chips to software — Mixed NQ",
-      "@LiveSquawk (~4:08 PM ET): $SNPS Q4 rev $2.61B +16% y/y, adj EPS $4.42; Q1 guide EPS $5.24-5.30 (est $4.47), rev $2.83-2.88B (est $2.64B); stock ~+6-8% AH — Bullish NQ",
-      "@LiveSquawk (~4:07 PM ET): $LULU Q3 EPS $1.74 (est 99c, incl ~$0.56 tariff refunds), comps ex-FX -14% (Americas -19%), FY EPS guide cut to $9.34-9.59; ~-5% AH — Bearish NQ",
-      "@FirstSquawk (~3:21 PM ET): Sen. Warren expects 3 chip export-control measures to ride the must-pass defense bill after the NVDA scandal — Bearish NQ"
+      "@LiveSquawk / @zerohedge (~8:30 PM ET): China Nov CPI +0.6% y/y (est 0.6%), core 0.8% (est 0.7%), PPI +5.3% (est 5.2%, prev 5.7%) — Mixed NQ",
+      "@ACMarketsLive (~8:14 PM ET): Asia slips into Fed, chips weak: Nikkei -0.9%, Kospi -0.7%, Samsung -2.1%, SK Hynix -1.9% — Bearish NQ",
+      "@zerohedge (~8:29 PM ET): Tomorrow's hike a given but January now a coin toss amid 'policy error' chorus — Mixed NQ",
+      "@FirstSquawk (~8:32 PM ET): Saudi authorities confirm 13 injured in attack on Riyadh tower — Bearish NQ (oil/geopolitical risk)",
+      "@MertOnMarkets (~8:11 PM ET): Close S&P +0.5% 7,256, Nasdaq +0.8% 24,026; MSFT +4%, AMZN +1.6%, META +1.5%; chips lagged — Bullish NQ"
     ],
-    "trump": "No new market-moving Trump post this afternoon; earlier today he defended Nvidia on Truth Social as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang.",
-    "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM presser/dots; Wed AMC AVGO and ADBE (calls 5:00 PM ET); NVDA delayed 10-Q; Thu 8:30 AM ET CPI, Thu AMC COST; oil/Iran-Hormuz headlines.",
+    "trump": "Trump wrote to Fed board members pushing for a giant rate cut, saying there is no real inflation but deflation, even as markets price ~97% odds of a 25bp hike Wednesday; 10Y breakevens fell to 2.11%, lowest since Sep 2024.",
+    "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Thu 8:30 AM CPI + COST AMC; overnight Iran/Saudi/oil headlines",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "No new market-moving Trump post this afternoon; earlier today he defended Nvidia on Truth Social as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang.",
         "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM presser/dots; Wed AMC AVGO and ADBE (calls 5:00 PM ET); NVDA delayed 10-Q; Thu 8:30 AM ET CPI, Thu AMC COST; oil/Iran-Hormuz headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T01:09:55Z",
+        "pulse": "NQ and ES futures are holding the day's tech bounce (cash NDX ~+0.8-0.9%, S&P +0.5%) into the evening as software/cyber led while semis lagged, with caution high into Wednesday's FOMC amid NVDA 10-Q overhang and firm oil on Iran/Hormuz.",
+        "bias": "mixed — index and AI-software relief rally plus lower VIX lean risk-on, but lagging chips, 10Y near 5%, fully priced 25bp hike and persistent Iran oil risks limit conviction",
+        "items": [
+          "Tickeron / futures (~6:05 PM ET): S&P and Nasdaq futures holding today's tech bounce but nobody comfy into Fed day; NQ +0.84%, ES +0.42%",
+          "Scott Bessent (today): Iran will lose ALL oil income by end of month for first time in 47 years; US score 2B barrels vs Iran zero under Operation Economic Outcast",
+          "Newsquawk / desks (~7:53 AM ET): ES +0.5% NQ +0.8% on bounce; NVDA +1.8% on 10-Q expectations",
+          "QuasarMarkets (~4:39 PM ET): Wall Street rebounds S&P +0.4% Nasdaq nearly +1% Dow +200 pts ahead of Wed Fed; markets ~95% for 25bp hike",
+          "X desks / traders: Consolidation into FOMC; ES/NQ in 2-day balance, Fed likely the catalyst"
+        ],
+        "trump": "Trump said he would respond unhappily if the Fed hikes Wednesday, calling rates far too high and the Fed at fault; earlier defended Nvidia as perhaps the most important company.",
+        "watch": "Wed 2:00 PM ET FOMC decision (25bp to 4.00-4.25% ~95% priced) + 2:30 PM Warsh presser and 2027 dots; NVDA delayed 10-Q filing; Wed AMC AVGO & ADBE; Thu 8:30 AM ET CPI; oil/Iran Hormuz and Bessent zero-revenue headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T01:36:03Z",
+        "pulse": "NQ futures sit just below Tuesday's software-led bounce (NDX +0.9%, SOX -0.6%) as Asia chips slip (Samsung -2%, SK Hynix -2%) and an in-line China CPI/hot PPI land, with the tape coiled into Wednesday's priced-in 25bp Fed hike.",
+        "bias": "mixed — software/MSFT relief and Trump pressure for cuts lean risk-on, but a fully priced hike with January now a coin toss, 2Y at 4.83%, weak Asia semis and Iran/Saudi geopolitical headlines cap upside",
+        "items": [
+          "@LiveSquawk / @zerohedge (~8:30 PM ET): China Nov CPI +0.6% y/y (est 0.6%), core 0.8% (est 0.7%), PPI +5.3% (est 5.2%, prev 5.7%) — Mixed NQ",
+          "@ACMarketsLive (~8:14 PM ET): Asia slips into Fed, chips weak: Nikkei -0.9%, Kospi -0.7%, Samsung -2.1%, SK Hynix -1.9% — Bearish NQ",
+          "@zerohedge (~8:29 PM ET): Tomorrow's hike a given but January now a coin toss amid 'policy error' chorus — Mixed NQ",
+          "@FirstSquawk (~8:32 PM ET): Saudi authorities confirm 13 injured in attack on Riyadh tower — Bearish NQ (oil/geopolitical risk)",
+          "@MertOnMarkets (~8:11 PM ET): Close S&P +0.5% 7,256, Nasdaq +0.8% 24,026; MSFT +4%, AMZN +1.6%, META +1.5%; chips lagged — Bullish NQ"
+        ],
+        "trump": "Trump wrote to Fed board members pushing for a giant rate cut, saying there is no real inflation but deflation, even as markets price ~97% odds of a 25bp hike Wednesday; 10Y breakevens fell to 2.11%, lowest since Sep 2024.",
+        "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Thu 8:30 AM CPI + COST AMC; overnight Iran/Saudi/oil headlines",
         "forSite": []
       }
     ]
