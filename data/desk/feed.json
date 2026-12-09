@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:12:58Z",
+  "updatedAt": "2026-12-09T06:00:48Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -127,9 +127,9 @@
     {
       "id": "mw-live",
       "label": "MarketWatch",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 400: Bad Request"
+      "ok": true,
+      "items": 10,
+      "error": null
     },
     {
       "id": "mw-top",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "fddff02d2f71c",
+      "headline": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "publishedAt": "2026-12-09T02:02:32Z",
+      "time": "Tue 9:02 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f3acd8bc49887",
+      "headline": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+      "publishedAt": "2026-12-09T01:16:30Z",
+      "time": "Tue 8:16 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
     {
       "id": "fe9c897a1691b",
       "headline": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
@@ -300,27 +324,15 @@
       "auto": true
     },
     {
-      "id": "fdbe2f38dcc7a",
-      "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "id": "fc06efc3c5c09",
+      "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-      "publishedAt": "2026-12-07T09:36:11Z",
-      "time": "Mon 4:36 AM",
-      "section": "war",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "publishedAt": "2026-12-09T03:01:08Z",
+      "time": "Tue 10:01 PM",
+      "section": "fed",
       "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f9623b2079fa5",
-      "headline": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "time": "Sun 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
+      "lean": "risk-on",
       "auto": true
     },
     {
@@ -372,6 +384,42 @@
       "auto": true
     },
     {
+      "id": "fd9b2cc6c8c9e",
+      "headline": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+      "publishedAt": "2026-12-09T03:57:22Z",
+      "time": "Tue 10:57 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f3a8b9d498935",
+      "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "publishedAt": "2026-12-09T03:15:59Z",
+      "time": "Tue 10:15 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f828fb3047cbe",
+      "headline": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "publishedAt": "2026-12-08T23:51:12Z",
+      "time": "Tue 6:51 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f1c4aba153b01",
       "headline": "Peterson: Why this could be the last boring Fed meeting",
       "source": "CNBC",
@@ -396,49 +444,25 @@
       "auto": true
     },
     {
-      "id": "f37093fe7a615",
-      "headline": "Treasury yields little changed ahead of Fed’s December meeting",
+      "id": "f784e9c42bfc4",
+      "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-      "publishedAt": "2026-12-08T07:17:47Z",
-      "time": "Tue 2:17 AM",
-      "section": "fed",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "publishedAt": "2026-12-09T04:59:38Z",
+      "time": "Tue 11:59 PM",
+      "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
     },
     {
-      "id": "f90cceccfa7ac",
-      "headline": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "publishedAt": "2026-12-08T06:48:59Z",
-      "time": "Tue 1:48 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3f2c11cbaff6",
-      "headline": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "publishedAt": "2026-12-07T20:42:19Z",
-      "time": "Mon 3:42 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0f062cc34a7c",
-      "headline": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "publishedAt": "2026-12-07T18:39:32Z",
-      "time": "Mon 1:39 PM",
-      "section": "fed",
+      "id": "fefb246503f6a",
+      "headline": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+      "publishedAt": "2026-12-08T22:13:36Z",
+      "time": "Tue 5:13 PM",
+      "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
@@ -516,6 +540,18 @@
       "auto": true
     },
     {
+      "id": "f5ab5f9a3cf79",
+      "headline": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "publishedAt": "2026-12-09T00:24:32Z",
+      "time": "Tue 7:24 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fac682ab7fbe5",
       "headline": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
       "source": "MarketWatch",
@@ -564,6 +600,42 @@
       "auto": true
     },
     {
+      "id": "fae5973e57da7",
+      "headline": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+      "publishedAt": "2026-12-09T01:00:00Z",
+      "time": "Tue 8:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fac73100f2d80",
+      "headline": "US Gasoline, Distillate Inventories See Huge Gains",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+      "publishedAt": "2026-12-09T00:12:26Z",
+      "time": "Tue 7:12 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fe69d5e110136",
+      "headline": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
+      "publishedAt": "2026-12-08T23:00:00Z",
+      "time": "Tue 6:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f8c8561ac1697",
       "headline": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
       "source": "OilPrice",
@@ -606,42 +678,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html",
       "publishedAt": "2026-12-08T12:30:00Z",
       "time": "Tue 7:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fc68d4ea4005d",
-      "headline": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html",
-      "publishedAt": "2026-12-08T10:30:00Z",
-      "time": "Tue 5:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8d7434427092",
-      "headline": "Qatar LNG Squeeze to Extend into 2029",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "time": "Mon 7:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f1323a383e888",
-      "headline": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
-      "publishedAt": "2026-12-07T19:00:00Z",
-      "time": "Mon 2:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
