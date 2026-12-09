@@ -2,18 +2,18 @@
   "date": "2026-12-09",
   "grok": {
     "date": "2026-12-09",
-    "at": "2026-12-09T14:32:51Z",
-    "pulse": "NQ opened soft (Nasdaq Comp -0.44% at 23,920 at 9:31 ET) into a 2 PM ET FOMC with a 25bp hike priced, with NVDA's 10-Q deadline as the AI overhang; a ~2-4% premarket NVDA bounce and flat overnight futures cushion the downside.",
-    "bias": "mixed — hawkish Fed hike risk and NVDA filing overhang lean bearish, but futures recovered off premarket lows and NVDA is bid into its 10-Q deadline; expect chop until 2 PM.",
+    "at": "2026-12-09T21:30:21Z",
+    "pulse": "NQ closed slightly green (Comp ~+0.2%) after reclaiming post-FOMC lows on chip strength; AH tape is split as AVGO beats/raises (+2-3%) while ADBE sinks ~8-9% on a weak FY27 guide, with Trump slamming the Fed's hike.",
+    "bias": "mixed — AVGO's AI beat/raise and MU-led semis support NQ, offset by a hawkish Fed (25bp hike, more in 2027), software weakness (MSFT -4%, ADBE AH) and CPI risk Thu.",
     "items": [
-      "@FirstSquawk (~9:31 AM ET): Nasdaq -0.44% at 23,920.84, S&P -0.35% at 7,231.44 after the open — Bearish NQ",
-      "@FirstSquawk (~9:17 AM ET): FOMC meeting began 9 AM as scheduled; decision 2 PM, 25bp hike to 4.00-4.25% ~95% priced — Bearish NQ",
-      "@PineGapHQ (~9:23 AM ET): NVDA delayed 10-Q due by 5:30 PM ET after internal-controls probe; NVDA ~$132 premarket, up ~2-4% — Mixed NQ",
-      "@FirstSquawk (~9:02 AM ET): Google's Gemini enterprise agent to use OpenAI and Anthropic models (Axios) — Mixed NQ",
-      "@BreakoutHunter (~9:26 AM ET): NQ/ES/YM recovering together off premarket lows ahead of FOMC — Bullish NQ"
+      "@FirstSquawk (~4:23 PM ET): AVGO Q4 adj EPS $3.91 vs $3.81, rev $35.44B vs $34.88B, AI semi rev $22.3B (+245%); Q1 rev guide ~$38.7B vs $37.59B, Q1 AI rev $26B vs $24.67B est, $20B buyback — Bullish NQ",
+      "@LiveSquawk (~4:07 PM ET): ADBE Q4 rev $6.87B / EPS $6.38 beat, Q1 guide above, but FY27 rev $27.9-28.1B vs $29.05B est; stock ~-8/9% AH, tagged ~$190 — Bearish NQ",
+      "@FirstSquawk (~4:26 PM ET): Trump on Truth Social says the Fed is 'doing everything possible to kill' the economy and should cut, not hike — Mixed NQ",
+      "@FirstSquawk (~4:12 PM ET): MSFT -4% on the day, worst drop since June; software lagged while chips led — Bearish NQ",
+      "@tradewithnori (~4:16 PM ET): Close after Fed 25bp hike to 4.00-4.25%: S&P +0.01%, Nasdaq Comp +0.16%, VIX -5%, WTI ~$82 — Mixed NQ"
     ],
-    "trump": "Trump posted Tuesday evening that U.S. rates are the highest among major economies and cuts could lift GDP to 20-25%; aide Natalie Harp emailed Fed governors pushing for cuts ahead of the expected hike.",
-    "watch": "2:00 PM ET FOMC decision + SEP/dots, 2:30 PM Warsh presser; NVDA 10-Q by 5:30 PM ET; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; COST Thu AMC; Iran/Hormuz headlines (WTI ~$81, Brent ~$89).",
+    "trump": "Truth Social after the hike: \"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them\"; also \"SUCCESS DOES NOT CAUSE INFLATION, STUPIDITY DOES\" and US should pay the lowest rate in the world.",
+    "watch": "AVGO/ADBE calls 5:00 PM ET tonight (AVGO FY27 AI commentary); NVDA delayed 10-Q filing; Thu 8:30 AM ET Nov CPI + jobless claims; COST AMC Thu; oil/Iran (blockade, nationwide shutdown) headlines.",
     "forSite": [],
     "reports": [
       {
@@ -74,6 +74,36 @@
         ],
         "trump": "Trump posted Tuesday evening that U.S. rates are the highest among major economies and cuts could lift GDP to 20-25%; aide Natalie Harp emailed Fed governors pushing for cuts ahead of the expected hike.",
         "watch": "2:00 PM ET FOMC decision + SEP/dots, 2:30 PM Warsh presser; NVDA 10-Q by 5:30 PM ET; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; COST Thu AMC; Iran/Hormuz headlines (WTI ~$81, Brent ~$89).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T21:17:08Z",
+        "pulse": "Stocks recovered from post-FOMC losses to close nearly flat after the Fed hiked 25bp to 4.00-4.25% with a higher 2027 rate path, as chips like Micron surged while software lagged and oil held near $82 WTI.",
+        "bias": "mixed — post-hike recovery and chip leadership offset by elevated 2027 dots, weak volume, and software weakness ahead of CPI.",
+        "items": [
+          "@tradewithnori (~4:16 PM ET): Fed hiked 25bp to 4.00–4.25%, median end-2027 rate 4.6%; S&P +0.01%, Nasdaq +0.16%, Dow flat after recovering from lows; VIX -5%, WTI ~$82.",
+          "@RonenTzirin (~4:15 PM ET): Nasdaq 100 +0.6% led by chips (MU +11%, NVDA +2.3%); software bled (MSFT -4%); NQ futures closed ~26,899 above floor but under MAs on light volume.",
+          "@newsinvesting (~4:15 PM ET): US stocks erased most post-Fed losses by the close; Nasdaq finished +0.2% after falling as much as 1.5%, S&P and Dow ended flat.",
+          "@TMA_MarketIntel (~4:14 PM ET): Fed hiked rates, signalled two more for 2027, and raised long-term neutral rate; stocks recovered from 1.2% intraday losses with QQQ resilient.",
+          "@MFT_Get_Funded (~4:15 PM ET): Fed hiked 25bp to 4.00-4.25% and penciled in two more hikes for 2027; S&P flat, Nasdaq Comp +0.16%; Thu CPI next test."
+        ],
+        "trump": "Fed unanimously hiked despite prior Trump pressure for cuts via Truth Social and aide emails urging lower rates to boost GDP; no fresh Trump posts noted today on the decision.",
+        "watch": "Tonight AVGO and ADBE earnings; Thu 8:30 AM ET November CPI + initial jobless claims; NVDA 10-Q status; oil/Iran Hormuz developments; breadth and yields response to inflation data.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T21:30:21Z",
+        "pulse": "NQ closed slightly green (Comp ~+0.2%) after reclaiming post-FOMC lows on chip strength; AH tape is split as AVGO beats/raises (+2-3%) while ADBE sinks ~8-9% on a weak FY27 guide, with Trump slamming the Fed's hike.",
+        "bias": "mixed — AVGO's AI beat/raise and MU-led semis support NQ, offset by a hawkish Fed (25bp hike, more in 2027), software weakness (MSFT -4%, ADBE AH) and CPI risk Thu.",
+        "items": [
+          "@FirstSquawk (~4:23 PM ET): AVGO Q4 adj EPS $3.91 vs $3.81, rev $35.44B vs $34.88B, AI semi rev $22.3B (+245%); Q1 rev guide ~$38.7B vs $37.59B, Q1 AI rev $26B vs $24.67B est, $20B buyback — Bullish NQ",
+          "@LiveSquawk (~4:07 PM ET): ADBE Q4 rev $6.87B / EPS $6.38 beat, Q1 guide above, but FY27 rev $27.9-28.1B vs $29.05B est; stock ~-8/9% AH, tagged ~$190 — Bearish NQ",
+          "@FirstSquawk (~4:26 PM ET): Trump on Truth Social says the Fed is 'doing everything possible to kill' the economy and should cut, not hike — Mixed NQ",
+          "@FirstSquawk (~4:12 PM ET): MSFT -4% on the day, worst drop since June; software lagged while chips led — Bearish NQ",
+          "@tradewithnori (~4:16 PM ET): Close after Fed 25bp hike to 4.00-4.25%: S&P +0.01%, Nasdaq Comp +0.16%, VIX -5%, WTI ~$82 — Mixed NQ"
+        ],
+        "trump": "Truth Social after the hike: \"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them\"; also \"SUCCESS DOES NOT CAUSE INFLATION, STUPIDITY DOES\" and US should pay the lowest rate in the world.",
+        "watch": "AVGO/ADBE calls 5:00 PM ET tonight (AVGO FY27 AI commentary); NVDA delayed 10-Q filing; Thu 8:30 AM ET Nov CPI + jobless claims; COST AMC Thu; oil/Iran (blockade, nationwide shutdown) headlines.",
         "forSite": []
       }
     ]

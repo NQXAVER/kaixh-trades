@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "at": "2026-12-09T14:32:51Z",
+  "at": "2026-12-09T21:30:21Z",
   "items": [
     {
       "ticker": "LULU",
@@ -27,16 +27,20 @@
       "company": "Adobe (ADBE)",
       "date": "2026-12-09",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Results Wed Dec 9, call 5:00 PM ET; software/AI read. Consensus EPS ~$6.33, rev ~$6.83B (MarketBeat)."
+      "status": "reported",
+      "reaction": "-8% to -9% AH",
+      "sentiment": "Bearish",
+      "why": "Q4 rev $6.87B vs $6.83B, adj EPS $6.38 vs $6.33 (beat); Q1 guide above ($7.30-7.35B vs $7.07B) but FY27 rev $27.9-28.1B misses $29.05B est, ARR growth ~3%."
     },
     {
       "ticker": "AVGO",
       "company": "Broadcom (AVGO)",
       "date": "2026-12-09",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "Q4 FY26 results Wed Dec 9 AMC, call 5:00 PM ET; key AI-semis/custom-silicon read, same day as FOMC. Consensus EPS ~$3.83, rev ~$34.88B (MarketBeat)."
+      "status": "reported",
+      "reaction": "+2-3% AH",
+      "sentiment": "Bullish",
+      "why": "Q4 adj EPS $3.91 vs $3.81 est, rev $35.44B (+97% y/y) vs $34.88B; AI semi rev $22.3B (+245%); Q1 guide rev ~$38.7B vs $37.59B, AI semi $26B vs $24.67B; div +11%, $20B buyback."
     },
     {
       "ticker": "COST",
