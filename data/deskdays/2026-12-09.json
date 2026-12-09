@@ -2,18 +2,18 @@
   "date": "2026-12-09",
   "grok": {
     "date": "2026-12-09",
-    "at": "2026-12-09T12:27:21Z",
-    "pulse": "NQ ~-0.9% premarket (~26,447 vs 26,685 Tue close, o/n low 26,386) into FOMC day, dragged by NVDA's overdue 10-Q/internal-controls overhang and a fully priced 25bp hike, offset by SNPS +8% on its beat and AVGO AI hopes into tonight.",
-    "bias": "risk-off — 25bp hike to 4.00-4.25% plus Warsh presser/dots risk and NVDA filing uncertainty weigh on tech; SNPS beat, Trump cut pressure and Gulf oil exports rising cap the downside",
+    "at": "2026-12-09T14:32:51Z",
+    "pulse": "NQ opened soft (Nasdaq Comp -0.44% at 23,920 at 9:31 ET) into a 2 PM ET FOMC with a 25bp hike priced, with NVDA's 10-Q deadline as the AI overhang; a ~2-4% premarket NVDA bounce and flat overnight futures cushion the downside.",
+    "bias": "mixed — hawkish Fed hike risk and NVDA filing overhang lean bearish, but futures recovered off premarket lows and NVDA is bid into its 10-Q deadline; expect chop until 2 PM.",
     "items": [
-      "@TheTraderMoose (~7:21 AM ET): NQ ~26,447 at 6:48 AM, -0.9% vs Tue close 26,685, o/n low 26,385.75; ES 7,220 -0.4%; Tue cash Nasdaq +0.84%, semis -0.7% — Bearish NQ",
-      "X News (~7:18 AM ET): NVDA swings on PwC resignation rumor; overdue 10-Q due today after material weakness disclosure, JPM stays underweight — Bearish NQ",
-      "@ziggjb (~7:20 AM ET): SNPS +8% premarket on Q4 beat (rev $2.612B vs $2.56B est, adj EPS $4.42); MOD +23% on buyout — Bullish NQ",
-      "X News (~7:19 AM ET): Fed expected to hike 25bp to 4.00-4.25% at 2 PM, 90%+ priced; Warsh guidance and 2027 dots the swing factor — Bearish NQ",
-      "X News (~7:17 AM ET): Goldman says Persian Gulf exports hit 25.2M bpd in early Dec despite Hormuz tanker attacks; Bessent touts Iran oil exports at zero — Mixed NQ"
+      "@FirstSquawk (~9:31 AM ET): Nasdaq -0.44% at 23,920.84, S&P -0.35% at 7,231.44 after the open — Bearish NQ",
+      "@FirstSquawk (~9:17 AM ET): FOMC meeting began 9 AM as scheduled; decision 2 PM, 25bp hike to 4.00-4.25% ~95% priced — Bearish NQ",
+      "@PineGapHQ (~9:23 AM ET): NVDA delayed 10-Q due by 5:30 PM ET after internal-controls probe; NVDA ~$132 premarket, up ~2-4% — Mixed NQ",
+      "@FirstSquawk (~9:02 AM ET): Google's Gemini enterprise agent to use OpenAI and Anthropic models (Axios) — Mixed NQ",
+      "@BreakoutHunter (~9:26 AM ET): NQ/ES/YM recovering together off premarket lows ahead of FOMC — Bullish NQ"
     ],
-    "trump": "Trump shared a Truth Social message to Fed board members saying the 3.75% funds rate is the world's highest and calling for the lowest rates to lift GDP growth to '20% or 25%'; his assistant Natalie Harp emailed governors ahead of today's expected hike. Tuesday night he pitched 'tariffing and taxing foreign nations to enrich our citizens'.",
-    "watch": "10:00 AM ET home sales; 10:30 AM EIA crude inventories; 2:00 PM FOMC decision (25bp hike priced) + 2:30 PM Warsh presser and dots; NVDA 10-Q deadline today; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; Thu SNB; COST Thu AMC; Hormuz/Iran tanker headlines",
+    "trump": "Trump posted Tuesday evening that U.S. rates are the highest among major economies and cuts could lift GDP to 20-25%; aide Natalie Harp emailed Fed governors pushing for cuts ahead of the expected hike.",
+    "watch": "2:00 PM ET FOMC decision + SEP/dots, 2:30 PM Warsh presser; NVDA 10-Q by 5:30 PM ET; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; COST Thu AMC; Iran/Hormuz headlines (WTI ~$81, Brent ~$89).",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +44,36 @@
         ],
         "trump": "Trump shared a Truth Social message to Fed board members saying the 3.75% funds rate is the world's highest and calling for the lowest rates to lift GDP growth to '20% or 25%'; his assistant Natalie Harp emailed governors ahead of today's expected hike. Tuesday night he pitched 'tariffing and taxing foreign nations to enrich our citizens'.",
         "watch": "10:00 AM ET home sales; 10:30 AM EIA crude inventories; 2:00 PM FOMC decision (25bp hike priced) + 2:30 PM Warsh presser and dots; NVDA 10-Q deadline today; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; Thu SNB; COST Thu AMC; Hormuz/Iran tanker headlines",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T14:30:00Z",
+        "pulse": "NQ and ES futures trade lower into FOMC day as AI/NVDA overhang and a fully priced 25bp hike weigh on risk, with oil steady near $82 WTI amid Iran and Hormuz tanker tensions.",
+        "bias": "risk-off — tech pressure from Nvidia delayed 10-Q and expected Fed hike dominate, offset somewhat by Trump cut demands and stable oil.",
+        "items": [
+          "@WealthHomestead (~9:16 AM ET): Futures little changed pre-open, S&P 500 -0.1%, Nasdaq 100 -0.3%; 25bp hike widely expected at 2 PM ET.",
+          "@WggdinB (~8:00 AM ET): Stock futures lower, Nasdaq 100 -0.8%, S&P -0.4%; 10Y yield near 4.98% ahead of Fed.",
+          "Market desks (~9:00 AM ET): NQ futures down ~0.5-1% on AI trade fragility and Nvidia filing deadline; ES softer into FOMC.",
+          "News (~8:30 AM ET): Trump renewed Truth Social call for lower rates and aide emailed Fed governors despite 95% odds of hike.",
+          "Commodities (~9:00 AM ET): Oil holds near $82 WTI / $91 Brent on Persian Gulf tanker attacks and Bessent Iran zero-revenue comments."
+        ],
+        "trump": "Trump posted on Truth Social to Fed board members that rates are too high (calling for the lowest in the world to boost GDP to 20-25%) and that success is nullified by hikes; his aide Natalie Harp emailed governors over the weekend demanding cuts ahead of the expected 25bp increase.",
+        "watch": "2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% fully priced) + 2:30 PM Warsh presser and 2027 dots; NVDA 10-Q deadline; AMC AVGO & ADBE earnings; Thu 8:30 AM ET CPI; EIA crude inventories; Iran/Hormuz headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T14:32:51Z",
+        "pulse": "NQ opened soft (Nasdaq Comp -0.44% at 23,920 at 9:31 ET) into a 2 PM ET FOMC with a 25bp hike priced, with NVDA's 10-Q deadline as the AI overhang; a ~2-4% premarket NVDA bounce and flat overnight futures cushion the downside.",
+        "bias": "mixed — hawkish Fed hike risk and NVDA filing overhang lean bearish, but futures recovered off premarket lows and NVDA is bid into its 10-Q deadline; expect chop until 2 PM.",
+        "items": [
+          "@FirstSquawk (~9:31 AM ET): Nasdaq -0.44% at 23,920.84, S&P -0.35% at 7,231.44 after the open — Bearish NQ",
+          "@FirstSquawk (~9:17 AM ET): FOMC meeting began 9 AM as scheduled; decision 2 PM, 25bp hike to 4.00-4.25% ~95% priced — Bearish NQ",
+          "@PineGapHQ (~9:23 AM ET): NVDA delayed 10-Q due by 5:30 PM ET after internal-controls probe; NVDA ~$132 premarket, up ~2-4% — Mixed NQ",
+          "@FirstSquawk (~9:02 AM ET): Google's Gemini enterprise agent to use OpenAI and Anthropic models (Axios) — Mixed NQ",
+          "@BreakoutHunter (~9:26 AM ET): NQ/ES/YM recovering together off premarket lows ahead of FOMC — Bullish NQ"
+        ],
+        "trump": "Trump posted Tuesday evening that U.S. rates are the highest among major economies and cuts could lift GDP to 20-25%; aide Natalie Harp emailed Fed governors pushing for cuts ahead of the expected hike.",
+        "watch": "2:00 PM ET FOMC decision + SEP/dots, 2:30 PM Warsh presser; NVDA 10-Q by 5:30 PM ET; AVGO & ADBE AMC; Thu 8:30 AM ET CPI; COST Thu AMC; Iran/Hormuz headlines (WTI ~$81, Brent ~$89).",
         "forSite": []
       }
     ]
