@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "entryUrl": "https://app.notion.com/43160e8f5c4580dd8beeda46ee240c1c",
+  "summary": "FOMC day, and at the close your Notion entry is close to empty. There's no Results, no direction, no TALK and no screenshots, only the pre-market line about a daily wick and a Pre-Emotions note that you're still 'sad' about last night. Discord fills in the rest. You filed the check-in on time (9:10 AM) with the plan 'going for a winning day today'. You took an NY-AM trade on Alpha that you call 'such a horrible trade'. After the 2:00 PM FOMC release you took two Lucid shorts, one loss and one win, and the win secured your Lucid payout. The payout is real progress. But it came on the same day you marked 'Rules Followed: yes' after a trade you describe as horrible, and less than 24 hours after you blew 4 Alpha accounts in the Asia session.",
+  "trade": "Notion: Results blank, no entry/stop logged (Session says NY-AM). Discord: NY-AM Alpha trade chasing a winning day (you call it horrible, result not stated). Post-FOMC (after 2:00 PM, NY-PM): two Lucid shorts, 1 loss and 1 win, Lucid payout secured. Entry, stop and target unknown because no execution screenshot is in Notion.",
+  "rule": "Thursday: NY session only, and charts closed by 12:00 PM. No evening or Asia trading at all, and no copier until the order-cancel issue is fixed. One A+ setup on one account at a fixed 1R. If it isn't there, no trade, even if that costs a winning day. Log Results and an execution screenshot in Notion before 4 PM.",
+  "screenshots": [
+    {
+      "label": "Discord xavier Journal · NQ two-panel chart (posted 3:28 PM)",
+      "feedback": "I could only see this as a thumbnail. It shows a sharp post-FOMC sell-off with a short box on the right panel and marked levels below. The clock, entry, stop and target aren't legible at that size, and there are no TimeFrame or Execution screenshots in Notion, so I can't verify where either Lucid entry or stop sat. Upload the execution screenshots to Notion so the entry and stop can be checked against the protected high."
+    }
+  ],
+  "good": [
+    "Your morning check-in was on time at 9:10 AM, with the risk screenshot confirmed. Yesterday you skipped it and filed at 10:04, so this is a clear fix.",
+    "You secured the Lucid payout on a post-FOMC short with a clear trigger: the 5min closed rejecting, internal sweep on the 1min, bearish SMT, and a failed continuation flipping back down.",
+    "You took nothing on Lucid in the AM. You waited, and the account that paid you is the one you were patient with.",
+    "Your EOD self-diagnosis is accurate: 'im treating winning days like if they're eval accounts' and 'i risk heavy on bad setups which cause tilting'."
+  ],
+  "fix": [
+    "Last night (Dec 8) you traded the Asia session, which breaks your NY-only rule. After the copier error you went into minis risking heavy while tilted and blew 4 Alpha accounts. Gmail shows four 'INSTANT Futures - Hard Breach' emails at 9:13 PM ET. This is the second Asia/evening blowup in a week (Dec 2 was the first).",
+    "You marked 'Rules Followed: yes' today after an Alpha trade you call 'such a horrible trade' and a plan that was only 'going for a winning day'. A trade taken just to tick a winning day isn't a rule-following trade, so the card should be honest about it.",
+    "The plan said nothing about FOMC, even though Index is 'FOMC'. Trading straight off the 2:00 PM release is NY-PM news trading, while your Notion Session still says NY-AM.",
+    "The Notion entry is basically empty at the close: no Results, direction, TALK, entry/stop or screenshots. If Results is blank, the calendar shows no letter for today, and nothing can be reviewed for accuracy.",
+    "Alpha Funded sent you a 'you left this in your cart' email for a 100k Instant Pro at 1:20 PM ET. No purchase receipt showed up, but your rule is to buy only from a payout. Don't spend the Lucid payout on replacing the blown accounts."
+  ],
+  "questions": [
+    {
+      "q": "You wrote 'Rules Followed: yes' on the EOD card, but called the Alpha trade 'such a horrible trade' made just to get a winning day. Which of your rules did that trade actually follow?"
+    },
+    {
+      "q": "Last night you said you 'risked heavy on ass setups' in Asia after the copier error. What exactly will stop you from opening charts after the NY session tonight and tomorrow night?"
+    },
+    {
+      "q": "You wrote 'if i can do this for winning days itll be easy but im over complicating it'. Write the one setup that qualifies for a winning-day trade. If it doesn't show up, are you willing to skip the winning day?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "Morning check-in filed on time at 9:10 AM ET (card posted 8:30 AM). Charts opened '9:10'. Streak 3 days. No skipped-check-in warning today. Dec 8 had a 'Skipped morning check-in' warning at 9:30 AM and a late filing at 10:04 AM, plus a 12:00 AM Dec 9 warning for 'No trade / PNL screenshot' on the Dec 8 EOD.",
+    "plan": "Psychological plan: 'going for a winning day today'. Nothing about FOMC, setup or risk. Notion pre-market only says 'i want to see us put in a wick on the daily candle'.",
+    "risk": "Risk-settings screenshot posted at 9:10 AM ET and confirmed by the bot ('morning check-in for 2026-12-09 is complete').",
+    "eod": "Submitted 3:33 PM ET. Summary: NY-AM nothing on Lucid; on Alpha 'went for a winning day an it was such a horrible trade'. Post-FOMC took 2 Lucid trades, 1 L and 1 W, 'i secured my lucid payout w this entry'. Rules Followed: 'yes'. Improvement: 'stop allowing errors be my excuse... i risk heavy on bad setups which cause tilting'. Screenshot confirmed. No dollar PnL. Dec 8 EOD (submitted 9:20 PM) said Rules Followed: No, blew all the copied accounts while tilted and went into minis risking heavy.",
+    "match": "Partly. The EOD card and journal post agree on two post-FOMC trades (1 L, 1 W), but Notion has no Results, trades or screenshots. 'Rules Followed: yes' contradicts your own words about the Alpha trade and the winning-day plan. Chat with Bibz at 3:34 to 3:42 PM was about the Lucid win and GEX, with nothing about buying accounts.",
+    "journalChannel": "9:29 to 9:33 AM: '12/08/26 - AM session i went for a winning day but ASIA session i blew 4 accs w alpha', blaming a copy-trading fill error and 'i risked heavy on ass setups an i know it'. 3:28 PM: 'Took TWO FOMC Trades', bearish, 15min bearish gap, OTE rejection, 5min bearish gap. First entry lost, second similar after the wickless 4hr closed rejecting on the 5min, with a chart screenshot (levels not legible in the thumbnail)."
+  },
+  "reviewedAt": "2026-12-09T21:14:15.160Z"
+}
