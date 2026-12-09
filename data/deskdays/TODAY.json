@@ -1,18 +1,18 @@
 {
   "date": "2026-12-08",
   "grok": {
-    "at": "2026-12-08T21:22:00Z",
-    "pulse": "US indices closed higher (Dow +0.6%, S&P +0.5%, Nasdaq +0.8%) on large-tech and AI software/security rebound after Monday's selloff, as FOMC two-day meeting begins with 25bp hike fully priced and oil firm near $82 on Iran/Hormuz risks.",
-    "bias": "mixed — cash session risk-on from AI software rotation and index bounce, but weak semis, 10Y ~5%, FOMC dots risk and Iran oil geopolitics keep conviction limited",
+    "at": "2026-12-09T01:09:55Z",
+    "pulse": "NQ and ES futures are holding the day's tech bounce (cash NDX ~+0.8-0.9%, S&P +0.5%) into the evening as software/cyber led while semis lagged, with caution high into Wednesday's FOMC amid NVDA 10-Q overhang and firm oil on Iran/Hormuz.",
+    "bias": "mixed — index and AI-software relief rally plus lower VIX lean risk-on, but lagging chips, 10Y near 5%, fully priced 25bp hike and persistent Iran oil risks limit conviction",
     "items": [
-      "@observer_zero_ (~4:21 PM ET): Indices rebound Dow +0.6% S&P +0.5% Nasdaq +0.8% led by large tech; semis lag, FOMC not yet out",
-      "@ohheyyang (~4:21 PM ET): MSFT +4.1% on Bloomberg AI model limits news, outran the tape; Fed decision Wednesday",
-      "@ymkh0314 (~4:20 PM ET): Software/security led (FTNT +9%, DDOG +8%, MSFT +4%); SOX -0.65% continuing fall, VIX 21.7, 10Y ~5%",
-      "Scott Bessent (earlier): Iran will lose ALL oil income by end of month for first time in 47 years under Trump; score USA 2B barrels vs Iran zero",
-      "Trump/Truth Social (today): Defended Nvidia as '(was!) perhaps the most important company in the world' amid Senate pressure on Huang"
+      "Tickeron / futures (~6:05 PM ET): S&P and Nasdaq futures holding today's tech bounce but nobody comfy into Fed day; NQ +0.84%, ES +0.42%",
+      "Scott Bessent (today): Iran will lose ALL oil income by end of month for first time in 47 years; US score 2B barrels vs Iran zero under Operation Economic Outcast",
+      "Newsquawk / desks (~7:53 AM ET): ES +0.5% NQ +0.8% on bounce; NVDA +1.8% on 10-Q expectations",
+      "QuasarMarkets (~4:39 PM ET): Wall Street rebounds S&P +0.4% Nasdaq nearly +1% Dow +200 pts ahead of Wed Fed; markets ~95% for 25bp hike",
+      "X desks / traders: Consolidation into FOMC; ES/NQ in 2-day balance, Fed likely the catalyst"
     ],
-    "trump": "Defended Nvidia on Truth Social calling it (was!) the most important company in the world while supporting Sen. Cruz against critics of Huang; previously intervened to reinstate Huang as CEO.",
-    "watch": "Wed 2PM ET FOMC decision + Warsh presser and 2027 dots; NVDA delayed 10-Q filing; oil/Iran Hormuz and Bessent zero-revenue claim; Thu CPI. Watch semis vs AI software rotation.",
+    "trump": "Trump said he would respond unhappily if the Fed hikes Wednesday, calling rates far too high and the Fed at fault; earlier defended Nvidia as perhaps the most important company.",
+    "watch": "Wed 2:00 PM ET FOMC decision (25bp to 4.00-4.25% ~95% priced) + 2:30 PM Warsh presser and 2027 dots; NVDA delayed 10-Q filing; Wed AMC AVGO & ADBE; Thu 8:30 AM ET CPI; oil/Iran Hormuz and Bessent zero-revenue headlines.",
     "forSite": []
   }
 }
