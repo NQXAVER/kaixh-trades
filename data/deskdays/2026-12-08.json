@@ -2,18 +2,18 @@
   "date": "2026-12-08",
   "grok": {
     "date": "2026-12-08",
-    "at": "2026-12-09T01:36:03Z",
-    "pulse": "NQ futures sit just below Tuesday's software-led bounce (NDX +0.9%, SOX -0.6%) as Asia chips slip (Samsung -2%, SK Hynix -2%) and an in-line China CPI/hot PPI land, with the tape coiled into Wednesday's priced-in 25bp Fed hike.",
-    "bias": "mixed — software/MSFT relief and Trump pressure for cuts lean risk-on, but a fully priced hike with January now a coin toss, 2Y at 4.83%, weak Asia semis and Iran/Saudi geopolitical headlines cap upside",
+    "at": "2026-12-09T03:25:53Z",
+    "pulse": "NQ futures are holding near flat after Tuesday's software-led bounce (Nasdaq +0.8% to 24,026) as traders wait for Wednesday's priced-in Fed hike, while Houthi strikes on Riyadh keep Brent near $90.5 and the White House lobbies the Fed board for a cut.",
+    "bias": "mixed — Trump/White House pressure for cuts and software momentum lean risk-on, but a 25bp hike is fully priced with January a coin toss, Saudi/Houthi headlines firm oil, and NVDA's 10-Q and China-diversion headlines weigh on chips",
     "items": [
-      "@LiveSquawk / @zerohedge (~8:30 PM ET): China Nov CPI +0.6% y/y (est 0.6%), core 0.8% (est 0.7%), PPI +5.3% (est 5.2%, prev 5.7%) — Mixed NQ",
-      "@ACMarketsLive (~8:14 PM ET): Asia slips into Fed, chips weak: Nikkei -0.9%, Kospi -0.7%, Samsung -2.1%, SK Hynix -1.9% — Bearish NQ",
-      "@zerohedge (~8:29 PM ET): Tomorrow's hike a given but January now a coin toss amid 'policy error' chorus — Mixed NQ",
-      "@FirstSquawk (~8:32 PM ET): Saudi authorities confirm 13 injured in attack on Riyadh tower — Bearish NQ (oil/geopolitical risk)",
-      "@MertOnMarkets (~8:11 PM ET): Close S&P +0.5% 7,256, Nasdaq +0.8% 24,026; MSFT +4%, AMZN +1.6%, META +1.5%; chips lagged — Bullish NQ"
+      "@zerohedge / @FirstSquawk (~10:00 PM ET): Trump aide Natalie Harp emailed Fed board members demanding a rate cut (CNBC) — Mixed NQ",
+      "@FirstSquawk (~10:03 PM ET): Saudi-led coalition intercepts two Houthi drones targeting Riyadh plus a missile aimed at western Saudi Arabia — Bearish NQ (oil risk premium)",
+      "@FirstSquawk (~9:45 PM ET): Higher oil supports CAD as geopolitical risk lifts crude's premium; Brent ~$90.5-90.8 — Bearish NQ",
+      "@FirstSquawk (~9:31 PM ET): Senate publishes text of a short-term funding bill to avert a government shutdown — Bullish NQ",
+      "@FirstSquawk (~10:20 PM ET): Citi cuts KOSPI target to 7,500 on unclear 2027 profits; Asia chips soft into Fed — Bearish NQ"
     ],
-    "trump": "Trump wrote to Fed board members pushing for a giant rate cut, saying there is no real inflation but deflation, even as markets price ~97% odds of a 25bp hike Wednesday; 10Y breakevens fell to 2.11%, lowest since Sep 2024.",
-    "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Thu 8:30 AM CPI + COST AMC; overnight Iran/Saudi/oil headlines",
+    "trump": "The White House is pushing the Fed hard ahead of Wednesday: Trump wrote to board members calling for a giant cut ('no real inflation but deflation'), and aide Natalie Harp emailed Fed governors demanding a cut (CNBC, ~10:00 PM ET).",
+    "watch": "Wed 2:00 PM ET FOMC (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Senate stopgap funding vote; Thu 8:30 AM CPI + COST AMC; overnight Houthi/Saudi/oil headlines",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Trump wrote to Fed board members pushing for a giant rate cut, saying there is no real inflation but deflation, even as markets price ~97% odds of a 25bp hike Wednesday; 10Y breakevens fell to 2.11%, lowest since Sep 2024.",
         "watch": "Wed 2:00 PM ET FOMC decision (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Thu 8:30 AM CPI + COST AMC; overnight Iran/Saudi/oil headlines",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T03:05:31Z",
+        "pulse": "Nasdaq and S&P closed higher on a tech/AI rebound (NDX ~+0.8%, SPX +0.5%) as traders await Wednesday's fully priced 25bp FOMC hike, while oil stays firm on Iran/Hormuz risks and Bessent's zero-revenue warning.",
+        "bias": "mixed — tech bounce and lower VIX lean risk-on into the close, but lagging semis, 10Y near 5%, priced-in hike plus persistent Iran oil/Hormuz risks cap conviction",
+        "items": [
+          "Reuters (~1 PM ET): Indexes higher, Dow +0.63% S&P +0.48% Nasdaq +0.84%; tech led as AI names rebound ahead of Fed",
+          "Scott Bessent (today): Iran will lose ALL oil income by end of month for first time in 47 years under US pressure",
+          "Benzinga / desks (morning): Futures higher on Iran Hormuz signals and AI rebound; WTI ~$82, 10Y ~5%",
+          "Investing.com / Asia (overnight): Asian stocks fell on tech/AI concerns ahead of Fed; NQ futures -0.9%",
+          "X traders (~10 PM ET): Consolidation into FOMC; watching NVDA 10-Q and Warsh tone"
+        ],
+        "trump": "Trump demanded the US pay the lowest interest rate of any country ahead of the expected hike, calling current rates unsustainable and inflation not a problem; earlier said he would respond unhappily to a hike and that Iran is at the end of the road with no oil.",
+        "watch": "Wed 2 PM ET FOMC decision (25bp to 4.00-4.25% ~95% priced) + 2:30 PM Warsh presser and 2027 dots; NVDA 10-Q filing; Thu CPI; oil/Iran Hormuz developments.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-09T03:25:53Z",
+        "pulse": "NQ futures are holding near flat after Tuesday's software-led bounce (Nasdaq +0.8% to 24,026) as traders wait for Wednesday's priced-in Fed hike, while Houthi strikes on Riyadh keep Brent near $90.5 and the White House lobbies the Fed board for a cut.",
+        "bias": "mixed — Trump/White House pressure for cuts and software momentum lean risk-on, but a 25bp hike is fully priced with January a coin toss, Saudi/Houthi headlines firm oil, and NVDA's 10-Q and China-diversion headlines weigh on chips",
+        "items": [
+          "@zerohedge / @FirstSquawk (~10:00 PM ET): Trump aide Natalie Harp emailed Fed board members demanding a rate cut (CNBC) — Mixed NQ",
+          "@FirstSquawk (~10:03 PM ET): Saudi-led coalition intercepts two Houthi drones targeting Riyadh plus a missile aimed at western Saudi Arabia — Bearish NQ (oil risk premium)",
+          "@FirstSquawk (~9:45 PM ET): Higher oil supports CAD as geopolitical risk lifts crude's premium; Brent ~$90.5-90.8 — Bearish NQ",
+          "@FirstSquawk (~9:31 PM ET): Senate publishes text of a short-term funding bill to avert a government shutdown — Bullish NQ",
+          "@FirstSquawk (~10:20 PM ET): Citi cuts KOSPI target to 7,500 on unclear 2027 profits; Asia chips soft into Fed — Bearish NQ"
+        ],
+        "trump": "The White House is pushing the Fed hard ahead of Wednesday: Trump wrote to board members calling for a giant cut ('no real inflation but deflation'), and aide Natalie Harp emailed Fed governors demanding a cut (CNBC, ~10:00 PM ET).",
+        "watch": "Wed 2:00 PM ET FOMC (25bp hike to 4.00-4.25% priced) + 2:30 PM Warsh presser/dots; NVDA delayed 10-Q; Wed AMC AVGO & ADBE; Senate stopgap funding vote; Thu 8:30 AM CPI + COST AMC; overnight Houthi/Saudi/oil headlines",
         "forSite": []
       }
     ]
