@@ -1,18 +1,18 @@
 {
   "date": "2026-12-08",
   "grok": {
-    "at": "2026-12-09T01:09:55Z",
-    "pulse": "NQ and ES futures are holding the day's tech bounce (cash NDX ~+0.8-0.9%, S&P +0.5%) into the evening as software/cyber led while semis lagged, with caution high into Wednesday's FOMC amid NVDA 10-Q overhang and firm oil on Iran/Hormuz.",
-    "bias": "mixed — index and AI-software relief rally plus lower VIX lean risk-on, but lagging chips, 10Y near 5%, fully priced 25bp hike and persistent Iran oil risks limit conviction",
+    "at": "2026-12-09T03:05:31Z",
+    "pulse": "Nasdaq and S&P closed higher on a tech/AI rebound (NDX ~+0.8%, SPX +0.5%) as traders await Wednesday's fully priced 25bp FOMC hike, while oil stays firm on Iran/Hormuz risks and Bessent's zero-revenue warning.",
+    "bias": "mixed — tech bounce and lower VIX lean risk-on into the close, but lagging semis, 10Y near 5%, priced-in hike plus persistent Iran oil/Hormuz risks cap conviction",
     "items": [
-      "Tickeron / futures (~6:05 PM ET): S&P and Nasdaq futures holding today's tech bounce but nobody comfy into Fed day; NQ +0.84%, ES +0.42%",
-      "Scott Bessent (today): Iran will lose ALL oil income by end of month for first time in 47 years; US score 2B barrels vs Iran zero under Operation Economic Outcast",
-      "Newsquawk / desks (~7:53 AM ET): ES +0.5% NQ +0.8% on bounce; NVDA +1.8% on 10-Q expectations",
-      "QuasarMarkets (~4:39 PM ET): Wall Street rebounds S&P +0.4% Nasdaq nearly +1% Dow +200 pts ahead of Wed Fed; markets ~95% for 25bp hike",
-      "X desks / traders: Consolidation into FOMC; ES/NQ in 2-day balance, Fed likely the catalyst"
+      "Reuters (~1 PM ET): Indexes higher, Dow +0.63% S&P +0.48% Nasdaq +0.84%; tech led as AI names rebound ahead of Fed",
+      "Scott Bessent (today): Iran will lose ALL oil income by end of month for first time in 47 years under US pressure",
+      "Benzinga / desks (morning): Futures higher on Iran Hormuz signals and AI rebound; WTI ~$82, 10Y ~5%",
+      "Investing.com / Asia (overnight): Asian stocks fell on tech/AI concerns ahead of Fed; NQ futures -0.9%",
+      "X traders (~10 PM ET): Consolidation into FOMC; watching NVDA 10-Q and Warsh tone"
     ],
-    "trump": "Trump said he would respond unhappily if the Fed hikes Wednesday, calling rates far too high and the Fed at fault; earlier defended Nvidia as perhaps the most important company.",
-    "watch": "Wed 2:00 PM ET FOMC decision (25bp to 4.00-4.25% ~95% priced) + 2:30 PM Warsh presser and 2027 dots; NVDA delayed 10-Q filing; Wed AMC AVGO & ADBE; Thu 8:30 AM ET CPI; oil/Iran Hormuz and Bessent zero-revenue headlines.",
+    "trump": "Trump demanded the US pay the lowest interest rate of any country ahead of the expected hike, calling current rates unsustainable and inflation not a problem; earlier said he would respond unhappily to a hike and that Iran is at the end of the road with no oil.",
+    "watch": "Wed 2 PM ET FOMC decision (25bp to 4.00-4.25% ~95% priced) + 2:30 PM Warsh presser and 2027 dots; NVDA 10-Q filing; Thu CPI; oil/Iran Hormuz developments.",
     "forSite": []
   }
 }
