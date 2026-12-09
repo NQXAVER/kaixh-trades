@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "at": "2026-12-09T22:09:00Z",
-  "pulse": "NQ closed slightly green (Comp ~+0.2%) after reclaiming post-FOMC lows on chip strength; AH tape is split as AVGO beats/raises (+2-3%) while ADBE sinks ~8-9% on a weak FY27 guide, with Trump slamming the Fed's hike.",
+  "at": "2026-12-09T23:09:00Z",
+  "pulse": "NQ closed slightly green (Comp ~+0.2%) after reclaiming post-FOMC lows on chip strength; AH tape is split as AVGO beats/raises (+4% AH) while ADBE sinks ~8-9% on a weak FY27 guide, with Trump slamming the Fed's hike.",
   "bias": "mixed — AVGO's AI beat/raise and MU-led semis support NQ, offset by a hawkish Fed (25bp hike, more in 2027), software weakness (MSFT -4%, ADBE AH) and CPI risk Thu.",
   "items": [
     "@FirstSquawk (~4:23 PM ET): AVGO Q4 adj EPS $3.91 vs $3.81, rev $35.44B vs $34.88B, AI semi rev $22.3B (+245%); Q1 rev guide ~$38.7B vs $37.59B, Q1 AI rev $26B vs $24.67B est, $20B buyback — Bullish NQ",
@@ -16,7 +16,7 @@
   "earnings": [
     {
       "ticker": "AVGO",
-      "reaction": "+2-3% AH",
+      "reaction": "+4% AH",
       "sentiment": "Bullish",
       "why": "Double beat (EPS $3.91 vs $3.81, rev $35.44B vs $34.88B) with AI semi revenue +245% to $22.3B and strong Q1 guide of $38.7B / AI $26B plus $20B buyback."
     },
