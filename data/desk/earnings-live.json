@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "at": "2026-12-09T03:25:53Z",
+  "date": "2026-12-09",
+  "at": "2026-12-09T12:27:21Z",
   "items": [
     {
       "ticker": "LULU",
@@ -18,7 +18,7 @@
       "date": "2026-12-08",
       "when": "AMC",
       "status": "reported",
-      "reaction": "+6-8% AH",
+      "reaction": "+8% premarket",
       "sentiment": "Bullish",
       "why": "Q4 rev $2.61B (+16% y/y) vs ~$2.56B est, adj EPS $4.42 vs ~$4.12 est; record ~$14B backlog (+$3B q/q); Q1 guide EPS $5.24-5.30 vs $4.47 est, rev $2.83-2.88B vs $2.64B est."
     },
