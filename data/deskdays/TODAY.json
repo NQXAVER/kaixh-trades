@@ -1,18 +1,18 @@
 {
   "date": "2026-12-09",
   "grok": {
-    "at": "2026-12-10T01:09:08Z",
-    "pulse": "NQ closed flat-to-green after a post-FOMC dive and recovery on the Fed's 25bp hike to 4-4.25% with two more penciled for 2027, as AH futures edge higher on AVGO's AI beat and NVDA's 10-Q filing while Trump blasts the hike.",
-    "bias": "mixed — chip leadership (MU +11%, AVGO AH beat, NVDA filing) and late recovery offset by hawkish 2027 dots, software weakness (MSFT -4%, ADBE AH), and Thursday CPI risk.",
+    "at": "2026-12-10T03:05:06Z",
+    "pulse": "Post-FOMC stocks closed near flat (Nasdaq +0.16%, S&P +0.01%) after recovering from 1.4% dips on the unanimous 25bp hike to 4-4.25% with two more 2027 hikes penciled, but overnight NQ/ES futures are sliding into Thursday CPI amid AI infra concerns and Iran oil risks.",
+    "bias": "mixed — late-session recovery and AVGO AI beat offset by hawkish 2027 dots, software weakness, overnight futures pressure and CPI risk.",
     "items": [
-      "@Tickeron (~6:15 PM ET): Futures higher after wild Fed day; AVGO +4% AH on AI revenue +245% to $22.3B and strong guide — Bullish NQ",
-      "@Kalshi_Finance (~8:00 PM ET): Fed hiked 25bp (12-0) signaling two more in 2027; S&P +0.01%, Nasdaq +0.16% after recovering from 1.4% lows; WTI ~$82 — Mixed NQ",
-      "Trump Truth Social (~4:25 PM ET): Fed 'doing everything possible to kill' the economy; should lower rates not hike, US should have lowest rates in world — Mixed NQ",
-      "@aiinvestor2 (~8:05 PM ET): Evening outlook notes AVGO AI guide raise to $125B FY27, NVDA 10-Q filed no restatement, ES/NQ slightly higher AH; CPI tomorrow — Mixed NQ",
-      "Market desks (~close): Oil held near $82 WTI amid Iran/Hormuz tensions; yields fell post-hike; VIX -5% to ~20.7 — Mixed NQ"
+      "@mikaelstclair (~10:03 PM ET): Fed hiked 25bp as expected but dots show two more in 2027; SPX dumped 1.4% then closed flat at 7258, Nasdaq +0.16%.",
+      "@DanSheehan9 (~10:03 PM ET): US futures reversed gains after Nvidia-backed Nscale paused data center construction for $44.6B Anthropic deal, reigniting AI financing concerns post-hawkish Fed.",
+      "@baalhadid (~10:03 PM ET): Overnight ES futures 7219.25 (-0.6%), NQ 26576 (-0.5%), Asia under pressure.",
+      "@MFT_Get_Funded (~10:02 PM ET): Brent settled $89.70 (-1.2%) as US crude stocks rose, SPR at record low.",
+      "Trump Truth Social (~4:25 PM ET): Blasted Fed for hiking, saying it is doing everything possible to kill the greatest economy and demanding lower rates."
     ],
-    "trump": "Truth Social: 'The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them... SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! ... LOWER INTEREST RATES!'",
-    "watch": "Thursday 8:30 AM ET November CPI (headline ~3.7% y/y, core ~2.9%); jobless claims; AVGO/NVDA follow-through; oil/Iran Hormuz headlines; breadth into the open.",
+    "trump": "Truth Social: The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them... LOWER INTEREST RATES!",
+    "watch": "Thursday 8:30 AM ET November CPI + jobless claims; open reaction to AVGO/ADBE and NVDA filing; oil/Iran Hormuz headlines; NQ/ES overnight levels into CPI.",
     "forSite": []
   }
 }
