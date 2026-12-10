@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-10",
+  "entryUrl": "https://app.notion.com/43260e8f5c458023a707fb111eca2fda",
+  "summary": "You blew an Alpha (XFA) account today in the NY-AM session. Your HTF read was right: you wanted the midnight open to wick higher, fail, and short to PDL, and that's what you posted on the 9:21 AM check-in and in Notion. Your first short went to breakeven close to the $250 TP. Then you skipped the ideal 9:58 short because the 10:00 open was 2 minutes away. Price ran without you, and in your words you got 'cooked mentally an just shorted hard'. More losers followed until you hit the $1.5k DLL, and you went past the hard breach you 'completely forgot about'. Gmail shows Alpha logged the hard breach at 10:34 AM ET. You were honest with 'Rules Followed: no' at 12:15 PM, and calling a break for the rest of December is the right move.",
+  "trade": "Short NQ, NY-AM, XFA (Alpha Instant Flex), Loss + BLOWN (hard breach 10:34 AM ET). Trade 1 hit breakeven near the $250 TP. You skipped the 9:58 setup, then took revenge shorts down to the $1.5k DLL / hard breach. Entry: 1min displacement down after edging the external high, using the 30min bearish gap. Stop: 'edged the high'. Target: NYAM low / PDL. I couldn't read exact entry and stop prices because the screenshots wouldn't download today.",
+  "rule": "Friday: no trading. Your December break starts now, like you said. Keep the charts closed and don't buy any accounts or resets. If you open a chart, it's only to mark the 9:58 entry you skipped and write down the exact entry, stop and target you would have used.",
+  "screenshots": [
+    {
+      "label": "TimeFrame 1 · Screenshot 9:18 AM",
+      "feedback": "I couldn't view this. Notion's file-download tool was unavailable for this whole run, so the HTF levels and the midnight-open/PDL marks aren't checked against your notes."
+    },
+    {
+      "label": "TimeFrame 2 · Screenshot 9:19 AM",
+      "feedback": "Not viewed (same Notion download outage). I can't confirm the 30min bearish gap or the 1hr inversion you described."
+    },
+    {
+      "label": "TimeFrame 3 · Screenshot 9:19 AM",
+      "feedback": "Not viewed (same Notion download outage)."
+    },
+    {
+      "label": "Execution 1 · Screenshot 9:51 AM",
+      "feedback": "Not viewed (same Notion download outage). Going by the time, this is probably the first short that went to breakeven. I can't verify whether the stop sat above the external high you edged."
+    },
+    {
+      "label": "Execution 2 · Screenshot 10:38 AM",
+      "feedback": "Not viewed (same Notion download outage). It was taken 4 minutes after Alpha logged the hard breach (10:34 AM ET), so it probably shows the revenge shorts. Exact entry and stop prices weren't checked."
+    }
+  ],
+  "good": [
+    "Your morning check-in was on time at 9:21 AM ET (charts opened 9:20), and the risk screenshot was confirmed. That's a 4-day check-in streak.",
+    "Your plan was right and consistent everywhere. Discord ('MO to go higher fail to continue higher to short for PDL') and Notion ('MO to go higher wick out an go lower') said the same thing, and price did it.",
+    "Your first short was taken off a defined setup (edged external high, 1min displacement, 30min bearish gap) and protected at breakeven.",
+    "You were honest on the EOD card with 'Rules Followed: no', and you named the real problem: 'thinking about the PNL way to much'.",
+    "You chose a break for the rest of December instead of buying a reset. Gmail shows no new purchase receipt today."
+  ],
+  "fix": [
+    "You blew an account. Missing the 9:58 entry turned into 'just shorted hard' and 'took horrible trades', which is revenge trading. A missed trade is not a loss, but chasing it made it one.",
+    "You forgot the hard-breach limit. Your DLL was $1.5k, but the account hard-breached anyway, so the size of each revenge short was bigger than the account could take. Know the hard-breach number before you size any trade.",
+    "Your Notion emotions say 'calm' before and during, but your TALK says you got 'cooked mentally'. Log the emotion at the moment it changes, or the journal can't warn you.",
+    "The EOD card summary leaves out the revenge trades and the blown account. It only talks about the BE trade and the skipped entry. 'Rules Followed: no' is honest, but the summary should say what actually broke the account.",
+    "Alpha sent several sale emails today ('60% OFF ANY CHALLENGE', 'Buy 4th Get 5TH FREE', and a 'Breach Reset' email that's really a checkout link). Your rule is no new accounts unless the money comes from a payout, and your break covers that too."
+  ],
+  "questions": [
+    {
+      "q": "You wrote 'calm' for emotions during, but also 'i got cooked mentally an just shorted hard'. What were you thinking in the seconds before that first hard short after the 9:58 move left without you?"
+    },
+    {
+      "q": "You said 'i completely forgot about hard breach'. What's the hard-breach dollar limit on that Alpha account, and what contract size would have kept one bad trade from reaching it?"
+    },
+    {
+      "q": "Your EOD card says Rules Followed: no, but the summary only covers the BE trade and the skipped entry. Why did the revenge trades and the blown account stay out of what you posted to Bibz?"
+    },
+    {
+      "q": "You said 'im not trading no more in December my break starts today'. What will you do the first time a clean setup shows up on your phone during the break?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "Morning check-in posted 9:21 AM ET (on time, before 9:30). Charts opened '9:20'. Streak 4 days.",
+    "plan": "Psychological plan: 'i want MO to go higher fail to continue higher to short for PDL'. This matches the Notion pre-market and the short you took, but there's nothing about risk, max trades, or what to do if you miss the entry.",
+    "risk": "Risk-settings screenshot attached at 9:21 AM ET, and the bot confirmed it: 'morning check-in for 2026-12-10 is complete'.",
+    "eod": "Submitted 12:15 PM ET (streak reset to 1). Summary: 'took the most cleanest short entry... didnt re enter shorts after getting BE on the 1st... the 2nd trade i didnt enter bc we had 2min left for 10am... im not trading no more in December my break starts today'. Rules Followed: no. Improvement: 'thinking about the PNL way to much im not focused the alpha accs i traded them horribly i need to scale slowly'. A trade/PNL screenshot notice followed.",
+    "match": "Partly. The plan, direction and 'Rules Followed: no' match Notion. The EOD summary leaves out the revenge shorts, the $1.5k DLL and the blown account that Notion (Loss + BLOWN) and Alpha's 10:34 AM ET hard-breach email show. You talked with Bibz at 9:22 AM about a '$100 a month' purchase you'd 'prolly get once i get consistent payouts'. Bibz has no EOD today.",
+    "journalChannel": "No post in 'xavier Journal' today. The last posts were Dec 9 (9:29 AM and 3:28 PM)."
+  },
+  "reviewedAt": "2026-12-10T21:14:07.135Z"
+}
