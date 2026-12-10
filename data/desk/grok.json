@@ -1,15 +1,108 @@
 {
-  "at": "2026-12-10T21:19:00Z",
-  "pulse": "US equities closed sharply lower Thursday with Dow -3%, S&P and Nasdaq near -3% as hawkish Fed rate path and AI financing/sustainability fears (Nvidia, Nscale) drove a broad selloff, while oil held range-bound on Iran/Hormuz risks.",
-  "bias": "risk-off — hawkish FOMC signaling further 2027 hikes plus sticky inflation and AI infra cracks pressure risk assets into the close.",
+  "date": "2026-12-10",
+  "at": "2026-12-10T21:37:11Z",
+  "pulse": "NQ closed at the lows with the Nasdaq -3.02% (23,337.79) and S&P -2.95% (7,044.14) as AI off-balance-sheet debt fears and the hawkish Fed hike path drove a broad liquidation (NVDA -4.8%, KBW banks in a bear market); only offsets are a COST beat (flat AH) and the Fed restarting reserve management purchases tomorrow.",
+  "bias": "risk-off — trend-day close at LOD (ES -3%) with AI credit stress (ORCL/SoftBank CDS at records) and 2027 hike pricing; dollar safe-haven bid, oil flat (WTI $81.91), so no relief catalyst until the Asia open.",
   "items": [
-    "@zerohedge (~4:00 PM ET): ES -3% LOD",
-    "@DeItaone (~12:28 PM ET): S&P 500, NASDAQ EXTEND FALL, LAST DOWN 2% EACH",
-    "@DeItaone (~10:35 AM ET): TRUMP: IRAN WANTS TO MAKE A DEAL, ONLY WILL MAKE ONE THAT WORKS; I'D LIKE TO BE NICE, SOMETIMES NICE DOESN'T WORK",
-    "Reuters (~2:16 PM ET): Indexes down Dow 2.86%, S&P 2.67%, Nasdaq 2.79%; AI selloff gathers momentum",
-    "NYSE Mac Desk (~12:00 PM ET): DOW 49,469 (-1266), S&P 7,102 (-156); Trump said may have to do another military strike on Iran"
+    "@FirstSquawk (~4:04 PM ET): Nasdaq -3.02% to 23,337.79, S&P -2.95% to 7,044.14, Dow -3.17% (-1,610) — Bearish NQ",
+    "@zerohedge (~4:01 PM ET): KBW Bank Index enters bear market, -21% from record; ES -3% LOD at the bell — Bearish NQ",
+    "@unusual_whales (~2:49 PM ET): NVDA -4.8% to $126.39, gives back the entire Jensen Huang comeback rally — Bearish NQ",
+    "@FirstSquawk (~4:19 PM ET): COST Q1 EPS $5.66 vs $4.96 est, rev $75.77B vs $74.92B, comps ex gas/FX +7.7%; shares ~flat AH — Mixed NQ",
+    "@zerohedge (~4:26 PM ET): Fed restarts Reserve Management Purchases tomorrow — Bullish NQ"
   ],
-  "trump": "Trump on Iran: wants a deal that works, 'I'd like to be nice, sometimes nice doesn't work'; previously hinted at possible more strikes including Pickaxe Mountain.",
-  "watch": "Overnight futures reaction to the sharp close, Asia open, any fresh Iran/Hormuz or AI financing headlines, Friday data and positioning into weekend.",
-  "forSite": []
+  "trump": "Trump signed an EO tightening foreign visa vetting and overhauled H-1B wage rules (Fox, ~4:18-4:24 PM ET); earlier on Iran: 'Iran wants to make a deal… I'd like to be nice, sometimes nice doesn't work' (10:35 AM ET), with talk of another strike.",
+  "watch": "6 PM ET Globex reopen / Asia open after a -3% day; Fed RMPs restart Fri; Iran/Hormuz and Israel leadership (Eisenkot replaces Netanyahu) headlines; AI-credit headlines (ORCL, NVDA); MU earnings Wed Dec 17 AMC.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-10T12:05:00Z",
+      "pulse": "Nasdaq and S&P futures slide 0.7-1.1% Thursday morning as hawkish Fed 2027 rate path and AI data-center financing jitters (Nscale pause) weigh ahead of 8:30 AM ET CPI, while oil holds steady amid Iran/Hormuz risks.",
+      "bias": "risk-off — hawkish Fed dots signaling more 2027 hikes plus AI infra concerns pressure NQ/ES futures into CPI print.",
+      "items": [
+        "@FutsCompanion (~7:03 AM ET): MNQ overnight ~26,592 (-1.1%), MES ~7,215 (-0.7%); watching CPI reaction.",
+        "@tradingfloorai (~7:05 AM ET): Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook.",
+        "@GIV_TRADE (~6:03 AM ET): Nasdaq futures down 1.6% as traders read Fed's 2027 projections; S&P -0.9%.",
+        "@QSG_Research (~5:49 AM ET): S&P futures -0.7% overnight as further Fed hikes loomed; Iran says two oil tankers burned in Hormuz.",
+        "Reuters (~5:54 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+      ],
+      "trump": "Trump aides emailed Fed governors demanding rate cuts; Fed ignored and hiked, with Trump blasting the decision on Truth Social calling for lower rates.",
+      "watch": "November CPI at 8:30 AM ET (expected softer on gasoline); cash open reaction; further AI financing headlines and oil/Iran tanker developments.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-10T12:26:31Z",
+      "pulse": "NQ ~-0.5% premarket after trimming a -1.3% overnight drop; hawkish Fed hike (4.00-4.25%, more 2027 hikes priced) and Nvidia warning weigh, offset by AVGO beat/raise and global bond yields near multi-month lows into 8:30 AM CPI.",
+      "bias": "risk-off — hawkish Fed path (UBS/Goldman flag earlier hikes) keeps NQ heavy into CPI; softer-than-consensus CPI (Kalshi 3.6% vs 3.7%) is the upside trigger.",
+      "items": [
+        "@FirstSquawk (~6:23 AM ET): Nasdaq 100 futures trim earlier losses, now -0.5% (was -1.3% at 8:40 PM) — Mixed NQ",
+        "@DeItaone (~7:06 AM ET): UBS sees higher risk of Jan rate hike + second hike H1 2027 after Fed's 25 bp hike to 4.00-4.25% — Bearish NQ",
+        "@WatcherGuru (~7:09 AM ET): Goldman says more Fed hikes could come sooner than expected — Bearish NQ",
+        "@DeItaone (~7:18 AM ET): Nov CPI — Kalshi sees headline 3.6% YoY vs 3.7% consensus — Bullish NQ",
+        "@DeItaone (~7:05 AM ET): Global bond yields near multi-month lows despite Fed hike — Bullish NQ"
+      ],
+      "trump": "Trump teased a US strike on Iran's Pickaxe Mountain nuclear site at a White House Hanukkah party (LiveSquawk 1:24 AM ET); Putin says Trump asked Russia not to seize Coca-Cola assets and Moscow agreed (6:26 AM ET).",
+      "watch": "8:30 AM ET Nov CPI (cons 3.7% YoY) + jobless claims; 9:30 AM cash open; COST AMC (call 5:00 PM ET); Iran/Hormuz tanker and oil headlines (WTI ~$81); Fed-speak after the hike.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-10T14:24:56Z",
+      "pulse": "US futures remain under pressure post-CPI (in-line 3.7% y/y, core 0.2%) as hawkish FOMC hike and AI data-center financing concerns (Nscale pause) weigh on NQ/ES, with oil steady near $82 amid ongoing Iran tensions.",
+      "bias": "risk-off — hawkish Fed and AI infrastructure worries continue to pressure tech futures despite in-line CPI.",
+      "items": [
+        "@TraderAlpha_ (~9:24 AM ET): Nscale paused $45bn WV AI hub on financing gap; NQ volatile, CPI core 0.2% in-line.",
+        "@TradeThesis365 (~9:24 AM ET): NVDA +0.6% premarket after delayed 10-Q; warns AI partners struggle with capital/land/power, Huang testifies today.",
+        "@doug_maga (~9:23 AM ET): CPI on forecast (3.7% y/y) but futures sliding Dow -1.1%, S&P -0.8%, NQ -1.0% on Fed and AI.",
+        "@garygindele (~9:23 AM ET): ES slid to 7169 after AI project halt then CPI flush/spike, sitting on 7200 put support.",
+        "Reuters (~6:00 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+      ],
+      "trump": "Trump noted that Fed Chair Warsh does not want to take on the board.",
+      "watch": "Cash open reaction to in-line CPI, Huang House testimony, further AI financing/Nscale updates, oil on Iran blockade, 30-year auction.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-10T14:27:20Z",
+      "pulse": "NQ -1.1% into the open after an in-line Nov CPI (3.7% headline, 2.9% core) gave no relief from the hawkish Fed hike path and AI-infra jitters (Nscale pause, NVDA PT cuts); AVGO beat and Trump's China truce extension are the offsets.",
+      "bias": "risk-off — in-line CPI with hot supercore (0.445% m/m) keeps Fed hike risk alive; NQ -1.13% / ES -0.87% post-data, AI infra headlines sold first.",
+      "items": [
+        "@DeItaone (~8:30 AM ET): Nov CPI 3.7% y/y (est 3.7%), core 2.9% (est 2.9%), core m/m 0.2% — Mixed NQ",
+        "@LiveSquawk (~8:34 AM ET): Supercore CPI 0.445% m/m (prev 0.4%), 3.79% y/y — Bearish NQ",
+        "@DeItaone (~8:34 AM ET): ES -0.87%, NQ -1.13%, YM -1.10% after CPI — Bearish NQ",
+        "@FirstSquawk (~8:32 AM ET): Initial claims 193K (est 194K), continuing 1,661K (est 1,710K) — Mixed NQ",
+        "@DeItaone (~9:25 AM ET): Trump says he will extend China trade truce — Bullish NQ"
+      ],
+      "trump": "9:19-9:25 AM ET: \"Disappointed by Fed, the rate should be lower\", \"The Fed hurt the country by doing it\", \"We should have the lowest interest rate in the world\"; says Warsh \"doesn't want to take on the board\"; \"Will extend trade truce\" with China; on Nvidia's Huang: \"There are always limits on support\"; working to avoid a shutdown.",
+      "watch": "9:30 AM ET cash open (watch NVDA, AVGO, ADBE); 10:00 AM data; Fed-speak after the hike; government shutdown headlines; Iran/Hormuz and Houthi-Saudi oil headlines; COST AMC (call 5:00 PM ET).",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-10T21:19:00Z",
+      "pulse": "US equities closed sharply lower Thursday with Dow -3%, S&P and Nasdaq near -3% as hawkish Fed rate path and AI financing/sustainability fears (Nvidia, Nscale) drove a broad selloff, while oil held range-bound on Iran/Hormuz risks.",
+      "bias": "risk-off — hawkish FOMC signaling further 2027 hikes plus sticky inflation and AI infra cracks pressure risk assets into the close.",
+      "items": [
+        "@zerohedge (~4:00 PM ET): ES -3% LOD",
+        "@DeItaone (~12:28 PM ET): S&P 500, NASDAQ EXTEND FALL, LAST DOWN 2% EACH",
+        "@DeItaone (~10:35 AM ET): TRUMP: IRAN WANTS TO MAKE A DEAL, ONLY WILL MAKE ONE THAT WORKS; I'D LIKE TO BE NICE, SOMETIMES NICE DOESN'T WORK",
+        "Reuters (~2:16 PM ET): Indexes down Dow 2.86%, S&P 2.67%, Nasdaq 2.79%; AI selloff gathers momentum",
+        "NYSE Mac Desk (~12:00 PM ET): DOW 49,469 (-1266), S&P 7,102 (-156); Trump said may have to do another military strike on Iran"
+      ],
+      "trump": "Trump on Iran: wants a deal that works, 'I'd like to be nice, sometimes nice doesn't work'; previously hinted at possible more strikes including Pickaxe Mountain.",
+      "watch": "Overnight futures reaction to the sharp close, Asia open, any fresh Iran/Hormuz or AI financing headlines, Friday data and positioning into weekend.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-10T21:37:11Z",
+      "pulse": "NQ closed at the lows with the Nasdaq -3.02% (23,337.79) and S&P -2.95% (7,044.14) as AI off-balance-sheet debt fears and the hawkish Fed hike path drove a broad liquidation (NVDA -4.8%, KBW banks in a bear market); only offsets are a COST beat (flat AH) and the Fed restarting reserve management purchases tomorrow.",
+      "bias": "risk-off — trend-day close at LOD (ES -3%) with AI credit stress (ORCL/SoftBank CDS at records) and 2027 hike pricing; dollar safe-haven bid, oil flat (WTI $81.91), so no relief catalyst until the Asia open.",
+      "items": [
+        "@FirstSquawk (~4:04 PM ET): Nasdaq -3.02% to 23,337.79, S&P -2.95% to 7,044.14, Dow -3.17% (-1,610) — Bearish NQ",
+        "@zerohedge (~4:01 PM ET): KBW Bank Index enters bear market, -21% from record; ES -3% LOD at the bell — Bearish NQ",
+        "@unusual_whales (~2:49 PM ET): NVDA -4.8% to $126.39, gives back the entire Jensen Huang comeback rally — Bearish NQ",
+        "@FirstSquawk (~4:19 PM ET): COST Q1 EPS $5.66 vs $4.96 est, rev $75.77B vs $74.92B, comps ex gas/FX +7.7%; shares ~flat AH — Mixed NQ",
+        "@zerohedge (~4:26 PM ET): Fed restarts Reserve Management Purchases tomorrow — Bullish NQ"
+      ],
+      "trump": "Trump signed an EO tightening foreign visa vetting and overhauled H-1B wage rules (Fox, ~4:18-4:24 PM ET); earlier on Iran: 'Iran wants to make a deal… I'd like to be nice, sometimes nice doesn't work' (10:35 AM ET), with talk of another strike.",
+      "watch": "6 PM ET Globex reopen / Asia open after a -3% day; Fed RMPs restart Fri; Iran/Hormuz and Israel leadership (Eisenkot replaces Netanyahu) headlines; AI-credit headlines (ORCL, NVDA); MU earnings Wed Dec 17 AMC.",
+      "forSite": []
+    }
+  ]
 }

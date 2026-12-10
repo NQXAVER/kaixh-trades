@@ -1,7 +1,25 @@
 {
   "date": "2026-12-10",
-  "at": "2026-12-10T14:27:20Z",
+  "at": "2026-12-10T21:37:11Z",
   "items": [
+    {
+      "ticker": "COST",
+      "company": "Costco (COST)",
+      "date": "2026-12-10",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~flat AH (+0.4%)",
+      "sentiment": "Mixed",
+      "why": "Q1 EPS $5.66 vs ~$4.96 est (incl. one-off tax/tariff-refund benefits), rev $75.77B vs $74.92B, comps ex gas/FX +7.7% vs 7.07%, digital +19.6%; small NQ weight."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron (MU)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Fiscal Q1 2027 results Dec 17 (company release); key AI memory/HBM read for semis."
+    },
     {
       "ticker": "LULU",
       "company": "lululemon (LULU)",
@@ -41,14 +59,6 @@
       "reaction": "+2-3% AH",
       "sentiment": "Bullish",
       "why": "Q4 adj EPS $3.91 vs $3.81 est, rev $35.44B (+97% y/y) vs $34.88B; AI semi rev $22.3B (+245%); Q1 guide rev ~$38.7B vs $37.59B, AI semi $26B vs $24.67B; div +11%, $20B buyback."
-    },
-    {
-      "ticker": "COST",
-      "company": "Costco (COST)",
-      "date": "2026-12-10",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Results Thu Dec 10 AMC, call 5:00 PM ET; consumer/NDX weight, same day as CPI. Consensus EPS ~$4.89, rev ~$74.73B (MarketBeat)."
     }
   ]
 }
