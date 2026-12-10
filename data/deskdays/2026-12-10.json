@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "grok": {
+    "date": "2026-12-10",
+    "at": "2026-12-10T12:26:31Z",
+    "pulse": "NQ ~-0.5% premarket after trimming a -1.3% overnight drop; hawkish Fed hike (4.00-4.25%, more 2027 hikes priced) and Nvidia warning weigh, offset by AVGO beat/raise and global bond yields near multi-month lows into 8:30 AM CPI.",
+    "bias": "risk-off — hawkish Fed path (UBS/Goldman flag earlier hikes) keeps NQ heavy into CPI; softer-than-consensus CPI (Kalshi 3.6% vs 3.7%) is the upside trigger.",
+    "items": [
+      "@FirstSquawk (~6:23 AM ET): Nasdaq 100 futures trim earlier losses, now -0.5% (was -1.3% at 8:40 PM) — Mixed NQ",
+      "@DeItaone (~7:06 AM ET): UBS sees higher risk of Jan rate hike + second hike H1 2027 after Fed's 25 bp hike to 4.00-4.25% — Bearish NQ",
+      "@WatcherGuru (~7:09 AM ET): Goldman says more Fed hikes could come sooner than expected — Bearish NQ",
+      "@DeItaone (~7:18 AM ET): Nov CPI — Kalshi sees headline 3.6% YoY vs 3.7% consensus — Bullish NQ",
+      "@DeItaone (~7:05 AM ET): Global bond yields near multi-month lows despite Fed hike — Bullish NQ"
+    ],
+    "trump": "Trump teased a US strike on Iran's Pickaxe Mountain nuclear site at a White House Hanukkah party (LiveSquawk 1:24 AM ET); Putin says Trump asked Russia not to seize Coca-Cola assets and Moscow agreed (6:26 AM ET).",
+    "watch": "8:30 AM ET Nov CPI (cons 3.7% YoY) + jobless claims; 9:30 AM cash open; COST AMC (call 5:00 PM ET); Iran/Hormuz tanker and oil headlines (WTI ~$81); Fed-speak after the hike.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-10T12:05:00Z",
+        "pulse": "Nasdaq and S&P futures slide 0.7-1.1% Thursday morning as hawkish Fed 2027 rate path and AI data-center financing jitters (Nscale pause) weigh ahead of 8:30 AM ET CPI, while oil holds steady amid Iran/Hormuz risks.",
+        "bias": "risk-off — hawkish Fed dots signaling more 2027 hikes plus AI infra concerns pressure NQ/ES futures into CPI print.",
+        "items": [
+          "@FutsCompanion (~7:03 AM ET): MNQ overnight ~26,592 (-1.1%), MES ~7,215 (-0.7%); watching CPI reaction.",
+          "@tradingfloorai (~7:05 AM ET): Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook.",
+          "@GIV_TRADE (~6:03 AM ET): Nasdaq futures down 1.6% as traders read Fed's 2027 projections; S&P -0.9%.",
+          "@QSG_Research (~5:49 AM ET): S&P futures -0.7% overnight as further Fed hikes loomed; Iran says two oil tankers burned in Hormuz.",
+          "Reuters (~5:54 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+        ],
+        "trump": "Trump aides emailed Fed governors demanding rate cuts; Fed ignored and hiked, with Trump blasting the decision on Truth Social calling for lower rates.",
+        "watch": "November CPI at 8:30 AM ET (expected softer on gasoline); cash open reaction; further AI financing headlines and oil/Iran tanker developments.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-10T12:26:31Z",
+        "pulse": "NQ ~-0.5% premarket after trimming a -1.3% overnight drop; hawkish Fed hike (4.00-4.25%, more 2027 hikes priced) and Nvidia warning weigh, offset by AVGO beat/raise and global bond yields near multi-month lows into 8:30 AM CPI.",
+        "bias": "risk-off — hawkish Fed path (UBS/Goldman flag earlier hikes) keeps NQ heavy into CPI; softer-than-consensus CPI (Kalshi 3.6% vs 3.7%) is the upside trigger.",
+        "items": [
+          "@FirstSquawk (~6:23 AM ET): Nasdaq 100 futures trim earlier losses, now -0.5% (was -1.3% at 8:40 PM) — Mixed NQ",
+          "@DeItaone (~7:06 AM ET): UBS sees higher risk of Jan rate hike + second hike H1 2027 after Fed's 25 bp hike to 4.00-4.25% — Bearish NQ",
+          "@WatcherGuru (~7:09 AM ET): Goldman says more Fed hikes could come sooner than expected — Bearish NQ",
+          "@DeItaone (~7:18 AM ET): Nov CPI — Kalshi sees headline 3.6% YoY vs 3.7% consensus — Bullish NQ",
+          "@DeItaone (~7:05 AM ET): Global bond yields near multi-month lows despite Fed hike — Bullish NQ"
+        ],
+        "trump": "Trump teased a US strike on Iran's Pickaxe Mountain nuclear site at a White House Hanukkah party (LiveSquawk 1:24 AM ET); Putin says Trump asked Russia not to seize Coca-Cola assets and Moscow agreed (6:26 AM ET).",
+        "watch": "8:30 AM ET Nov CPI (cons 3.7% YoY) + jobless claims; 9:30 AM cash open; COST AMC (call 5:00 PM ET); Iran/Hormuz tanker and oil headlines (WTI ~$81); Fed-speak after the hike.",
+        "forSite": []
+      }
+    ]
+  }
+}
