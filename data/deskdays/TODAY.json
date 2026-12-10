@@ -1,18 +1,18 @@
 {
   "date": "2026-12-09",
   "grok": {
-    "at": "2026-12-09T21:17:08Z",
-    "pulse": "Stocks recovered from post-FOMC losses to close nearly flat after the Fed hiked 25bp to 4.00-4.25% with a higher 2027 rate path, as chips like Micron surged while software lagged and oil held near $82 WTI.",
-    "bias": "mixed — post-hike recovery and chip leadership offset by elevated 2027 dots, weak volume, and software weakness ahead of CPI.",
+    "at": "2026-12-10T01:09:08Z",
+    "pulse": "NQ closed flat-to-green after a post-FOMC dive and recovery on the Fed's 25bp hike to 4-4.25% with two more penciled for 2027, as AH futures edge higher on AVGO's AI beat and NVDA's 10-Q filing while Trump blasts the hike.",
+    "bias": "mixed — chip leadership (MU +11%, AVGO AH beat, NVDA filing) and late recovery offset by hawkish 2027 dots, software weakness (MSFT -4%, ADBE AH), and Thursday CPI risk.",
     "items": [
-      "@tradewithnori (~4:16 PM ET): Fed hiked 25bp to 4.00–4.25%, median end-2027 rate 4.6%; S&P +0.01%, Nasdaq +0.16%, Dow flat after recovering from lows; VIX -5%, WTI ~$82.",
-      "@RonenTzirin (~4:15 PM ET): Nasdaq 100 +0.6% led by chips (MU +11%, NVDA +2.3%); software bled (MSFT -4%); NQ futures closed ~26,899 above floor but under MAs on light volume.",
-      "@newsinvesting (~4:15 PM ET): US stocks erased most post-Fed losses by the close; Nasdaq finished +0.2% after falling as much as 1.5%, S&P and Dow ended flat.",
-      "@TMA_MarketIntel (~4:14 PM ET): Fed hiked rates, signalled two more for 2027, and raised long-term neutral rate; stocks recovered from 1.2% intraday losses with QQQ resilient.",
-      "@MFT_Get_Funded (~4:15 PM ET): Fed hiked 25bp to 4.00-4.25% and penciled in two more hikes for 2027; S&P flat, Nasdaq Comp +0.16%; Thu CPI next test."
+      "@Tickeron (~6:15 PM ET): Futures higher after wild Fed day; AVGO +4% AH on AI revenue +245% to $22.3B and strong guide — Bullish NQ",
+      "@Kalshi_Finance (~8:00 PM ET): Fed hiked 25bp (12-0) signaling two more in 2027; S&P +0.01%, Nasdaq +0.16% after recovering from 1.4% lows; WTI ~$82 — Mixed NQ",
+      "Trump Truth Social (~4:25 PM ET): Fed 'doing everything possible to kill' the economy; should lower rates not hike, US should have lowest rates in world — Mixed NQ",
+      "@aiinvestor2 (~8:05 PM ET): Evening outlook notes AVGO AI guide raise to $125B FY27, NVDA 10-Q filed no restatement, ES/NQ slightly higher AH; CPI tomorrow — Mixed NQ",
+      "Market desks (~close): Oil held near $82 WTI amid Iran/Hormuz tensions; yields fell post-hike; VIX -5% to ~20.7 — Mixed NQ"
     ],
-    "trump": "Fed unanimously hiked despite prior Trump pressure for cuts via Truth Social and aide emails urging lower rates to boost GDP; no fresh Trump posts noted today on the decision.",
-    "watch": "Tonight AVGO and ADBE earnings; Thu 8:30 AM ET November CPI + initial jobless claims; NVDA 10-Q status; oil/Iran Hormuz developments; breadth and yields response to inflation data.",
+    "trump": "Truth Social: 'The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them... SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! ... LOWER INTEREST RATES!'",
+    "watch": "Thursday 8:30 AM ET November CPI (headline ~3.7% y/y, core ~2.9%); jobless claims; AVGO/NVDA follow-through; oil/Iran Hormuz headlines; breadth into the open.",
     "forSite": []
   }
 }
