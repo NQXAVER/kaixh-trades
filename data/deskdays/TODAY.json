@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "grok": {
-    "at": "2026-12-10T12:05:00Z",
-    "pulse": "Nasdaq and S&P futures slide 0.7-1.1% Thursday morning as hawkish Fed 2027 rate path and AI data-center financing jitters (Nscale pause) weigh ahead of 8:30 AM ET CPI, while oil holds steady amid Iran/Hormuz risks.",
-    "bias": "risk-off — hawkish Fed dots signaling more 2027 hikes plus AI infra concerns pressure NQ/ES futures into CPI print.",
+    "at": "2026-12-10T14:24:56Z",
+    "pulse": "US futures remain under pressure post-CPI (in-line 3.7% y/y, core 0.2%) as hawkish FOMC hike and AI data-center financing concerns (Nscale pause) weigh on NQ/ES, with oil steady near $82 amid ongoing Iran tensions.",
+    "bias": "risk-off — hawkish Fed and AI infrastructure worries continue to pressure tech futures despite in-line CPI.",
     "items": [
-      "@FutsCompanion (~7:03 AM ET): MNQ overnight ~26,592 (-1.1%), MES ~7,215 (-0.7%); watching CPI reaction.",
-      "@tradingfloorai (~7:05 AM ET): Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook.",
-      "@GIV_TRADE (~6:03 AM ET): Nasdaq futures down 1.6% as traders read Fed's 2027 projections; S&P -0.9%.",
-      "@QSG_Research (~5:49 AM ET): S&P futures -0.7% overnight as further Fed hikes loomed; Iran says two oil tankers burned in Hormuz.",
-      "Reuters (~5:54 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+      "@TraderAlpha_ (~9:24 AM ET): Nscale paused $45bn WV AI hub on financing gap; NQ volatile, CPI core 0.2% in-line.",
+      "@TradeThesis365 (~9:24 AM ET): NVDA +0.6% premarket after delayed 10-Q; warns AI partners struggle with capital/land/power, Huang testifies today.",
+      "@doug_maga (~9:23 AM ET): CPI on forecast (3.7% y/y) but futures sliding Dow -1.1%, S&P -0.8%, NQ -1.0% on Fed and AI.",
+      "@garygindele (~9:23 AM ET): ES slid to 7169 after AI project halt then CPI flush/spike, sitting on 7200 put support.",
+      "Reuters (~6:00 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
     ],
-    "trump": "Trump aides emailed Fed governors demanding rate cuts; Fed ignored and hiked, with Trump blasting the decision on Truth Social calling for lower rates.",
-    "watch": "November CPI at 8:30 AM ET (expected softer on gasoline); cash open reaction; further AI financing headlines and oil/Iran tanker developments.",
+    "trump": "Trump noted that Fed Chair Warsh does not want to take on the board.",
+    "watch": "Cash open reaction to in-line CPI, Huang House testimony, further AI financing/Nscale updates, oil on Iran blockade, 30-year auction.",
     "forSite": []
   }
 }
