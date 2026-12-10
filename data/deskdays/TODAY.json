@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "grok": {
-    "at": "2026-12-10T03:05:06Z",
-    "pulse": "Post-FOMC stocks closed near flat (Nasdaq +0.16%, S&P +0.01%) after recovering from 1.4% dips on the unanimous 25bp hike to 4-4.25% with two more 2027 hikes penciled, but overnight NQ/ES futures are sliding into Thursday CPI amid AI infra concerns and Iran oil risks.",
-    "bias": "mixed — late-session recovery and AVGO AI beat offset by hawkish 2027 dots, software weakness, overnight futures pressure and CPI risk.",
+    "at": "2026-12-10T12:05:00Z",
+    "pulse": "Nasdaq and S&P futures slide 0.7-1.1% Thursday morning as hawkish Fed 2027 rate path and AI data-center financing jitters (Nscale pause) weigh ahead of 8:30 AM ET CPI, while oil holds steady amid Iran/Hormuz risks.",
+    "bias": "risk-off — hawkish Fed dots signaling more 2027 hikes plus AI infra concerns pressure NQ/ES futures into CPI print.",
     "items": [
-      "@mikaelstclair (~10:03 PM ET): Fed hiked 25bp as expected but dots show two more in 2027; SPX dumped 1.4% then closed flat at 7258, Nasdaq +0.16%.",
-      "@DanSheehan9 (~10:03 PM ET): US futures reversed gains after Nvidia-backed Nscale paused data center construction for $44.6B Anthropic deal, reigniting AI financing concerns post-hawkish Fed.",
-      "@baalhadid (~10:03 PM ET): Overnight ES futures 7219.25 (-0.6%), NQ 26576 (-0.5%), Asia under pressure.",
-      "@MFT_Get_Funded (~10:02 PM ET): Brent settled $89.70 (-1.2%) as US crude stocks rose, SPR at record low.",
-      "Trump Truth Social (~4:25 PM ET): Blasted Fed for hiking, saying it is doing everything possible to kill the greatest economy and demanding lower rates."
+      "@FutsCompanion (~7:03 AM ET): MNQ overnight ~26,592 (-1.1%), MES ~7,215 (-0.7%); watching CPI reaction.",
+      "@tradingfloorai (~7:05 AM ET): Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook.",
+      "@GIV_TRADE (~6:03 AM ET): Nasdaq futures down 1.6% as traders read Fed's 2027 projections; S&P -0.9%.",
+      "@QSG_Research (~5:49 AM ET): S&P futures -0.7% overnight as further Fed hikes loomed; Iran says two oil tankers burned in Hormuz.",
+      "Reuters (~5:54 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
     ],
-    "trump": "Truth Social: The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them... LOWER INTEREST RATES!",
-    "watch": "Thursday 8:30 AM ET November CPI + jobless claims; open reaction to AVGO/ADBE and NVDA filing; oil/Iran Hormuz headlines; NQ/ES overnight levels into CPI.",
+    "trump": "Trump aides emailed Fed governors demanding rate cuts; Fed ignored and hiked, with Trump blasting the decision on Truth Social calling for lower rates.",
+    "watch": "November CPI at 8:30 AM ET (expected softer on gasoline); cash open reaction; further AI financing headlines and oil/Iran tanker developments.",
     "forSite": []
   }
 }
