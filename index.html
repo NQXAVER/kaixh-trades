@@ -298,6 +298,40 @@ textarea::placeholder { color: #8aa3c4; }
 .sp-row .amt.unk { font-family: var(--body); font-size: 12px; font-weight: 600; color: var(--warn); max-width: 9em; line-height: 1.3; }
 .sp-row .amt.back { color: #5cc98a; }
 .sp-row small { display: block; color: var(--muted); font-size: 11px; }
+/* ROI views: payouts vs spending, monthly profit/net, per-firm ROI */
+.roi-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+.roi-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.roi-legend i { display: inline-block; width: 18px; height: 8px; border-radius: 3px; }
+.roi-legend i.lg-spend { background: #8a3b35; }
+.roi-legend i.lg-profit { background: #3f9d66; }
+.sp-m { display: grid; gap: 4px; padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
+.sp-m:last-child { border-bottom: 0; }
+.sp-bar i.profit { background: #3f9d66; }
+.sp-net { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 10px; font-size: 13px; margin-top: 2px; }
+.sp-net span { color: var(--muted); }
+.sp-net b { font: 600 15px var(--mono); }
+.sp-net b small { font: 600 12px var(--body); margin-left: 4px; }
+.roi-pos { color: #5cc98a; } .roi-neg { color: #e07a70; } .roi-unk { color: var(--warn); }
+.roi-summary { display: grid; gap: 6px; margin-bottom: 10px; }
+.roi-net { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin-top: 4px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--inner); }
+.roi-net span { color: var(--muted); font-size: 13px; }
+.roi-net b { font: 700 22px var(--mono); }
+.roi-net.sub b { font-size: 18px; }
+.roi-list { margin-top: 4px; }
+.roi-firms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.roi-firm { border: 1px solid var(--line); border-radius: 12px; background: var(--inner); padding: 12px; display: grid; gap: 8px; }
+.roi-firm h3 { margin: 0; font-size: 15px; }
+.roi-firm dl { margin: 0; display: grid; gap: 4px; }
+.roi-firm dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13px; }
+.roi-firm dt { color: var(--muted); }
+.roi-firm dd { margin: 0; font-family: var(--mono); text-align: right; }
+.roi-firm dd small { display: block; font: 600 10px var(--body); color: var(--warn); }
+.roi-firm .roi-firm-net { border-top: 1px solid var(--line); padding-top: 6px; }
+.roi-firm .roi-firm-net dd { font-weight: 700; font-size: 16px; }
+@media (max-width: 560px) {
+  .roi-net b { font-size: 20px; }
+  .sp-net b { font-size: 14px; }
+}
 @media (max-width: 560px) {
   .sp-bar { grid-template-columns: 72px 1fr minmax(68px, auto); gap: 6px; font-size: 12px; }
   .sp-bar.firm { grid-template-columns: minmax(96px, 38%) 1fr minmax(76px, auto); gap: 6px; font-size: 12px; }
@@ -609,10 +643,22 @@ textarea::placeholder { color: #8aa3c4; }
       <p class="sub" id="sp-streak"></p>
     </div>
     <div class="sp-stats" id="sp-stats"></div>
+    <div class="card" id="sp-payouts-card">
+      <h2>Payouts vs spending</h2>
+      <p class="sub" id="sp-payouts-note">Profit and payouts received, next to what you spent on accounts.</p>
+      <div class="roi-summary" id="sp-payouts-summary"></div>
+      <div class="sp-list roi-list" id="sp-payouts-list"></div>
+    </div>
     <div class="card">
       <h2>Spend by month</h2>
       <p class="sub" id="sp-chart-note">Every month with an account purchase.</p>
+      <div class="roi-legend"><span><i class="lg-spend"></i>Spent</span><span><i class="lg-profit"></i>Profit</span><span>All firms combined</span></div>
       <div class="sp-bars" id="sp-bars"></div>
+    </div>
+    <div class="card" id="sp-roi-firms-card">
+      <h2>ROI by firm</h2>
+      <p class="sub" id="sp-roi-firms-note">What you're in for, what came back, and the net for each prop firm.</p>
+      <div class="roi-firms" id="sp-roi-firms"></div>
     </div>
     <div class="card">
       <h2>By firm</h2>
@@ -1835,6 +1881,7 @@ textarea::placeholder { color: #8aa3c4; }
   let spendFirm = 'All';
   let spendOpen = false;
   let spendModel = null;
+  let spendRoi = null;
   const SPEND_RECENT = 12;
   const spendCents = (rows) => rows.reduce((t, x) => t + (typeof x.amount === 'number' ? Math.round(x.amount * 100) : 0), 0);
   const spendNorm = (raw) => {
@@ -1847,7 +1894,8 @@ textarea::placeholder { color: #8aa3c4; }
       amount: typeof amount === 'number' && !isNaN(amount) ? amount : null,
       price: raw && typeof raw.price === 'number' ? raw.price : (raw && typeof raw.list_price === 'number' ? raw.list_price : null),
       discount: raw && typeof raw.discount === 'number' ? raw.discount : null,
-      type: (raw && raw.type) || ''
+      type: (raw && raw.type) || '',
+      note: (raw && typeof raw.note === 'string') ? raw.note : ''
     };
   };
   const spendName = (primary, fallback) => {
@@ -1891,6 +1939,14 @@ textarea::placeholder { color: #8aa3c4; }
     };
     ((purchases && purchases.items) || []).forEach((raw) => consider(raw, pAt, true));
     ((history && (history.purchases || history.items)) || []).forEach((raw) => consider(raw, hAt, false));
+    // Manual entries (data/spend/roi.json) are not in the auto-written spend files. Skip one if the auto data already has the same firm, date and amount.
+    const autoKeys = new Set([...byOrder.values()].map((x) => x.item).concat(loose).map((x) => [x.date, String(x.firm).toLowerCase(), x.amount].join('|')));
+    ((spendRoi && spendRoi.manualPurchases) || []).forEach((raw) => {
+      const item = spendNorm(raw);
+      if (!item.date || !item.firm) return;
+      if (autoKeys.has([item.date, String(item.firm).toLowerCase(), item.amount].join('|'))) return;
+      loose.push(item);
+    });
     const rows = [...byOrder.values()].map((x) => x.item).concat(loose);
     rows.sort((a, b) => String(b.date).localeCompare(String(a.date)));
     const refunds = ((history && history.refunds) || []).map(spendNorm).filter((r) => r.date && r.firm && typeof r.amount === 'number');
@@ -1931,19 +1987,35 @@ textarea::placeholder { color: #8aa3c4; }
     stat(String(monthRows.length), monthRows.length === 1 ? 'Account bought this month' : 'Accounts bought this month', monthRows.length ? 'bad' : 'good');
     stat(days === null ? '—' : days + (days === 1 ? ' day' : ' days'), 'Since your last purchase', days === null || days >= 7 ? 'good' : 'bad');
     if ($('sp-streak')) $('sp-streak').textContent = last ? 'Last purchase: ' + pretty(last.date) + (last.product ? ' · ' + last.firm + ' ' + last.product : '') + '. Every day without buying an account is a win.' : 'No purchases found.';
-    const months = [...new Set(rows.map((x) => String(x.date).slice(0, 7)).filter((m) => m.length === 7))].sort().reverse();
+    const profitByMonth = roiMonthlyProfit();
+    const months = [...new Set(rows.map((x) => String(x.date).slice(0, 7)).filter((m) => m.length === 7).concat(Object.keys(profitByMonth)))].sort().reverse();
     const monthInfo = months.map((m) => {
       const list = rows.filter((x) => String(x.date).startsWith(m));
       const known = list.some((x) => typeof x.amount === 'number');
-      return { m, list, known, cents: known ? spendCents(list) : null, miss: list.filter((x) => x.amount == null).length };
+      const cents = list.length ? (known ? spendCents(list) : null) : 0;
+      const hasProfit = Object.prototype.hasOwnProperty.call(profitByMonth, m);
+      return { m, list, known: list.length ? known : true, cents, miss: list.filter((x) => x.amount == null).length, profitCents: hasProfit ? Math.round(profitByMonth[m] * 100) : 0, hasProfit };
     });
-    const maxMonth = Math.max(1, ...monthInfo.filter((x) => x.cents != null).map((x) => x.cents));
+    const maxMonth = Math.max(1, ...monthInfo.filter((x) => x.cents != null).map((x) => x.cents), ...monthInfo.map((x) => x.profitCents));
     const bars = $('sp-bars');
     if (bars) {
       bars.replaceChildren();
       monthInfo.forEach((info) => {
+        const block = el('div', 'sp-m');
         const extra = !info.known ? info.list.length + (info.list.length === 1 ? ' account' : ' accounts') : (info.miss ? info.miss + ' no price' : '');
-        spendBar(bars, pretty(info.m + '-15', { month: 'short', year: 'numeric' }), info.cents, maxMonth, extra, false);
+        spendBar(block, pretty(info.m + '-15', { month: 'short', year: 'numeric' }), info.cents, maxMonth, extra, false);
+        spendBar(block, 'Profit', info.profitCents, maxMonth, info.hasProfit ? '' : 'no data', false, 'profit');
+        const net = el('div', 'sp-net');
+        net.append(el('span', null, 'Net (profit − spent)'));
+        if (info.cents == null) net.append(el('b', 'roi-unk', 'unknown'));
+        else {
+          const n = info.profitCents - info.cents;
+          const b = el('b', n > 0 ? 'roi-pos' : n < 0 ? 'roi-neg' : '', roiSigned(n));
+          if (info.cents > 0) b.append(el('small', null, roiPct(n, info.cents)));
+          net.append(b);
+        }
+        block.append(net);
+        bars.append(block);
       });
       if (!monthInfo.length) bars.append(el('p', 'empty', 'No account purchases yet.'));
     }
@@ -2008,10 +2080,10 @@ textarea::placeholder { color: #8aa3c4; }
       if (tl) { tl.replaceChildren(); tools.forEach((x) => tl.append(spendRow(x, { tool: true }))); }
     }
   };
-  const spendBar = (parent, label, cents, max, extra, firm) => {
+  const spendBar = (parent, label, cents, max, extra, firm, kind) => {
     const r = el('div', 'sp-bar' + (firm ? ' firm' : ''));
-    const i = el('i', cents == null ? 'off' : '');
-    if (cents == null) { i.style.width = '0'; i.style.minWidth = '0'; }
+    const i = el('i', (cents == null ? 'off' : '') + (kind === 'profit' ? ' profit' : ''));
+    if (cents == null || (kind === 'profit' && cents === 0)) { i.style.width = '0'; i.style.minWidth = '0'; }
     else i.style.width = Math.max(0, Math.round((cents / max) * 100)) + '%';
     const w = el('div');
     w.append(i);
@@ -2029,15 +2101,137 @@ textarea::placeholder { color: #8aa3c4; }
     const d = spendDisc(x);
     if (d) n.append(el('small', null, 'List ' + money(x.price) + ', discount ' + money(d)));
     if (x.type && x.type !== 'evaluation') n.append(el('small', null, x.type.charAt(0).toUpperCase() + x.type.slice(1)));
+    if (x.note) n.append(el('small', null, x.note));
     if (opt && opt.tool && typeof x.refunded === 'number') n.append(el('small', null, 'Refunded ' + money(x.refunded)));
     const amt = el('span', 'amt' + (x.amount == null ? ' unk' : '') + (opt && opt.back ? ' back' : ''), x.amount == null ? 'price not in email' : money(x.amount));
     r.append(el('span', 'sp-date', pretty(x.date, { month: 'short', day: 'numeric', year: 'numeric' })), n, amt);
     return r;
   };
-  const renderSpend = (purchases, history) => {
+  // ---------- ROI: payouts vs spending, monthly net, per-firm ROI (data/spend/roi.json) ----------
+  const roiSigned = (cents) => (cents < 0 ? '−' : cents > 0 ? '+' : '') + money(Math.abs(cents) / 100);
+  const roiPct = (net, spend) => { const p = (net / spend) * 100; const r = Math.round(p * 10) / 10; return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r).toLocaleString('en-US', { maximumFractionDigits: 1 }) + '% ROI'; };
+  const roiNum = (v) => (typeof v === 'number' && !isNaN(v) ? v : null);
+  const roiMonthlyProfit = () => {
+    const out = {};
+    ((spendRoi && spendRoi.monthlyProfit) || []).forEach((x) => {
+      const m = String((x && x.month) || '').slice(0, 7);
+      if (m.length === 7 && roiNum(x.profit) != null) out[m] = x.profit;
+    });
+    return out;
+  };
+  const roiPayouts = () => ((spendRoi && spendRoi.payouts) || []).filter((x) => x && x.date).map((x) => ({ date: String(x.date), firm: x.firm || '', amount: roiNum(x.amount), note: x.note || '' }))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const roiProfitTotal = () => {
+    const pm = roiMonthlyProfit();
+    const keys = Object.keys(pm);
+    if (keys.length) return { cents: keys.reduce((t, k) => t + Math.round(pm[k] * 100), 0), months: keys.sort(), source: 'monthly' };
+    const pays = roiPayouts();
+    return { cents: pays.reduce((t, x) => t + (x.amount != null ? Math.round(x.amount * 100) : 0), 0), months: [], source: 'payouts', unknown: pays.filter((x) => x.amount == null).length };
+  };
+  const roiPair = (parent, label, cents, max, kind, extra) => {
+    const r = el('div', 'sp-bar');
+    const i = el('i', kind === 'profit' ? 'profit' : '');
+    i.style.width = Math.max(0, Math.round((cents / Math.max(1, max)) * 100)) + '%';
+    const w = el('div');
+    w.append(i);
+    const em = el('em', null, money(cents / 100));
+    if (extra) em.append(el('small', null, extra));
+    r.append(el('span', null, label), w, em);
+    parent.append(r);
+  };
+  const paintRoi = (rows) => {
+    const spendAll = spendCents(rows);
+    const spendUnknown = rows.filter((x) => x.amount == null).length;
+    const profit = roiProfitTotal();
+    const pays = roiPayouts();
+    const sum = $('sp-payouts-summary');
+    if (sum) {
+      sum.replaceChildren();
+      const max = Math.max(1, profit.cents, spendAll);
+      const pLabel = profit.source === 'monthly' ? 'Profit' : 'Payouts';
+      roiPair(sum, pLabel, profit.cents, max, 'profit', profit.months.length ? profit.months.map((m) => pretty(m + '-15', { month: 'short' })).join(' + ') : '');
+      roiPair(sum, 'Spending', spendAll, max, 'spend', 'all-time' + (spendUnknown ? ' · ' + spendUnknown + ' no price' : ''));
+      const net = profit.cents - spendAll;
+      const box = el('div', 'roi-net');
+      box.append(el('span', null, 'Net made (' + pLabel.toLowerCase() + ' − spending)'));
+      const b = el('b', net > 0 ? 'roi-pos' : net < 0 ? 'roi-neg' : '', roiSigned(net));
+      if (spendAll > 0) b.append(el('small', null, ' ' + roiPct(net, spendAll)));
+      box.append(b);
+      sum.append(box);
+      // Same comparison for just the months that have a stated profit (Nov + Dec), so older account spend doesn't hide the recent result.
+      if (profit.source === 'monthly' && profit.months.length) {
+        const inMonths = rows.filter((x) => profit.months.indexOf(String(x.date).slice(0, 7)) !== -1);
+        const sp = spendCents(inMonths);
+        const n2 = profit.cents - sp;
+        const label = profit.months.map((m) => pretty(m + '-15', { month: 'short' })).join(' + ') + ' only';
+        const box2 = el('div', 'roi-net sub');
+        box2.append(el('span', null, label + ': ' + pLabel.toLowerCase() + ' ' + money(profit.cents / 100) + ' − spent ' + money(sp / 100)));
+        const b2 = el('b', n2 > 0 ? 'roi-pos' : n2 < 0 ? 'roi-neg' : '', roiSigned(n2));
+        if (sp > 0) b2.append(el('small', null, ' ' + roiPct(n2, sp)));
+        box2.append(b2);
+        sum.append(box2);
+      }
+    }
+    if ($('sp-payouts-note')) {
+      const monthsTxt = profit.months.map((m) => pretty(m + '-15', { month: 'long', year: 'numeric' }) + ' ' + money(roiMonthlyProfit()[m])).join(', ');
+      $('sp-payouts-note').textContent = (profit.source === 'monthly' ? 'Profit is your stated monthly trading net (' + monthsTxt + '). ' : '') + 'Spending is every recorded account purchase, all firms, all time.' + (spendUnknown ? ' ' + spendUnknown + ' purchases have no price and are not counted.' : '');
+    }
+    const pl = $('sp-payouts-list');
+    if (pl) {
+      pl.replaceChildren();
+      pays.forEach((x) => {
+        const r = el('div', 'sp-row');
+        const n = el('div', 'sp-name');
+        n.append(document.createTextNode((x.firm || 'Payout') + ' payout'));
+        if (x.note) n.append(el('small', null, x.note));
+        r.append(el('span', 'sp-date', pretty(x.date, { month: 'short', day: 'numeric', year: 'numeric' })), n, el('span', 'amt' + (x.amount == null ? ' unk' : ' back'), x.amount == null ? 'amount unknown' : money(x.amount)));
+        pl.append(r);
+      });
+    }
+    const fc = $('sp-roi-firms');
+    if (fc) {
+      fc.replaceChildren();
+      const names = [...new Set(rows.map((r) => r.firm).filter(Boolean).concat(pays.map((x) => x.firm).filter(Boolean)))];
+      const info = names.map((name) => {
+        const list = rows.filter((r) => r.firm === name);
+        const knownSpend = list.some((r) => typeof r.amount === 'number');
+        const spent = list.length ? (knownSpend ? spendCents(list) : null) : 0;
+        const fp = pays.filter((x) => x.firm === name);
+        const knownPays = fp.filter((x) => x.amount != null);
+        const unkPays = fp.length - knownPays.length;
+        const paid = knownPays.reduce((t, x) => t + Math.round(x.amount * 100), 0);
+        return { name, list, spent, miss: list.filter((r) => r.amount == null).length, fp, paid, unkPays };
+      });
+      info.sort((a, b) => (b.spent || 0) - (a.spent || 0) || a.name.localeCompare(b.name));
+      info.forEach((f) => {
+        const c = el('div', 'roi-firm');
+        c.append(el('h3', null, f.name));
+        const dl = el('dl');
+        const line = (label, value, cls, small, netLine) => {
+          const d = el('div', netLine ? 'roi-firm-net' : '');
+          const dd = el('dd', cls || '', value);
+          if (small) dd.append(el('small', null, small));
+          d.append(el('dt', null, label), dd);
+          dl.append(d);
+        };
+        line('In for (spent)', f.spent == null ? 'no price' : money(f.spent / 100), f.spent == null ? 'roi-unk' : '', (f.list.length ? f.list.length + (f.list.length === 1 ? ' entry' : ' entries') : '') + (f.spent != null && f.miss ? ' · ' + f.miss + ' no price' : ''));
+        if (!f.fp.length) line('Payouts received', 'none recorded', 'roi-unk');
+        else line('Payouts received', f.unkPays && !f.paid ? 'unknown' : money(f.paid / 100), f.unkPays && !f.paid ? 'roi-unk' : 'roi-pos', f.unkPays ? f.unkPays + (f.unkPays === 1 ? ' payout' : ' payouts') + ' with unknown amount' : '');
+        const netKnown = f.spent != null && f.fp.length && !f.unkPays;
+        if (netKnown) { const n = f.paid - f.spent; line('Net', roiSigned(n) + (f.spent > 0 ? '' : ''), n > 0 ? 'roi-pos' : n < 0 ? 'roi-neg' : '', f.spent > 0 ? roiPct(n, f.spent) : '', true); }
+        else line('Net', 'unknown', 'roi-unk', !f.fp.length ? 'no payout recorded' : f.unkPays ? 'payout amount unknown' : 'spend unknown', true);
+        c.append(dl);
+        fc.append(c);
+      });
+    }
+  };
+
+  const renderSpend = (purchases, history, roi) => {
+    if (roi !== undefined) spendRoi = roi;
     if (!$('sp-list')) return;
     spendModel = mergeSpend(purchases || null, history || null);
     paintSpend();
+    paintRoi(spendModel.rows);
   };
   const readSpend = async (path) => {
     const host = location.hostname || '';
@@ -2351,8 +2545,8 @@ textarea::placeholder { color: #8aa3c4; }
       else renderDesk(dsk || (gk ? { grok: gk } : {}), feed, rules);
     } catch (e) { $('stamp').textContent = 'Couldn’t load the news. Reload the page.'; }
     try {
-      const [purchases, history] = await Promise.all([readSpend('data/spend/purchases.json'), readSpend('data/spend/history.json')]);
-      if (purchases || history) renderSpend(purchases, history);
+      const [purchases, history, roi] = await Promise.all([readSpend('data/spend/purchases.json'), readSpend('data/spend/history.json'), readSpend('data/spend/roi.json')]);
+      if (purchases || history || roi) renderSpend(purchases, history, roi);
     } catch (e) {}
     try { await loadWeekly(); } catch (e) { renderWeeklyMissing(); }
     treeP = null;

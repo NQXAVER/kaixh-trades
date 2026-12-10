@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-12-10T19:30:00Z",
+  "about": "Manual ROI ledger for the Spending tab (Payouts vs spending, Spend by month profit/net, ROI by firm). Kept separate from history.json and purchases.json, which the automatic spending watch rewrites, so these entries are never dropped. Edit this file to add payouts or monthly profit.",
+  "manualPurchases": [
+    {
+      "id": "manual-alpha-funded-2026-12",
+      "date": "2026-12-02",
+      "firm": "Alpha Funded",
+      "product": "Funded accounts (Xavier's reported total)",
+      "order": null,
+      "amount": 3000,
+      "type": "funded",
+      "note": "Xavier's reported total for Alpha Funded funded-account purchases in Nov/Dec 2026, with no receipt found."
+    }
+  ],
+  "payouts": [
+    {
+      "date": "2026-11-18",
+      "firm": "Lucid Trading",
+      "amount": 1000,
+      "note": "First Lucid payout (journal Nov 18, 2026: '1k payout')."
+    },
+    {
+      "date": "2026-12-09",
+      "firm": "Lucid Trading",
+      "amount": null,
+      "note": "Lucid Trading Pro payout secured Dec 9, 2026. Amount not recorded."
+    }
+  ],
+  "monthlyProfit": [
+    {
+      "month": "2026-11",
+      "profit": 2300,
+      "note": "Xavier's stated November 2026 trading net."
+    },
+    {
+      "month": "2026-12",
+      "profit": 2300,
+      "gross": 2500,
+      "note": "Xavier's stated December 2026 trading net (gross $2,500)."
+    }
+  ]
+}

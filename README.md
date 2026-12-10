@@ -37,3 +37,4 @@ Each headline is tagged with the lists in `data/desk/news-rules.json`:
 - **Direction for NQ.** risk-off and risk-on phrases are counted separately. One side is Bearish or Bullish. Both is Mixed. Neither is Unclear. The words stored in the feed stay `risk-off`, `risk-on`, and `mixed`.
 
 Those tags are an automatic guess, not advice. A headline Claude already rated keeps Claude's impact. The Grok pulse, economic calendar, earnings, and live NQ/ES quote are unchanged.
+| `data/spend/roi.json` | Manual ROI ledger for the Spending tab: `manualPurchases` (entries with no receipt, merged into the spending list unless the auto data already has the same date, firm and amount), `payouts` (per firm, `amount: null` = unknown) and `monthlyProfit` (stated profit per month, all firms). Not written by the spending watch. |
