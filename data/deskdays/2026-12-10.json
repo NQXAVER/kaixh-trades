@@ -2,18 +2,18 @@
   "date": "2026-12-10",
   "grok": {
     "date": "2026-12-10",
-    "at": "2026-12-10T12:26:31Z",
-    "pulse": "NQ ~-0.5% premarket after trimming a -1.3% overnight drop; hawkish Fed hike (4.00-4.25%, more 2027 hikes priced) and Nvidia warning weigh, offset by AVGO beat/raise and global bond yields near multi-month lows into 8:30 AM CPI.",
-    "bias": "risk-off — hawkish Fed path (UBS/Goldman flag earlier hikes) keeps NQ heavy into CPI; softer-than-consensus CPI (Kalshi 3.6% vs 3.7%) is the upside trigger.",
+    "at": "2026-12-10T14:27:20Z",
+    "pulse": "NQ -1.1% into the open after an in-line Nov CPI (3.7% headline, 2.9% core) gave no relief from the hawkish Fed hike path and AI-infra jitters (Nscale pause, NVDA PT cuts); AVGO beat and Trump's China truce extension are the offsets.",
+    "bias": "risk-off — in-line CPI with hot supercore (0.445% m/m) keeps Fed hike risk alive; NQ -1.13% / ES -0.87% post-data, AI infra headlines sold first.",
     "items": [
-      "@FirstSquawk (~6:23 AM ET): Nasdaq 100 futures trim earlier losses, now -0.5% (was -1.3% at 8:40 PM) — Mixed NQ",
-      "@DeItaone (~7:06 AM ET): UBS sees higher risk of Jan rate hike + second hike H1 2027 after Fed's 25 bp hike to 4.00-4.25% — Bearish NQ",
-      "@WatcherGuru (~7:09 AM ET): Goldman says more Fed hikes could come sooner than expected — Bearish NQ",
-      "@DeItaone (~7:18 AM ET): Nov CPI — Kalshi sees headline 3.6% YoY vs 3.7% consensus — Bullish NQ",
-      "@DeItaone (~7:05 AM ET): Global bond yields near multi-month lows despite Fed hike — Bullish NQ"
+      "@DeItaone (~8:30 AM ET): Nov CPI 3.7% y/y (est 3.7%), core 2.9% (est 2.9%), core m/m 0.2% — Mixed NQ",
+      "@LiveSquawk (~8:34 AM ET): Supercore CPI 0.445% m/m (prev 0.4%), 3.79% y/y — Bearish NQ",
+      "@DeItaone (~8:34 AM ET): ES -0.87%, NQ -1.13%, YM -1.10% after CPI — Bearish NQ",
+      "@FirstSquawk (~8:32 AM ET): Initial claims 193K (est 194K), continuing 1,661K (est 1,710K) — Mixed NQ",
+      "@DeItaone (~9:25 AM ET): Trump says he will extend China trade truce — Bullish NQ"
     ],
-    "trump": "Trump teased a US strike on Iran's Pickaxe Mountain nuclear site at a White House Hanukkah party (LiveSquawk 1:24 AM ET); Putin says Trump asked Russia not to seize Coca-Cola assets and Moscow agreed (6:26 AM ET).",
-    "watch": "8:30 AM ET Nov CPI (cons 3.7% YoY) + jobless claims; 9:30 AM cash open; COST AMC (call 5:00 PM ET); Iran/Hormuz tanker and oil headlines (WTI ~$81); Fed-speak after the hike.",
+    "trump": "9:19-9:25 AM ET: \"Disappointed by Fed, the rate should be lower\", \"The Fed hurt the country by doing it\", \"We should have the lowest interest rate in the world\"; says Warsh \"doesn't want to take on the board\"; \"Will extend trade truce\" with China; on Nvidia's Huang: \"There are always limits on support\"; working to avoid a shutdown.",
+    "watch": "9:30 AM ET cash open (watch NVDA, AVGO, ADBE); 10:00 AM data; Fed-speak after the hike; government shutdown headlines; Iran/Hormuz and Houthi-Saudi oil headlines; COST AMC (call 5:00 PM ET).",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +44,36 @@
         ],
         "trump": "Trump teased a US strike on Iran's Pickaxe Mountain nuclear site at a White House Hanukkah party (LiveSquawk 1:24 AM ET); Putin says Trump asked Russia not to seize Coca-Cola assets and Moscow agreed (6:26 AM ET).",
         "watch": "8:30 AM ET Nov CPI (cons 3.7% YoY) + jobless claims; 9:30 AM cash open; COST AMC (call 5:00 PM ET); Iran/Hormuz tanker and oil headlines (WTI ~$81); Fed-speak after the hike.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-10T14:24:56Z",
+        "pulse": "US futures remain under pressure post-CPI (in-line 3.7% y/y, core 0.2%) as hawkish FOMC hike and AI data-center financing concerns (Nscale pause) weigh on NQ/ES, with oil steady near $82 amid ongoing Iran tensions.",
+        "bias": "risk-off — hawkish Fed and AI infrastructure worries continue to pressure tech futures despite in-line CPI.",
+        "items": [
+          "@TraderAlpha_ (~9:24 AM ET): Nscale paused $45bn WV AI hub on financing gap; NQ volatile, CPI core 0.2% in-line.",
+          "@TradeThesis365 (~9:24 AM ET): NVDA +0.6% premarket after delayed 10-Q; warns AI partners struggle with capital/land/power, Huang testifies today.",
+          "@doug_maga (~9:23 AM ET): CPI on forecast (3.7% y/y) but futures sliding Dow -1.1%, S&P -0.8%, NQ -1.0% on Fed and AI.",
+          "@garygindele (~9:23 AM ET): ES slid to 7169 after AI project halt then CPI flush/spike, sitting on 7200 put support.",
+          "Reuters (~6:00 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+        ],
+        "trump": "Trump noted that Fed Chair Warsh does not want to take on the board.",
+        "watch": "Cash open reaction to in-line CPI, Huang House testimony, further AI financing/Nscale updates, oil on Iran blockade, 30-year auction.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-10T14:27:20Z",
+        "pulse": "NQ -1.1% into the open after an in-line Nov CPI (3.7% headline, 2.9% core) gave no relief from the hawkish Fed hike path and AI-infra jitters (Nscale pause, NVDA PT cuts); AVGO beat and Trump's China truce extension are the offsets.",
+        "bias": "risk-off — in-line CPI with hot supercore (0.445% m/m) keeps Fed hike risk alive; NQ -1.13% / ES -0.87% post-data, AI infra headlines sold first.",
+        "items": [
+          "@DeItaone (~8:30 AM ET): Nov CPI 3.7% y/y (est 3.7%), core 2.9% (est 2.9%), core m/m 0.2% — Mixed NQ",
+          "@LiveSquawk (~8:34 AM ET): Supercore CPI 0.445% m/m (prev 0.4%), 3.79% y/y — Bearish NQ",
+          "@DeItaone (~8:34 AM ET): ES -0.87%, NQ -1.13%, YM -1.10% after CPI — Bearish NQ",
+          "@FirstSquawk (~8:32 AM ET): Initial claims 193K (est 194K), continuing 1,661K (est 1,710K) — Mixed NQ",
+          "@DeItaone (~9:25 AM ET): Trump says he will extend China trade truce — Bullish NQ"
+        ],
+        "trump": "9:19-9:25 AM ET: \"Disappointed by Fed, the rate should be lower\", \"The Fed hurt the country by doing it\", \"We should have the lowest interest rate in the world\"; says Warsh \"doesn't want to take on the board\"; \"Will extend trade truce\" with China; on Nvidia's Huang: \"There are always limits on support\"; working to avoid a shutdown.",
+        "watch": "9:30 AM ET cash open (watch NVDA, AVGO, ADBE); 10:00 AM data; Fed-speak after the hike; government shutdown headlines; Iran/Hormuz and Houthi-Saudi oil headlines; COST AMC (call 5:00 PM ET).",
         "forSite": []
       }
     ]
