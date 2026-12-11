@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T12:58:39Z",
+  "updatedAt": "2026-12-11T17:02:10Z",
   "source": "Gmail order/receipt emails (ajjh5529@gmail.com) via Grok Account spending watch",
   "items": [
     {
@@ -478,6 +478,15 @@
       "price": 126.0,
       "discount": 37.8,
       "paid": 88.2
+    },
+    {
+      "date": "2026-12-11",
+      "firm": "Lucid Trading",
+      "product": "LucidFlex 50K Rithmic (+50% Consistency add-on $7.70)",
+      "order": "13569816",
+      "price": 127.0,
+      "discount": 30.4,
+      "paid": 96.6
     }
   ]
 }
