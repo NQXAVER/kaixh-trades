@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "grok": {
-    "at": "2026-12-11T01:11:25Z",
-    "pulse": "US equities closed sharply lower Thursday with Nasdaq -3.03% and S&P -2.91% as hawkish Fed rate path, sticky CPI, and AI financing concerns (Nscale data-center pause, NVDA -5.5%) drove a broad liquidation, NQ futures settling at the lows near 26,014.",
-    "bias": "risk-off — trend-day close at lows after hawkish FOMC and AI credit/funding stress, with no immediate catalyst for relief into Asia open.",
+    "at": "2026-12-11T03:05:00Z",
+    "pulse": "NQ futures hold near the -3% Thursday settlement lows as Asia extends the AI/tech selloff after hawkish Fed hike, sticky 3.7% CPI, and Nscale financing pause, with only softer Brent near $89 offering limited offset.",
+    "bias": "risk-off — trend-day close at lows, Asia AI indices following lower, and AI credit stress persisting; Trump Fed jawboning is the main potential relief into Friday.",
     "items": [
-      "@Seaninnovative1 (~8:09 PM ET): NQ Thursday fell 870 pts (-3.24%), settlement 26,014.50 at the lows; post-FOMC recovery fully negated.",
-      "@MikeJTrades (~8:08 PM ET): S&P -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -3.13%; sticky CPI and AI risks after Nscale pause, NVDA -5.46%.",
-      "@VaroTradez (~8:08 PM ET): Ugly close, worst day in three weeks; all 11 sectors red, AVGO the lone chip gainer at +2%.",
-      "@TCryptoStomri (~8:07 PM ET): Asia-Pacific equities lower following Wall Street selloff; ASX -1.7%, Nikkei -2.9%, KOSPI -3.8%.",
-      "@KaoRatanak (~8:07 PM ET): CPI matched but tape sold it; SPY -2.90%, QQQ -3.23%, 94% of S&P stocks red, NVDA -5.46%."
+      "@mktbriefing (~10:04 PM ET): Futures Dow -0.03%, S&P -0.16%, Nasdaq -0.44% after Thursday's sharp selloff on AI spending concerns, stubborn inflation and hawkish Fed — Bearish NQ",
+      "@AccordFinance_ (~10:03 PM ET): US stocks plunge ~3% (Dow & Nasdaq) on 3.7% Nov CPI, Fed rate-hike signal & AI jitters; Asia falls (Kospi -4%, Nikkei -2%) — Bearish NQ",
+      "@haru_market_7am (~10:03 PM ET): Dow -3.13%, NASDAQ -3.03% full risk-off; NVDA -5.46%, AVGO +1.99% outlier — Bearish NQ",
+      "@ExpectedThrill (~9:25 PM ET): Dow -2.6%, S&P -2.6%, Nasdaq -2.8% as Fed hike + 2027 dots and AI trade repricing hit; VIX >25 — Bearish NQ",
+      "@CHMUQADDASNAWAZ (~7:01 PM ET): Dow ~-2.7%, Nvidia -5%+ on Nscale pause and CPI 3.7%; AI financing cracks — Bearish NQ"
     ],
-    "trump": "Trump disappointed by Fed hike, rates should be lower; on Iran said wants a deal that works, 'I'd like to be nice, sometimes nice doesn't work', with prior hints of possible further strikes.",
-    "watch": "Asia open reaction to the sharp US close; Friday PPI and Fed speakers; any fresh Iran/Hormuz or AI financing headlines into the weekend.",
+    "trump": "Trump said \"the Fed is killing the market\" and earlier called the hike disappointing with rates that should be lower; on Iran wants a workable deal but \"sometimes nice doesn't work\" with prior strike hints; House resolution curbed some war powers.",
+    "watch": "Asia/Europe overnight follow-through on the AI selloff; Friday 8:30 AM ET PPI; any fresh Iran/Hormuz or AI financing headlines into the weekend; Fed speakers and MU AMC Dec 17.",
     "forSite": []
   }
 }
