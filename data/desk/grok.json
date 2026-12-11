@@ -1,78 +1,15 @@
 {
-  "date": "2026-12-11",
-  "at": "2026-12-11T14:37:09Z",
-  "pulse": "NQ opens slightly green (Nasdaq ~+0.2-0.4%) after Thursday's -3.25% NDX AI/Fed flush, helped by Brent -6% on Israel's government change and Iran de-escalation plus AVGO/META/MU strength, but hawkish Fed-hike pricing and Wells Fargo's CTA-selling warning cap the bounce.",
-  "bias": "mixed — oil crash, capitulation talk and AI-leader bounces (AVGO, META, MU) support a relief rally, but two more priced Fed hikes, CTA supply below S&P 7,400 and NVDA weakness/PT cuts make rips sellable into the weekend.",
+  "at": "2026-12-11T21:18:26Z",
+  "pulse": "Nasdaq closed +1.1% and S&P +0.3% Friday on a 6% oil plunge after the House Iran-war curb and Netanyahu ouster, with AI chips (AVGO, MU, META) leading the rebound from Thursday’s ~3% selloff, though the week remains sharply lower and hawkish Fed speakers keep hike pricing elevated.",
+  "bias": "mixed — oil collapse and selective AI/tech bounce support risk appetite into the close, but persistent Fed-hike expectations for 2027, weekly losses, and narrow participation make the recovery fragile.",
   "items": [
-    "@FirstSquawk (~9:31 AM ET): Open: Nasdaq +0.19%, S&P -0.03% (7,044), Dow -0.15% — tentative bounce after Thursday's -3% day — Mixed NQ",
-    "@zerohedge (~9:33 AM ET): META up as much as 4.3% to highest since Oct 22; open risers AVGO +4%, MU +3.6% — Bullish NQ",
-    "@DeItaone (~7:25 AM ET): Brent futures -6% to $84.77 after Israel's government change and Iran de-escalation hopes — Bullish NQ",
-    "@WatcherGuru (~9:30 AM ET): Wells Fargo warns CTA selling of US stocks continues until S&P 500 breaks above 7,400 — Bearish NQ",
-    "@DeItaone (~8:53 AM ET): NVDA PT cut to $200 from $270 at StoneX; UBS (~7:20 AM) sees Fed hikes in Jan and Mar 2027; Goldman (~9:25 AM) says the Fed put strike moved lower — Bearish NQ"
+    "BSD | Markets & Crypto (~4:17 PM ET): Oil hammered, Brent settled -6% at $84.77 four-month low after House Iran curb and Netanyahu ouster; Nasdaq +1.1%, S&P +0.3%, still worst week since Nov 20 with Fed talking hikes.",
+    "Neel | US Markets (~4:16 PM ET): Nasdaq +1.09%, S&P +0.28% to 7066, Dow -0.31%; AVGO +8.72%, MU +6.62%, META +5.85% while WTI -5.82% to $77.14.",
+    "Trade With Nori (~4:16 PM ET): Close: Nasdaq +1.09%, S&P +0.28%, VIX 23.41 (-10.75%); WTI -5.92%, 10Y 4.895%; tech rebound selective, energy lagged hard.",
+    "Miami Futures Trader (~4:15 PM ET): Cheaper oil and chip bounce trimmed Thursday rout; S&P +0.3%, Nasdaq +1.1%, still down 3%+ on the week; ES/NQ roll to March Monday.",
+    "Reuters (~4:01 PM ET): Nasdaq and S&P ended higher on pause in tech selling and oil decline; indexes up on day but down for the week after AI/Fed-driven selloff."
   ],
   "trump": "none",
-  "watch": "Fed speakers through the day (hawkish hike path in focus); oil/Iran and Israel headlines; weekend risk into Friday close; ORCL earnings Mon Dec 14 AMC (AI capex/credit read); MU Dec 17 AMC.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-11T12:00:00Z",
-      "pulse": "NQ and ES futures remain under pressure Friday morning as the AI selloff extends on financing concerns (Nscale data-center pause) and hawkish Fed hike path after Thursday's ~3% indexes drop, while oil plunges 4-5% on hopes of easing Iran tensions.",
-      "bias": "risk-off — AI funding fears and expectations of further 2027 rate hikes weigh on tech valuations, partially offset by lower oil prices.",
-      "items": [
-        "@ziggjb (~5:19 AM ET): Futures extend Thursday's ~3% drop on AI funding and Fed hike worries; ES -0.7%, NQ -1.1%, oil -5% (Brent ~$85.6, WTI ~$77.7)",
-        "Reuters (~5:46 AM ET): US stock futures inch lower after AI, rate-hike bets drive selloff; Nasdaq futures -0.5%, oil down 4%",
-        "Bloomberg (~1:11 AM ET): Nasdaq 100 futures down 1.2% as AI selloff extends into Friday on sustainability concerns and Fed hikes",
-        "@UpretiDeepak7 (~6:14 AM ET): Bulls get ready to buy AI stocks as oil crashes to lowest since August and yields collapse",
-        "@CryptoFox1337 (~7:00 AM ET): Dow dumped 1,586 pts; AI funding fears + fear of more Fed hikes, Trump on Fed: INSANE!"
-      ],
-      "trump": "Trump called the Fed's interest rate policy 'INSANE!' and said the Fed is killing the market / driving down stocks after Thursday's ~3% selloff, blaming the hike and demanding lower rates while noting Warsh does not want to take on the board.",
-      "watch": "Friday 9:30 AM ET cash open reaction to overnight futures weakness; Fed speakers (Waller ~2PM, Cook ~2:15PM); further AI financing headlines or Iran/oil developments; weekend positioning.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-11T12:35:10Z",
-      "pulse": "NQ futures flipped green premarket (+0.4-0.5% session high by ~6:47 AM ET) after Thursday's ~3% AI/Fed-hike selloff, driven by a 6% Brent plunge on Iran de-escalation hopes, offset by CTA selling pressure, AI capex-cut headlines (DELL -5% pre) and a hawkish 2027 Fed hike path.",
-      "bias": "mixed — oil collapse and capitulation-bounce calls lift NQ off the lows, but Fed hike path, CTA selling below SPX 7,400 and AI financing fears cap rallies; Houthi Jeddah threat is a live oil-spike risk.",
-      "items": [
-        "@FirstSquawk (~6:47 AM ET): NASDAQ 100 futures extend gains, session high +0.5% — Bullish NQ",
-        "@DeItaone (~7:25 AM ET): Brent crude -6% to $84.77/bbl on US/Israel de-escalation hopes (House voted to curb Iran war) — Bullish NQ",
-        "@DeItaone (~7:18 AM ET): Wells Fargo says CTAs keep selling US stocks unless S&P 500 breaks 7,400 — Bearish NQ",
-        "@FirstSquawk (~7:31 AM ET): Houthis call Saudi Jeddah port a 'legitimate target', urge evacuation — Bearish NQ (oil risk)",
-        "@DeItaone (~7:20 AM ET): UBS sees Fed hikes in Jan and Mar 2027 but 15% S&P EPS growth in 2027; Yardeni sees possible capitulation bottom (~7:15 AM) — Mixed NQ"
-      ],
-      "trump": "Trump blasted Wednesday's Fed hike after the 1,500+ pt Dow drop, calling the Fed's rate policy 'INSANE!' and demanding lower rates; at the Congressional Ball he said 'We're going to have, I believe, two great years.'",
-      "watch": "8:30 AM ET premarket data/positioning; 9:30 AM ET cash open (does the NQ bounce hold vs CTA selling); Fed speakers today; Houthi/Jeddah and Iran oil headlines; ORCL AMC Mon Dec 14; MU AMC Thu Dec 17; BoE Dec 17.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-11T14:24:44Z",
-      "pulse": "NQ and ES futures stabilize and turn slightly green premarket Friday after Thursday's ~3% AI financing and Fed-hike selloff, lifted by a ~5% oil plunge on Iran de-escalation hopes from the House resolution and Netanyahu's ouster, though AI funding fears and the hawkish 2027 rate path keep caution elevated.",
-      "bias": "mixed — oil collapse and geopolitical de-escalation support a bounce off the lows, but AI data-center financing cracks and expectations of further Fed hikes cap upside and favor selling rips.",
-      "items": [
-        "@GnT_Trades (~9:24 AM ET): Premarket futures stabilize after big flush; ES flat around 7051 after overnight 6990 low, NQ +0.2%, oil -5% on Iran curb, all rips to be sold until proven, caution into weekend.",
-        "@RyderLiom (~9:24 AM ET): Wall Street wiped $1.9T Thursday; Nasdaq -3.03%, NVDA -5.5%; Fed sticky 3.7% inflation post-hike plus Nscale data-center financing pause drove the hit.",
-        "@UltScalper (~7:54 AM ET): NQ ~26,088 (+0.3%), ES ~7,061 (+0.1%) steady after selloff on AI/Fed worries; crude oil down ~5%, Fed speakers later.",
-        "@bearrrrr8 (~6:26 AM ET): WTI crude -5.8% to $77.19 after House voted to curb Iran war and Netanyahu out; Nasdaq futures up 400+ pts off today's low.",
-        "Reuters (~5:46 AM ET): US stock futures inch lower after AI/rate-hike selloff; oil down ~4-5% on House Iran resolution hopes."
-      ],
-      "trump": "none",
-      "watch": "9:30 AM ET cash open for whether the NQ/ES bounce holds; Fed speakers (Waller ~2PM ET, Cook ~2:15PM); Michigan consumer sentiment; further Iran/oil or AI financing headlines; weekend positioning risks.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-11T14:37:09Z",
-      "pulse": "NQ opens slightly green (Nasdaq ~+0.2-0.4%) after Thursday's -3.25% NDX AI/Fed flush, helped by Brent -6% on Israel's government change and Iran de-escalation plus AVGO/META/MU strength, but hawkish Fed-hike pricing and Wells Fargo's CTA-selling warning cap the bounce.",
-      "bias": "mixed — oil crash, capitulation talk and AI-leader bounces (AVGO, META, MU) support a relief rally, but two more priced Fed hikes, CTA supply below S&P 7,400 and NVDA weakness/PT cuts make rips sellable into the weekend.",
-      "items": [
-        "@FirstSquawk (~9:31 AM ET): Open: Nasdaq +0.19%, S&P -0.03% (7,044), Dow -0.15% — tentative bounce after Thursday's -3% day — Mixed NQ",
-        "@zerohedge (~9:33 AM ET): META up as much as 4.3% to highest since Oct 22; open risers AVGO +4%, MU +3.6% — Bullish NQ",
-        "@DeItaone (~7:25 AM ET): Brent futures -6% to $84.77 after Israel's government change and Iran de-escalation hopes — Bullish NQ",
-        "@WatcherGuru (~9:30 AM ET): Wells Fargo warns CTA selling of US stocks continues until S&P 500 breaks above 7,400 — Bearish NQ",
-        "@DeItaone (~8:53 AM ET): NVDA PT cut to $200 from $270 at StoneX; UBS (~7:20 AM) sees Fed hikes in Jan and Mar 2027; Goldman (~9:25 AM) says the Fed put strike moved lower — Bearish NQ"
-      ],
-      "trump": "none",
-      "watch": "Fed speakers through the day (hawkish hike path in focus); oil/Iran and Israel headlines; weekend risk into Friday close; ORCL earnings Mon Dec 14 AMC (AI capex/credit read); MU Dec 17 AMC.",
-      "forSite": []
-    }
-  ]
+  "watch": "Monday cash open and ORCL earnings AMC (AI capex/credit read-through); Tuesday Nov PPI; whether the oil-driven tech bounce holds or gives back on hawkish Fed-hike path and thin year-end liquidity; further Iran/Israel or AI financing headlines.",
+  "forSite": []
 }

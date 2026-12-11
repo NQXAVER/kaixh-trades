@@ -1,18 +1,18 @@
 {
   "date": "2026-12-11",
   "grok": {
-    "at": "2026-12-11T12:00:00Z",
-    "pulse": "NQ and ES futures remain under pressure Friday morning as the AI selloff extends on financing concerns (Nscale data-center pause) and hawkish Fed hike path after Thursday's ~3% indexes drop, while oil plunges 4-5% on hopes of easing Iran tensions.",
-    "bias": "risk-off — AI funding fears and expectations of further 2027 rate hikes weigh on tech valuations, partially offset by lower oil prices.",
+    "at": "2026-12-11T21:18:26Z",
+    "pulse": "Nasdaq closed +1.1% and S&P +0.3% Friday on a 6% oil plunge after the House Iran-war curb and Netanyahu ouster, with AI chips (AVGO, MU, META) leading the rebound from Thursday’s ~3% selloff, though the week remains sharply lower and hawkish Fed speakers keep hike pricing elevated.",
+    "bias": "mixed — oil collapse and selective AI/tech bounce support risk appetite into the close, but persistent Fed-hike expectations for 2027, weekly losses, and narrow participation make the recovery fragile.",
     "items": [
-      "@ziggjb (~5:19 AM ET): Futures extend Thursday's ~3% drop on AI funding and Fed hike worries; ES -0.7%, NQ -1.1%, oil -5% (Brent ~$85.6, WTI ~$77.7)",
-      "Reuters (~5:46 AM ET): US stock futures inch lower after AI, rate-hike bets drive selloff; Nasdaq futures -0.5%, oil down 4%",
-      "Bloomberg (~1:11 AM ET): Nasdaq 100 futures down 1.2% as AI selloff extends into Friday on sustainability concerns and Fed hikes",
-      "@UpretiDeepak7 (~6:14 AM ET): Bulls get ready to buy AI stocks as oil crashes to lowest since August and yields collapse",
-      "@CryptoFox1337 (~7:00 AM ET): Dow dumped 1,586 pts; AI funding fears + fear of more Fed hikes, Trump on Fed: INSANE!"
+      "BSD | Markets & Crypto (~4:17 PM ET): Oil hammered, Brent settled -6% at $84.77 four-month low after House Iran curb and Netanyahu ouster; Nasdaq +1.1%, S&P +0.3%, still worst week since Nov 20 with Fed talking hikes.",
+      "Neel | US Markets (~4:16 PM ET): Nasdaq +1.09%, S&P +0.28% to 7066, Dow -0.31%; AVGO +8.72%, MU +6.62%, META +5.85% while WTI -5.82% to $77.14.",
+      "Trade With Nori (~4:16 PM ET): Close: Nasdaq +1.09%, S&P +0.28%, VIX 23.41 (-10.75%); WTI -5.92%, 10Y 4.895%; tech rebound selective, energy lagged hard.",
+      "Miami Futures Trader (~4:15 PM ET): Cheaper oil and chip bounce trimmed Thursday rout; S&P +0.3%, Nasdaq +1.1%, still down 3%+ on the week; ES/NQ roll to March Monday.",
+      "Reuters (~4:01 PM ET): Nasdaq and S&P ended higher on pause in tech selling and oil decline; indexes up on day but down for the week after AI/Fed-driven selloff."
     ],
-    "trump": "Trump called the Fed's interest rate policy 'INSANE!' and said the Fed is killing the market / driving down stocks after Thursday's ~3% selloff, blaming the hike and demanding lower rates while noting Warsh does not want to take on the board.",
-    "watch": "Friday 9:30 AM ET cash open reaction to overnight futures weakness; Fed speakers (Waller ~2PM, Cook ~2:15PM); further AI financing headlines or Iran/oil developments; weekend positioning.",
+    "trump": "none",
+    "watch": "Monday cash open and ORCL earnings AMC (AI capex/credit read-through); Tuesday Nov PPI; whether the oil-driven tech bounce holds or gives back on hawkish Fed-hike path and thin year-end liquidity; further Iran/Israel or AI financing headlines.",
     "forSite": []
   }
 }
