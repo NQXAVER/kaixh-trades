@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "grok": {
-    "at": "2026-12-11T03:05:00Z",
-    "pulse": "NQ futures hold near the -3% Thursday settlement lows as Asia extends the AI/tech selloff after hawkish Fed hike, sticky 3.7% CPI, and Nscale financing pause, with only softer Brent near $89 offering limited offset.",
-    "bias": "risk-off — trend-day close at lows, Asia AI indices following lower, and AI credit stress persisting; Trump Fed jawboning is the main potential relief into Friday.",
+    "at": "2026-12-11T12:00:00Z",
+    "pulse": "NQ and ES futures remain under pressure Friday morning as the AI selloff extends on financing concerns (Nscale data-center pause) and hawkish Fed hike path after Thursday's ~3% indexes drop, while oil plunges 4-5% on hopes of easing Iran tensions.",
+    "bias": "risk-off — AI funding fears and expectations of further 2027 rate hikes weigh on tech valuations, partially offset by lower oil prices.",
     "items": [
-      "@mktbriefing (~10:04 PM ET): Futures Dow -0.03%, S&P -0.16%, Nasdaq -0.44% after Thursday's sharp selloff on AI spending concerns, stubborn inflation and hawkish Fed — Bearish NQ",
-      "@AccordFinance_ (~10:03 PM ET): US stocks plunge ~3% (Dow & Nasdaq) on 3.7% Nov CPI, Fed rate-hike signal & AI jitters; Asia falls (Kospi -4%, Nikkei -2%) — Bearish NQ",
-      "@haru_market_7am (~10:03 PM ET): Dow -3.13%, NASDAQ -3.03% full risk-off; NVDA -5.46%, AVGO +1.99% outlier — Bearish NQ",
-      "@ExpectedThrill (~9:25 PM ET): Dow -2.6%, S&P -2.6%, Nasdaq -2.8% as Fed hike + 2027 dots and AI trade repricing hit; VIX >25 — Bearish NQ",
-      "@CHMUQADDASNAWAZ (~7:01 PM ET): Dow ~-2.7%, Nvidia -5%+ on Nscale pause and CPI 3.7%; AI financing cracks — Bearish NQ"
+      "@ziggjb (~5:19 AM ET): Futures extend Thursday's ~3% drop on AI funding and Fed hike worries; ES -0.7%, NQ -1.1%, oil -5% (Brent ~$85.6, WTI ~$77.7)",
+      "Reuters (~5:46 AM ET): US stock futures inch lower after AI, rate-hike bets drive selloff; Nasdaq futures -0.5%, oil down 4%",
+      "Bloomberg (~1:11 AM ET): Nasdaq 100 futures down 1.2% as AI selloff extends into Friday on sustainability concerns and Fed hikes",
+      "@UpretiDeepak7 (~6:14 AM ET): Bulls get ready to buy AI stocks as oil crashes to lowest since August and yields collapse",
+      "@CryptoFox1337 (~7:00 AM ET): Dow dumped 1,586 pts; AI funding fears + fear of more Fed hikes, Trump on Fed: INSANE!"
     ],
-    "trump": "Trump said \"the Fed is killing the market\" and earlier called the hike disappointing with rates that should be lower; on Iran wants a workable deal but \"sometimes nice doesn't work\" with prior strike hints; House resolution curbed some war powers.",
-    "watch": "Asia/Europe overnight follow-through on the AI selloff; Friday 8:30 AM ET PPI; any fresh Iran/Hormuz or AI financing headlines into the weekend; Fed speakers and MU AMC Dec 17.",
+    "trump": "Trump called the Fed's interest rate policy 'INSANE!' and said the Fed is killing the market / driving down stocks after Thursday's ~3% selloff, blaming the hike and demanding lower rates while noting Warsh does not want to take on the board.",
+    "watch": "Friday 9:30 AM ET cash open reaction to overnight futures weakness; Fed speakers (Waller ~2PM, Cook ~2:15PM); further AI financing headlines or Iran/oil developments; weekend positioning.",
     "forSite": []
   }
 }
