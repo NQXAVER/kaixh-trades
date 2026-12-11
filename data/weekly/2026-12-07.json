@@ -1,0 +1,78 @@
+{
+ "weekStart": "2026-12-07",
+ "weekEnd": "2026-12-11",
+ "updatedAt": "2026-12-11T21:52:02Z",
+ "note": "Friday's (Dec 11) review was in: no trade (and a new LucidFlex eval purchase). NY executions with Notion charts: Mon Dec 7 two shorts (~-$642), Tue Dec 8 short -1R (-$333), Thu Dec 10 short BE then revenge shorts to a blown Alpha account. No winning NY execution had charts, so 'best' is the best-executed trade, not a win. Wed Dec 9 (Alpha AM trade + post-FOMC Lucid payout win) had no Notion screenshots, and the Dec 6 Asia win (6.11R) and Dec 8 night Asia blow-up were outside NY, so none are picks.",
+ "best": {
+  "date": "2026-12-08",
+  "title": "Right read, right stop, but the 'BE or TP' rule got overridden",
+  "result": "Loss · -1R (-$333). No winning NY execution with charts this week, so this is the best-executed trade, not a win",
+  "trade": "Short · NY-AM (entry ~10:58 AM ET, after 10:00) · XFA x1 · entry 26,558.00 · stop 26,613.25 (above the SMT / 5min OTE high, 55.25 pts) · target 26,349.00 (PDL, 3.78R); ran to ~26,485 (~1.3R) before reversing into the stop",
+  "reasoning": "PRE MARKET: \"Woke up at 10am on the dot, I got up so quick, checked the charts on my phone, saw we rejected off of the levels I wanted to continue to put in swing highs on the HTF. But I was upset because I would've entered shorts a lot higher on the copy accs, but I guess that's what I get for not risking properly. But I want shorts to PDL.\"\nEntry type: \"1min rejected sweeping internal high, rejected OTE, respected bearish SMT, 1min displacement knowing HTF is bearish.\" Stop: \"SMT high out of 5min/OTE.\" DOL: \"PDL.\"\nTALK: \"I expect volume to carry to send ES to PDL and just hope we continue the momentum. Took a 333 loss. I took a late entry in the day after getting the move, after getting a deep retrace on the HTF. We lost volume/momentum after putting in a SMT. I said BE or TP, but because of that I got BE, but I continued my SL, not BE, because I had faith on us going lower, which we did, but then we rejected the lows and I still held and lost. I just don't listen or change when price tells me it won't continue.\"\nEmotions before: \"Calm.\" During: \"Calm, bit nervous.\"",
+  "feedback": "This was the best-built trade of your week, and it still lost, which is exactly why it's worth studying. The setup was yours: after 10:00, a sweep of the internal high, the 5min/OTE rejection around 26,580-26,600, a bearish SMT with ES, and a 1min displacement in line with 'shorts to PDL'. You sold 26,558 with the stop at 26,613.25 above the SMT high, a protected level, and kept it to one account at $333 risk. That part followed your rules.\nWhere it went wrong is management. Price paid you to ~26,485, about 1.3R, right into NYAM.L while ES sat on its own NYAM.L. You had already told yourself 'BE or TP' when momentum died, and then you overrode it with 'faith'. That's a 2.3R swing given back. Decide the exit before the entry, and when your own condition prints, act on it inside that candle. The read was right; the follow-through on your own rule is the fix.",
+  "good": [
+   "Entry after 10:00 off the 5min/OTE rejection with a bearish SMT and 1min displacement, in line with 'shorts to PDL'.",
+   "Stop at 26,613.25 above the SMT high, a protected level, not inside the range.",
+   "One account, defined $333 risk, and no revenge entry afterward.",
+   "Honest TALK: 'I just don't listen or change when price tells me it won't continue.'"
+  ],
+  "fix": [
+   "You set 'BE or TP' and then held on faith. ~1.3R at 26,485 turned into a full -1R.",
+   "When NQ and ES both sit on NYAM.L after a fast leg, take partials or move the stop to BE instead of hoping for PDL at 26,349.",
+   "You woke at 10:00 with no pre-market levels marked and filed the check-in late (10:04)."
+  ],
+  "screenshots": [
+   {
+    "label": "Execution · 1min ES/NQ (11:06 AM)",
+    "src": "data/weekly/2026-12-07/best-1.png",
+    "note": "Short box from 26,558.00 with the stop at 26,613.25 above the SMT/OTE high and the target 26,349.00 under PD-L; price is sitting on NYAM.L (~26,500) with ES on its own NYAM.L, which was the 'BE or TP' moment."
+   }
+  ]
+ },
+ "worst": {
+  "date": "2026-12-10",
+  "title": "Skipped the 9:58 short, then revenge-shorted the Alpha account into a hard breach",
+  "result": "Loss + BLOWN · first short BE, then revenge shorts to the $1.5k DLL and an Alpha hard breach (10:34 AM ET)",
+  "trade": "Short · NY-AM · XFA (Alpha Instant Flex) · first short ~26,946 · stop ~27,028.50 (above the NYAM high / D OPEN) · target ~26,822 ('winning day' line, ~$250) → BE; skipped the 9:58 short; then multiple revenge shorts. NQ went on to drop from ~27,040 to NYAM.L ~26,420 by 10:38 AM",
+  "reasoning": "PRE MARKET: \"I want PDL to get hit, clean bearish structure. I want MO to go higher, wick out and go lower.\"\nEntry type: \"1min displacement down after edging external high, respected 30min bearish gap and 1hr got inversed barely, but HTF narrative was easy for shorts.\" Stop: \"Edged the high.\" DOL: \"NYAM low.\"\nTALK: \"Bruh, I blew my Alpha acc. Yeah, I got 0 discipline when it comes to missing my trade. I had taken the 1st trade, I got BE after we got so close to TP of 250, and I got BE. It swept where SL was at, and at 9:58 it gave the ideal short entry. I did not take it. Why? Because 10am is opening, and I said 'but 10am'. It just distributed lower and I missed the move that I knew was going to happen. Then I got cooked mentally and just shorted hard, expected the flood to continue, and I lost. Then took horrible trades, lost, then I hit 1.5k DLL, but my acc got hard breached, and I completely forgot about hard breach.\"\nEmotions before: \"Calm.\" During: \"Calm.\" After: \"So annoyed.\"",
+  "feedback": "Your read was excellent today, and that's what makes this one hurt. You wrote 'MO to go higher, wick out and go lower' and price did exactly that: the open ran to ~27,040 above D OPEN, failed, and fell to NYAM.L ~26,420 by 10:38, over 600 points in your direction. The first short at ~26,946 with the stop above the high was a real setup, and getting BE near the $250 target is not a failure.\nThe damage came after. You skipped the 9:58 entry over a 10:00 rule you didn't actually need for that setup, and then you chased the move you'd missed: 'cooked mentally and just shorted hard'. That's revenge trading, size bigger than the account could take, and a hard-breach number you'd forgotten. A missed trade is a zero, not a loss; chasing it is what made it one. For the record, the Dec 6 Sunday Asia short (6.11R) and Wednesday's post-FOMC Lucid win weren't picks (Asia, and no Notion charts), and the Dec 8 night Asia blow-up of 4 Alpha accounts is the same pattern. Know the breach number before sizing, one trade after a miss, and walk away when the move leaves without you.",
+  "good": [
+   "The plan was right and consistent in Discord and Notion, and NQ did it: wick above ~27,029 D OPEN, then a 600-pt drop toward PDL.",
+   "The first short (~26,946, stop above the high) was a defined setup protected at breakeven.",
+   "Honest EOD card ('Rules Followed: no') and a December break instead of buying a reset."
+  ],
+  "fix": [
+   "Missing the 9:58 short turned into revenge shorts. A missed trade is a zero; walk away instead of chasing.",
+   "You forgot the hard-breach limit. Know the breach number before sizing any trade, not just the $1.5k DLL.",
+   "Log emotions when they change: Notion says 'calm' during, TALK says 'cooked mentally'.",
+   "One trade after a miss or a BE, then charts closed."
+  ],
+  "screenshots": [
+   {
+    "label": "Execution 1 · 1min ES/NQ (9:51 AM)",
+    "src": "data/weekly/2026-12-07/worst-1.png",
+    "note": "First short box from ~26,946 with the stop ~27,028.50 above the NYAM high / D OPEN and the target at the ~26,822 'winning day' line, the defined trade that went to breakeven."
+   },
+   {
+    "label": "Execution 2 · 1min ES/NQ (10:38 AM)",
+    "src": "data/weekly/2026-12-07/worst-2.png",
+    "note": "After the breach: NQ fell from the NYAM high (~27,040) through the fib levels to NYAM.L ~26,420, the move your plan called, taken without you after the skipped 9:58 entry."
+   },
+   {
+    "label": "TimeFrame 1 · 4h ES/NQ (9:18 AM)",
+    "src": "data/weekly/2026-12-07/worst-3.png",
+    "note": "HTF bearish leg from the early-December high with price under the 4h 0.5 near PD-H (~27,115) and PD-L (~26,320) below as the draw."
+   },
+   {
+    "label": "TimeFrame 2 · 1h ES/NQ (9:19 AM)",
+    "src": "data/weekly/2026-12-07/worst-4.png",
+    "note": "1h range between PD-H and PD-L with price back below PD-EQ, supporting 'wick out and go lower'."
+   },
+   {
+    "label": "TimeFrame 3 · 15min ES/NQ (9:19 AM)",
+    "src": "data/weekly/2026-12-07/worst-5.png",
+    "note": "15min sitting on LO.L (~26,500) under D OPEN and PD-EQ, with AS.L and PD-L below as targets."
+   }
+  ]
+ }
+}
