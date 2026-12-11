@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "entryUrl": "",
+  "summary": "No Notion journal entry for today, and your Discord end-of-day card says 'no trades', so there's no trade to review. Your morning check-in went in at 8:55 AM ET (charts opened 8:54) with the risk-settings screenshot confirmed and the note 'im just tape reading today'. That was on time and fits the break you called after blowing the Alpha accounts. But Gmail shows a Lucid Trading order at 9:28 AM ET: a LucidFlex 50K Rithmic evaluation for $96.60 after the AB coupon (plus the consistency add-on), activated at 9:47 AM. That breaks your 'no more eval accounts' rule and your plan to only buy from a payout, on the same morning you said you were taking a break. Not trading was the right call. Buying the account was not.",
+  "trade": "No trade. NY session, no account traded, Results: no Notion entry (Discord EOD: 'no trades', Rules Followed: yes). New purchase today: LucidFlex 50K eval, $96.60, ordered 9:28 AM ET.",
+  "rule": "Monday: no new accounts, resets or evals. Delete any discount emails from the prop firms before you open charts. If you trade at all, it's only on an account you already own, NY session only, after 10:00, on the setup you wrote in your pre-market plan. If you're still on your break, it's tape reading only: no orders.",
+  "screenshots": [],
+  "good": [
+    "Morning check-in at 8:55 AM ET, well before the 9:30 deadline, and the risk-settings screenshot was confirmed.",
+    "You took no trades the day after blowing the Alpha accounts, which is what you said you'd do.",
+    "Your EOD card ('no trades', 'taking a break') was honest and matches what Notion shows."
+  ],
+  "fix": [
+    "You bought a new LucidFlex 50K eval at 9:28 AM ET ($96.60). That breaks your 'no more eval accounts' rule and your 'only buy from a payout' plan.",
+    "You bought it during the NY open, while you were 'just tape reading'. Buying accounts while you watch price is the same itch as taking a trade. Keep checkout pages closed while charts are open.",
+    "Your EOD card says 'Rules Followed: yes', but the purchase broke one of your rules. Count purchases as part of Rules Followed."
+  ],
+  "questions": [
+    {
+      "q": "You wrote 'taking a break' on your EOD card, but you bought a LucidFlex 50K eval at 9:28 AM. What were you watching or feeling in the minutes before you bought it?"
+    },
+    {
+      "q": "Your rule was to buy accounts only from a payout. Where did this $96.60 come from, and what will you do with the account during your break?"
+    },
+    {
+      "q": "In the morning you planned 'i want to see us continue to go lower w the momentum'. While you tape read, did price do that, and would you have had a valid NY entry after 10:00?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "8:54 AM ET (morning check-in submitted 8:55 AM ET, on time)",
+    "plan": "'i want to see us continue to go lower w the momentum'; risk screenshot caption: 'im just tape reading today'",
+    "risk": "Risk-settings screenshot posted and confirmed by SYNDICATOR at 8:55 AM ET",
+    "eod": "Submitted 1:23 PM ET: trade summary 'no trades', Rules Followed: yes, improvement 'taking a break', streak 2 days; P&L screenshot confirmed 1:24 PM ET",
+    "match": "The 'no trades' card matches Notion (no entry today). 'Rules Followed: yes' leaves out the LucidFlex 50K eval bought at 9:28 AM ET, which breaks your no-new-evals rule.",
+    "journalChannel": "No post in 'xavier Journal' today. The latest post is from Dec 9 at 3:28 PM (FOMC trades)."
+  },
+  "reviewedAt": "2026-12-11T21:09:39.552Z"
+}
