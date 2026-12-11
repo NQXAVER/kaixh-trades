@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "grok": {
-    "at": "2026-12-10T14:24:56Z",
-    "pulse": "US futures remain under pressure post-CPI (in-line 3.7% y/y, core 0.2%) as hawkish FOMC hike and AI data-center financing concerns (Nscale pause) weigh on NQ/ES, with oil steady near $82 amid ongoing Iran tensions.",
-    "bias": "risk-off — hawkish Fed and AI infrastructure worries continue to pressure tech futures despite in-line CPI.",
+    "at": "2026-12-11T01:11:25Z",
+    "pulse": "US equities closed sharply lower Thursday with Nasdaq -3.03% and S&P -2.91% as hawkish Fed rate path, sticky CPI, and AI financing concerns (Nscale data-center pause, NVDA -5.5%) drove a broad liquidation, NQ futures settling at the lows near 26,014.",
+    "bias": "risk-off — trend-day close at lows after hawkish FOMC and AI credit/funding stress, with no immediate catalyst for relief into Asia open.",
     "items": [
-      "@TraderAlpha_ (~9:24 AM ET): Nscale paused $45bn WV AI hub on financing gap; NQ volatile, CPI core 0.2% in-line.",
-      "@TradeThesis365 (~9:24 AM ET): NVDA +0.6% premarket after delayed 10-Q; warns AI partners struggle with capital/land/power, Huang testifies today.",
-      "@doug_maga (~9:23 AM ET): CPI on forecast (3.7% y/y) but futures sliding Dow -1.1%, S&P -0.8%, NQ -1.0% on Fed and AI.",
-      "@garygindele (~9:23 AM ET): ES slid to 7169 after AI project halt then CPI flush/spike, sitting on 7200 put support.",
-      "Reuters (~6:00 AM ET): Wall St futures drop on Nvidia warning and hawkish Fed; NQ -1.11%, ES -0.68%."
+      "@Seaninnovative1 (~8:09 PM ET): NQ Thursday fell 870 pts (-3.24%), settlement 26,014.50 at the lows; post-FOMC recovery fully negated.",
+      "@MikeJTrades (~8:08 PM ET): S&P -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -3.13%; sticky CPI and AI risks after Nscale pause, NVDA -5.46%.",
+      "@VaroTradez (~8:08 PM ET): Ugly close, worst day in three weeks; all 11 sectors red, AVGO the lone chip gainer at +2%.",
+      "@TCryptoStomri (~8:07 PM ET): Asia-Pacific equities lower following Wall Street selloff; ASX -1.7%, Nikkei -2.9%, KOSPI -3.8%.",
+      "@KaoRatanak (~8:07 PM ET): CPI matched but tape sold it; SPY -2.90%, QQQ -3.23%, 94% of S&P stocks red, NVDA -5.46%."
     ],
-    "trump": "Trump noted that Fed Chair Warsh does not want to take on the board.",
-    "watch": "Cash open reaction to in-line CPI, Huang House testimony, further AI financing/Nscale updates, oil on Iran blockade, 30-year auction.",
+    "trump": "Trump disappointed by Fed hike, rates should be lower; on Iran said wants a deal that works, 'I'd like to be nice, sometimes nice doesn't work', with prior hints of possible further strikes.",
+    "watch": "Asia open reaction to the sharp US close; Friday PPI and Fed speakers; any fresh Iran/Hormuz or AI financing headlines into the weekend.",
     "forSite": []
   }
 }
