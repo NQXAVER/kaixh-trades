@@ -2,18 +2,18 @@
   "date": "2026-12-11",
   "grok": {
     "date": "2026-12-11",
-    "at": "2026-12-11T14:37:09Z",
-    "pulse": "NQ opens slightly green (Nasdaq ~+0.2-0.4%) after Thursday's -3.25% NDX AI/Fed flush, helped by Brent -6% on Israel's government change and Iran de-escalation plus AVGO/META/MU strength, but hawkish Fed-hike pricing and Wells Fargo's CTA-selling warning cap the bounce.",
-    "bias": "mixed — oil crash, capitulation talk and AI-leader bounces (AVGO, META, MU) support a relief rally, but two more priced Fed hikes, CTA supply below S&P 7,400 and NVDA weakness/PT cuts make rips sellable into the weekend.",
+    "at": "2026-12-11T21:32:10Z",
+    "pulse": "NQ closed green Friday (Nasdaq Comp +1.1%, NDX ~+1.3%, SOX +4%) on a ~6% oil collapse and an AVGO-led chip bounce, offset by Waller's more-hikes talk and a week still down ~2.5%.",
+    "bias": "mixed — cheaper crude (WTI ~$77, Brent $84.77) and AI-chip relief (AVGO +9%, MU +7%) support NQ, but a hawkish Fed path (more 2027 hikes), 10Y near 4.9% and new US semi/quantum licensing keep the rebound fragile into Monday's March roll.",
     "items": [
-      "@FirstSquawk (~9:31 AM ET): Open: Nasdaq +0.19%, S&P -0.03% (7,044), Dow -0.15% — tentative bounce after Thursday's -3% day — Mixed NQ",
-      "@zerohedge (~9:33 AM ET): META up as much as 4.3% to highest since Oct 22; open risers AVGO +4%, MU +3.6% — Bullish NQ",
-      "@DeItaone (~7:25 AM ET): Brent futures -6% to $84.77 after Israel's government change and Iran de-escalation hopes — Bullish NQ",
-      "@WatcherGuru (~9:30 AM ET): Wells Fargo warns CTA selling of US stocks continues until S&P 500 breaks above 7,400 — Bearish NQ",
-      "@DeItaone (~8:53 AM ET): NVDA PT cut to $200 from $270 at StoneX; UBS (~7:20 AM) sees Fed hikes in Jan and Mar 2027; Goldman (~9:25 AM) says the Fed put strike moved lower — Bearish NQ"
+      "@FirstSquawk (~4:05 PM ET): Unofficial close S&P +0.30% at 7,067.69, Nasdaq +1.14% at ~23,600 — Bullish NQ",
+      "@ChipThesis (~4:31 PM ET): SOX +4.2%; AVGO +9% on FY27 AI outlook raise, MU +6.8%, AMD +3.1%, NVDA +2% — Bullish NQ",
+      "@syntheseHQ (~4:31 PM ET): WTI settled -5.75% at $77.20, Brent -6% at $84.77 (lowest since Aug) on House Iran-war curb vote + Netanyahu ouster; VIX ~23.5 (-10%) — Bullish NQ",
+      "@DeItaone (~2:24 PM ET): Fed's Waller says a few more hikes may be needed if inflation stays stubborn — Bearish NQ",
+      "@DeItaone (~2:09 PM ET): US implementing licensing on certain quantum and semiconductor items — Bearish NQ"
     ],
-    "trump": "none",
-    "watch": "Fed speakers through the day (hawkish hike path in focus); oil/Iran and Israel headlines; weekend risk into Friday close; ORCL earnings Mon Dec 14 AMC (AI capex/credit read); MU Dec 17 AMC.",
+    "trump": "Trump proposed a holiday ceasefire in Ukraine, which Zelenskyy backed (~4:18 PM ET); spoke with Zelenskiy and Putin today; Waller confirmed receiving an email from Trump on rates. Iran's IRGC rejected the administration's $200-300M humanitarian aid offer (Axios, ~2:28 PM ET).",
+    "watch": "Sun 6 PM ET futures open (ES/NQ roll to March); Nasdaq-100 annual rebalance effective after today's close; Mon Dec 14 ORCL AMC (AI capex/credit read); Tue Nov PPI 8:30 AM ET; Wed Dec 17 MU AMC (HBM read); oil/Iran/Israel headlines and more Fed-speak on the hike path.",
     "forSite": [],
     "reports": [
       {
@@ -74,6 +74,36 @@
         ],
         "trump": "none",
         "watch": "Fed speakers through the day (hawkish hike path in focus); oil/Iran and Israel headlines; weekend risk into Friday close; ORCL earnings Mon Dec 14 AMC (AI capex/credit read); MU Dec 17 AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-11T21:18:26Z",
+        "pulse": "Nasdaq closed +1.1% and S&P +0.3% Friday on a 6% oil plunge after the House Iran-war curb and Netanyahu ouster, with AI chips (AVGO, MU, META) leading the rebound from Thursday’s ~3% selloff, though the week remains sharply lower and hawkish Fed speakers keep hike pricing elevated.",
+        "bias": "mixed — oil collapse and selective AI/tech bounce support risk appetite into the close, but persistent Fed-hike expectations for 2027, weekly losses, and narrow participation make the recovery fragile.",
+        "items": [
+          "BSD | Markets & Crypto (~4:17 PM ET): Oil hammered, Brent settled -6% at $84.77 four-month low after House Iran curb and Netanyahu ouster; Nasdaq +1.1%, S&P +0.3%, still worst week since Nov 20 with Fed talking hikes.",
+          "Neel | US Markets (~4:16 PM ET): Nasdaq +1.09%, S&P +0.28% to 7066, Dow -0.31%; AVGO +8.72%, MU +6.62%, META +5.85% while WTI -5.82% to $77.14.",
+          "Trade With Nori (~4:16 PM ET): Close: Nasdaq +1.09%, S&P +0.28%, VIX 23.41 (-10.75%); WTI -5.92%, 10Y 4.895%; tech rebound selective, energy lagged hard.",
+          "Miami Futures Trader (~4:15 PM ET): Cheaper oil and chip bounce trimmed Thursday rout; S&P +0.3%, Nasdaq +1.1%, still down 3%+ on the week; ES/NQ roll to March Monday.",
+          "Reuters (~4:01 PM ET): Nasdaq and S&P ended higher on pause in tech selling and oil decline; indexes up on day but down for the week after AI/Fed-driven selloff."
+        ],
+        "trump": "none",
+        "watch": "Monday cash open and ORCL earnings AMC (AI capex/credit read-through); Tuesday Nov PPI; whether the oil-driven tech bounce holds or gives back on hawkish Fed-hike path and thin year-end liquidity; further Iran/Israel or AI financing headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-11T21:32:10Z",
+        "pulse": "NQ closed green Friday (Nasdaq Comp +1.1%, NDX ~+1.3%, SOX +4%) on a ~6% oil collapse and an AVGO-led chip bounce, offset by Waller's more-hikes talk and a week still down ~2.5%.",
+        "bias": "mixed — cheaper crude (WTI ~$77, Brent $84.77) and AI-chip relief (AVGO +9%, MU +7%) support NQ, but a hawkish Fed path (more 2027 hikes), 10Y near 4.9% and new US semi/quantum licensing keep the rebound fragile into Monday's March roll.",
+        "items": [
+          "@FirstSquawk (~4:05 PM ET): Unofficial close S&P +0.30% at 7,067.69, Nasdaq +1.14% at ~23,600 — Bullish NQ",
+          "@ChipThesis (~4:31 PM ET): SOX +4.2%; AVGO +9% on FY27 AI outlook raise, MU +6.8%, AMD +3.1%, NVDA +2% — Bullish NQ",
+          "@syntheseHQ (~4:31 PM ET): WTI settled -5.75% at $77.20, Brent -6% at $84.77 (lowest since Aug) on House Iran-war curb vote + Netanyahu ouster; VIX ~23.5 (-10%) — Bullish NQ",
+          "@DeItaone (~2:24 PM ET): Fed's Waller says a few more hikes may be needed if inflation stays stubborn — Bearish NQ",
+          "@DeItaone (~2:09 PM ET): US implementing licensing on certain quantum and semiconductor items — Bearish NQ"
+        ],
+        "trump": "Trump proposed a holiday ceasefire in Ukraine, which Zelenskyy backed (~4:18 PM ET); spoke with Zelenskiy and Putin today; Waller confirmed receiving an email from Trump on rates. Iran's IRGC rejected the administration's $200-300M humanitarian aid offer (Axios, ~2:28 PM ET).",
+        "watch": "Sun 6 PM ET futures open (ES/NQ roll to March); Nasdaq-100 annual rebalance effective after today's close; Mon Dec 14 ORCL AMC (AI capex/credit read); Tue Nov PPI 8:30 AM ET; Wed Dec 17 MU AMC (HBM read); oil/Iran/Israel headlines and more Fed-speak on the hike path.",
         "forSite": []
       }
     ]
