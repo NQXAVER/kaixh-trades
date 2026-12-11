@@ -1,25 +1,7 @@
 {
-  "date": "2026-12-10",
-  "at": "2026-12-11T03:27:50Z",
+  "date": "2026-12-11",
+  "at": "2026-12-11T12:35:10Z",
   "items": [
-    {
-      "ticker": "COST",
-      "company": "Costco (COST)",
-      "date": "2026-12-10",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~flat AH (+0.4%)",
-      "sentiment": "Mixed",
-      "why": "Q1 EPS $5.66 vs ~$4.96 est (incl. one-off tax/tariff-refund benefits), rev $75.77B vs $74.92B, comps ex gas/FX +7.7% vs 7.07%, digital +19.6%; small NQ weight."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Fiscal Q1 2027 results Dec 17 (company release); key AI memory/HBM read for semis."
-    },
     {
       "ticker": "LULU",
       "company": "lululemon (LULU)",
@@ -59,6 +41,52 @@
       "reaction": "+2-3% AH",
       "sentiment": "Bullish",
       "why": "Q4 adj EPS $3.91 vs $3.81 est, rev $35.44B (+97% y/y) vs $34.88B; AI semi rev $22.3B (+245%); Q1 guide rev ~$38.7B vs $37.59B, AI semi $26B vs $24.67B; div +11%, $20B buyback."
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco (COST)",
+      "date": "2026-12-10",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~flat AH (+0.4%)",
+      "sentiment": "Mixed",
+      "why": "Q1 EPS $5.66 vs ~$4.96 est (incl. one-off tax/tariff-refund benefits), rev $75.77B vs $74.92B, comps ex gas/FX +7.7% vs 7.07%, digital +19.6%; small NQ weight."
+    },
+    {
+      "ticker": "RH",
+      "company": "RH (RH)",
+      "date": "2026-12-10",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "-11.5% AH; ~-10% premarket after JPM cut to Neutral",
+      "sentiment": "Bearish",
+      "why": "Q3 rev $909.1M (+2.9% y/y) vs ~$933M est; adj EPS loss $0.16 vs expected profit; outlook cut on housing/mortgage-rate drag"
+    },
+    {
+      "ticker": "CIEN",
+      "company": "Ciena (CIEN)",
+      "date": "2026-12-10",
+      "when": "BMO",
+      "status": "reported",
+      "reaction": "-11.8% close",
+      "sentiment": "Bearish",
+      "why": "Q4 rev $1.80B (+33% y/y) beat on AI cloud demand (main segment +40%), but adj EPS missed on a $128M inventory charge hitting margins"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle (ORCL)",
+      "date": "2026-12-14",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Fiscal Q2 2027 results Mon Dec 14 after close (company release); AI capex/credit-spread read for NQ"
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron (MU)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Fiscal Q1 2027 results Dec 17 (company release); key AI memory/HBM read for semis."
     }
   ]
 }
