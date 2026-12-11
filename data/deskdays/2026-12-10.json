@@ -2,18 +2,18 @@
   "date": "2026-12-10",
   "grok": {
     "date": "2026-12-10",
-    "at": "2026-12-10T21:37:11Z",
-    "pulse": "NQ closed at the lows with the Nasdaq -3.02% (23,337.79) and S&P -2.95% (7,044.14) as AI off-balance-sheet debt fears and the hawkish Fed hike path drove a broad liquidation (NVDA -4.8%, KBW banks in a bear market); only offsets are a COST beat (flat AH) and the Fed restarting reserve management purchases tomorrow.",
-    "bias": "risk-off — trend-day close at LOD (ES -3%) with AI credit stress (ORCL/SoftBank CDS at records) and 2027 hike pricing; dollar safe-haven bid, oil flat (WTI $81.91), so no relief catalyst until the Asia open.",
+    "at": "2026-12-11T01:28:35Z",
+    "pulse": "NQ holds near Thursday's settlement lows (~26,014) after a -3% cash Nasdaq trend day on hawkish Fed/sticky CPI and AI-financing stress, with Asia extending the selloff (Taiwan -3%, HS AI -3%) and only softer Brent (~$89) as an offset.",
+    "bias": "risk-off — trend close at lows, Asia AI/tech following lower and AI credit spreads (ORCL/SoftBank CDS) widening; Trump jawboning the Fed is the only relief angle into Friday.",
     "items": [
-      "@FirstSquawk (~4:04 PM ET): Nasdaq -3.02% to 23,337.79, S&P -2.95% to 7,044.14, Dow -3.17% (-1,610) — Bearish NQ",
-      "@zerohedge (~4:01 PM ET): KBW Bank Index enters bear market, -21% from record; ES -3% LOD at the bell — Bearish NQ",
-      "@unusual_whales (~2:49 PM ET): NVDA -4.8% to $126.39, gives back the entire Jensen Huang comeback rally — Bearish NQ",
-      "@FirstSquawk (~4:19 PM ET): COST Q1 EPS $5.66 vs $4.96 est, rev $75.77B vs $74.92B, comps ex gas/FX +7.7%; shares ~flat AH — Mixed NQ",
-      "@zerohedge (~4:26 PM ET): Fed restarts Reserve Management Purchases tomorrow — Bullish NQ"
+      "@WatcherGuru (~7:32 PM ET): Trump says \"the Fed is killing the market\" — Mixed NQ",
+      "@FirstSquawk (~8:26 PM ET): Hang Seng AI index set for weak open, -3%; Taiwan stocks -3%+, ASX 200 -2% — Bearish NQ",
+      "@FirstSquawk (~8:11 PM ET): Brent retreats to $89.23 (-1.05%) — Bullish NQ",
+      "Reuters/X News (~7:28 PM ET): Oracle CDS at records, SoftBank 5y CDS widest since GFC on AI financing fears after Nscale pause — Bearish NQ",
+      "@LiveSquawk (~5:39 PM ET): House backs resolution curbing Trump's Iran war powers — Mixed NQ"
     ],
-    "trump": "Trump signed an EO tightening foreign visa vetting and overhauled H-1B wage rules (Fox, ~4:18-4:24 PM ET); earlier on Iran: 'Iran wants to make a deal… I'd like to be nice, sometimes nice doesn't work' (10:35 AM ET), with talk of another strike.",
-    "watch": "6 PM ET Globex reopen / Asia open after a -3% day; Fed RMPs restart Fri; Iran/Hormuz and Israel leadership (Eisenkot replaces Netanyahu) headlines; AI-credit headlines (ORCL, NVDA); MU earnings Wed Dec 17 AMC.",
+    "trump": "Trump said \"the Fed is killing the market\" (~7:32 PM ET), after earlier calling himself disappointed by the Fed hike and saying rates should be lower; House passed a resolution curbing his Iran war powers.",
+    "watch": "Asia/Europe overnight follow-through on AI selloff; Fri 8:30 AM ET PPI; Fed speakers after the hike; Iran/Hormuz headlines into the weekend; MU AMC Dec 17 for AI memory read.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "Trump signed an EO tightening foreign visa vetting and overhauled H-1B wage rules (Fox, ~4:18-4:24 PM ET); earlier on Iran: 'Iran wants to make a deal… I'd like to be nice, sometimes nice doesn't work' (10:35 AM ET), with talk of another strike.",
         "watch": "6 PM ET Globex reopen / Asia open after a -3% day; Fed RMPs restart Fri; Iran/Hormuz and Israel leadership (Eisenkot replaces Netanyahu) headlines; AI-credit headlines (ORCL, NVDA); MU earnings Wed Dec 17 AMC.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-11T01:11:25Z",
+        "pulse": "US equities closed sharply lower Thursday with Nasdaq -3.03% and S&P -2.91% as hawkish Fed rate path, sticky CPI, and AI financing concerns (Nscale data-center pause, NVDA -5.5%) drove a broad liquidation, NQ futures settling at the lows near 26,014.",
+        "bias": "risk-off — trend-day close at lows after hawkish FOMC and AI credit/funding stress, with no immediate catalyst for relief into Asia open.",
+        "items": [
+          "@Seaninnovative1 (~8:09 PM ET): NQ Thursday fell 870 pts (-3.24%), settlement 26,014.50 at the lows; post-FOMC recovery fully negated.",
+          "@MikeJTrades (~8:08 PM ET): S&P -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -3.13%; sticky CPI and AI risks after Nscale pause, NVDA -5.46%.",
+          "@VaroTradez (~8:08 PM ET): Ugly close, worst day in three weeks; all 11 sectors red, AVGO the lone chip gainer at +2%.",
+          "@TCryptoStomri (~8:07 PM ET): Asia-Pacific equities lower following Wall Street selloff; ASX -1.7%, Nikkei -2.9%, KOSPI -3.8%.",
+          "@KaoRatanak (~8:07 PM ET): CPI matched but tape sold it; SPY -2.90%, QQQ -3.23%, 94% of S&P stocks red, NVDA -5.46%."
+        ],
+        "trump": "Trump disappointed by Fed hike, rates should be lower; on Iran said wants a deal that works, 'I'd like to be nice, sometimes nice doesn't work', with prior hints of possible further strikes.",
+        "watch": "Asia open reaction to the sharp US close; Friday PPI and Fed speakers; any fresh Iran/Hormuz or AI financing headlines into the weekend.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-11T01:28:35Z",
+        "pulse": "NQ holds near Thursday's settlement lows (~26,014) after a -3% cash Nasdaq trend day on hawkish Fed/sticky CPI and AI-financing stress, with Asia extending the selloff (Taiwan -3%, HS AI -3%) and only softer Brent (~$89) as an offset.",
+        "bias": "risk-off — trend close at lows, Asia AI/tech following lower and AI credit spreads (ORCL/SoftBank CDS) widening; Trump jawboning the Fed is the only relief angle into Friday.",
+        "items": [
+          "@WatcherGuru (~7:32 PM ET): Trump says \"the Fed is killing the market\" — Mixed NQ",
+          "@FirstSquawk (~8:26 PM ET): Hang Seng AI index set for weak open, -3%; Taiwan stocks -3%+, ASX 200 -2% — Bearish NQ",
+          "@FirstSquawk (~8:11 PM ET): Brent retreats to $89.23 (-1.05%) — Bullish NQ",
+          "Reuters/X News (~7:28 PM ET): Oracle CDS at records, SoftBank 5y CDS widest since GFC on AI financing fears after Nscale pause — Bearish NQ",
+          "@LiveSquawk (~5:39 PM ET): House backs resolution curbing Trump's Iran war powers — Mixed NQ"
+        ],
+        "trump": "Trump said \"the Fed is killing the market\" (~7:32 PM ET), after earlier calling himself disappointed by the Fed hike and saying rates should be lower; House passed a resolution curbing his Iran war powers.",
+        "watch": "Asia/Europe overnight follow-through on AI selloff; Fri 8:30 AM ET PPI; Fed speakers after the hike; Iran/Hormuz headlines into the weekend; MU AMC Dec 17 for AI memory read.",
         "forSite": []
       }
     ]
