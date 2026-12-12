@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:15:57Z",
+  "updatedAt": "2026-12-12T14:48:41Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "fdfc4b8efbf78",
+      "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T12:44:39Z",
+      "time": "Sat 7:44 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fd28db67eff2e",
+      "headline": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+      "publishedAt": "2026-12-12T12:14:09Z",
+      "time": "Sat 7:14 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "f85f4269455f6",
       "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
@@ -297,30 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fa622d273ef9e",
-      "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-      "publishedAt": "2026-12-10T21:23:28Z",
-      "time": "Thu 4:23 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fc33b1ce3656b",
-      "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "publishedAt": "2026-12-10T20:40:48Z",
-      "time": "Thu 3:40 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
       "auto": true
     },
     {
@@ -468,6 +468,18 @@
       "auto": true
     },
     {
+      "id": "f1ba64a975568",
+      "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "publishedAt": "2026-12-12T13:01:01Z",
+      "time": "Sat 8:01 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f037d618cf280",
       "headline": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
       "source": "New York Times",
@@ -546,18 +558,6 @@
       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
       "publishedAt": "2026-12-10T22:57:36Z",
       "time": "Thu 5:57 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ffadf026de324",
-      "headline": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-      "publishedAt": "2026-12-10T22:11:47Z",
-      "time": "Thu 5:11 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -672,36 +672,12 @@
       "auto": true
     },
     {
-      "id": "f77b155672ce7",
-      "headline": "China’s Oil Imports Surge Above Pre-War Levels",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html",
-      "publishedAt": "2026-12-08T08:00:00Z",
-      "time": "Tue 3:00 AM",
-      "section": "energy",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3e60a3468cd5",
-      "headline": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
-      "publishedAt": "2026-12-08T06:00:01Z",
-      "time": "Tue 1:00 AM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "mixed",
-      "auto": true
-    },
-    {
       "id": "fcf79b81b8528",
       "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "publishedAt": "2026-12-12T00:12:45Z",
-      "time": "Fri 7:12 PM",
+      "publishedAt": "2026-12-12T03:58:55Z",
+      "time": "Fri 10:58 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
@@ -726,6 +702,30 @@
       "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
       "publishedAt": "2026-12-11T21:17:50Z",
       "time": "Fri 4:17 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fd835859f9763",
+      "headline": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+      "publishedAt": "2026-12-11T17:30:00Z",
+      "time": "Fri 12:30 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f8d50b6cc9851",
+      "headline": "LNG Ships Gain an Edge as IMO Softens Net-Zero Framework",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/LNG-Ships-Gain-an-Edge-as-IMO-Softens-Net-Zero-Framework.html",
+      "publishedAt": "2026-12-11T17:00:00Z",
+      "time": "Fri 12:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
@@ -765,18 +765,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff3bff157b2a3",
-      "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-      "publishedAt": "2026-12-10T12:01:45Z",
-      "time": "Thu 7:01 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-off",
       "auto": true
     }
   ]
