@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "grok": {
+    "date": "2026-12-12",
+    "at": "2026-12-12T12:29:21Z",
+    "pulse": "NQ heads into a quiet Saturday after a -2.5% Nasdaq week (NVDA ~-9%, GOOGL ~-7%), with weekend CFDs flat (+0.1%) as cheap oil helps but US-China connected-vehicle friction and Hormuz risk keep the Sunday open two-way.",
+    "bias": "mixed — WTI ~$76.6 (5th weekly drop in 6) and flat weekend futures support risk, but last week's AI-capex selloff, China's pushback on the US connected-vehicle law and the Hormuz tanker hit keep NQ cautious",
+    "items": [
+      "@FirstSquawk (~6:18 AM ET): weekend markets — NASDAQ 26355 +0.10%, DOW 49108 +0.06%, HSI +1.88%, USOIL 76.59 +0.15%, gold 3726 -0.13% — Mixed NQ (flat into Sun open)",
+      "@FirstSquawk (~5:39 AM ET): China MOFCOM summoned GM and other US automakers, strongly opposes proposed US connected-vehicle security law, will take measures if necessary — Bearish NQ (US-China trade risk)",
+      "X News (~5:39 AM ET): week recap — S&P -3.16%, Nasdaq -2.48%, Dow -3.48%; NVDA ~-9%, GOOGL >-7% on the week — Bearish NQ (AI momentum broken)",
+      "X News (~3:57 AM ET): Nasdaq-100 annual rebalance — adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; drops CoreWeave, ALNY, DXCM, MCHP, ODFL — Mixed NQ (index flows into the Dec 19 quad witching)",
+      "@FirstSquawk (~5:53 AM ET): ADNOC cuts January Murban OSP; WTI settled $77.20 Fri (-5.8%), Brent $84.77 — Bullish NQ (lower oil/inflation pressure)"
+    ],
+    "trump": "No market-moving Truth Social or White House posts overnight. Carryover: talked Sen. Rick Scott down so the Senate avoided a shutdown (Fri night).",
+    "watch": "Weekend Hormuz/Iran tanker and US-China trade headlines; Sun 6 PM ET futures open (NQ March contract); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Nov PPI 8:30 AM ET; Wed Dec 16-17 Fed-speak on Jan hike odds; Wed Dec 17 MU AMC; Fri Dec 19 quad witching and NDX rebalance effective.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-12T12:29:21Z",
+        "pulse": "NQ heads into a quiet Saturday after a -2.5% Nasdaq week (NVDA ~-9%, GOOGL ~-7%), with weekend CFDs flat (+0.1%) as cheap oil helps but US-China connected-vehicle friction and Hormuz risk keep the Sunday open two-way.",
+        "bias": "mixed — WTI ~$76.6 (5th weekly drop in 6) and flat weekend futures support risk, but last week's AI-capex selloff, China's pushback on the US connected-vehicle law and the Hormuz tanker hit keep NQ cautious",
+        "items": [
+          "@FirstSquawk (~6:18 AM ET): weekend markets — NASDAQ 26355 +0.10%, DOW 49108 +0.06%, HSI +1.88%, USOIL 76.59 +0.15%, gold 3726 -0.13% — Mixed NQ (flat into Sun open)",
+          "@FirstSquawk (~5:39 AM ET): China MOFCOM summoned GM and other US automakers, strongly opposes proposed US connected-vehicle security law, will take measures if necessary — Bearish NQ (US-China trade risk)",
+          "X News (~5:39 AM ET): week recap — S&P -3.16%, Nasdaq -2.48%, Dow -3.48%; NVDA ~-9%, GOOGL >-7% on the week — Bearish NQ (AI momentum broken)",
+          "X News (~3:57 AM ET): Nasdaq-100 annual rebalance — adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; drops CoreWeave, ALNY, DXCM, MCHP, ODFL — Mixed NQ (index flows into the Dec 19 quad witching)",
+          "@FirstSquawk (~5:53 AM ET): ADNOC cuts January Murban OSP; WTI settled $77.20 Fri (-5.8%), Brent $84.77 — Bullish NQ (lower oil/inflation pressure)"
+        ],
+        "trump": "No market-moving Truth Social or White House posts overnight. Carryover: talked Sen. Rick Scott down so the Senate avoided a shutdown (Fri night).",
+        "watch": "Weekend Hormuz/Iran tanker and US-China trade headlines; Sun 6 PM ET futures open (NQ March contract); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Nov PPI 8:30 AM ET; Wed Dec 16-17 Fed-speak on Jan hike odds; Wed Dec 17 MU AMC; Fri Dec 19 quad witching and NDX rebalance effective.",
+        "forSite": []
+      }
+    ]
+  }
+}
