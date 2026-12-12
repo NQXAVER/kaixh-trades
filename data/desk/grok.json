@@ -1,17 +1,17 @@
 {
   "date": "2026-12-12",
-  "at": "2026-12-12T12:29:21Z",
-  "pulse": "NQ heads into a quiet Saturday after a -2.5% Nasdaq week (NVDA ~-9%, GOOGL ~-7%), with weekend CFDs flat (+0.1%) as cheap oil helps but US-China connected-vehicle friction and Hormuz risk keep the Sunday open two-way.",
-  "bias": "mixed — WTI ~$76.6 (5th weekly drop in 6) and flat weekend futures support risk, but last week's AI-capex selloff, China's pushback on the US connected-vehicle law and the Hormuz tanker hit keep NQ cautious",
+  "at": "2026-12-12T14:27:13Z",
+  "pulse": "Weekend tape, no cash session: NQ carries a -2% to -2.5% week into Sunday's open, with a fresh IRGC-reported mine strike on a supertanker near Hormuz the main risk for oil, offset by WTI sitting near $77 and Bessent downplaying Iran supply.",
+  "bias": "mixed — Hormuz supertanker mine blast and Nvidia China-smuggling scrutiny lean risk-off for Sunday's open, but low oil (WTI ~$77), flat weekend CFDs and Bitcoin ETF inflows returning keep it two-way",
   "items": [
-    "@FirstSquawk (~6:18 AM ET): weekend markets — NASDAQ 26355 +0.10%, DOW 49108 +0.06%, HSI +1.88%, USOIL 76.59 +0.15%, gold 3726 -0.13% — Mixed NQ (flat into Sun open)",
-    "@FirstSquawk (~5:39 AM ET): China MOFCOM summoned GM and other US automakers, strongly opposes proposed US connected-vehicle security law, will take measures if necessary — Bearish NQ (US-China trade risk)",
-    "X News (~5:39 AM ET): week recap — S&P -3.16%, Nasdaq -2.48%, Dow -3.48%; NVDA ~-9%, GOOGL >-7% on the week — Bearish NQ (AI momentum broken)",
-    "X News (~3:57 AM ET): Nasdaq-100 annual rebalance — adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; drops CoreWeave, ALNY, DXCM, MCHP, ODFL — Mixed NQ (index flows into Fri Dec 18 quad witching)",
-    "@FirstSquawk (~5:53 AM ET): ADNOC cuts January Murban OSP; WTI settled $77.20 Fri (-5.8%), Brent $84.77 — Bullish NQ (lower oil/inflation pressure)"
+    "@FirstSquawk (~8:30 AM ET): IRGC says explosion and fire on a supertanker south of the Strait of Hormuz after it struck a naval mine last night — Bearish NQ (oil gap-up risk at Sun 6 PM open)",
+    "@FirstSquawk (~8:32 AM ET): Treasury Sec. Bessent — Iran is discovering its oil can easily be replaced in global markets — Mixed NQ (talks down supply risk)",
+    "X News (~4:10 AM ET): Lutnick tells GOP senators Bessent is responsible for gaps that let Nvidia chips reach China via Singapore's Megaspeed; Huang testified in closed-door hearings, admitted chips are smuggled — Bearish NQ (NVDA export-control risk)",
+    "X News (~6:31 AM ET): neoclouds IREN, CRWV, NBIS slid after Nvidia said it will keep ownership of Vera Rubin systems for some overseas providers; CRWV dropped from NDX — Bearish NQ (AI infra sentiment)",
+    "@WatcherGuru (~7:43 AM ET) / FT: UK Atomic Energy Authority suspends operations after cyberattack; Microsoft email and Teams down for staff — Mixed NQ (cyber names bid, MSFT headline)"
   ],
-  "trump": "No market-moving Truth Social or White House posts overnight. Carryover: talked Sen. Rick Scott down so the Senate avoided a shutdown (Fri night).",
-  "watch": "Weekend Hormuz/Iran tanker and US-China trade headlines; Sun 6 PM ET futures open (NQ March contract); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Fed-speak on Jan hike odds; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+  "trump": "No market-moving posts from @realDonaldTrump or @WhiteHouse this morning. Administration angle: Bessent on Iran oil being replaceable (8:32 AM ET) and the Lutnick-Bessent clash over Nvidia chip leaks to China.",
+  "watch": "Hormuz/Iran tanker headlines through the weekend; Sun 6 PM ET futures open (watch CL gap and NQ March); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
   "forSite": [],
   "reports": [
     {
@@ -27,6 +27,21 @@
       ],
       "trump": "No market-moving Truth Social or White House posts overnight. Carryover: talked Sen. Rick Scott down so the Senate avoided a shutdown (Fri night).",
       "watch": "Weekend Hormuz/Iran tanker and US-China trade headlines; Sun 6 PM ET futures open (NQ March contract); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Fed-speak on Jan hike odds; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-12T14:27:13Z",
+      "pulse": "Weekend tape, no cash session: NQ carries a -2% to -2.5% week into Sunday's open, with a fresh IRGC-reported mine strike on a supertanker near Hormuz the main risk for oil, offset by WTI sitting near $77 and Bessent downplaying Iran supply.",
+      "bias": "mixed — Hormuz supertanker mine blast and Nvidia China-smuggling scrutiny lean risk-off for Sunday's open, but low oil (WTI ~$77), flat weekend CFDs and Bitcoin ETF inflows returning keep it two-way",
+      "items": [
+        "@FirstSquawk (~8:30 AM ET): IRGC says explosion and fire on a supertanker south of the Strait of Hormuz after it struck a naval mine last night — Bearish NQ (oil gap-up risk at Sun 6 PM open)",
+        "@FirstSquawk (~8:32 AM ET): Treasury Sec. Bessent — Iran is discovering its oil can easily be replaced in global markets — Mixed NQ (talks down supply risk)",
+        "X News (~4:10 AM ET): Lutnick tells GOP senators Bessent is responsible for gaps that let Nvidia chips reach China via Singapore's Megaspeed; Huang testified in closed-door hearings, admitted chips are smuggled — Bearish NQ (NVDA export-control risk)",
+        "X News (~6:31 AM ET): neoclouds IREN, CRWV, NBIS slid after Nvidia said it will keep ownership of Vera Rubin systems for some overseas providers; CRWV dropped from NDX — Bearish NQ (AI infra sentiment)",
+        "@WatcherGuru (~7:43 AM ET) / FT: UK Atomic Energy Authority suspends operations after cyberattack; Microsoft email and Teams down for staff — Mixed NQ (cyber names bid, MSFT headline)"
+      ],
+      "trump": "No market-moving posts from @realDonaldTrump or @WhiteHouse this morning. Administration angle: Bessent on Iran oil being replaceable (8:32 AM ET) and the Lutnick-Bessent clash over Nvidia chip leaks to China.",
+      "watch": "Hormuz/Iran tanker headlines through the weekend; Sun 6 PM ET futures open (watch CL gap and NQ March); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
       "forSite": []
     }
   ]
