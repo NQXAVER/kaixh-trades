@@ -1,93 +1,15 @@
 {
-  "date": "2026-12-12",
-  "at": "2026-12-13T03:35:44Z",
-  "pulse": "Weekend, no cash session: NQ setup for Sunday's 6 PM ET open is tilting risk-off as the Houthis widen strikes on Saudi energy (East-West pipeline Pump Station 9, GASCO gas plant serving Riyadh, Jeddah port, KAFD), offset by WTI barely moving on weekend perps (~$76.5) and fresh India-Canada trade-deal and G20 diplomacy headlines.",
-  "bias": "risk-off — Houthi claims on the East-West pipeline (Saudi's Hormuz bypass) raise CL/Brent gap-up risk into the Sunday open on top of a post-FOMC-hike, 2s5s-inverted tape; no Saudi confirmation of damage yet and flat weekend oil perps cap the downside read",
+  "at": "2026-12-13T12:01:23Z",
+  "pulse": "Weekend tape leans risk-off into Sunday's 6 PM ET open as Houthi strikes widen on Saudi energy (East-West pipeline, GASCO plant, Jeddah) amid Iran/Hormuz tensions, offsetting Friday's oil-plunge rebound and selective AI chip stabilization after the hawkish FOMC hike signaling more 2027 tightening.",
+  "bias": "risk-off — Houthi/Saudi oil attacks and ongoing Hormuz risks raise CL gap-up potential for the Sunday open on a post-hike, higher-for-longer rates tape; flat weekend oil perps and trade/diplomacy headlines (Canada-India, G20) keep it from pure one-way",
   "items": [
-    "@FirstSquawk (~10:29 PM ET): Houthis claim attack on Saudi East-West pipeline pumping station plus Jeddah port — Bearish NQ (CL gap-up risk Sun 6 PM)",
-    "@FirstSquawk (~10:30 PM ET): Houthis claim strike on GASCO gas plant serving Riyadh and a Riyadh financial centre; Saudi authorities have not commented — Bearish NQ",
-    "@FirstSquawk (~10:28 PM ET): Carney confirms Canada-India finalised a comprehensive FTA (>95% of trade gets tariff cuts) — Mixed NQ (trade-deal tone positive, not a direct mover)",
-    "@FirstSquawk (~10:16-10:24 PM ET): Xi leaves Beijing for Trump's G20 in Miami; Trump says Putin joins remotely and presses Zelenskyy to negotiate — Bullish NQ (US-China/Ukraine de-escalation hopes)",
-    "@FirstSquawk (~10:31 PM ET): WSJ — PepsiCo board weighs replacing CEO Laguarta, refranchising bottling — Mixed NQ (PEP is an NDX name, single-stock)"
+    "@MarketNews_Feed (~7:01 AM ET): Digest highlights Trump AI cyber-defense order, Canada-India CEPA, Fed hike with more tightening, Houthi claims on Saudi oil/gas/port — Bearish NQ (oil risk premium)",
+    "@DanielTNiles (~9:24 PM ET Sat): Flags 2018-style risks with Fed hiking, slowing AI growth, tougher financing; S&P/Nasdaq weekly losses despite oil drop; sell rallies — Bearish NQ",
+    "@EddieRII (~11:03 PM ET Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
+    "@SBvsMarket (~6:53 PM ET Sat): Week S&P -3.16%/Nasdaq -2.48%; Friday Nasdaq +1.09% on oil plunge; focus on NQ recovery sustain, SPX 7000, VIX — Mixed NQ",
+    "@Tesla_Optimus_K (~9:30 PM ET Sat): Friday halted AI-led rout but week still lost; oil drop bought pause but AI funding worry remains on tape — Mixed/bearish NQ"
   ],
-  "trump": "Trump said Putin will join G20 meetings remotely and pressed Zelenskyy to negotiate an end to the war, saying Ukraine 'is losing its people and country' (@FirstSquawk ~10:21-10:24 PM ET); Xi is en route to Trump's G20 in Miami (~10:16 PM ET).",
-  "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah claims and any Saudi damage confirmation; G20 Miami (Xi-Trump headlines); Mon 12/14 ORCL AMC (AI capex/debt, options imply ~13% move); Wed 12/17 MU AMC; Iran/Hormuz tanker headlines overnight.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-12T12:29:21Z",
-      "pulse": "NQ heads into a quiet Saturday after a -2.5% Nasdaq week (NVDA ~-9%, GOOGL ~-7%), with weekend CFDs flat (+0.1%) as cheap oil helps but US-China connected-vehicle friction and Hormuz risk keep the Sunday open two-way.",
-      "bias": "mixed — WTI ~$76.6 (5th weekly drop in 6) and flat weekend futures support risk, but last week's AI-capex selloff, China's pushback on the US connected-vehicle law and the Hormuz tanker hit keep NQ cautious",
-      "items": [
-        "@FirstSquawk (~6:18 AM ET): weekend markets — NASDAQ 26355 +0.10%, DOW 49108 +0.06%, HSI +1.88%, USOIL 76.59 +0.15%, gold 3726 -0.13% — Mixed NQ (flat into Sun open)",
-        "@FirstSquawk (~5:39 AM ET): China MOFCOM summoned GM and other US automakers, strongly opposes proposed US connected-vehicle security law, will take measures if necessary — Bearish NQ (US-China trade risk)",
-        "X News (~5:39 AM ET): week recap — S&P -3.16%, Nasdaq -2.48%, Dow -3.48%; NVDA ~-9%, GOOGL >-7% on the week — Bearish NQ (AI momentum broken)",
-        "X News (~3:57 AM ET): Nasdaq-100 annual rebalance — adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; drops CoreWeave, ALNY, DXCM, MCHP, ODFL — Mixed NQ (index flows into Fri Dec 18 quad witching)",
-        "@FirstSquawk (~5:53 AM ET): ADNOC cuts January Murban OSP; WTI settled $77.20 Fri (-5.8%), Brent $84.77 — Bullish NQ (lower oil/inflation pressure)"
-      ],
-      "trump": "No market-moving Truth Social or White House posts overnight. Carryover: talked Sen. Rick Scott down so the Senate avoided a shutdown (Fri night).",
-      "watch": "Weekend Hormuz/Iran tanker and US-China trade headlines; Sun 6 PM ET futures open (NQ March contract); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Fed-speak on Jan hike odds; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-12T14:27:13Z",
-      "pulse": "Weekend tape, no cash session: NQ carries a -2% to -2.5% week into Sunday's open, with a fresh IRGC-reported mine strike on a supertanker near Hormuz the main risk for oil, offset by WTI sitting near $77 and Bessent downplaying Iran supply.",
-      "bias": "mixed — Hormuz supertanker mine blast and Nvidia China-smuggling scrutiny lean risk-off for Sunday's open, but low oil (WTI ~$77), flat weekend CFDs and Bitcoin ETF inflows returning keep it two-way",
-      "items": [
-        "@FirstSquawk (~8:30 AM ET): IRGC says explosion and fire on a supertanker south of the Strait of Hormuz after it struck a naval mine last night — Bearish NQ (oil gap-up risk at Sun 6 PM open)",
-        "@FirstSquawk (~8:32 AM ET): Treasury Sec. Bessent — Iran is discovering its oil can easily be replaced in global markets — Mixed NQ (talks down supply risk)",
-        "X News (~4:10 AM ET): Lutnick tells GOP senators Bessent is responsible for gaps that let Nvidia chips reach China via Singapore's Megaspeed; Huang testified in closed-door hearings, admitted chips are smuggled — Bearish NQ (NVDA export-control risk)",
-        "X News (~6:31 AM ET): neoclouds IREN, CRWV, NBIS slid after Nvidia said it will keep ownership of Vera Rubin systems for some overseas providers; CRWV dropped from NDX — Bearish NQ (AI infra sentiment)",
-        "@WatcherGuru (~7:43 AM ET) / FT: UK Atomic Energy Authority suspends operations after cyberattack; Microsoft email and Teams down for staff — Mixed NQ (cyber names bid, MSFT headline)"
-      ],
-      "trump": "No market-moving posts from @realDonaldTrump or @WhiteHouse this morning. Administration angle: Bessent on Iran oil being replaceable (8:32 AM ET) and the Lutnick-Bessent clash over Nvidia chip leaks to China.",
-      "watch": "Hormuz/Iran tanker headlines through the weekend; Sun 6 PM ET futures open (watch CL gap and NQ March); Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-12T21:30:05Z",
-      "pulse": "Weekend tape, no cash session: NQ carries a ~-2.5% week (Fri Nasdaq +1.09%, S&P +0.28% to 7,066) into Sunday's 6 PM open, with Iranian missile/UAV launches and a tanker strike near Hormuz the main oil risk, offset by WTI still near $77 and US-India trade-deal and Ukraine peace-talk headlines.",
-      "bias": "mixed — Hormuz escalation (repeated Jask launches, MT Captain Leon hit) and BofA's 4-of-10 bear signals lean risk-off for the Sunday open, but cheap oil, a possible US-India trade breakthrough at the G20 and Trump pushing Ukraine talks keep it two-way",
-      "items": [
-        "X News (~3:49 PM ET): IRGC Navy reported targeting Marshall Islands-flagged tanker MT Captain Leon in Hormuz — loss of power, no injuries; OSINT logs repeated missile launches from Jask/Omidiyeh through the day — Bearish NQ (CL gap-up risk at Sun 6 PM open)",
-        "@WatcherGuru (~10:05 AM ET): BofA says 4 of 10 bear-market warning signs now flashing red after S&P -3.2% / Nasdaq -2.5% week — Bearish NQ",
-        "@WatcherGuru (~12:08 PM ET): US and India to announce major breakthrough in trade-deal talks at G20 summit — Bullish NQ (tariff relief)",
-        "@FirstSquawk (~1:10 PM ET) / FT: Trump urged Zelenskyy to go to Moscow for direct talks with Putin in a tense 50-min call; Trump 'confident Putin will halt escalation' — Mixed NQ",
-        "@zerohedge (~2:00 PM ET): Hartnett flags AI leverage at dot-com highs, calls the last crowded hiding place 'the best short left' — Bearish NQ (AI/semis sentiment)"
-      ],
-      "trump": "No market-moving posts from @realDonaldTrump this afternoon. Per FT (~1:10 PM ET), Trump told Zelenskyy to travel to Moscow for direct Putin talks and accused him of obstructing peace; said he is 'confident that Putin will halt the escalation'. USTR criticized Mexico's manufacturing practices but deferred new tariffs (~1:14 PM ET).",
-      "watch": "Hormuz/Iran tanker and missile headlines through the weekend; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T01:31:31Z",
-      "pulse": "Weekend, no cash session: NQ heads into Sunday's 6 PM ET open off a ~-2.5% week (Fri Nasdaq +1.09%) with Gulf escalation now spreading to Saudi oil (Houthi strikes on Jeddah port/Saudi oil infrastructure and Riyadh), offset by WTI coming off a ~-7% week and US-India/India-Canada trade-deal momentum.",
-      "bias": "risk-off — Houthi attacks on Saudi oil infrastructure plus IRGC's MQ-9 shootdown claim and Hormuz tanker strikes raise CL gap-up risk for the Sunday open on top of a post-FOMC-hike tape; trade-deal headlines and cheap oil keep it from being one-way",
-      "items": [
-        "@FirstSquawk (~8:25 PM ET): Houthis announce attacks on Jeddah port and Saudi oil infrastructure — Bearish NQ (CL gap-up risk Sun 6 PM)",
-        "X News (~7:06 PM ET): Houthi strikes hit Riyadh's Kingdom Tower; MBS cancels G20 trip as Yemen escalation widens; explosions reported in Hodeidah (~7:53 PM ET, Al Arabiya) — Bearish NQ",
-        "X News (~6:45 PM ET): IRGC claims it shot down a 59th US MQ-9 over Bushehr; UKMTO-confirmed tanker hit off Khasab in Hormuz — Bearish NQ",
-        "@WatcherGuru (~7:35 PM ET): Trump orders US government to use AI to defend against cyberattacks — Mixed NQ (mild AI/cyber positive, not a mover)",
-        "@FirstSquawk (~7:42 PM ET): India and Canada advance comprehensive trade-deal talks, adds to US-India G20 breakthrough hopes — Bullish NQ"
-      ],
-      "trump": "Trump ordered US agencies to use AI to strengthen cyberattack defenses (@WatcherGuru ~7:35 PM ET). No market-moving @realDonaldTrump posts on tariffs or the Fed this evening; earlier (FT ~1:10 PM ET) he urged Zelenskyy to go to Moscow for direct Putin talks.",
-      "watch": "Houthi/Saudi oil and Hormuz headlines overnight and Sunday; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T03:35:44Z",
-      "pulse": "Weekend, no cash session: NQ setup for Sunday's 6 PM ET open is tilting risk-off as the Houthis widen strikes on Saudi energy (East-West pipeline Pump Station 9, GASCO gas plant serving Riyadh, Jeddah port, KAFD), offset by WTI barely moving on weekend perps (~$76.5) and fresh India-Canada trade-deal and G20 diplomacy headlines.",
-      "bias": "risk-off — Houthi claims on the East-West pipeline (Saudi's Hormuz bypass) raise CL/Brent gap-up risk into the Sunday open on top of a post-FOMC-hike, 2s5s-inverted tape; no Saudi confirmation of damage yet and flat weekend oil perps cap the downside read",
-      "items": [
-        "@FirstSquawk (~10:29 PM ET): Houthis claim attack on Saudi East-West pipeline pumping station plus Jeddah port — Bearish NQ (CL gap-up risk Sun 6 PM)",
-        "@FirstSquawk (~10:30 PM ET): Houthis claim strike on GASCO gas plant serving Riyadh and a Riyadh financial centre; Saudi authorities have not commented — Bearish NQ",
-        "@FirstSquawk (~10:28 PM ET): Carney confirms Canada-India finalised a comprehensive FTA (>95% of trade gets tariff cuts) — Mixed NQ (trade-deal tone positive, not a direct mover)",
-        "@FirstSquawk (~10:16-10:24 PM ET): Xi leaves Beijing for Trump's G20 in Miami; Trump says Putin joins remotely and presses Zelenskyy to negotiate — Bullish NQ (US-China/Ukraine de-escalation hopes)",
-        "@FirstSquawk (~10:31 PM ET): WSJ — PepsiCo board weighs replacing CEO Laguarta, refranchising bottling — Mixed NQ (PEP is an NDX name, single-stock)"
-      ],
-      "trump": "Trump said Putin will join G20 meetings remotely and pressed Zelenskyy to negotiate an end to the war, saying Ukraine 'is losing its people and country' (@FirstSquawk ~10:21-10:24 PM ET); Xi is en route to Trump's G20 in Miami (~10:16 PM ET).",
-      "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah claims and any Saudi damage confirmation; G20 Miami (Xi-Trump headlines); Mon 12/14 ORCL AMC (AI capex/debt, options imply ~13% move); Wed 12/17 MU AMC; Iran/Hormuz tanker headlines overnight.",
-      "forSite": []
-    }
-  ]
+  "trump": "Trump ordered US agencies to use AI for cyber defense; continues pressing Zelenskyy on direct Ukraine-Russia talks and is hosting G20 in Miami with Xi en route and Putin joining remotely.",
+  "watch": "Sunday 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah/Saudi claims and any damage confirmation; G20 Miami (Xi-Trump) headlines; Monday ORCL AMC for AI capex/debt; Iran/Hormuz tanker risks overnight.",
+  "forSite": []
 }

@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "grok": {
-    "at": "2026-12-12T03:04:55Z",
-    "pulse": "NQ and S&P closed higher Friday (Nasdaq +1.1%, S&P +0.3%) on a ~6% oil plunge from Iran de-escalation hopes and Netanyahu ouster plus chip rebound (SOX +4.2%), after Thursday's AI/Fed-driven ~3% selloff, though weekly losses and hawkish 2027 hike path keep caution high.",
-    "bias": "mixed — cheaper oil and selective AI/tech bounce support risk appetite into the close, but persistent Fed-hike expectations for 2027, AI financing fears, and thin year-end liquidity make the recovery fragile.",
+    "at": "2026-12-13T12:01:23Z",
+    "pulse": "Weekend tape leans risk-off into Sunday's 6 PM ET open as Houthi strikes widen on Saudi energy (East-West pipeline, GASCO plant, Jeddah) amid Iran/Hormuz tensions, offsetting Friday's oil-plunge rebound and selective AI chip stabilization after the hawkish FOMC hike signaling more 2027 tightening.",
+    "bias": "risk-off — Houthi/Saudi oil attacks and ongoing Hormuz risks raise CL gap-up potential for the Sunday open on a post-hike, higher-for-longer rates tape; flat weekend oil perps and trade/diplomacy headlines (Canada-India, G20) keep it from pure one-way",
     "items": [
-      "Reuters (~4:01 PM ET): Nasdaq and S&P ended higher on pause in tech selling and oil decline; indexes up on day but down for the week after AI/Fed-driven selloff.",
-      "@books_world7 (~10:02 PM ET): Oil -6% on Netanyahu ouster and House Iran curb vote; Broadcom +8.7% leading Nasdaq +1% rebound, but Fed signaling 2-3 more hikes in 2027.",
-      "@bearrrrr8 (~6:26 AM ET): WTI -5.8% to $77.19 after House voted to curb Iran war and Netanyahu out; Nasdaq futures up 400+ pts off today's low.",
-      "@NQ_Edge (~3:12 PM ET): Thursday Nasdaq -3% on Fed hike/hot CPI/AI funding fears; Friday NQ erased the slide as dip buyers returned to AI chips; Musk flags AI debt crisis.",
-      "@FinSec_com (~11:15 AM ET): Nasdaq rebounds as tech recovers but AI stocks under pressure from financing costs, higher rates; possible Iran deal could ease oil and inflation."
+      "@MarketNews_Feed (~7:01 AM ET): Digest highlights Trump AI cyber-defense order, Canada-India CEPA, Fed hike with more tightening, Houthi claims on Saudi oil/gas/port — Bearish NQ (oil risk premium)",
+      "@DanielTNiles (~9:24 PM ET Sat): Flags 2018-style risks with Fed hiking, slowing AI growth, tougher financing; S&P/Nasdaq weekly losses despite oil drop; sell rallies — Bearish NQ",
+      "@EddieRII (~11:03 PM ET Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
+      "@SBvsMarket (~6:53 PM ET Sat): Week S&P -3.16%/Nasdaq -2.48%; Friday Nasdaq +1.09% on oil plunge; focus on NQ recovery sustain, SPX 7000, VIX — Mixed NQ",
+      "@Tesla_Optimus_K (~9:30 PM ET Sat): Friday halted AI-led rout but week still lost; oil drop bought pause but AI funding worry remains on tape — Mixed/bearish NQ"
     ],
-    "trump": "Proposed a Ukraine holiday ceasefire (Zelenskyy supports); Waller confirmed receiving an email from Trump on rates after Trump blasted the Dec 9 hike.",
-    "watch": "Sunday 6 PM ET futures open (ES/NQ roll to March); Monday ORCL AMC (AI capex/debt read); Tuesday Nov PPI 8:30 AM ET; further Fed-speak on Jan hike odds; oil/Iran/Israel headlines into thin year-end liquidity.",
+    "trump": "Trump ordered US agencies to use AI for cyber defense; continues pressing Zelenskyy on direct Ukraine-Russia talks and is hosting G20 in Miami with Xi en route and Putin joining remotely.",
+    "watch": "Sunday 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah/Saudi claims and any damage confirmation; G20 Miami (Xi-Trump) headlines; Monday ORCL AMC for AI capex/debt; Iran/Hormuz tanker risks overnight.",
     "forSite": []
   }
 }
