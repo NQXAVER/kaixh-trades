@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-13",
+  "grok": {
+    "date": "2026-12-13",
+    "at": "2026-12-13T12:30:58Z",
+    "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET futures open off a ~-3% week (QQQ 640.57, SPY 705.29 Fri close) with Houthi claims on Saudi oil/gas sites and Hormuz tanker risk as the main overhang, offset by WTI sub-$77 after a ~-7% week, AVGO's AI blowout and G20/trade-deal momentum.",
+    "bias": "mixed — Gulf escalation (Houthi strikes on Saudi East-West pipeline/GASCO/Jeddah, Iran threats vs US forces) plus a hawkish Fed (hike to 4.00-4.25%, two more dotted for 2027) lean risk-off into the open, but cheap crude, US-India/Canada-India trade progress and AI demand (AVGO) cap the downside; ORCL Mon AMC is the swing.",
+    "items": [
+      "@FirstSquawk (~10:29 PM ET Sat): Houthis claim attacks on Saudi East-West pipeline pumping station, Jeddah Port and the GASCO gas plant serving Riyadh; no Saudi confirmation — Bearish NQ (CL gap-up risk)",
+      "@FirstSquawk (~1:46 AM ET): Iranian lawmaker threatens military action to force US forces out over the naval blockade; Bessent says blockade has cut Iran's oil exports to China to zero — Bearish NQ",
+      "@FirstSquawk (~1:45 AM ET): White House says Trump hosts Xi for G20 dinner in Miami, but no major announcements expected — Mixed NQ",
+      "@FirstSquawk (~1:50 AM ET): Canada and India clinch trade deal; Trump says India-US deal 'going fine' ahead of Modi meeting at G20 — Bullish NQ",
+      "@LiveSquawk (~3:58 AM ET): Fed hiked unanimously, dots show two more in 2027; strategists call it peak hawkish Fed/peak dollar, January seen as a given — Mixed NQ"
+    ],
+    "trump": "Hosting G20 in Miami Dec 14-15: Xi dinner (WH: no major announcements expected), Modi bilateral with India trade deal 'going fine'. On Ukraine: 'Russia is a big, big country. Ukraine's not, and they've got to make a deal'; FT says he pressed Zelensky to 'go to Moscow' and signaled no new Patriots. Fri night ordered the government to use AI against cyberattacks.",
+    "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi Saudi claims and Hormuz tanker strikes; Mon G20 Miami (Trump-Xi dinner, Modi meeting); Mon ORCL AMC (est EPS $1.89, rev $21.32B; AI capex/debt); Tue PPI; Wed Lutnick confirmation hearing (China chip exports); Wed MU AMC; ECB/BoE/BoJ decisions this week.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-13T12:01:23Z",
+        "pulse": "Weekend tape leans risk-off into Sunday's 6 PM ET open as Houthi strikes widen on Saudi energy (East-West pipeline, GASCO plant, Jeddah) amid Iran/Hormuz tensions, offsetting Friday's oil-plunge rebound and selective AI chip stabilization after the hawkish FOMC hike signaling more 2027 tightening.",
+        "bias": "risk-off — Houthi/Saudi oil attacks and ongoing Hormuz risks raise CL gap-up potential for the Sunday open on a post-hike, higher-for-longer rates tape; flat weekend oil perps and trade/diplomacy headlines (Canada-India, G20) keep it from pure one-way",
+        "items": [
+          "@MarketNews_Feed (~7:01 AM ET): Digest highlights Trump AI cyber-defense order, Canada-India CEPA, Fed hike with more tightening, Houthi claims on Saudi oil/gas/port — Bearish NQ (oil risk premium)",
+          "@DanielTNiles (~9:24 PM ET Sat): Flags 2018-style risks with Fed hiking, slowing AI growth, tougher financing; S&P/Nasdaq weekly losses despite oil drop; sell rallies — Bearish NQ",
+          "@EddieRII (~11:03 PM ET Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
+          "@SBvsMarket (~6:53 PM ET Sat): Week S&P -3.16%/Nasdaq -2.48%; Friday Nasdaq +1.09% on oil plunge; focus on NQ recovery sustain, SPX 7000, VIX — Mixed NQ",
+          "@Tesla_Optimus_K (~9:30 PM ET Sat): Friday halted AI-led rout but week still lost; oil drop bought pause but AI funding worry remains on tape — Mixed/bearish NQ"
+        ],
+        "trump": "Trump ordered US agencies to use AI for cyber defense; continues pressing Zelenskyy on direct Ukraine-Russia talks and is hosting G20 in Miami with Xi en route and Putin joining remotely.",
+        "watch": "Sunday 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah/Saudi claims and any damage confirmation; G20 Miami (Xi-Trump) headlines; Monday ORCL AMC for AI capex/debt; Iran/Hormuz tanker risks overnight.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-13T12:30:58Z",
+        "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET futures open off a ~-3% week (QQQ 640.57, SPY 705.29 Fri close) with Houthi claims on Saudi oil/gas sites and Hormuz tanker risk as the main overhang, offset by WTI sub-$77 after a ~-7% week, AVGO's AI blowout and G20/trade-deal momentum.",
+        "bias": "mixed — Gulf escalation (Houthi strikes on Saudi East-West pipeline/GASCO/Jeddah, Iran threats vs US forces) plus a hawkish Fed (hike to 4.00-4.25%, two more dotted for 2027) lean risk-off into the open, but cheap crude, US-India/Canada-India trade progress and AI demand (AVGO) cap the downside; ORCL Mon AMC is the swing.",
+        "items": [
+          "@FirstSquawk (~10:29 PM ET Sat): Houthis claim attacks on Saudi East-West pipeline pumping station, Jeddah Port and the GASCO gas plant serving Riyadh; no Saudi confirmation — Bearish NQ (CL gap-up risk)",
+          "@FirstSquawk (~1:46 AM ET): Iranian lawmaker threatens military action to force US forces out over the naval blockade; Bessent says blockade has cut Iran's oil exports to China to zero — Bearish NQ",
+          "@FirstSquawk (~1:45 AM ET): White House says Trump hosts Xi for G20 dinner in Miami, but no major announcements expected — Mixed NQ",
+          "@FirstSquawk (~1:50 AM ET): Canada and India clinch trade deal; Trump says India-US deal 'going fine' ahead of Modi meeting at G20 — Bullish NQ",
+          "@LiveSquawk (~3:58 AM ET): Fed hiked unanimously, dots show two more in 2027; strategists call it peak hawkish Fed/peak dollar, January seen as a given — Mixed NQ"
+        ],
+        "trump": "Hosting G20 in Miami Dec 14-15: Xi dinner (WH: no major announcements expected), Modi bilateral with India trade deal 'going fine'. On Ukraine: 'Russia is a big, big country. Ukraine's not, and they've got to make a deal'; FT says he pressed Zelensky to 'go to Moscow' and signaled no new Patriots. Fri night ordered the government to use AI against cyberattacks.",
+        "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi Saudi claims and Hormuz tanker strikes; Mon G20 Miami (Trump-Xi dinner, Modi meeting); Mon ORCL AMC (est EPS $1.89, rev $21.32B; AI capex/debt); Tue PPI; Wed Lutnick confirmation hearing (China chip exports); Wed MU AMC; ECB/BoE/BoJ decisions this week.",
+        "forSite": []
+      }
+    ]
+  }
+}
