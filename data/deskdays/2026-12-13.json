@@ -1,19 +1,18 @@
 {
   "date": "2026-12-13",
   "grok": {
-    "date": "2026-12-13",
-    "at": "2026-12-13T12:30:58Z",
-    "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET futures open off a ~-3% week (QQQ 640.57, SPY 705.29 Fri close) with Houthi claims on Saudi oil/gas sites and Hormuz tanker risk as the main overhang, offset by WTI sub-$77 after a ~-7% week, AVGO's AI blowout and G20/trade-deal momentum.",
-    "bias": "mixed — Gulf escalation (Houthi strikes on Saudi East-West pipeline/GASCO/Jeddah, Iran threats vs US forces) plus a hawkish Fed (hike to 4.00-4.25%, two more dotted for 2027) lean risk-off into the open, but cheap crude, US-India/Canada-India trade progress and AI demand (AVGO) cap the downside; ORCL Mon AMC is the swing.",
+    "at": "2026-12-13T14:28:00Z",
+    "pulse": "Sunday no cash session: NQ/ES head into the 6 PM ET futures open after a down week with Friday Nasdaq rebound on a sharp oil plunge, but residual Hormuz mine claims and hawkish FOMC (more 2027 hikes) plus AI financing strains keep the tape mixed.",
+    "bias": "mixed — cheap crude and Friday chip bounce support risk assets, but hawkish Fed path, AI credit concerns and Gulf escalation risk on tanker strikes lean cautious into the open.",
     "items": [
-      "@FirstSquawk (~10:29 PM ET Sat): Houthis claim attacks on Saudi East-West pipeline pumping station, Jeddah Port and the GASCO gas plant serving Riyadh; no Saudi confirmation — Bearish NQ (CL gap-up risk)",
-      "@FirstSquawk (~1:46 AM ET): Iranian lawmaker threatens military action to force US forces out over the naval blockade; Bessent says blockade has cut Iran's oil exports to China to zero — Bearish NQ",
-      "@FirstSquawk (~1:45 AM ET): White House says Trump hosts Xi for G20 dinner in Miami, but no major announcements expected — Mixed NQ",
-      "@FirstSquawk (~1:50 AM ET): Canada and India clinch trade deal; Trump says India-US deal 'going fine' ahead of Modi meeting at G20 — Bullish NQ",
-      "@LiveSquawk (~3:58 AM ET): Fed hiked unanimously, dots show two more in 2027; strategists call it peak hawkish Fed/peak dollar, January seen as a given — Mixed NQ"
+      "@frank_jenko (~9:27 AM ET): Crude oil smoked dropping 6% to four-month lows as Congress pushback on Iran conflict cooled the war premium — Bullish NQ (inflation relief)",
+      "@BrettErickson28 (~9:28 AM ET): Iran accelerated vessel strikes in Oct-Nov with higher severity; Dec pacing similar but oil export impact largely inconsequential so far — Mixed",
+      "@TheWallStCo (~9:28 AM ET): Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz — Bearish (CL gap-up risk)",
+      "@ApexWireApp (~9:27 AM ET): Lenders pulling back from AI build while central banks tighten; NVDA warned on data center funding; stocks fell on AI financing fears and hawkish Fed — Bearish NQ",
+      "@DannyDayan5 (~9:28 AM ET): FOMC meeting brought clarity on resolve to tighten but magical thinking leaves risks still skewed towards more hawkishness — Mixed/bearish"
     ],
-    "trump": "Hosting G20 in Miami Dec 14-15: Xi dinner (WH: no major announcements expected), Modi bilateral with India trade deal 'going fine'. On Ukraine: 'Russia is a big, big country. Ukraine's not, and they've got to make a deal'; FT says he pressed Zelensky to 'go to Moscow' and signaled no new Patriots. Fri night ordered the government to use AI against cyberattacks.",
-    "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi Saudi claims and Hormuz tanker strikes; Mon G20 Miami (Trump-Xi dinner, Modi meeting); Mon ORCL AMC (est EPS $1.89, rev $21.32B; AI capex/debt); Tue PPI; Wed Lutnick confirmation hearing (China chip exports); Wed MU AMC; ECB/BoE/BoJ decisions this week.",
+    "trump": "Signed stopgap funding most agencies through March 19, 2027, which omits the defense supplemental for the Iran war. Hosts Xi Jinping for dinner on December 15 at the Miami G20, with the US-China trade truce set to expire January 10. Previously called Fed policy insane.",
+    "watch": "Sun 6 PM ET futures open: CL/Brent reaction to weekend Hormuz tanker mine claims versus Friday's ~6% oil plunge; Mon ORCL AMC for AI capex/debt; Tue PPI; Wed retail sales + flash PMIs; G20 Miami headlines; ECB/BoE/BoJ decisions.",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +43,21 @@
         ],
         "trump": "Hosting G20 in Miami Dec 14-15: Xi dinner (WH: no major announcements expected), Modi bilateral with India trade deal 'going fine'. On Ukraine: 'Russia is a big, big country. Ukraine's not, and they've got to make a deal'; FT says he pressed Zelensky to 'go to Moscow' and signaled no new Patriots. Fri night ordered the government to use AI against cyberattacks.",
         "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi Saudi claims and Hormuz tanker strikes; Mon G20 Miami (Trump-Xi dinner, Modi meeting); Mon ORCL AMC (est EPS $1.89, rev $21.32B; AI capex/debt); Tue PPI; Wed Lutnick confirmation hearing (China chip exports); Wed MU AMC; ECB/BoE/BoJ decisions this week.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-13T14:28:00Z",
+        "pulse": "Sunday no cash session: NQ/ES head into the 6 PM ET futures open after a down week with Friday Nasdaq rebound on a sharp oil plunge, but residual Hormuz mine claims and hawkish FOMC (more 2027 hikes) plus AI financing strains keep the tape mixed.",
+        "bias": "mixed — cheap crude and Friday chip bounce support risk assets, but hawkish Fed path, AI credit concerns and Gulf escalation risk on tanker strikes lean cautious into the open.",
+        "items": [
+          "@frank_jenko (~9:27 AM ET): Crude oil smoked dropping 6% to four-month lows as Congress pushback on Iran conflict cooled the war premium — Bullish NQ (inflation relief)",
+          "@BrettErickson28 (~9:28 AM ET): Iran accelerated vessel strikes in Oct-Nov with higher severity; Dec pacing similar but oil export impact largely inconsequential so far — Mixed",
+          "@TheWallStCo (~9:28 AM ET): Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz — Bearish (CL gap-up risk)",
+          "@ApexWireApp (~9:27 AM ET): Lenders pulling back from AI build while central banks tighten; NVDA warned on data center funding; stocks fell on AI financing fears and hawkish Fed — Bearish NQ",
+          "@DannyDayan5 (~9:28 AM ET): FOMC meeting brought clarity on resolve to tighten but magical thinking leaves risks still skewed towards more hawkishness — Mixed/bearish"
+        ],
+        "trump": "Signed stopgap funding most agencies through March 19, 2027, which omits the defense supplemental for the Iran war. Hosts Xi Jinping for dinner on December 15 at the Miami G20, with the US-China trade truce set to expire January 10. Previously called Fed policy insane.",
+        "watch": "Sun 6 PM ET futures open: CL/Brent reaction to weekend Hormuz tanker mine claims versus Friday's ~6% oil plunge; Mon ORCL AMC for AI capex/debt; Tue PPI; Wed retail sales + flash PMIs; G20 Miami headlines; ECB/BoE/BoJ decisions.",
         "forSite": []
       }
     ]
