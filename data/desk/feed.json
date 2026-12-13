@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:48:41Z",
+  "updatedAt": "2026-12-13T05:58:05Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -127,16 +127,16 @@
     {
       "id": "mw-live",
       "label": "MarketWatch",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     },
     {
       "id": "mw-top",
       "label": "MarketWatch",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     },
     {
       "id": "npr-biz",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -672,12 +672,24 @@
       "auto": true
     },
     {
+      "id": "f0d893c2f3933",
+      "headline": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "time": "Sat 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fcf79b81b8528",
       "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "publishedAt": "2026-12-12T03:58:55Z",
-      "time": "Fri 10:58 PM",
+      "publishedAt": "2026-12-12T22:40:27Z",
+      "time": "Sat 5:40 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
@@ -720,18 +732,6 @@
       "auto": true
     },
     {
-      "id": "f8d50b6cc9851",
-      "headline": "LNG Ships Gain an Edge as IMO Softens Net-Zero Framework",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/LNG-Ships-Gain-an-Edge-as-IMO-Softens-Net-Zero-Framework.html",
-      "publishedAt": "2026-12-11T17:00:00Z",
-      "time": "Fri 12:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fedc84318afa0",
       "headline": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
       "source": "CNBC",
@@ -753,18 +753,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f88b34dbab68e",
-      "headline": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "publishedAt": "2026-12-10T20:59:16Z",
-      "time": "Thu 3:59 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
