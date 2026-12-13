@@ -2,18 +2,18 @@
   "date": "2026-12-12",
   "grok": {
     "date": "2026-12-12",
-    "at": "2026-12-12T21:30:05Z",
-    "pulse": "Weekend tape, no cash session: NQ carries a ~-2.5% week (Fri Nasdaq +1.09%, S&P +0.28% to 7,066) into Sunday's 6 PM open, with Iranian missile/UAV launches and a tanker strike near Hormuz the main oil risk, offset by WTI still near $77 and US-India trade-deal and Ukraine peace-talk headlines.",
-    "bias": "mixed — Hormuz escalation (repeated Jask launches, MT Captain Leon hit) and BofA's 4-of-10 bear signals lean risk-off for the Sunday open, but cheap oil, a possible US-India trade breakthrough at the G20 and Trump pushing Ukraine talks keep it two-way",
+    "at": "2026-12-13T01:31:31Z",
+    "pulse": "Weekend, no cash session: NQ heads into Sunday's 6 PM ET open off a ~-2.5% week (Fri Nasdaq +1.09%) with Gulf escalation now spreading to Saudi oil (Houthi strikes on Jeddah port/Saudi oil infrastructure and Riyadh), offset by WTI coming off a ~-7% week and US-India/India-Canada trade-deal momentum.",
+    "bias": "risk-off — Houthi attacks on Saudi oil infrastructure plus IRGC's MQ-9 shootdown claim and Hormuz tanker strikes raise CL gap-up risk for the Sunday open on top of a post-FOMC-hike tape; trade-deal headlines and cheap oil keep it from being one-way",
     "items": [
-      "X News (~3:49 PM ET): IRGC Navy reported targeting Marshall Islands-flagged tanker MT Captain Leon in Hormuz — loss of power, no injuries; OSINT logs repeated missile launches from Jask/Omidiyeh through the day — Bearish NQ (CL gap-up risk at Sun 6 PM open)",
-      "@WatcherGuru (~10:05 AM ET): BofA says 4 of 10 bear-market warning signs now flashing red after S&P -3.2% / Nasdaq -2.5% week — Bearish NQ",
-      "@WatcherGuru (~12:08 PM ET): US and India to announce major breakthrough in trade-deal talks at G20 summit — Bullish NQ (tariff relief)",
-      "@FirstSquawk (~1:10 PM ET) / FT: Trump urged Zelenskyy to go to Moscow for direct talks with Putin in a tense 50-min call; Trump 'confident Putin will halt escalation' — Mixed NQ",
-      "@zerohedge (~2:00 PM ET): Hartnett flags AI leverage at dot-com highs, calls the last crowded hiding place 'the best short left' — Bearish NQ (AI/semis sentiment)"
+      "@FirstSquawk (~8:25 PM ET): Houthis announce attacks on Jeddah port and Saudi oil infrastructure — Bearish NQ (CL gap-up risk Sun 6 PM)",
+      "X News (~7:06 PM ET): Houthi strikes hit Riyadh's Kingdom Tower; MBS cancels G20 trip as Yemen escalation widens; explosions reported in Hodeidah (~7:53 PM ET, Al Arabiya) — Bearish NQ",
+      "X News (~6:45 PM ET): IRGC claims it shot down a 59th US MQ-9 over Bushehr; UKMTO-confirmed tanker hit off Khasab in Hormuz — Bearish NQ",
+      "@WatcherGuru (~7:35 PM ET): Trump orders US government to use AI to defend against cyberattacks — Mixed NQ (mild AI/cyber positive, not a mover)",
+      "@FirstSquawk (~7:42 PM ET): India and Canada advance comprehensive trade-deal talks, adds to US-India G20 breakthrough hopes — Bullish NQ"
     ],
-    "trump": "No market-moving posts from @realDonaldTrump this afternoon. Per FT (~1:10 PM ET), Trump told Zelenskyy to travel to Moscow for direct Putin talks and accused him of obstructing peace; said he is 'confident that Putin will halt the escalation'. USTR criticized Mexico's manufacturing practices but deferred new tariffs (~1:14 PM ET).",
-    "watch": "Hormuz/Iran tanker and missile headlines through the weekend; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+    "trump": "Trump ordered US agencies to use AI to strengthen cyberattack defenses (@WatcherGuru ~7:35 PM ET). No market-moving @realDonaldTrump posts on tariffs or the Fed this evening; earlier (FT ~1:10 PM ET) he urged Zelenskyy to go to Moscow for direct Putin talks.",
+    "watch": "Houthi/Saudi oil and Hormuz headlines overnight and Sunday; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
     "forSite": [],
     "reports": [
       {
@@ -59,6 +59,21 @@
         ],
         "trump": "No market-moving posts from @realDonaldTrump this afternoon. Per FT (~1:10 PM ET), Trump told Zelenskyy to travel to Moscow for direct Putin talks and accused him of obstructing peace; said he is 'confident that Putin will halt the escalation'. USTR criticized Mexico's manufacturing practices but deferred new tariffs (~1:14 PM ET).",
         "watch": "Hormuz/Iran tanker and missile headlines through the weekend; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-13T01:31:31Z",
+        "pulse": "Weekend, no cash session: NQ heads into Sunday's 6 PM ET open off a ~-2.5% week (Fri Nasdaq +1.09%) with Gulf escalation now spreading to Saudi oil (Houthi strikes on Jeddah port/Saudi oil infrastructure and Riyadh), offset by WTI coming off a ~-7% week and US-India/India-Canada trade-deal momentum.",
+        "bias": "risk-off — Houthi attacks on Saudi oil infrastructure plus IRGC's MQ-9 shootdown claim and Hormuz tanker strikes raise CL gap-up risk for the Sunday open on top of a post-FOMC-hike tape; trade-deal headlines and cheap oil keep it from being one-way",
+        "items": [
+          "@FirstSquawk (~8:25 PM ET): Houthis announce attacks on Jeddah port and Saudi oil infrastructure — Bearish NQ (CL gap-up risk Sun 6 PM)",
+          "X News (~7:06 PM ET): Houthi strikes hit Riyadh's Kingdom Tower; MBS cancels G20 trip as Yemen escalation widens; explosions reported in Hodeidah (~7:53 PM ET, Al Arabiya) — Bearish NQ",
+          "X News (~6:45 PM ET): IRGC claims it shot down a 59th US MQ-9 over Bushehr; UKMTO-confirmed tanker hit off Khasab in Hormuz — Bearish NQ",
+          "@WatcherGuru (~7:35 PM ET): Trump orders US government to use AI to defend against cyberattacks — Mixed NQ (mild AI/cyber positive, not a mover)",
+          "@FirstSquawk (~7:42 PM ET): India and Canada advance comprehensive trade-deal talks, adds to US-India G20 breakthrough hopes — Bullish NQ"
+        ],
+        "trump": "Trump ordered US agencies to use AI to strengthen cyberattack defenses (@WatcherGuru ~7:35 PM ET). No market-moving @realDonaldTrump posts on tariffs or the Fed this evening; earlier (FT ~1:10 PM ET) he urged Zelenskyy to go to Moscow for direct Putin talks.",
+        "watch": "Houthi/Saudi oil and Hormuz headlines overnight and Sunday; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
         "forSite": []
       }
     ]
