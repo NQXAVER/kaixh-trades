@@ -1,17 +1,17 @@
 {
   "date": "2026-12-12",
-  "at": "2026-12-13T01:31:31Z",
-  "pulse": "Weekend, no cash session: NQ heads into Sunday's 6 PM ET open off a ~-2.5% week (Fri Nasdaq +1.09%) with Gulf escalation now spreading to Saudi oil (Houthi strikes on Jeddah port/Saudi oil infrastructure and Riyadh), offset by WTI coming off a ~-7% week and US-India/India-Canada trade-deal momentum.",
-  "bias": "risk-off — Houthi attacks on Saudi oil infrastructure plus IRGC's MQ-9 shootdown claim and Hormuz tanker strikes raise CL gap-up risk for the Sunday open on top of a post-FOMC-hike tape; trade-deal headlines and cheap oil keep it from being one-way",
+  "at": "2026-12-13T03:35:44Z",
+  "pulse": "Weekend, no cash session: NQ setup for Sunday's 6 PM ET open is tilting risk-off as the Houthis widen strikes on Saudi energy (East-West pipeline Pump Station 9, GASCO gas plant serving Riyadh, Jeddah port, KAFD), offset by WTI barely moving on weekend perps (~$76.5) and fresh India-Canada trade-deal and G20 diplomacy headlines.",
+  "bias": "risk-off — Houthi claims on the East-West pipeline (Saudi's Hormuz bypass) raise CL/Brent gap-up risk into the Sunday open on top of a post-FOMC-hike, 2s5s-inverted tape; no Saudi confirmation of damage yet and flat weekend oil perps cap the downside read",
   "items": [
-    "@FirstSquawk (~8:25 PM ET): Houthis announce attacks on Jeddah port and Saudi oil infrastructure — Bearish NQ (CL gap-up risk Sun 6 PM)",
-    "X News (~7:06 PM ET): Houthi strikes hit Riyadh's Kingdom Tower; MBS cancels G20 trip as Yemen escalation widens; explosions reported in Hodeidah (~7:53 PM ET, Al Arabiya) — Bearish NQ",
-    "X News (~6:45 PM ET): IRGC claims it shot down a 59th US MQ-9 over Bushehr; UKMTO-confirmed tanker hit off Khasab in Hormuz — Bearish NQ",
-    "@WatcherGuru (~7:35 PM ET): Trump orders US government to use AI to defend against cyberattacks — Mixed NQ (mild AI/cyber positive, not a mover)",
-    "@FirstSquawk (~7:42 PM ET): India and Canada advance comprehensive trade-deal talks, adds to US-India G20 breakthrough hopes — Bullish NQ"
+    "@FirstSquawk (~10:29 PM ET): Houthis claim attack on Saudi East-West pipeline pumping station plus Jeddah port — Bearish NQ (CL gap-up risk Sun 6 PM)",
+    "@FirstSquawk (~10:30 PM ET): Houthis claim strike on GASCO gas plant serving Riyadh and a Riyadh financial centre; Saudi authorities have not commented — Bearish NQ",
+    "@FirstSquawk (~10:28 PM ET): Carney confirms Canada-India finalised a comprehensive FTA (>95% of trade gets tariff cuts) — Mixed NQ (trade-deal tone positive, not a direct mover)",
+    "@FirstSquawk (~10:16-10:24 PM ET): Xi leaves Beijing for Trump's G20 in Miami; Trump says Putin joins remotely and presses Zelenskyy to negotiate — Bullish NQ (US-China/Ukraine de-escalation hopes)",
+    "@FirstSquawk (~10:31 PM ET): WSJ — PepsiCo board weighs replacing CEO Laguarta, refranchising bottling — Mixed NQ (PEP is an NDX name, single-stock)"
   ],
-  "trump": "Trump ordered US agencies to use AI to strengthen cyberattack defenses (@WatcherGuru ~7:35 PM ET). No market-moving @realDonaldTrump posts on tariffs or the Fed this evening; earlier (FT ~1:10 PM ET) he urged Zelenskyy to go to Moscow for direct Putin talks.",
-  "watch": "Houthi/Saudi oil and Hormuz headlines overnight and Sunday; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+  "trump": "Trump said Putin will join G20 meetings remotely and pressed Zelenskyy to negotiate an end to the war, saying Ukraine 'is losing its people and country' (@FirstSquawk ~10:21-10:24 PM ET); Xi is en route to Trump's G20 in Miami (~10:16 PM ET).",
+  "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah claims and any Saudi damage confirmation; G20 Miami (Xi-Trump headlines); Mon 12/14 ORCL AMC (AI capex/debt, options imply ~13% move); Wed 12/17 MU AMC; Iran/Hormuz tanker headlines overnight.",
   "forSite": [],
   "reports": [
     {
@@ -72,6 +72,21 @@
       ],
       "trump": "Trump ordered US agencies to use AI to strengthen cyberattack defenses (@WatcherGuru ~7:35 PM ET). No market-moving @realDonaldTrump posts on tariffs or the Fed this evening; earlier (FT ~1:10 PM ET) he urged Zelenskyy to go to Moscow for direct Putin talks.",
       "watch": "Houthi/Saudi oil and Hormuz headlines overnight and Sunday; Sun 6 PM ET futures open (CL gap, NQ March); US-India trade announcement at G20; Mon Dec 14 ORCL AMC (AI capex/debt); Tue Dec 15 Nov PPI 8:30 AM ET; Thu Dec 17 MU AMC; Fri Dec 18 quad witching, NDX rebalance effective after close.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-13T03:35:44Z",
+      "pulse": "Weekend, no cash session: NQ setup for Sunday's 6 PM ET open is tilting risk-off as the Houthis widen strikes on Saudi energy (East-West pipeline Pump Station 9, GASCO gas plant serving Riyadh, Jeddah port, KAFD), offset by WTI barely moving on weekend perps (~$76.5) and fresh India-Canada trade-deal and G20 diplomacy headlines.",
+      "bias": "risk-off — Houthi claims on the East-West pipeline (Saudi's Hormuz bypass) raise CL/Brent gap-up risk into the Sunday open on top of a post-FOMC-hike, 2s5s-inverted tape; no Saudi confirmation of damage yet and flat weekend oil perps cap the downside read",
+      "items": [
+        "@FirstSquawk (~10:29 PM ET): Houthis claim attack on Saudi East-West pipeline pumping station plus Jeddah port — Bearish NQ (CL gap-up risk Sun 6 PM)",
+        "@FirstSquawk (~10:30 PM ET): Houthis claim strike on GASCO gas plant serving Riyadh and a Riyadh financial centre; Saudi authorities have not commented — Bearish NQ",
+        "@FirstSquawk (~10:28 PM ET): Carney confirms Canada-India finalised a comprehensive FTA (>95% of trade gets tariff cuts) — Mixed NQ (trade-deal tone positive, not a direct mover)",
+        "@FirstSquawk (~10:16-10:24 PM ET): Xi leaves Beijing for Trump's G20 in Miami; Trump says Putin joins remotely and presses Zelenskyy to negotiate — Bullish NQ (US-China/Ukraine de-escalation hopes)",
+        "@FirstSquawk (~10:31 PM ET): WSJ — PepsiCo board weighs replacing CEO Laguarta, refranchising bottling — Mixed NQ (PEP is an NDX name, single-stock)"
+      ],
+      "trump": "Trump said Putin will join G20 meetings remotely and pressed Zelenskyy to negotiate an end to the war, saying Ukraine 'is losing its people and country' (@FirstSquawk ~10:21-10:24 PM ET); Xi is en route to Trump's G20 in Miami (~10:16 PM ET).",
+      "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah claims and any Saudi damage confirmation; G20 Miami (Xi-Trump headlines); Mon 12/14 ORCL AMC (AI capex/debt, options imply ~13% move); Wed 12/17 MU AMC; Iran/Hormuz tanker headlines overnight.",
       "forSite": []
     }
   ]
