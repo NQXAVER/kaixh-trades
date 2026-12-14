@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:01:42Z",
+  "updatedAt": "2026-12-14T14:30:27Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f2b318a19b1a6",
+      "headline": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+      "publishedAt": "2026-12-14T10:30:00Z",
+      "time": "Mon 5:30 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f7e775efdefd0",
       "headline": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
       "source": "Al Jazeera",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "fc2c3d7123362",
-      "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "id": "fa8a30f5525fd",
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-      "publishedAt": "2026-12-11T18:05:32Z",
-      "time": "Fri 1:05 PM",
-      "section": "war",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "publishedAt": "2026-12-14T14:00:44Z",
+      "time": "Mon 9:00 AM",
+      "section": "fed",
       "impact": "High",
-      "lean": "risk-on",
+      "lean": "risk-off",
       "auto": true
     },
     {
@@ -328,8 +340,8 @@
       "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "publishedAt": "2026-12-13T22:47:31Z",
-      "time": "Sun 5:47 PM",
+      "publishedAt": "2026-12-14T13:08:20Z",
+      "time": "Mon 8:08 AM",
       "section": "fed",
       "impact": "High",
       "lean": null,
@@ -372,14 +384,26 @@
       "auto": true
     },
     {
-      "id": "fe94a1ab52077",
-      "headline": "Kevin Warsh’s New Challenge at the Fed",
+      "id": "f8dbae9a27fcc",
+      "headline": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
-      "publishedAt": "2026-12-10T13:00:38Z",
-      "time": "Thu 8:00 AM",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "publishedAt": "2026-12-14T13:49:40Z",
+      "time": "Mon 8:49 AM",
       "section": "fed",
-      "impact": "High",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fbe42340917fc",
+      "headline": "U.S. Treasury yields waver as investors weigh further rates hikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-14T12:47:14Z",
+      "time": "Mon 7:47 AM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -420,26 +444,14 @@
       "auto": true
     },
     {
-      "id": "f6048f8653b97",
-      "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "publishedAt": "2026-12-11T16:00:00Z",
-      "time": "Fri 11:00 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f396df7bddcf4",
-      "headline": "The Fed hiked — now all eyes are on CPI",
+      "id": "f2495df9a8b92",
+      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-      "publishedAt": "2026-12-10T11:43:44Z",
-      "time": "Thu 6:43 AM",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "publishedAt": "2026-12-14T11:07:32Z",
+      "time": "Mon 6:07 AM",
       "section": "econ",
-      "impact": "High",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -516,6 +528,18 @@
       "auto": true
     },
     {
+      "id": "f428951a97704",
+      "headline": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-14T12:07:00Z",
+      "time": "Mon 7:07 AM",
+      "section": "tech",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f140bc1d6aadd",
       "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
       "source": "CNBC",
@@ -546,18 +570,6 @@
       "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
       "publishedAt": "2026-12-11T22:27:00Z",
       "time": "Fri 5:27 PM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe9efb269db67",
-      "headline": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-10T13:07:00Z",
-      "time": "Thu 8:07 AM",
       "section": "tech",
       "impact": "High",
       "lean": null,
@@ -624,6 +636,18 @@
       "auto": true
     },
     {
+      "id": "f320ea1558c9f",
+      "headline": "ExxonMobil Eyes $45 Billion Expansion in Bid to Become a Global LNG Giant",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Eyes-45-Billion-Expansion-in-Bid-to-Become-a-Global-LNG-Giant.html",
+      "publishedAt": "2026-12-14T11:30:00Z",
+      "time": "Mon 6:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f73f1aaceaf73",
       "headline": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
       "source": "OilPrice",
@@ -666,18 +690,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
       "publishedAt": "2026-12-13T22:00:00Z",
       "time": "Sun 5:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fcf79b81b8528",
-      "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "publishedAt": "2026-12-13T20:16:17Z",
-      "time": "Sun 3:16 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
