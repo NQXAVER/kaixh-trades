@@ -1,44 +1,14 @@
 {
-  "date": "2026-12-13",
-  "at": "2026-12-14T03:36:07Z",
+  "date": "2026-12-14",
+  "at": "2026-12-14T12:30:44Z",
   "items": [
-    {
-      "ticker": "COST",
-      "company": "Costco (COST)",
-      "date": "2026-12-10",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "~flat AH (+0.4%)",
-      "sentiment": "Mixed",
-      "why": "Q1 EPS $5.66 vs ~$4.96 est (incl. one-off tax/tariff-refund benefits), rev $75.77B vs $74.92B, comps ex gas/FX +7.7% vs 7.07%, digital +19.6%; small NQ weight."
-    },
-    {
-      "ticker": "RH",
-      "company": "RH (RH)",
-      "date": "2026-12-10",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "-11.5% AH; ~-10% premarket after JPM cut to Neutral",
-      "sentiment": "Bearish",
-      "why": "Q3 rev $909.1M (+2.9% y/y) vs ~$933M est; adj EPS loss $0.16 vs expected profit; outlook cut on housing/mortgage-rate drag"
-    },
-    {
-      "ticker": "CIEN",
-      "company": "Ciena (CIEN)",
-      "date": "2026-12-10",
-      "when": "BMO",
-      "status": "reported",
-      "reaction": "-11.8% close",
-      "sentiment": "Bearish",
-      "why": "Q4 rev $1.80B (+33% y/y) beat on AI cloud demand (main segment +40%), but adj EPS missed on a $128M inventory charge hitting margins"
-    },
     {
       "ticker": "ORCL",
       "company": "Oracle (ORCL)",
       "date": "2026-12-14",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Fiscal Q2 2027 results Mon Dec 14 after close (company release); AI capex/credit-spread read for NQ"
+      "why": "FQ2 FY27 after the close, call 5 PM ET; Street ~$21.3B rev (+~33% y/y), adj EPS ~$1.89; AI capex/debt in focus."
     },
     {
       "ticker": "MU",

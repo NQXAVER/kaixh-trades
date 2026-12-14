@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "grok": {
+    "date": "2026-12-14",
+    "at": "2026-12-14T12:30:44Z",
+    "pulse": "NQ firm premarket (~+0.4% early, later trimmed toward flat) on an Asia chip rebound and soft VIX, offset by a BofA NVDA target cut, fresh Nvidia export-crackdown noise and a market near S&P correction territory ahead of ORCL AMC.",
+    "bias": "mixed — Asia semis bounce and Anthropic buy-rating wave lift AI sentiment, but NVDA PT cut to $180, chip-export scrutiny and S&P ~9.6% off highs keep rallies sold into PPI/retail sales and quad witching",
+    "items": [
+      "Asia open (~12:37 AM ET): Nikkei +2.3%, KOSPI +2.1%, TAIEX +2% on SK Hynix/TSMC/Samsung rebound; BoJ Tankan strongest since 1991 — Bullish NQ",
+      "@DeItaone (~6:52 AM ET): BofA cuts $NVDA PT to $180 from $280 (keeps Buy) — Bearish NQ",
+      "@LiveSquawk (~5:04 AM ET): Senators to call on Lutnick to launch Nvidia chip export crackdown (WaPo); H3C halves NVDA chip credit guarantee to $1B (FT, ~1:36 AM) — Bearish NQ",
+      "@LiveSquawk (~5:10 AM ET): Citi initiates $ANT Buy, PT $185; Deutsche $170, StoneX $150 (@DeItaone ~7:11 AM) as research curbs end — Bullish NQ",
+      "@LiveSquawk (~5:24 AM ET): Nasdaq futures trim gains to unch; UKMTO reports tanker incident in Hormuz Dec 13 (~5:38 AM) — Mixed NQ"
+    ],
+    "trump": "At Trump's Saudi meeting ahead of the G20, Miller and Rubio said Saudi Arabia can get Nvidia chips if it complies with Commerce third-party rules; separately senators are pushing Lutnick for an Nvidia export crackdown.",
+    "watch": "9:30 AM ET cash open; ORCL AMC today (~4:05 PM, call 5 PM ET; cons. Rev ~$21.3B, adj EPS ~$1.89); OPEC monthly report; midweek Nov PPI, retail sales, Philly Fed; MU/ACN/NKE Thu Dec 17; Hormuz/Iran headlines; Friday quad witching.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-14T12:00:52Z",
+        "pulse": "Monday morning futures are mixed after last week's AI-driven losses as hawkish Fed path and financing worries collide with oil rebound from Trump Iran threats ahead of Oracle earnings.",
+        "bias": "mixed — AI funding doubts, higher-for-longer rates and Nvidia probe offset by geopolitical oil bid, Asia tech rebound and futures bounce attempt",
+        "items": [
+          "@SNFuturesLive (~10:48 PM ET Sun): Friday Nasdaq/S&P rebound on oil drop but weekend Iran tanker/mine risks returned; watching CL and NQ sustain",
+          "@StayInformedNow (~6:39 AM ET): Trump Iran offensive threat ignites oil rebound to Brent ~$85, Wall Street futures green, AI wounds fresh with Oracle AMC",
+          "@DanielTNiles (Sun): 2018-like setup with Fed signaling two more 2027 hikes and slowing AI growth; sell rallies after weekly losses",
+          "@Geo_News_Alert_ (~8:00 AM ET): Iran risk spikes on Trump warnings and Hormuz mines, Brent tops $85, US futures rise on tech rebound",
+          "@RichOnMacro (~8:00 AM ET): Retail net bought $3bn stocks Thursday while hedge funds cut exposure; AI lunch companies lost $4.8T since September"
+        ],
+        "trump": "Hints at possible new offensive against Iran to 'finish it all up', warning he could veto defense bill curbing action; boosts oil premium.",
+        "watch": "Oracle earnings after the close for AI capex and debt validation; midweek November PPI and retail sales; Hormuz and Iran headline follow-through; Friday quad witching.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-14T12:30:44Z",
+        "pulse": "NQ firm premarket (~+0.4% early, later trimmed toward flat) on an Asia chip rebound and soft VIX, offset by a BofA NVDA target cut, fresh Nvidia export-crackdown noise and a market near S&P correction territory ahead of ORCL AMC.",
+        "bias": "mixed — Asia semis bounce and Anthropic buy-rating wave lift AI sentiment, but NVDA PT cut to $180, chip-export scrutiny and S&P ~9.6% off highs keep rallies sold into PPI/retail sales and quad witching",
+        "items": [
+          "Asia open (~12:37 AM ET): Nikkei +2.3%, KOSPI +2.1%, TAIEX +2% on SK Hynix/TSMC/Samsung rebound; BoJ Tankan strongest since 1991 — Bullish NQ",
+          "@DeItaone (~6:52 AM ET): BofA cuts $NVDA PT to $180 from $280 (keeps Buy) — Bearish NQ",
+          "@LiveSquawk (~5:04 AM ET): Senators to call on Lutnick to launch Nvidia chip export crackdown (WaPo); H3C halves NVDA chip credit guarantee to $1B (FT, ~1:36 AM) — Bearish NQ",
+          "@LiveSquawk (~5:10 AM ET): Citi initiates $ANT Buy, PT $185; Deutsche $170, StoneX $150 (@DeItaone ~7:11 AM) as research curbs end — Bullish NQ",
+          "@LiveSquawk (~5:24 AM ET): Nasdaq futures trim gains to unch; UKMTO reports tanker incident in Hormuz Dec 13 (~5:38 AM) — Mixed NQ"
+        ],
+        "trump": "At Trump's Saudi meeting ahead of the G20, Miller and Rubio said Saudi Arabia can get Nvidia chips if it complies with Commerce third-party rules; separately senators are pushing Lutnick for an Nvidia export crackdown.",
+        "watch": "9:30 AM ET cash open; ORCL AMC today (~4:05 PM, call 5 PM ET; cons. Rev ~$21.3B, adj EPS ~$1.89); OPEC monthly report; midweek Nov PPI, retail sales, Philly Fed; MU/ACN/NKE Thu Dec 17; Hormuz/Iran headlines; Friday quad witching.",
+        "forSite": []
+      }
+    ]
+  }
+}
