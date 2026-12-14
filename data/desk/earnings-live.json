@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "at": "2026-12-14T01:36:12Z",
+  "at": "2026-12-14T03:36:07Z",
   "items": [
     {
       "ticker": "COST",
@@ -47,6 +47,22 @@
       "when": "AMC",
       "status": "upcoming",
       "why": "Fiscal Q1 2027 results Dec 17 (company release); key AI memory/HBM read for semis."
+    },
+    {
+      "ticker": "ACN",
+      "company": "Accenture (ACN)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Fiscal Q1 2027 results Thu Dec 17 before the open; AI services/IT spend read."
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike (NKE)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Fiscal Q2 2027 results Thu Dec 17 after close; consumer/tariff read."
     }
   ]
 }
