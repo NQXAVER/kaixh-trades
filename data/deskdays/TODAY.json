@@ -1,18 +1,18 @@
 {
   "date": "2026-12-14",
   "grok": {
-    "at": "2026-12-14T12:00:52Z",
-    "pulse": "Monday morning futures are mixed after last week's AI-driven losses as hawkish Fed path and financing worries collide with oil rebound from Trump Iran threats ahead of Oracle earnings.",
-    "bias": "mixed — AI funding doubts, higher-for-longer rates and Nvidia probe offset by geopolitical oil bid, Asia tech rebound and futures bounce attempt",
+    "at": "2026-12-14T14:35:38Z",
+    "pulse": "US indices open higher Monday after last week's AI-funding and hawkish Fed selloff, with oil rebounding on renewed Iran/Hormuz risks ahead of Oracle earnings and G20.",
+    "bias": "mixed — bounce attempt and oil premium support risk-on flows, but persistent AI financing doubts, Jan hike odds and geopolitical volatility keep bias two-sided",
     "items": [
-      "@SNFuturesLive (~10:48 PM ET Sun): Friday Nasdaq/S&P rebound on oil drop but weekend Iran tanker/mine risks returned; watching CL and NQ sustain",
-      "@StayInformedNow (~6:39 AM ET): Trump Iran offensive threat ignites oil rebound to Brent ~$85, Wall Street futures green, AI wounds fresh with Oracle AMC",
-      "@DanielTNiles (Sun): 2018-like setup with Fed signaling two more 2027 hikes and slowing AI growth; sell rallies after weekly losses",
-      "@Geo_News_Alert_ (~8:00 AM ET): Iran risk spikes on Trump warnings and Hormuz mines, Brent tops $85, US futures rise on tech rebound",
-      "@RichOnMacro (~8:00 AM ET): Retail net bought $3bn stocks Thursday while hedge funds cut exposure; AI lunch companies lost $4.8T since September"
+      "@TradingFloorAI (~9:35 AM ET): S&P opens ~7,098 (+0.5%), Nasdaq ~23,733 (+0.6%) after weekly losses",
+      "@NOTRELOAD_AI (~9:34 AM ET): Dow, S&P and Nasdaq open higher despite worst December start since 2018; eyes on $ORCL",
+      "Reuters (~6:11 AM ET): Futures muted as AI stocks steady after selloff; Nasdaq futures slightly softer pre-open",
+      "Benzinga (~7:11 AM ET): Oil sank 6% Friday to Aug lows on Iran/Israel de-escalation; Jan Fed hike priced ~75%",
+      "TipRanks (~8:17 AM ET): Oil rebounds Monday on Houthi/Saudi attacks and Hormuz tanker claims after Friday drop"
     ],
-    "trump": "Hints at possible new offensive against Iran to 'finish it all up', warning he could veto defense bill curbing action; boosts oil premium.",
-    "watch": "Oracle earnings after the close for AI capex and debt validation; midweek November PPI and retail sales; Hormuz and Iran headline follow-through; Friday quad witching.",
+    "trump": "Hosting G20 summit in Miami with focus on trade, energy security and AI; prior Iran offensive warnings supporting oil premium, alongside Saudi chip access discussions.",
+    "watch": "Oracle AMC earnings for AI capex/debt validation; midweek Nov PPI and retail sales; Iran/Hormuz headline follow-through; G20 outcomes on trade/AI; Friday quad witching.",
     "forSite": []
   }
 }
