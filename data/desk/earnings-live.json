@@ -1,14 +1,16 @@
 {
   "date": "2026-12-14",
-  "at": "2026-12-14T14:36:32Z",
+  "at": "2026-12-14T21:35:16Z",
   "items": [
     {
       "ticker": "ORCL",
       "company": "Oracle (ORCL)",
       "date": "2026-12-14",
       "when": "AMC",
-      "status": "upcoming",
-      "why": "FQ2 FY27 after the close, call 5 PM ET; Street ~$21.3B rev (+~33% y/y), adj EPS ~$1.89; AI capex/debt in focus."
+      "status": "reported",
+      "reaction": "Initial AH spike faded",
+      "sentiment": "Mixed",
+      "why": "Q2 adj rev $22.09B vs $21.31B, adj EPS $2.04 vs $1.89, OCI $10.04B (+146%), Q3 cloud guide +77-83% vs 70.7% est; but capex record $31B, backlog shrank, cash burn $24B."
     },
     {
       "ticker": "MU",
