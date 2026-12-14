@@ -1,18 +1,18 @@
 {
   "date": "2026-12-14",
   "grok": {
-    "at": "2026-12-14T14:35:38Z",
-    "pulse": "US indices open higher Monday after last week's AI-funding and hawkish Fed selloff, with oil rebounding on renewed Iran/Hormuz risks ahead of Oracle earnings and G20.",
-    "bias": "mixed — bounce attempt and oil premium support risk-on flows, but persistent AI financing doubts, Jan hike odds and geopolitical volatility keep bias two-sided",
+    "at": "2026-12-14T21:19:55Z",
+    "pulse": "Indices reversed early gains to close near session lows with SPX under 7000 and QQQ down ~1.3% on tech/AI selling and failed bounce, though Oracle's after-hours beat on strong cloud growth provides potential relief into PPI.",
+    "bias": "risk-off — failed bounce into close, elevated VIX, negative gamma and tech weakness dominate, partially offset by ORCL AH strength and stable oil",
     "items": [
-      "@TradingFloorAI (~9:35 AM ET): S&P opens ~7,098 (+0.5%), Nasdaq ~23,733 (+0.6%) after weekly losses",
-      "@NOTRELOAD_AI (~9:34 AM ET): Dow, S&P and Nasdaq open higher despite worst December start since 2018; eyes on $ORCL",
-      "Reuters (~6:11 AM ET): Futures muted as AI stocks steady after selloff; Nasdaq futures slightly softer pre-open",
-      "Benzinga (~7:11 AM ET): Oil sank 6% Friday to Aug lows on Iran/Israel de-escalation; Jan Fed hike priced ~75%",
-      "TipRanks (~8:17 AM ET): Oil rebounds Monday on Houthi/Saudi attacks and Hormuz tanker claims after Friday drop"
+      "MeanStreetHQ / AI Investor (~4:15-4:30 PM ET): SPX closed -1.2% near lows at ~6985, QQQ -1.3%, VIX ~24.7 after morning pop failed",
+      "Various (~4:05-4:15 PM ET): $ORCL beat on revenue and EPS with cloud infra +146%, shares +4-7% AH offering AI/chip relief",
+      "danx (~4:19 PM ET): This selloff weaker than last Thursday's, potential divergence so far for $NQ/$ES",
+      "Morgan Downey (~4:19 PM ET): WTI under $80, gasoline under $3.40; geopolitical oil setup with possible Cuba/Iran angles",
+      "GammaSonar / traders (~4:07 PM ET): SPX closed below put wall and flip in pinned negative-gamma regime"
     ],
-    "trump": "Hosting G20 summit in Miami with focus on trade, energy security and AI; prior Iran offensive warnings supporting oil premium, alongside Saudi chip access discussions.",
-    "watch": "Oracle AMC earnings for AI capex/debt validation; midweek Nov PPI and retail sales; Iran/Hormuz headline follow-through; G20 outcomes on trade/AI; Friday quad witching.",
+    "trump": "Threatens veto on defense bill if it restricts funding for ops against Iran; meets Xi at G20 Tuesday; secondary reports of Ukraine progress comments. Limited late-day Truth Social activity.",
+    "watch": "PPI and core PPI at 8:30 AM ET Tuesday; ORCL guidance/call follow-through and AI/chip reaction; Trump-Xi G20 meeting; overnight gamma rebuild and SPY 697-700 levels; quad witching Friday.",
     "forSite": []
   }
 }
