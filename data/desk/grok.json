@@ -1,138 +1,15 @@
 {
-  "date": "2026-12-13",
-  "at": "2026-12-14T01:36:12Z",
-  "pulse": "NQ futures open Sunday night modestly green (~+0.3%) on an Asia tech rebound led by Korea/Japan chips, but Trump's 'may go offensive on Iran' remark, unverified IRGC Hormuz mine claims and rising JGB yields cap the bounce ahead of ORCL AMC Monday.",
-  "bias": "mixed — Asia semis rally (KOSPI +2.1%, Nikkei +2.3%, Taiwan +2%) and a short-covering bid lift NQ, but Iran escalation talk, Hormuz headline risk, JGB yields climbing and heavy QQQ put buying keep it fragile after back-to-back weekly losses.",
+  "at": "2026-12-14T03:05:53Z",
+  "pulse": "Sunday night NQ/ES futures hold modest gains (~+0.3-0.5%) after Friday's oil-plunge and chip rebound, but hawkish Fed path, AI financing risks and residual Iran/Hormuz headlines keep sentiment mixed ahead of ORCL Monday.",
+  "bias": "mixed — cheaper crude near 4-month lows and Asia/tech bounce support risk assets, but Warsh's hawkish Fed (more 2027 hikes) and AI capex/credit concerns (Nscale, ORCL AMC) lean cautious after a down week.",
   "items": [
-    "@DeItaone (~7:52 PM ET): TRUMP ON IRAN WAR: 'WE MAY GO OFFENSIVE' (zerohedge 7:44 PM: 'to finish it all up') — Bearish NQ",
-    "@FirstSquawk (~7:46 PM ET): Asian markets rise as tech rebounds; KOSPI +2.1% on SK Hynix/Samsung, Nikkei +2.34% to 58,911 (8:06 PM), Taiwan +2% (8:01 PM) — Bullish NQ",
-    "@GT28115 (~8:13 PM ET): Globex open NQ 26,397.5 (+0.28%), ES 7,104.50 (+0.51%), YM +0.56%, RTY +0.48% — Bullish NQ",
-    "X News (~8:32 PM ET): IRGC claims five commercial vessels incl. tankers hit mines in Strait of Hormuz; CENTCOM calls the claim false — Mixed NQ",
-    "@FirstSquawk (~8:17 PM ET): JGB yields up (20Y +3.5bp to 3.495%, 5Y +4bp to 2.045%); X News 7:42 PM: big QQQ $634 put bet for next Fri, BofA flags four bear-market signals — Bearish NQ"
+    "@EddieRII (~11:03 PM Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
+    "@jadecap_ (~8:16 PM ET): Leaning bearish on NQ/ES unless weekly close above 50% of bearish OBs (27,400 NQ, 7,470 ES); looking for shorts to monthly lows — Bearish NQ",
+    "@DanielTNiles (~9:24 PM Sat): 2018-style risks with Fed hiking and slowing AI growth; S&P/Nasdaq weekly losses despite oil drop; sell rallies — Bearish NQ",
+    "@MFT_Get_Funded (~10:04 PM ET): Sunday night's bounce: S&P 500 futures +0.45% after 3.2% weekly drop; strategists see no clear clearing event — Mixed NQ",
+    "X News (~9:04 PM ET): Oil adds just 37 cents after Iran's mine claim; S&P futures +0.5%, NQ +0.36% as CENTCOM disputes IRGC Hormuz strikes — Mixed NQ"
   ],
-  "trump": "Said 'We may go offensive on Iran to finish it all up' (~7:44-7:52 PM ET via zerohedge/DeItaone); White House posted 'The era of globalism is OVER' (8:18 PM ET) as Xi courts the EU.",
-  "watch": "Mon: cash open 9:30 AM ET, ORCL AMC (AI capex/debt test); Tue 8:30 AM ET Nov PPI; Wed 8:30 AM ET retail sales; Thu MU AMC; Fri triple witching; Iran/Hormuz and Trump 'offensive' follow-through overnight.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-13T12:01:23Z",
-      "pulse": "Weekend tape leans risk-off into Sunday's 6 PM ET open as Houthi strikes widen on Saudi energy (East-West pipeline, GASCO plant, Jeddah) amid Iran/Hormuz tensions, offsetting Friday's oil-plunge rebound and selective AI chip stabilization after the hawkish FOMC hike signaling more 2027 tightening.",
-      "bias": "risk-off — Houthi/Saudi oil attacks and ongoing Hormuz risks raise CL gap-up potential for the Sunday open on a post-hike, higher-for-longer rates tape; flat weekend oil perps and trade/diplomacy headlines (Canada-India, G20) keep it from pure one-way",
-      "items": [
-        "@MarketNews_Feed (~7:01 AM ET): Digest highlights Trump AI cyber-defense order, Canada-India CEPA, Fed hike with more tightening, Houthi claims on Saudi oil/gas/port — Bearish NQ (oil risk premium)",
-        "@DanielTNiles (~9:24 PM ET Sat): Flags 2018-style risks with Fed hiking, slowing AI growth, tougher financing; S&P/Nasdaq weekly losses despite oil drop; sell rallies — Bearish NQ",
-        "@EddieRII (~11:03 PM ET Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
-        "@SBvsMarket (~6:53 PM ET Sat): Week S&P -3.16%/Nasdaq -2.48%; Friday Nasdaq +1.09% on oil plunge; focus on NQ recovery sustain, SPX 7000, VIX — Mixed NQ",
-        "@Tesla_Optimus_K (~9:30 PM ET Sat): Friday halted AI-led rout but week still lost; oil drop bought pause but AI funding worry remains on tape — Mixed/bearish NQ"
-      ],
-      "trump": "Trump ordered US agencies to use AI for cyber defense; continues pressing Zelenskyy on direct Ukraine-Russia talks and is hosting G20 in Miami with Xi en route and Putin joining remotely.",
-      "watch": "Sunday 6 PM ET futures open: CL/Brent reaction to Houthi pipeline/Jeddah/Saudi claims and any damage confirmation; G20 Miami (Xi-Trump) headlines; Monday ORCL AMC for AI capex/debt; Iran/Hormuz tanker risks overnight.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T12:30:58Z",
-      "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET futures open off a ~-3% week (QQQ 640.57, SPY 705.29 Fri close) with Houthi claims on Saudi oil/gas sites and Hormuz tanker risk as the main overhang, offset by WTI sub-$77 after a ~-7% week, AVGO's AI blowout and G20/trade-deal momentum.",
-      "bias": "mixed — Gulf escalation (Houthi strikes on Saudi East-West pipeline/GASCO/Jeddah, Iran threats vs US forces) plus a hawkish Fed (hike to 4.00-4.25%, two more dotted for 2027) lean risk-off into the open, but cheap crude, US-India/Canada-India trade progress and AI demand (AVGO) cap the downside; ORCL Mon AMC is the swing.",
-      "items": [
-        "@FirstSquawk (~10:29 PM ET Sat): Houthis claim attacks on Saudi East-West pipeline pumping station, Jeddah Port and the GASCO gas plant serving Riyadh; no Saudi confirmation — Bearish NQ (CL gap-up risk)",
-        "@FirstSquawk (~1:46 AM ET): Iranian lawmaker threatens military action to force US forces out over the naval blockade; Bessent says blockade has cut Iran's oil exports to China to zero — Bearish NQ",
-        "@FirstSquawk (~1:45 AM ET): White House says Trump hosts Xi for G20 dinner in Miami, but no major announcements expected — Mixed NQ",
-        "@FirstSquawk (~1:50 AM ET): Canada and India clinch trade deal; Trump says India-US deal 'going fine' ahead of Modi meeting at G20 — Bullish NQ",
-        "@LiveSquawk (~3:58 AM ET): Fed hiked unanimously, dots show two more in 2027; strategists call it peak hawkish Fed/peak dollar, January seen as a given — Mixed NQ"
-      ],
-      "trump": "Hosting G20 in Miami Dec 14-15: Xi dinner (WH: no major announcements expected), Modi bilateral with India trade deal 'going fine'. On Ukraine: 'Russia is a big, big country. Ukraine's not, and they've got to make a deal'; FT says he pressed Zelensky to 'go to Moscow' and signaled no new Patriots. Fri night ordered the government to use AI against cyberattacks.",
-      "watch": "Sun 6 PM ET futures open: CL/Brent reaction to Houthi Saudi claims and Hormuz tanker strikes; Mon G20 Miami (Trump-Xi dinner, Modi meeting); Mon ORCL AMC (est EPS $1.89, rev $21.32B; AI capex/debt); Tue PPI; Wed Lutnick confirmation hearing (China chip exports); Wed MU AMC; ECB/BoE/BoJ decisions this week.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T14:28:00Z",
-      "pulse": "Sunday no cash session: NQ/ES head into the 6 PM ET futures open after a down week with Friday Nasdaq rebound on a sharp oil plunge, but residual Hormuz mine claims and hawkish FOMC (more 2027 hikes) plus AI financing strains keep the tape mixed.",
-      "bias": "mixed — cheap crude and Friday chip bounce support risk assets, but hawkish Fed path, AI credit concerns and Gulf escalation risk on tanker strikes lean cautious into the open.",
-      "items": [
-        "@frank_jenko (~9:27 AM ET): Crude oil smoked dropping 6% to four-month lows as Congress pushback on Iran conflict cooled the war premium — Bullish NQ (inflation relief)",
-        "@BrettErickson28 (~9:28 AM ET): Iran accelerated vessel strikes in Oct-Nov with higher severity; Dec pacing similar but oil export impact largely inconsequential so far — Mixed",
-        "@TheWallStCo (~9:28 AM ET): Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz — Bearish (CL gap-up risk)",
-        "@ApexWireApp (~9:27 AM ET): Lenders pulling back from AI build while central banks tighten; NVDA warned on data center funding; stocks fell on AI financing fears and hawkish Fed — Bearish NQ",
-        "@DannyDayan5 (~9:28 AM ET): FOMC meeting brought clarity on resolve to tighten but magical thinking leaves risks still skewed towards more hawkishness — Mixed/bearish"
-      ],
-      "trump": "Signed stopgap funding most agencies through March 19, 2027, which omits the defense supplemental for the Iran war. Hosts Xi Jinping for dinner on December 15 at the Miami G20, with the US-China trade truce set to expire January 10. Previously called Fed policy insane.",
-      "watch": "Sun 6 PM ET futures open: CL/Brent reaction to weekend Hormuz tanker mine claims versus Friday's ~6% oil plunge; Mon ORCL AMC for AI capex/debt; Tue PPI; Wed retail sales + flash PMIs; G20 Miami headlines; ECB/BoE/BoJ decisions.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T14:36:28Z",
-      "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET Globex open after a ~3% S&P down week on the Fed hike to 4.00-4.25% and AI-financing stress, with cheaper crude (WTI <$77) supportive but fresh IRGC claims of three supertankers hitting Hormuz mines offsetting it.",
-      "bias": "mixed — lower oil and Broadcom-led AI chip strength support risk, but a hawkish Fed path (two more hikes projected), SoftBank/Oracle AI-credit worries ahead of ORCL Mon AMC and Hormuz mine strikes risk a CL gap-up and a soft NQ open.",
-      "items": [
-        "X News (~9:10 AM ET): Iran's IRGC Navy says three supertankers hit naval mines in the Strait of Hormuz since Saturday, one with 2M+ bbl of crude; UKMTO confirmed a separate tanker incident — Bearish NQ",
-        "X News (~11:39 PM ET Sat): Treasury Sec. Bessent says the US naval blockade has cut Iran's oil exports to China to zero — Mixed NQ",
-        "X News (~9:11 AM ET): SoftBank down 60%+ from June highs with CDS at 585bp (highest since 2009) on OpenAI revenue worries; Oracle also hit into Mon AMC print — Bearish NQ",
-        "X News (~3:11 AM ET): Week ahead: G20 in Miami Mon with Trump-Xi dinner, ORCL Mon AMC, MU Thu AMC, monthly OPEX Fri — Mixed NQ",
-        "@WatcherGuru (~7:35 PM ET Sat): Trump orders the US government to use AI to defend against cyberattacks after state unemployment systems were hit — Mixed NQ"
-      ],
-      "trump": "Ordered the federal government to use AI to defend against cyberattacks (Sat ~7:35 PM ET, via @WatcherGuru); criticized the Fed after its hike to 4.00-4.25%; hosts the G20 in Miami Monday, including a dinner with Xi Jinping.",
-      "watch": "Sun 6 PM ET futures open (CL gap risk on Hormuz mine headlines); Mon Dec 14: G20 Miami / Trump-Xi dinner, ORCL AMC; Thu Dec 17: MU AMC; Fri Dec 18: monthly OPEX; Iran/Hormuz and Fed-speak headlines all week.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T21:18:19Z",
-      "pulse": "Sunday no cash session: NQ/ES head into the 6 PM ET Globex open after a down week on the Fed hike to 4.00-4.25% and AI financing stress, with oil near four-month lows on Iran de-escalation hopes offset by fresh IRGC Hormuz mine claims.",
-      "bias": "mixed — cheaper crude supports risk assets but hawkish Fed path, SoftBank/Oracle AI-credit worries and residual Gulf tanker risks keep the bias cautious into the open.",
-      "items": [
-        "@Joelweeklyedge (~4:17 PM ET): NQ took out the Nov 27 low after Fed hike to 4.25%; weekly edge calls for fake rally then lower on NQ/ES/YM — Bearish NQ",
-        "@InstantNews73 (~1:00 PM ET): Cautiously bearish for NQ early in the week on Friday broad MOC selling and crowded VIX short — Bearish NQ",
-        "@ProFastGuy (~10:44 AM ET): NQ closed Fri at 26,633 after sweeping last week's low and ripping into the 4H bearish FVG; 1H close above 26,797 for deeper retrace else lose 26,438 for continuation — Mixed NQ",
-        "@StayInformedNow (~8:40 AM ET): Oil crushed to WTI $77.20 / Brent $84.77 on Iran calm but IRGC/Houthi posturing remains; expects gap-up Monday — Mixed",
-        "@EddieRII (~11:03 PM Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ"
-      ],
-      "trump": "Wants to meet new Israeli PM Eisenkot in January on Iran strikes and is not planning major Iran decisions before then; hosts G20 in Miami with Xi Jinping dinner.",
-      "watch": "Sun 6 PM ET futures open for CL/NQ reaction to Hormuz mine headlines versus Friday oil plunge; Mon ORCL AMC and G20/Trump-Xi; Tue PPI; Thu MU AMC; Fri monthly OPEX.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-13T21:28:08Z",
-      "pulse": "Sunday, no cash session: NQ heads into the 6 PM ET Globex open after a down week (SPY -3.1% wk, QQQ ~$640.6 Fri) on the Fed hike and AI-credit stress, with fresh Iran/Hormuz mine headlines and tighter US chip curbs on China leaning risk-off, offset by US military saying no ships hit mines and Saudi de-escalation diplomacy with Trump.",
-      "bias": "risk-off — IRGC claims 5 tankers mined near Hormuz (CL gap-up risk), USTR Greer refusing to bend on chip export controls (semis), global CB hiking wave and $200B+ chip-backed AI debt headlines; US denial of mine strikes and Saudi push to de-escalate cap the downside read",
-      "items": [
-        "@FirstSquawk (~2:31 PM ET): USTR Greer rejects China's retaliation threats over tighter chip export controls, says US won't compromise national security — Bearish NQ (SOXX/NVDA China risk)",
-        "IRGC via news (~4:26 PM ET): Iran claims 5 oil tankers hit by mines near Qeshm/Ghannam in Hormuz since Sat night; @FirstSquawk (~2:46 PM ET): US military says no vessels struck mines transiting internationally — Mixed NQ (CL gap risk vs denial)",
-        "@FirstSquawk (~1:47 PM ET): Axios — Trump to meet new Israeli PM Eisenkot at Mar-a-Lago next week, weighs resuming military ops vs Iran after New Year — Bearish NQ",
-        "@LiveSquawk (~4:05 PM ET): FT — chip-backed AI debt deals surpass $200B — Bearish NQ (AI financing stress into ORCL)",
-        "@zerohedge (~12:57 PM ET): Dec on track to be first month ever Fed, BoJ, BoE and ECB all hike; Kashkari (~12:30 PM ET) says Fed will work to bring inflation down ideally without recession — Bearish NQ (yields)"
-      ],
-      "trump": "Hosting G20 in Miami: 'Russia is a G20 member, Zelensky's not' (@zerohedge ~11:35 AM ET); Axios says he plans to meet Israeli PM Eisenkot at Mar-a-Lago next week while weighing resumed Iran strikes after New Year (@FirstSquawk ~1:47 PM ET); Saudi Defense Minister Khalid bin Salman meets him Sunday to urge de-escalation on Iran (news ~3:02 PM ET).",
-      "watch": "Sun 6 PM ET Globex open: CL/Brent reaction to IRGC Hormuz mine claims vs US denial; G20 Miami / Trump-Xi headlines; China response to chip curbs; Mon 12/14 ORCL AMC (AI capex/credit); Tue PPI; Wed 12/17 MU AMC; Fri 12/18 quad witching/OPEX.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T01:12:29Z",
-      "pulse": "Sunday night Globex open sees modest green in NQ/ES futures after Friday's oil-plunge bounce and chip rebound, but hawkish Fed path signaling more 2027 hikes and lingering AI financing stress keep the tape mixed ahead of ORCL earnings.",
-      "bias": "mixed — cheaper crude near four-month lows supports risk assets while Friday's Nasdaq +1.1% bounce aids sentiment, but Warsh's hawkish Fed (second 2026 hike, dots for more) and AI credit/capex concerns (Nscale pause, ORCL AMC test) lean cautious.",
-      "items": [
-        "@Tickeron (~6:16 PM ET): Futures point higher for Monday after rough week on AI jitters and Fed; ORCL AMC is the AI spending referendum — Mixed NQ",
-        "@MCreekFutures (~8:07 PM ET): Sunday evening futures rebound with MNQ ~26756 / MES ~7180 on nearly 100k volume; WTI stabilized ~$77.80 after de-escalation — Bullish NQ",
-        "@adiokingeth (~6:28 PM ET): Futures green ES +0.4% NQ +0.3%, oil flat at $77 on Hormuz mine claims priced as noise; watching ORCL Mon AMC, PPI Tue, MU Thu — Mixed NQ",
-        "@EddieRII (~11:03 PM Sat): Friday bounce from cheaper oil and short covering, not a change in AI financing risk; treat NQ rallies with suspicion — Bearish NQ",
-        "@angrybear168 (~6:28 PM ET quoting Zenolytics): Warsh presenting more adversarial Fed than 1999; downside significantly greater than most suspect for tech/AI — Bearish NQ"
-      ],
-      "trump": "Criticized the Fed hike on Truth Social; hosts G20 in Miami with Xi Jinping dinner and plans to meet new Israeli PM Eisenkot next week while weighing Iran options after New Year.",
-      "watch": "Monday cash open and ORCL AMC for AI capex/debt confirmation; Tuesday November PPI; oil reaction to residual Hormuz claims versus Friday's plunge; G20 Miami headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T01:36:12Z",
-      "pulse": "NQ futures open Sunday night modestly green (~+0.3%) on an Asia tech rebound led by Korea/Japan chips, but Trump's 'may go offensive on Iran' remark, unverified IRGC Hormuz mine claims and rising JGB yields cap the bounce ahead of ORCL AMC Monday.",
-      "bias": "mixed — Asia semis rally (KOSPI +2.1%, Nikkei +2.3%, Taiwan +2%) and a short-covering bid lift NQ, but Iran escalation talk, Hormuz headline risk, JGB yields climbing and heavy QQQ put buying keep it fragile after back-to-back weekly losses.",
-      "items": [
-        "@DeItaone (~7:52 PM ET): TRUMP ON IRAN WAR: 'WE MAY GO OFFENSIVE' (zerohedge 7:44 PM: 'to finish it all up') — Bearish NQ",
-        "@FirstSquawk (~7:46 PM ET): Asian markets rise as tech rebounds; KOSPI +2.1% on SK Hynix/Samsung, Nikkei +2.34% to 58,911 (8:06 PM), Taiwan +2% (8:01 PM) — Bullish NQ",
-        "@GT28115 (~8:13 PM ET): Globex open NQ 26,397.5 (+0.28%), ES 7,104.50 (+0.51%), YM +0.56%, RTY +0.48% — Bullish NQ",
-        "X News (~8:32 PM ET): IRGC claims five commercial vessels incl. tankers hit mines in Strait of Hormuz; CENTCOM calls the claim false — Mixed NQ",
-        "@FirstSquawk (~8:17 PM ET): JGB yields up (20Y +3.5bp to 3.495%, 5Y +4bp to 2.045%); X News 7:42 PM: big QQQ $634 put bet for next Fri, BofA flags four bear-market signals — Bearish NQ"
-      ],
-      "trump": "Said 'We may go offensive on Iran to finish it all up' (~7:44-7:52 PM ET via zerohedge/DeItaone); White House posted 'The era of globalism is OVER' (8:18 PM ET) as Xi courts the EU.",
-      "watch": "Mon: cash open 9:30 AM ET, ORCL AMC (AI capex/debt test); Tue 8:30 AM ET Nov PPI; Wed 8:30 AM ET retail sales; Thu MU AMC; Fri triple witching; Iran/Hormuz and Trump 'offensive' follow-through overnight.",
-      "forSite": []
-    }
-  ]
+  "trump": "Said 'We may go offensive on Iran to finish it all up' (~7:44-7:52 PM ET); hosts G20 in Miami with Xi Jinping dinner and plans to meet new Israeli PM Eisenkot next week while weighing Iran options.",
+  "watch": "Monday cash open 9:30 AM ET and ORCL AMC (AI capex/debt test); Tuesday Nov PPI; residual Hormuz/Iran headlines and G20 Miami follow-through.",
+  "forSite": []
 }
