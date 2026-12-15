@@ -1,108 +1,15 @@
 {
-  "date": "2026-12-14",
-  "at": "2026-12-14T21:35:16Z",
-  "pulse": "NQ closed weak (Nasdaq -1.07%, S&P -1.00% to 6,995) after an early ~$1T round-trip as NVDA/AI names bled on funding worries and BofA's NVDA PT cut; ORCL's AMC beat on rev/EPS/cloud guide is offset by record capex, shrinking backlog and cash burn, so the AH pop faded.",
-  "bias": "risk-off — AI/semis leadership broke down into the close and ORCL's capex/backlog worries cap the AH bid; US-India/Vietnam trade deals are a mild offset ahead of PPI.",
+  "at": "2026-12-15T01:10:42Z",
+  "pulse": "Nasdaq and S&P closed lower (~1.2%) as AI/chip fears and more Fed hike signals wiped early gains, while Oracle's after-hours cloud beat offers mixed relief amid oil rebound on Iran/Hormuz tensions.",
+  "bias": "risk-off — AI financing doubts and hawkish Fed path drove the selloff into the close, only partly offset by ORCL AH strength and geopolitical oil bid",
   "items": [
-    "@FirstSquawk (~4:04 PM ET): Nasdaq -253 (-1.07%) to 23,334.55, S&P -1.00% to 6,995.45, Dow -0.89% — Bearish NQ",
-    "@LiveSquawk (~4:08 PM ET): $ORCL Q2 adj rev $22.09B vs $21.31B est, adj EPS $2.04 vs $1.89, OCI $10.04B (+146% y/y); Q3 cloud guide +77-83% cc vs 70.7% est — Mixed NQ",
-    "@zerohedge (~4:30 PM ET): ORCL fades initial spike as backlog unexpectedly shrinks, capex record $31B, cash burn $24B; some bookings removed on new China rules — Bearish NQ",
-    "Reuters/X News (~2:29 PM ET): NVDA slides toward 52-wk low after BofA cuts PT to $180 from $280; AI/chips led the $1T intraday reversal — Bearish NQ",
-    "@WatcherGuru (~4:28 PM ET): US and India officially sign trade deal (India to buy $500B+ of US goods incl. GPUs/data-center gear over 5 yrs) — Bullish NQ"
+    "@DataFactoryMark (~8:09 PM ET): Nasdaq -1.18% to 23,309, S&P -1.15% to 6,985; chips -3.07%, ORCL rev +38% to $22.1B",
+    "@takuma_beikabu8 (~8:08 PM ET): Major indexes reverse from early gains; NVDA -3.07%, banks weak on higher rates, ORCL AH + with 146% cloud infra growth but -FCF",
+    "Ventures Intern (~8:08 PM ET): SPX closed below 7000 at 6,984.58; ORCL +4% AH on beat but negative FCF $24.4B keeps financing debate open",
+    "@FabSquawk (~8:09 PM ET): Iran says tankers hit mines in Hormuz; oil bid persists as talks fade",
+    "Kenneth Caldwell (~8:08 PM ET): S&P near death cross, Fed odds ~80% for Jan hike; watch 6,845 support"
   ],
-  "trump": "Signed trade deals with Vietnam and India at the G20 at Doral; said India deal is worth \"more than $500 billion\" and India is \"not charging tariffs\" on US goods; on extending the China deal said the US has \"a good relationship with Xi Jinping\".",
-  "watch": "ORCL conference call/AH follow-through tonight; PPI and core PPI 8:30 AM ET Tue; CFTC meeting Tue on 24/7 derivatives trading; Trump-Xi at G20; MU AMC Wed 12/17 (also ACN BMO, NKE AMC); quad witching Fri. Oil: WTI settled $77.52 (+0.41%), Brent $84.78; DXY at 21-month high.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-14T12:00:52Z",
-      "pulse": "Monday morning futures are mixed after last week's AI-driven losses as hawkish Fed path and financing worries collide with oil rebound from Trump Iran threats ahead of Oracle earnings.",
-      "bias": "mixed — AI funding doubts, higher-for-longer rates and Nvidia probe offset by geopolitical oil bid, Asia tech rebound and futures bounce attempt",
-      "items": [
-        "@SNFuturesLive (~10:48 PM ET Sun): Friday Nasdaq/S&P rebound on oil drop but weekend Iran tanker/mine risks returned; watching CL and NQ sustain",
-        "@StayInformedNow (~6:39 AM ET): Trump Iran offensive threat ignites oil rebound to Brent ~$85, Wall Street futures green, AI wounds fresh with Oracle AMC",
-        "@DanielTNiles (Sun): 2018-like setup with Fed signaling two more 2027 hikes and slowing AI growth; sell rallies after weekly losses",
-        "@Geo_News_Alert_ (~8:00 AM ET): Iran risk spikes on Trump warnings and Hormuz mines, Brent tops $85, US futures rise on tech rebound",
-        "@RichOnMacro (~8:00 AM ET): Retail net bought $3bn stocks Thursday while hedge funds cut exposure; AI lunch companies lost $4.8T since September"
-      ],
-      "trump": "Hints at possible new offensive against Iran to 'finish it all up', warning he could veto defense bill curbing action; boosts oil premium.",
-      "watch": "Oracle earnings after the close for AI capex and debt validation; midweek November PPI and retail sales; Hormuz and Iran headline follow-through; Friday quad witching.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T12:30:44Z",
-      "pulse": "NQ firm premarket (~+0.4% early, later trimmed toward flat) on an Asia chip rebound and soft VIX, offset by a BofA NVDA target cut, fresh Nvidia export-crackdown noise and a market near S&P correction territory ahead of ORCL AMC.",
-      "bias": "mixed — Asia semis bounce and Anthropic buy-rating wave lift AI sentiment, but NVDA PT cut to $180, chip-export scrutiny and S&P ~9.6% off highs keep rallies sold into PPI/retail sales and quad witching",
-      "items": [
-        "Asia open (~12:37 AM ET): Nikkei +2.3%, KOSPI +2.1%, TAIEX +2% on SK Hynix/TSMC/Samsung rebound; BoJ Tankan strongest since 1991 — Bullish NQ",
-        "@DeItaone (~6:52 AM ET): BofA cuts $NVDA PT to $180 from $280 (keeps Buy) — Bearish NQ",
-        "@LiveSquawk (~5:04 AM ET): Senators to call on Lutnick to launch Nvidia chip export crackdown (WaPo); H3C halves NVDA chip credit guarantee to $1B (FT, ~1:36 AM) — Bearish NQ",
-        "@LiveSquawk (~5:10 AM ET): Citi initiates $ANT Buy, PT $185; Deutsche $170, StoneX $150 (@DeItaone ~7:11 AM) as research curbs end — Bullish NQ",
-        "@LiveSquawk (~5:24 AM ET): Nasdaq futures trim gains to unch; UKMTO reports tanker incident in Hormuz Dec 13 (~5:38 AM) — Mixed NQ"
-      ],
-      "trump": "At Trump's Saudi meeting ahead of the G20, Miller and Rubio said Saudi Arabia can get Nvidia chips if it complies with Commerce third-party rules; separately senators are pushing Lutnick for an Nvidia export crackdown.",
-      "watch": "9:30 AM ET cash open; ORCL AMC today (~4:05 PM, call 5 PM ET; cons. Rev ~$21.3B, adj EPS ~$1.89); OPEC monthly report; midweek Nov PPI, retail sales, Philly Fed; MU/ACN/NKE Thu Dec 17; Hormuz/Iran headlines; Friday quad witching.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T14:35:38Z",
-      "pulse": "US indices open higher Monday after last week's AI-funding and hawkish Fed selloff, with oil rebounding on renewed Iran/Hormuz risks ahead of Oracle earnings and G20.",
-      "bias": "mixed — bounce attempt and oil premium support risk-on flows, but persistent AI financing doubts, Jan hike odds and geopolitical volatility keep bias two-sided",
-      "items": [
-        "@TradingFloorAI (~9:35 AM ET): S&P opens ~7,098 (+0.5%), Nasdaq ~23,733 (+0.6%) after weekly losses",
-        "@NOTRELOAD_AI (~9:34 AM ET): Dow, S&P and Nasdaq open higher despite worst December start since 2018; eyes on $ORCL",
-        "Reuters (~6:11 AM ET): Futures muted as AI stocks steady after selloff; Nasdaq futures slightly softer pre-open",
-        "Benzinga (~7:11 AM ET): Oil sank 6% Friday to Aug lows on Iran/Israel de-escalation; Jan Fed hike priced ~75%",
-        "TipRanks (~8:17 AM ET): Oil rebounds Monday on Houthi/Saudi attacks and Hormuz tanker claims after Friday drop"
-      ],
-      "trump": "Hosting G20 summit in Miami with focus on trade, energy security and AI; prior Iran offensive warnings supporting oil premium, alongside Saudi chip access discussions.",
-      "watch": "Oracle AMC earnings for AI capex/debt validation; midweek Nov PPI and retail sales; Iran/Hormuz headline follow-through; G20 outcomes on trade/AI; Friday quad witching.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T14:36:32Z",
-      "pulse": "NQ opens modestly green (Nasdaq +0.18% at the bell) as the Anthropic Nasdaq-100 add and buy-rating wave support AI sentiment, offset by ANT lockup-expiry selling (-1.5%), Houthi threats to Saudi Jeddah port and a fragile, still-declining daily trend ahead of ORCL AMC.",
-      "bias": "mixed — open bid on ANT index inclusion and Asia chip bounce, but Red Sea/Black Sea escalation, NVDA weakness and SpotGamma's 'low isn't in' 6,800 SPX wash-out call keep rallies suspect into ORCL, PPI/retail sales and quad witching",
-      "items": [
-        "@DeItaone (~9:18 AM ET): Nasdaq-100 annual reshuffle — $ANT joins, $CRWV removed (also $GM, $HLT, $KMB entering) — Bullish NQ",
-        "@DeItaone (~9:35 AM ET): $ANT falls 1.5% as lockup expiry outweighs Wall St initiations — Bearish NQ",
-        "@FirstSquawk (~9:14 AM ET): Yemen's Houthis warn of evacuation at Saudi Jeddah port; Russia says it struck two cargo ships in Black Sea (~9:24 AM) — Bearish NQ",
-        "@DeItaone (~9:25 AM ET): Stifel cuts $TSLA PT to $426 from $491 (keeps Buy) — Bearish NQ",
-        "@FirstSquawk (~9:33 AM ET): Nasdaq +0.18% at 23,630.86, S&P +0.20% at 7,080.15 after open — Mixed NQ"
-      ],
-      "trump": "Trump warned the Houthis during Saudi talks but held back on military involvement as MbS skips the G20 (zerohedge ~9:20 AM ET); Trump meets India's Modi at the G20 Monday (~8:56 AM ET); Treasury says Trump Accounts received their first SpaceX shares (~9:06 AM ET).",
-      "watch": "ORCL AMC today (~4:05 PM, call 5 PM ET; cons. Rev ~$21.3B, adj EPS ~$1.89); Houthi/Jeddah and Hormuz headlines; Nov PPI, retail sales, Philly Fed midweek; MU AMC / ACN BMO / NKE AMC Thu Dec 17; Friday quad witching + Nasdaq-100 rebalance.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T21:19:55Z",
-      "pulse": "Indices reversed early gains to close near session lows with SPX under 7000 and QQQ down ~1.3% on tech/AI selling and failed bounce, though Oracle's after-hours beat on strong cloud growth provides potential relief into PPI.",
-      "bias": "risk-off — failed bounce into close, elevated VIX, negative gamma and tech weakness dominate, partially offset by ORCL AH strength and stable oil",
-      "items": [
-        "MeanStreetHQ / AI Investor (~4:15-4:30 PM ET): SPX closed -1.2% near lows at ~6985, QQQ -1.3%, VIX ~24.7 after morning pop failed",
-        "Various (~4:05-4:15 PM ET): $ORCL beat on revenue and EPS with cloud infra +146%, shares +4-7% AH offering AI/chip relief",
-        "danx (~4:19 PM ET): This selloff weaker than last Thursday's, potential divergence so far for $NQ/$ES",
-        "Morgan Downey (~4:19 PM ET): WTI under $80, gasoline under $3.40; geopolitical oil setup with possible Cuba/Iran angles",
-        "GammaSonar / traders (~4:07 PM ET): SPX closed below put wall and flip in pinned negative-gamma regime"
-      ],
-      "trump": "Threatens veto on defense bill if it restricts funding for ops against Iran; meets Xi at G20 Tuesday; secondary reports of Ukraine progress comments. Limited late-day Truth Social activity.",
-      "watch": "PPI and core PPI at 8:30 AM ET Tuesday; ORCL guidance/call follow-through and AI/chip reaction; Trump-Xi G20 meeting; overnight gamma rebuild and SPY 697-700 levels; quad witching Friday.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-14T21:35:16Z",
-      "pulse": "NQ closed weak (Nasdaq -1.07%, S&P -1.00% to 6,995) after an early ~$1T round-trip as NVDA/AI names bled on funding worries and BofA's NVDA PT cut; ORCL's AMC beat on rev/EPS/cloud guide is offset by record capex, shrinking backlog and cash burn, so the AH pop faded.",
-      "bias": "risk-off — AI/semis leadership broke down into the close and ORCL's capex/backlog worries cap the AH bid; US-India/Vietnam trade deals are a mild offset ahead of PPI.",
-      "items": [
-        "@FirstSquawk (~4:04 PM ET): Nasdaq -253 (-1.07%) to 23,334.55, S&P -1.00% to 6,995.45, Dow -0.89% — Bearish NQ",
-        "@LiveSquawk (~4:08 PM ET): $ORCL Q2 adj rev $22.09B vs $21.31B est, adj EPS $2.04 vs $1.89, OCI $10.04B (+146% y/y); Q3 cloud guide +77-83% cc vs 70.7% est — Mixed NQ",
-        "@zerohedge (~4:30 PM ET): ORCL fades initial spike as backlog unexpectedly shrinks, capex record $31B, cash burn $24B; some bookings removed on new China rules — Bearish NQ",
-        "Reuters/X News (~2:29 PM ET): NVDA slides toward 52-wk low after BofA cuts PT to $180 from $280; AI/chips led the $1T intraday reversal — Bearish NQ",
-        "@WatcherGuru (~4:28 PM ET): US and India officially sign trade deal (India to buy $500B+ of US goods incl. GPUs/data-center gear over 5 yrs) — Bullish NQ"
-      ],
-      "trump": "Signed trade deals with Vietnam and India at the G20 at Doral; said India deal is worth \"more than $500 billion\" and India is \"not charging tariffs\" on US goods; on extending the China deal said the US has \"a good relationship with Xi Jinping\".",
-      "watch": "ORCL conference call/AH follow-through tonight; PPI and core PPI 8:30 AM ET Tue; CFTC meeting Tue on 24/7 derivatives trading; Trump-Xi at G20; MU AMC Wed 12/17 (also ACN BMO, NKE AMC); quad witching Fri. Oil: WTI settled $77.52 (+0.41%), Brent $84.78; DXY at 21-month high.",
-      "forSite": []
-    }
-  ]
+  "trump": "Hosted G20 in Miami signing India and Vietnam trade deals; India pledges large US purchases including tech; continued Iran-related rhetoric supporting oil premium.",
+  "watch": "ORCL AH follow-through and AI/chip reaction into Tuesday open; Nov PPI at 8:30 AM ET; Micron earnings later in week; Iran/Hormuz headlines and oil; Friday quad witching.",
+  "forSite": []
 }
