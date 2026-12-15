@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "at": "2026-12-15T14:31:19Z",
+  "at": "2026-12-15T21:34:51Z",
   "items": [
     {
       "ticker": "ORCL",
@@ -8,7 +8,7 @@
       "date": "2026-12-14",
       "when": "AMC",
       "status": "reported",
-      "reaction": "+4% AH, +6% premarket Dec 15",
+      "reaction": "+4% AH, faded; +9.9% close Dec 15",
       "sentiment": "Bullish",
       "why": "FQ2 rev $22.1B (+38%) vs $21.3B est, adj EPS $2.04 vs $1.89; OCI +146% to $10B, cloud +80% to $14.3B; Q3 guide above consensus, FY27 outlook kept; several PT cuts (Baird $150, Piper $175) despite beat"
     },
