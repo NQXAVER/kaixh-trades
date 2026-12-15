@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "at": "2026-12-14T21:35:16Z",
+  "at": "2026-12-15T01:27:02Z",
   "items": [
     {
       "ticker": "ORCL",
@@ -8,9 +8,9 @@
       "date": "2026-12-14",
       "when": "AMC",
       "status": "reported",
-      "reaction": "Initial AH spike faded",
+      "reaction": "+4% AH",
       "sentiment": "Mixed",
-      "why": "Q2 adj rev $22.09B vs $21.31B, adj EPS $2.04 vs $1.89, OCI $10.04B (+146%), Q3 cloud guide +77-83% vs 70.7% est; but capex record $31B, backlog shrank, cash burn $24B."
+      "why": "FQ2 rev $22.1B (+38%) vs $21.31B est, adj EPS $2.04 vs $1.89, OCI +146% to $10B, cloud rev +80% to $14.3B, next-Q growth guide 36-40%; offset by record ~$31B capex and -$24.4B FCF."
     },
     {
       "ticker": "MU",
