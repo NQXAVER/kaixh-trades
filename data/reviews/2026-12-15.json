@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-15",
+  "entryUrl": "",
+  "summary": "No Notion journal entry today and nothing in your xavier Journal thread, so there's no trade to review. You stayed out like your plan said ('shorts all day but i'm on a break so no trades'), and you told Bibz at 9:32 AM you're only tape reading for the rest of the month. That part is clean. The miss is the morning check-in: it went in at 9:33 AM ET, three minutes late, and SYNDICATOR had already given you a strike at 9:30. You're now on strike 2 of 3, so one more late or missing check-in and you're out. No prop-firm purchase receipts in Gmail today, only promo emails.",
+  "trade": "No trade. NY session, no account traded, no Notion entry. Discord plan: shorts bias but on a break, no trades. Morning check-in 9:33 AM ET (late, strike 2 of 3). End of Day card not posted yet as of about 4:10 PM ET. No eval or account purchase today.",
+  "rule": "Wednesday: post your morning check-in and risk screenshot by 9:15 AM ET, not 9:29. You're on strike 2 of 3, so set an alarm for 9:00. Then keep the break: tape read only, no orders on any account.",
+  "screenshots": [],
+  "good": [
+    "Your plan said no trades because you're on a break, and you didn't trade. Plan and day match.",
+    "You told Bibz you're waiting until next year and only tape reading for the rest of the month. Saying it out loud to your partner makes it harder to break.",
+    "No eval, reset or account purchase in Gmail today, even with Tradeify and Alpha sale emails sitting in your inbox."
+  ],
+  "fix": [
+    "Morning check-in was late at 9:33 AM ET (charts opened 9:30), and SYNDICATOR logged a strike at 9:30:00. You're on strike 2 of 3. Open charts and file the check-in before 9:15.",
+    "No End of Day card yet for today (deadline 12:00 AM ET). Post it even when it's 'no trades, tape reading'. Don't give them a reason for another strike.",
+    "No Notion entry for today. A short 'No Trades' row with what you saw while tape reading keeps the calendar and your journal honest during the break."
+  ],
+  "questions": [
+    {
+      "q": "Your check-in came in at 9:33 with charts opened at 9:30. What were you doing before 9:30 that pushed it late, and what will you change tomorrow so strike 3 doesn't happen?"
+    },
+    {
+      "q": "You wrote 'shorts all day'. While you were tape reading, where would your short have been: what entry, what stop above which high, and what target?"
+    },
+    {
+      "q": "You told Bibz you're only tape reading for the rest of the month. What would make you break that, and what do you do when that urge shows up?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "9:30 AM ET (check-in posted 9:33 AM, late; SYNDICATOR issued a strike at 9:30, now 2 of 3)",
+    "plan": "\"shorts all day but i'm on a break so no trades\"",
+    "risk": "Risk-settings screenshot attached and confirmed at 9:33 AM ET",
+    "eod": "Not posted yet as of about 4:10 PM ET (EOD prompt went out 11:00 AM, deadline 12:00 AM ET).",
+    "match": "Plan was no trades and there's no Notion entry or journal post, so plan and day match. At 9:32 AM you told Bibz you're waiting until next year and only tape reading for the rest of the month.",
+    "journalChannel": "No post in the xavier Journal thread today; last post was Wed 12/9 at 3:28 PM ET."
+  },
+  "reviewedAt": "2026-12-15T21:07:09.179Z"
+}
