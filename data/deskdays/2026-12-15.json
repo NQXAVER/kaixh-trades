@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "grok": {
+    "at": "2026-12-15T12:00:00Z",
+    "pulse": "NQ/ES futures rebound modestly on Oracle's strong cloud results easing AI funding fears after Monday's ~1% selloff led by tech and banks.",
+    "bias": "mixed — Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
+    "items": [
+      "Reuters (~5:20 AM ET): Wall St futures rebound as Oracle results ease AI nervousness, Dow/S&P/Nasdaq E-minis +0.3%",
+      "unusual_whales/Kobeissi (~6:20-7:30 AM ET): Nvidia offers Amazon up to 1 year, Meta 90 days to pay for tens of billions in AI chips",
+      "Funding4Traders (~7:00 AM ET): November PPI at 8:30 AM ET critical for ES/NQ; consensus cool but sticky upside risks yields",
+      "Reuters (~7:00 AM ET): Oil slips on surplus concerns even as Saudi cuts; Hormuz/Iran tensions (LNG carrier struck, mines) linger",
+      "Benzinga/Reuters (~5-7 AM ET): Trump mulling US crude to China for refining; India-US $500B trade deal including GPUs"
+    ],
+    "trump": "At G20 in Doral, FL; hopes deal with Xi to send American crude to China for refinement; F-35 understanding with Turkey; press conf 4PM ET, bilateral dinner 5:30PM ET",
+    "watch": "November PPI 8:30 AM ET reaction, Oracle full session, Anthropic lockup, Fed speakers Bowman/Williams, oil/Iran headlines",
+    "forSite": []
+  }
+}
