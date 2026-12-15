@@ -1,18 +1,51 @@
 {
   "date": "2026-12-15",
   "grok": {
-    "at": "2026-12-15T12:00:00Z",
-    "pulse": "NQ/ES futures rebound modestly on Oracle's strong cloud results easing AI funding fears after Monday's ~1% selloff led by tech and banks.",
-    "bias": "mixed — Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
+    "date": "2026-12-15",
+    "at": "2026-12-15T12:35:03Z",
+    "pulse": "NQ futures bounce ~+0.7% premarket as Oracle's beat eases AI-demand fears after Monday's tech-led ~1% slide, but Nvidia halting compliant China chip shipments and a fresh Hormuz-area ship strike cap the bid into 8:30 AM PPI.",
+    "bias": "mixed — ORCL-driven AI relief bounce vs NVDA China halt/AI financing worries, oil/Iran shipping risk and PPI yield risk",
     "items": [
-      "Reuters (~5:20 AM ET): Wall St futures rebound as Oracle results ease AI nervousness, Dow/S&P/Nasdaq E-minis +0.3%",
-      "unusual_whales/Kobeissi (~6:20-7:30 AM ET): Nvidia offers Amazon up to 1 year, Meta 90 days to pay for tens of billions in AI chips",
-      "Funding4Traders (~7:00 AM ET): November PPI at 8:30 AM ET critical for ES/NQ; consensus cool but sticky upside risks yields",
-      "Reuters (~7:00 AM ET): Oil slips on surplus concerns even as Saudi cuts; Hormuz/Iran tensions (LNG carrier struck, mines) linger",
-      "Benzinga/Reuters (~5-7 AM ET): Trump mulling US crude to China for refining; India-US $500B trade deal including GPUs"
+      "@FirstSquawk (~7:18 AM ET): US futures rebound on strong Oracle results, NQ +0.7%, ES +0.6% — Bullish NQ",
+      "@unusual_whales (~6:21 AM ET): Nvidia suspends shipments of several export-compliant AI chips to Chinese customers (Reuters); also letting AMZN delay chip payments up to a year (FT) — Bearish NQ",
+      "@FirstSquawk (~7:25 AM ET): UKMTO — bulk carrier hit by projectile 17nm NE of Khasab, Oman (Hormuz), crew status unconfirmed — Bearish NQ",
+      "@FirstSquawk (~7:03 AM ET): AAPL to invest $60B+ in Texas 2025-28, starts Mac mini final assembly in Houston — Mixed NQ",
+      "@WatcherGuru (~1:43 AM ET): BTC under $44K, $745M crypto liquidations in 24h — Bearish NQ"
     ],
-    "trump": "At G20 in Doral, FL; hopes deal with Xi to send American crude to China for refinement; F-35 understanding with Turkey; press conf 4PM ET, bilateral dinner 5:30PM ET",
-    "watch": "November PPI 8:30 AM ET reaction, Oracle full session, Anthropic lockup, Fed speakers Bowman/Williams, oil/Iran headlines",
-    "forSite": []
+    "trump": "No new market-moving Trump post overnight; hosted G20 leaders and tech CEOs (Musk, Cook, Altman, Pichai) at a Sunday dinner, Huang absent; admin offering federal land for AI data centers.",
+    "watch": "Nov PPI 8:30 AM ET; cash open 9:30 AM; NVDA/semis reaction to China chip halt; ORCL follow-through; oil/Hormuz shipping headlines; MU AMC + ACN BMO + NKE AMC Thu Dec 17",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-15T12:00:00Z",
+        "pulse": "NQ/ES futures rebound modestly on Oracle's strong cloud results easing AI funding fears after Monday's ~1% selloff led by tech and banks.",
+        "bias": "mixed — Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
+        "items": [
+          "Reuters (~5:20 AM ET): Wall St futures rebound as Oracle results ease AI nervousness, Dow/S&P/Nasdaq E-minis +0.3%",
+          "unusual_whales/Kobeissi (~6:20-7:30 AM ET): Nvidia offers Amazon up to 1 year, Meta 90 days to pay for tens of billions in AI chips",
+          "Funding4Traders (~7:00 AM ET): November PPI at 8:30 AM ET critical for ES/NQ; consensus cool but sticky upside risks yields",
+          "Reuters (~7:00 AM ET): Oil slips on surplus concerns even as Saudi cuts; Hormuz/Iran tensions (LNG carrier struck, mines) linger",
+          "Benzinga/Reuters (~5-7 AM ET): Trump mulling US crude to China for refining; India-US $500B trade deal including GPUs"
+        ],
+        "trump": "At G20 in Doral, FL; hopes deal with Xi to send American crude to China for refinement; F-35 understanding with Turkey; press conf 4PM ET, bilateral dinner 5:30PM ET",
+        "watch": "November PPI 8:30 AM ET reaction, Oracle full session, Anthropic lockup, Fed speakers Bowman/Williams, oil/Iran headlines",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-15T12:35:03Z",
+        "pulse": "NQ futures bounce ~+0.7% premarket as Oracle's beat eases AI-demand fears after Monday's tech-led ~1% slide, but Nvidia halting compliant China chip shipments and a fresh Hormuz-area ship strike cap the bid into 8:30 AM PPI.",
+        "bias": "mixed — ORCL-driven AI relief bounce vs NVDA China halt/AI financing worries, oil/Iran shipping risk and PPI yield risk",
+        "items": [
+          "@FirstSquawk (~7:18 AM ET): US futures rebound on strong Oracle results, NQ +0.7%, ES +0.6% — Bullish NQ",
+          "@unusual_whales (~6:21 AM ET): Nvidia suspends shipments of several export-compliant AI chips to Chinese customers (Reuters); also letting AMZN delay chip payments up to a year (FT) — Bearish NQ",
+          "@FirstSquawk (~7:25 AM ET): UKMTO — bulk carrier hit by projectile 17nm NE of Khasab, Oman (Hormuz), crew status unconfirmed — Bearish NQ",
+          "@FirstSquawk (~7:03 AM ET): AAPL to invest $60B+ in Texas 2025-28, starts Mac mini final assembly in Houston — Mixed NQ",
+          "@WatcherGuru (~1:43 AM ET): BTC under $44K, $745M crypto liquidations in 24h — Bearish NQ"
+        ],
+        "trump": "No new market-moving Trump post overnight; hosted G20 leaders and tech CEOs (Musk, Cook, Altman, Pichai) at a Sunday dinner, Huang absent; admin offering federal land for AI data centers.",
+        "watch": "Nov PPI 8:30 AM ET; cash open 9:30 AM; NVDA/semis reaction to China chip halt; ORCL follow-through; oil/Hormuz shipping headlines; MU AMC + ACN BMO + NKE AMC Thu Dec 17",
+        "forSite": []
+      }
+    ]
   }
 }

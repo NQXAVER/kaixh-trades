@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "at": "2026-12-15T03:26:40Z",
+  "date": "2026-12-15",
+  "at": "2026-12-15T12:35:03Z",
   "items": [
     {
       "ticker": "ORCL",
@@ -8,17 +8,9 @@
       "date": "2026-12-14",
       "when": "AMC",
       "status": "reported",
-      "reaction": "+4% AH",
-      "sentiment": "Mixed",
-      "why": "FQ2 rev $22.1B (+38%) vs $21.31B est, adj EPS $2.04 vs $1.89, OCI +146% to $10B, cloud rev +80% to $14.3B, next-Q growth guide 36-40%; offset by record ~$31B capex and -$24.4B FCF."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Fiscal Q1 2027 results Dec 17 (company release); key AI memory/HBM read for semis."
+      "reaction": "+4% AH; NQ futures +0.7% premarket on it",
+      "sentiment": "Bullish",
+      "why": "FQ2 rev $22.1B (+38%) vs $21.3B est, adj EPS $2.04 vs $1.89; OCI +146% to $10B, cloud +80% to $14.3B, $42B new contracts; eased AI-demand fears"
     },
     {
       "ticker": "ACN",
@@ -27,6 +19,14 @@
       "when": "BMO",
       "status": "upcoming",
       "why": "Fiscal Q1 2027 results Thu Dec 17 before the open; AI services/IT spend read."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron (MU)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Fiscal Q1 2027 results Dec 17 after close; key AI memory/HBM read for semis."
     },
     {
       "ticker": "NKE",
