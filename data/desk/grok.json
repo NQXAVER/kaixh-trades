@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-15T14:35:00Z",
-  "pulse": "NQ and ES futures hold modest gains into the open on Oracle's strong results easing AI fears after Monday's selloff, though a hot core PPI print keeps Fed hike odds elevated and AI financing doubts alive.",
-  "bias": "mixed — Oracle-led AI relief and soft headline PPI offset by hot core PPI lifting hike pricing, lingering NVDA payment terms, and residual oil/Iran shipping risks",
+  "at": "2026-12-15T21:17:00Z",
+  "pulse": "US stocks closed lower with Dow -1.6% and S&P -1.3% as hot core PPI and hawkish NY Fed Williams comments on further tightening overpowered Oracle's strong AI-driven cloud results and a drop in oil prices.",
+  "bias": "risk-off — sticky core inflation and elevated hike odds driving broad selloff despite isolated AI strength in ORCL and softer energy",
   "items": [
-    "@0xProx42 (~9:19 AM ET): Pre-market notes — Nov PPI headline -0.1% m/m, core +0.4% vs +0.2%; ES +0.7%, NQ +1.0%; ORCL +5.2%, semis bid but hot core keeps hike odds high — Mixed NQ",
-    "@marcogarax (~9:30 AM ET): US open notes — futures green but bounce fading post-PPI; NQ +0.6%, ES +0.4%; core PPI double forecast, energy lagging oil lower — Mixed NQ",
-    "Reuters/Yahoo (~5-6 AM ET): Futures rebound as Oracle results ease AI nervousness, cloud strong with new hyperscaler contracts — Bullish NQ",
-    "@FPTrading (~9:35 AM ET): Equities rally on open adding $450B market value, ORCL +8%, MU +4.5%, AVGO +3% — Bullish NQ",
-    "Investopedia (~8 AM ET): Futures rise recovering Monday losses as chip stocks rebound and investors await inflation data; WTI ~$77 — Mixed NQ"
+    "@tradewithnori (~4:16 PM ET): Close recap — Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; ORCL +9.9%, NVDA -3.6% to new lows; WTI -2.1% ~$76, VIX +3% to 25.4 — Risk-off",
+    "@BSDofficial1 (~4:16 PM ET): Nasdaq -0.87% to 23,106, Nvidia -3.6% to $119 fresh 2026 low, Brent $83.17, VIX 25.2; core PPI the problem — Risk-off",
+    "Reuters (~3:50 PM ET): Oracle jumps but US stocks decline as oil weighs — Mixed",
+    "CNBC (~1:20 PM ET): NY Fed Williams points to more rate hikes, cites AI's impact on economy — Hawkish",
+    "@golden_cat_31 (~4:17 PM ET): Close summary — Dow 5-day losing streak, S&P and Nasdaq down, semiconductors soft, oil ~$75.5, Williams hawkish on 2027 tightening — Risk-off"
   ],
-  "trump": "none",
-  "watch": "Cash open reaction and ORCL/AI follow-through vs yields after hot core PPI; Fed speakers Bowman and Williams; residual oil/Iran shipping headlines; MU earnings Thursday",
+  "trump": "G20 Miami notes: Trump highlighted potential China Boeing aircraft purchases and oil supply talks amid mixed summit results and no full joint declaration",
+  "watch": "Wednesday Nov retail sales at 8:30 AM ET and industrial production for growth signals; AI financing scrutiny and NVDA China shipments; residual oil/Iran headlines",
   "forSite": []
 }
