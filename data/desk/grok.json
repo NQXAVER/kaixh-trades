@@ -1,63 +1,15 @@
 {
-  "date": "2026-12-15",
-  "at": "2026-12-15T14:31:19Z",
-  "pulse": "NQ futures hold a premarket bid into the open as Oracle's beat (+6% pre) lifts the AI trade and Mag7 trade mostly green, but a hot core PPI (+0.4% m/m vs +0.2%) lifts rate-hike odds and Nvidia's lenient chip-payment terms keep AI-financing doubts alive.",
-  "bias": "mixed — ORCL-led AI relief and soft headline PPI vs hot core PPI/hike odds, NVDA financing worries and Iran shipping risk",
+  "at": "2026-12-15T14:35:00Z",
+  "pulse": "NQ and ES futures hold modest gains into the open on Oracle's strong results easing AI fears after Monday's selloff, though a hot core PPI print keeps Fed hike odds elevated and AI financing doubts alive.",
+  "bias": "mixed — Oracle-led AI relief and soft headline PPI offset by hot core PPI lifting hike pricing, lingering NVDA payment terms, and residual oil/Iran shipping risks",
   "items": [
-    "@DeItaone (~8:31 AM ET): Nov PPI -0.1% m/m but core +0.4% m/m vs +0.2% est; y/y headline 5.7% vs 5.9% est, core 4.9% vs 5.1% (@KobeissiLetter) — Mixed NQ",
-    "@zerohedge (~8:44 AM ET): rate-hike odds jump as core PPI prints hot on soaring AI costs — Bearish NQ",
-    "@Briefingcom (~8:16 AM ET): ORCL +6% premarket after FQ2 beat (cloud +80%, OCI +146%, Q3 guide above); NET +7%; Mag7 mostly higher (TSLA +2%, MSFT/META +1%) — Bullish NQ",
-    "@zerohedge (~9:06 AM ET): Nvidia gives Amazon 364 days to pay for GB300 chips while booking revenue; The Information says NVDA chip-rental plan could cut near-term revenue — Bearish NQ",
-    "@WatcherGuru (~8:56 AM ET): Goldman raises US recession odds, warns Fed could crash the economy; JPM cuts 2027 SPX target to 7,700 — Bearish NQ"
+    "@0xProx42 (~9:19 AM ET): Pre-market notes — Nov PPI headline -0.1% m/m, core +0.4% vs +0.2%; ES +0.7%, NQ +1.0%; ORCL +5.2%, semis bid but hot core keeps hike odds high — Mixed NQ",
+    "@marcogarax (~9:30 AM ET): US open notes — futures green but bounce fading post-PPI; NQ +0.6%, ES +0.4%; core PPI double forecast, energy lagging oil lower — Mixed NQ",
+    "Reuters/Yahoo (~5-6 AM ET): Futures rebound as Oracle results ease AI nervousness, cloud strong with new hyperscaler contracts — Bullish NQ",
+    "@FPTrading (~9:35 AM ET): Equities rally on open adding $450B market value, ORCL +8%, MU +4.5%, AVGO +3% — Bullish NQ",
+    "Investopedia (~8 AM ET): Futures rise recovering Monday losses as chip stocks rebound and investors await inflation data; WTI ~$77 — Mixed NQ"
   ],
-  "trump": "No new market-moving Trump post this morning; he is at a G20 multilateral signing ceremony (~8:53 AM ET). Canada's Carney (~8:44 AM ET) says Trump shares his view a trade 'landing zone' is possible but 'we're not going to sign a bad deal.'",
-  "watch": "Cash open 9:30 AM ET; ORCL/AI follow-through vs NVDA; yields and Fed hike pricing after hot core PPI; Iran 'blockade-breaking' shipping/oil headlines; ACN BMO + MU AMC + NKE AMC Thu Dec 17",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-15T12:00:00Z",
-      "pulse": "NQ/ES futures rebound modestly on Oracle's strong cloud results easing AI funding fears after Monday's ~1% selloff led by tech and banks.",
-      "bias": "mixed — Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
-      "items": [
-        "Reuters (~5:20 AM ET): Wall St futures rebound as Oracle results ease AI nervousness, Dow/S&P/Nasdaq E-minis +0.3%",
-        "unusual_whales/Kobeissi (~6:20-7:30 AM ET): Nvidia offers Amazon up to 1 year, Meta 90 days to pay for tens of billions in AI chips",
-        "Funding4Traders (~7:00 AM ET): November PPI at 8:30 AM ET critical for ES/NQ; consensus cool but sticky upside risks yields",
-        "Reuters (~7:00 AM ET): Oil slips on surplus concerns even as Saudi cuts; Hormuz/Iran tensions (LNG carrier struck, mines) linger",
-        "Benzinga/Reuters (~5-7 AM ET): Trump mulling US crude to China for refining; India-US $500B trade deal including GPUs"
-      ],
-      "trump": "At G20 in Doral, FL; hopes deal with Xi to send American crude to China for refinement; F-35 understanding with Turkey; press conf 4PM ET, bilateral dinner 5:30PM ET",
-      "watch": "November PPI 8:30 AM ET reaction, Oracle full session, Anthropic lockup, Fed speakers Bowman/Williams, oil/Iran headlines",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-15T12:35:03Z",
-      "pulse": "NQ futures bounce ~+0.7% premarket as Oracle's beat eases AI-demand fears after Monday's tech-led ~1% slide, but Nvidia halting compliant China chip shipments and a fresh Hormuz-area ship strike cap the bid into 8:30 AM PPI.",
-      "bias": "mixed — ORCL-driven AI relief bounce vs NVDA China halt/AI financing worries, oil/Iran shipping risk and PPI yield risk",
-      "items": [
-        "@FirstSquawk (~7:18 AM ET): US futures rebound on strong Oracle results, NQ +0.7%, ES +0.6% — Bullish NQ",
-        "@unusual_whales (~6:21 AM ET): Nvidia suspends shipments of several export-compliant AI chips to Chinese customers (Reuters); also letting AMZN delay chip payments up to a year (FT) — Bearish NQ",
-        "@FirstSquawk (~7:25 AM ET): UKMTO — bulk carrier hit by projectile 17nm NE of Khasab, Oman (Hormuz), crew status unconfirmed — Bearish NQ",
-        "@FirstSquawk (~7:03 AM ET): AAPL to invest $60B+ in Texas 2025-28, starts Mac mini final assembly in Houston — Mixed NQ",
-        "@WatcherGuru (~1:43 AM ET): BTC under $44K, $745M crypto liquidations in 24h — Bearish NQ"
-      ],
-      "trump": "No new market-moving Trump post overnight; hosted G20 leaders and tech CEOs (Musk, Cook, Altman, Pichai) at a Sunday dinner, Huang absent; admin offering federal land for AI data centers.",
-      "watch": "Nov PPI 8:30 AM ET; cash open 9:30 AM; NVDA/semis reaction to China chip halt; ORCL follow-through; oil/Hormuz shipping headlines; MU AMC + ACN BMO + NKE AMC Thu Dec 17",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-15T14:31:19Z",
-      "pulse": "NQ futures hold a premarket bid into the open as Oracle's beat (+6% pre) lifts the AI trade and Mag7 trade mostly green, but a hot core PPI (+0.4% m/m vs +0.2%) lifts rate-hike odds and Nvidia's lenient chip-payment terms keep AI-financing doubts alive.",
-      "bias": "mixed — ORCL-led AI relief and soft headline PPI vs hot core PPI/hike odds, NVDA financing worries and Iran shipping risk",
-      "items": [
-        "@DeItaone (~8:31 AM ET): Nov PPI -0.1% m/m but core +0.4% m/m vs +0.2% est; y/y headline 5.7% vs 5.9% est, core 4.9% vs 5.1% (@KobeissiLetter) — Mixed NQ",
-        "@zerohedge (~8:44 AM ET): rate-hike odds jump as core PPI prints hot on soaring AI costs — Bearish NQ",
-        "@Briefingcom (~8:16 AM ET): ORCL +6% premarket after FQ2 beat (cloud +80%, OCI +146%, Q3 guide above); NET +7%; Mag7 mostly higher (TSLA +2%, MSFT/META +1%) — Bullish NQ",
-        "@zerohedge (~9:06 AM ET): Nvidia gives Amazon 364 days to pay for GB300 chips while booking revenue; The Information says NVDA chip-rental plan could cut near-term revenue — Bearish NQ",
-        "@WatcherGuru (~8:56 AM ET): Goldman raises US recession odds, warns Fed could crash the economy; JPM cuts 2027 SPX target to 7,700 — Bearish NQ"
-      ],
-      "trump": "No new market-moving Trump post this morning; he is at a G20 multilateral signing ceremony (~8:53 AM ET). Canada's Carney (~8:44 AM ET) says Trump shares his view a trade 'landing zone' is possible but 'we're not going to sign a bad deal.'",
-      "watch": "Cash open 9:30 AM ET; ORCL/AI follow-through vs NVDA; yields and Fed hike pricing after hot core PPI; Iran 'blockade-breaking' shipping/oil headlines; ACN BMO + MU AMC + NKE AMC Thu Dec 17",
-      "forSite": []
-    }
-  ]
+  "trump": "none",
+  "watch": "Cash open reaction and ORCL/AI follow-through vs yields after hot core PPI; Fed speakers Bowman and Williams; residual oil/Iran shipping headlines; MU earnings Thursday",
+  "forSite": []
 }
