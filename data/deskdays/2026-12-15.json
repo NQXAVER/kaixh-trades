@@ -2,24 +2,24 @@
   "date": "2026-12-15",
   "grok": {
     "date": "2026-12-15",
-    "at": "2026-12-16T01:26:56Z",
-    "pulse": "NQ flat-to-soft overnight (~25,977) after cash Nasdaq -0.87% erased its 2026 gains on hot core PPI and hawkish Williams; after-hours NVDA -1.4% on fresh NYT Huang headlines adds pressure, offset only by lower yields (10Y 4.84%) and WTI at a 4-month low.",
-    "bias": "risk-off \u2014 sticky core PPI + hike talk and NVDA governance overhang keep tech heavy into Wednesday; softer oil/yields the only cushion",
+    "at": "2026-12-16T03:33:59Z",
+    "pulse": "NQ futures flipped green overnight (+0.8% per FirstSquawk ~10:19 PM ET) as Asia trimmed early AI/inflation losses and Trump-Xi AI talks hit the tape, offset by a firmer dollar on sticky core inflation/Fed hike bets and a QQQ death cross.",
+    "bias": "mixed — overnight NQ bounce and Taiwan/Kospi recovery after Monday's -0.87% Nasdaq close vs hawkish Fed (Jan hike odds high), stronger DXY, GS recession odds 20% and retail sales risk at 8:30 AM",
     "items": [
-      "@unusual_whales (~4:45 PM ET): Nasdaq closed 23,106.43, now negative for 2026 (was +19% in Oct); Dow -786 pts (-1.6%) also red YTD \u2014 Bearish NQ",
-      "@aiinvestor2 (~8:06 PM ET): Close recap \u2014 core PPI +0.4% vs +0.2% est, QQQ -0.83% lost 630; AH QQQ -0.34%, VIX 25.4, WTI 75.90 (4-mo low), 10Y 4.84% (-2bp) \u2014 Bearish NQ",
-      "@WatcherGuru (~7:16 PM ET): NYT \u2014 Nvidia CEO Huang admits more affairs with foreign women in closed-door testimony; NVDA ~-1.4% AH after -3.6% close at 52-wk low \u2014 Bearish NQ",
-      "@unusual_whales (~6:41 PM ET): Semafor \u2014 NVDA shipped AMZN billions in GPUs months before power was ready, let it pay a year later to book revenue \u2014 Bearish NQ",
-      "@FirstSquawk (~7:47 PM ET): Kospi opens sharply lower on renewed AI concerns/inflation fears; Taiwan equities -2%+ \u2014 Bearish NQ"
+      "@FirstSquawk (~10:19 PM ET): Wall St futures turn higher, led by +0.8% Nasdaq futures — Bullish NQ",
+      "@FirstSquawk (~10:17 PM ET): Trump and Xi meet in Florida, set to discuss AI safeguards — Mixed NQ",
+      "@FirstSquawk (~10:09 PM ET): Taiwan equities turn positive +1%, Kospi erases 2%+ drop (~9:51 PM) — Bullish NQ",
+      "@FirstSquawk (~9:28 PM ET): DXY bid as sticky core inflation fuels further Fed tightening bets — Bearish NQ",
+      "X News (~8:31 PM ET): Goldman lifts US recession odds to 20% on Warsh Fed hikes; QQQ prints first death cross since Apr 2025 (~10:23 PM) — Bearish NQ"
     ],
-    "trump": "On Huang's return to Nvidia: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover... The board did it. I didn't do it.\" Also claimed \"we solved\" affordability and \"We have Greenland now forever\"; Pentagon plans troops to Guantanamo as Trump pressures Cuba (NBC, no operation ordered).",
-    "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET; VIX expiry Wed AM; NVDA/Huang headlines and Asia AI selloff overnight; Thu Dec 17: ACN BMO, MU and NKE AMC (MU = HBM/semis read)",
+    "trump": "Meeting Xi in Florida with AI safeguards on the agenda (FirstSquawk ~10:17 PM ET); at G20 said Iran is 'on the balls of their ass' and desperate for a deal (~9:53 PM ET); met Japan PM Takaichi on security (~10:06 PM ET)",
+    "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET; Trump-Xi AI headlines overnight; Asia semis close (TSMC/Kospi); oil/Iran headlines with WTI near 4-mo low. Thu Dec 17: ACN BMO, MU and NKE AMC (MU = AI memory read for NQ)",
     "forSite": [],
     "reports": [
       {
         "at": "2026-12-15T12:00:00Z",
         "pulse": "NQ/ES futures rebound modestly on Oracle's strong cloud results easing AI funding fears after Monday's ~1% selloff led by tech and banks.",
-        "bias": "mixed \u2014 Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
+        "bias": "mixed — Oracle bounce offsets lingering AI capex/financing doubts and hawkish Fed path, with PPI the key swing.",
         "items": [
           "Reuters (~5:20 AM ET): Wall St futures rebound as Oracle results ease AI nervousness, Dow/S&P/Nasdaq E-minis +0.3%",
           "unusual_whales/Kobeissi (~6:20-7:30 AM ET): Nvidia offers Amazon up to 1 year, Meta 90 days to pay for tens of billions in AI chips",
@@ -34,13 +34,13 @@
       {
         "at": "2026-12-15T12:35:03Z",
         "pulse": "NQ futures bounce ~+0.7% premarket as Oracle's beat eases AI-demand fears after Monday's tech-led ~1% slide, but Nvidia halting compliant China chip shipments and a fresh Hormuz-area ship strike cap the bid into 8:30 AM PPI.",
-        "bias": "mixed \u2014 ORCL-driven AI relief bounce vs NVDA China halt/AI financing worries, oil/Iran shipping risk and PPI yield risk",
+        "bias": "mixed — ORCL-driven AI relief bounce vs NVDA China halt/AI financing worries, oil/Iran shipping risk and PPI yield risk",
         "items": [
-          "@FirstSquawk (~7:18 AM ET): US futures rebound on strong Oracle results, NQ +0.7%, ES +0.6% \u2014 Bullish NQ",
-          "@unusual_whales (~6:21 AM ET): Nvidia suspends shipments of several export-compliant AI chips to Chinese customers (Reuters); also letting AMZN delay chip payments up to a year (FT) \u2014 Bearish NQ",
-          "@FirstSquawk (~7:25 AM ET): UKMTO \u2014 bulk carrier hit by projectile 17nm NE of Khasab, Oman (Hormuz), crew status unconfirmed \u2014 Bearish NQ",
-          "@FirstSquawk (~7:03 AM ET): AAPL to invest $60B+ in Texas 2025-28, starts Mac mini final assembly in Houston \u2014 Mixed NQ",
-          "@WatcherGuru (~1:43 AM ET): BTC under $44K, $745M crypto liquidations in 24h \u2014 Bearish NQ"
+          "@FirstSquawk (~7:18 AM ET): US futures rebound on strong Oracle results, NQ +0.7%, ES +0.6% — Bullish NQ",
+          "@unusual_whales (~6:21 AM ET): Nvidia suspends shipments of several export-compliant AI chips to Chinese customers (Reuters); also letting AMZN delay chip payments up to a year (FT) — Bearish NQ",
+          "@FirstSquawk (~7:25 AM ET): UKMTO — bulk carrier hit by projectile 17nm NE of Khasab, Oman (Hormuz), crew status unconfirmed — Bearish NQ",
+          "@FirstSquawk (~7:03 AM ET): AAPL to invest $60B+ in Texas 2025-28, starts Mac mini final assembly in Houston — Mixed NQ",
+          "@WatcherGuru (~1:43 AM ET): BTC under $44K, $745M crypto liquidations in 24h — Bearish NQ"
         ],
         "trump": "No new market-moving Trump post overnight; hosted G20 leaders and tech CEOs (Musk, Cook, Altman, Pichai) at a Sunday dinner, Huang absent; admin offering federal land for AI data centers.",
         "watch": "Nov PPI 8:30 AM ET; cash open 9:30 AM; NVDA/semis reaction to China chip halt; ORCL follow-through; oil/Hormuz shipping headlines; MU AMC + ACN BMO + NKE AMC Thu Dec 17",
@@ -49,13 +49,13 @@
       {
         "at": "2026-12-15T14:31:19Z",
         "pulse": "NQ futures hold a premarket bid into the open as Oracle's beat (+6% pre) lifts the AI trade and Mag7 trade mostly green, but a hot core PPI (+0.4% m/m vs +0.2%) lifts rate-hike odds and Nvidia's lenient chip-payment terms keep AI-financing doubts alive.",
-        "bias": "mixed \u2014 ORCL-led AI relief and soft headline PPI vs hot core PPI/hike odds, NVDA financing worries and Iran shipping risk",
+        "bias": "mixed — ORCL-led AI relief and soft headline PPI vs hot core PPI/hike odds, NVDA financing worries and Iran shipping risk",
         "items": [
-          "@DeItaone (~8:31 AM ET): Nov PPI -0.1% m/m but core +0.4% m/m vs +0.2% est; y/y headline 5.7% vs 5.9% est, core 4.9% vs 5.1% (@KobeissiLetter) \u2014 Mixed NQ",
-          "@zerohedge (~8:44 AM ET): rate-hike odds jump as core PPI prints hot on soaring AI costs \u2014 Bearish NQ",
-          "@Briefingcom (~8:16 AM ET): ORCL +6% premarket after FQ2 beat (cloud +80%, OCI +146%, Q3 guide above); NET +7%; Mag7 mostly higher (TSLA +2%, MSFT/META +1%) \u2014 Bullish NQ",
-          "@zerohedge (~9:06 AM ET): Nvidia gives Amazon 364 days to pay for GB300 chips while booking revenue; The Information says NVDA chip-rental plan could cut near-term revenue \u2014 Bearish NQ",
-          "@WatcherGuru (~8:56 AM ET): Goldman raises US recession odds, warns Fed could crash the economy; JPM cuts 2027 SPX target to 7,700 \u2014 Bearish NQ"
+          "@DeItaone (~8:31 AM ET): Nov PPI -0.1% m/m but core +0.4% m/m vs +0.2% est; y/y headline 5.7% vs 5.9% est, core 4.9% vs 5.1% (@KobeissiLetter) — Mixed NQ",
+          "@zerohedge (~8:44 AM ET): rate-hike odds jump as core PPI prints hot on soaring AI costs — Bearish NQ",
+          "@Briefingcom (~8:16 AM ET): ORCL +6% premarket after FQ2 beat (cloud +80%, OCI +146%, Q3 guide above); NET +7%; Mag7 mostly higher (TSLA +2%, MSFT/META +1%) — Bullish NQ",
+          "@zerohedge (~9:06 AM ET): Nvidia gives Amazon 364 days to pay for GB300 chips while booking revenue; The Information says NVDA chip-rental plan could cut near-term revenue — Bearish NQ",
+          "@WatcherGuru (~8:56 AM ET): Goldman raises US recession odds, warns Fed could crash the economy; JPM cuts 2027 SPX target to 7,700 — Bearish NQ"
         ],
         "trump": "No new market-moving Trump post this morning; he is at a G20 multilateral signing ceremony (~8:53 AM ET). Canada's Carney (~8:44 AM ET) says Trump shares his view a trade 'landing zone' is possible but 'we're not going to sign a bad deal.'",
         "watch": "Cash open 9:30 AM ET; ORCL/AI follow-through vs NVDA; yields and Fed hike pricing after hot core PPI; Iran 'blockade-breaking' shipping/oil headlines; ACN BMO + MU AMC + NKE AMC Thu Dec 17",
@@ -64,13 +64,13 @@
       {
         "at": "2026-12-15T14:35:00Z",
         "pulse": "NQ and ES futures hold modest gains into the open on Oracle's strong results easing AI fears after Monday's selloff, though a hot core PPI print keeps Fed hike odds elevated and AI financing doubts alive.",
-        "bias": "mixed \u2014 Oracle-led AI relief and soft headline PPI offset by hot core PPI lifting hike pricing, lingering NVDA payment terms, and residual oil/Iran shipping risks",
+        "bias": "mixed — Oracle-led AI relief and soft headline PPI offset by hot core PPI lifting hike pricing, lingering NVDA payment terms, and residual oil/Iran shipping risks",
         "items": [
-          "@0xProx42 (~9:19 AM ET): Pre-market notes \u2014 Nov PPI headline -0.1% m/m, core +0.4% vs +0.2%; ES +0.7%, NQ +1.0%; ORCL +5.2%, semis bid but hot core keeps hike odds high \u2014 Mixed NQ",
-          "@marcogarax (~9:30 AM ET): US open notes \u2014 futures green but bounce fading post-PPI; NQ +0.6%, ES +0.4%; core PPI double forecast, energy lagging oil lower \u2014 Mixed NQ",
-          "Reuters/Yahoo (~5-6 AM ET): Futures rebound as Oracle results ease AI nervousness, cloud strong with new hyperscaler contracts \u2014 Bullish NQ",
-          "@FPTrading (~9:35 AM ET): Equities rally on open adding $450B market value, ORCL +8%, MU +4.5%, AVGO +3% \u2014 Bullish NQ",
-          "Investopedia (~8 AM ET): Futures rise recovering Monday losses as chip stocks rebound and investors await inflation data; WTI ~$77 \u2014 Mixed NQ"
+          "@0xProx42 (~9:19 AM ET): Pre-market notes — Nov PPI headline -0.1% m/m, core +0.4% vs +0.2%; ES +0.7%, NQ +1.0%; ORCL +5.2%, semis bid but hot core keeps hike odds high — Mixed NQ",
+          "@marcogarax (~9:30 AM ET): US open notes — futures green but bounce fading post-PPI; NQ +0.6%, ES +0.4%; core PPI double forecast, energy lagging oil lower — Mixed NQ",
+          "Reuters/Yahoo (~5-6 AM ET): Futures rebound as Oracle results ease AI nervousness, cloud strong with new hyperscaler contracts — Bullish NQ",
+          "@FPTrading (~9:35 AM ET): Equities rally on open adding $450B market value, ORCL +8%, MU +4.5%, AVGO +3% — Bullish NQ",
+          "Investopedia (~8 AM ET): Futures rise recovering Monday losses as chip stocks rebound and investors await inflation data; WTI ~$77 — Mixed NQ"
         ],
         "trump": "none",
         "watch": "Cash open reaction and ORCL/AI follow-through vs yields after hot core PPI; Fed speakers Bowman and Williams; residual oil/Iran shipping headlines; MU earnings Thursday",
@@ -79,13 +79,13 @@
       {
         "at": "2026-12-15T21:17:00Z",
         "pulse": "US stocks closed lower with Dow -1.6% and S&P -1.3% as hot core PPI and hawkish NY Fed Williams comments on further tightening overpowered Oracle's strong AI-driven cloud results and a drop in oil prices.",
-        "bias": "risk-off \u2014 sticky core inflation and elevated hike odds driving broad selloff despite isolated AI strength in ORCL and softer energy",
+        "bias": "risk-off — sticky core inflation and elevated hike odds driving broad selloff despite isolated AI strength in ORCL and softer energy",
         "items": [
-          "@tradewithnori (~4:16 PM ET): Close recap \u2014 Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; ORCL +9.9%, NVDA -3.6% to new lows; WTI -2.1% ~$76, VIX +3% to 25.4 \u2014 Risk-off",
-          "@BSDofficial1 (~4:16 PM ET): Nasdaq -0.87% to 23,106, Nvidia -3.6% to $119 fresh 2026 low, Brent $83.17, VIX 25.2; core PPI the problem \u2014 Risk-off",
-          "Reuters (~3:50 PM ET): Oracle jumps but US stocks decline as oil weighs \u2014 Mixed",
-          "CNBC (~1:20 PM ET): NY Fed Williams points to more rate hikes, cites AI's impact on economy \u2014 Hawkish",
-          "@golden_cat_31 (~4:17 PM ET): Close summary \u2014 Dow 5-day losing streak, S&P and Nasdaq down, semiconductors soft, oil ~$75.5, Williams hawkish on 2027 tightening \u2014 Risk-off"
+          "@tradewithnori (~4:16 PM ET): Close recap — Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; ORCL +9.9%, NVDA -3.6% to new lows; WTI -2.1% ~$76, VIX +3% to 25.4 — Risk-off",
+          "@BSDofficial1 (~4:16 PM ET): Nasdaq -0.87% to 23,106, Nvidia -3.6% to $119 fresh 2026 low, Brent $83.17, VIX 25.2; core PPI the problem — Risk-off",
+          "Reuters (~3:50 PM ET): Oracle jumps but US stocks decline as oil weighs — Mixed",
+          "CNBC (~1:20 PM ET): NY Fed Williams points to more rate hikes, cites AI's impact on economy — Hawkish",
+          "@golden_cat_31 (~4:17 PM ET): Close summary — Dow 5-day losing streak, S&P and Nasdaq down, semiconductors soft, oil ~$75.5, Williams hawkish on 2027 tightening — Risk-off"
         ],
         "trump": "G20 Miami notes: Trump highlighted potential China Boeing aircraft purchases and oil supply talks amid mixed summit results and no full joint declaration",
         "watch": "Wednesday Nov retail sales at 8:30 AM ET and industrial production for growth signals; AI financing scrutiny and NVDA China shipments; residual oil/Iran headlines",
@@ -94,46 +94,76 @@
       {
         "at": "2026-12-15T21:34:51Z",
         "pulse": "NQ closed red but outperformed (Nasdaq -0.74% to 23,137 vs S&P -1.25%, Dow -1.57% now negative YTD) as hot core PPI, hawkish Fed-hike talk and NVDA -50% from record weighed, offset by ORCL +~10% post-earnings and SOXX +1%.",
-        "bias": "risk-off \u2014 S&P lowest close since April and QQQ death cross with VIX 25.4; NVDA weakness and Fed-hike fears outweigh ORCL/semis bid and softer oil",
+        "bias": "risk-off — S&P lowest close since April and QQQ death cross with VIX 25.4; NVDA weakness and Fed-hike fears outweigh ORCL/semis bid and softer oil",
         "items": [
-          "@FirstSquawk (~4:03 PM ET): NASDAQ -171 pts (-0.74%) to 23,137.51, S&P -87.64 (-1.25%) to 6,896.94, Dow -763 (-1.57%) to 47,736 \u2014 Bearish NQ",
-          "@FirstSquawk (~4:05 PM ET): NVIDIA falls 50% from record high, erasing $2.9T in market value \u2014 Bearish NQ",
-          "@unusual_whales (~3:27 PM ET): NVDA reportedly gave $15.7B vendor financing to ORCL (Semafor); ORCL filing confirms up to $15.7B supplier term loan (~4:16 PM) \u2014 Mixed NQ",
-          "@Tariq_investor (~4:32 PM ET): SOXX +1.02% and ORCL best S&P performer even as 10 of 11 sectors fell, energy led losses \u2014 Mixed NQ",
-          "@XBotsTrading (~4:30 PM ET): QQQ 626.53 (-0.83%), VIX 25.40 (+3.2%); WTI $75.94 (-2.1%), Brent $83.12 (-1.9%) per @tereasienn \u2014 Bearish NQ"
+          "@FirstSquawk (~4:03 PM ET): NASDAQ -171 pts (-0.74%) to 23,137.51, S&P -87.64 (-1.25%) to 6,896.94, Dow -763 (-1.57%) to 47,736 — Bearish NQ",
+          "@FirstSquawk (~4:05 PM ET): NVIDIA falls 50% from record high, erasing $2.9T in market value — Bearish NQ",
+          "@unusual_whales (~3:27 PM ET): NVDA reportedly gave $15.7B vendor financing to ORCL (Semafor); ORCL filing confirms up to $15.7B supplier term loan (~4:16 PM) — Mixed NQ",
+          "@Tariq_investor (~4:32 PM ET): SOXX +1.02% and ORCL best S&P performer even as 10 of 11 sectors fell, energy led losses — Mixed NQ",
+          "@XBotsTrading (~4:30 PM ET): QQQ 626.53 (-0.83%), VIX 25.40 (+3.2%); WTI $75.94 (-2.1%), Brent $83.12 (-1.9%) per @tereasienn — Bearish NQ"
         ],
-        "trump": "4:06 PM ET G20 Doral press conference (@WhiteHouse): said Erdogan would likely close Turkey's border with Iran if asked; working with Xi on China refining US crude; Vietnam/India trade deals touted \u2014 no new tariff or Fed shots",
+        "trump": "4:06 PM ET G20 Doral press conference (@WhiteHouse): said Erdogan would likely close Turkey's border with Iran if asked; working with Xi on China refining US crude; Vietnam/India trade deals touted — no new tariff or Fed shots",
         "watch": "AH: HEI, NDSN reports; Wed Dec 16 VIX expiration; Iran/Hormuz and oil headlines overnight; Thu Dec 17 ACN BMO, MU + NKE AMC (key AI memory read for semis); Fed-hike pricing after Williams' hawkish remarks",
         "forSite": []
       },
       {
         "at": "2026-12-16T01:09:42Z",
         "pulse": "NQ and ES closed lower Tuesday with Nasdaq -0.87% and S&P -1.30% as hot core PPI (+0.4% vs +0.2%) revived Fed hike fears, wiping 2026 gains for Dow and Nasdaq amid AI/NVDA weakness despite ORCL's strong earnings.",
-        "bias": "risk-off \u2014 broad selloff with all sectors red, VIX ~25.4, S&P lowest close since April and NVDA at 52-week lows outweigh isolated ORCL/software strength and softer oil near 4-month lows",
+        "bias": "risk-off — broad selloff with all sectors red, VIX ~25.4, S&P lowest close since April and NVDA at 52-week lows outweigh isolated ORCL/software strength and softer oil near 4-month lows",
         "items": [
-          "@wallencepang (~8:07 PM ET): US market falls \u2014 Dow -1.62% to 47,713, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; hot core PPI and AI worries erase 2026 gains \u2014 Bearish NQ",
-          "@BottomPhishing (~8:07 PM ET): S&P/Dow/Nasdaq red YTD after hot core PPI; all 11 sectors lower, oil under $76 to 4-mo low, yields slip but inflation/Fed drive \u2014 Bearish NQ",
-          "@aiinvestor2 (~8:06 PM ET): Evening outlook \u2014 SPY 688.57 lowest since April, QQQ 626.53, NVDA -3.6% to 119; VIX 25.40, WTI 75.90; retail sales Wed \u2014 Bearish NQ",
-          "@satish_sub (~8:04 PM ET): SPX 6893 lowest since April on hot PPI and Williams hawkish; ORCL +9.9% but NVDA -3.6% 52wk low; 6900 pivot \u2014 Bearish NQ",
-          "@FutsCompanion (~8:09 PM ET): EOD \u2014 Dow -1.62%, S&P -1.30%, Nasdaq -0.87%; broad selling, tomorrow retail sales 8:30am and flash PMIs \u2014 Bearish NQ"
+          "@wallencepang (~8:07 PM ET): US market falls — Dow -1.62% to 47,713, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; hot core PPI and AI worries erase 2026 gains — Bearish NQ",
+          "@BottomPhishing (~8:07 PM ET): S&P/Dow/Nasdaq red YTD after hot core PPI; all 11 sectors lower, oil under $76 to 4-mo low, yields slip but inflation/Fed drive — Bearish NQ",
+          "@aiinvestor2 (~8:06 PM ET): Evening outlook — SPY 688.57 lowest since April, QQQ 626.53, NVDA -3.6% to 119; VIX 25.40, WTI 75.90; retail sales Wed — Bearish NQ",
+          "@satish_sub (~8:04 PM ET): SPX 6893 lowest since April on hot PPI and Williams hawkish; ORCL +9.9% but NVDA -3.6% 52wk low; 6900 pivot — Bearish NQ",
+          "@FutsCompanion (~8:09 PM ET): EOD — Dow -1.62%, S&P -1.30%, Nasdaq -0.87%; broad selling, tomorrow retail sales 8:30am and flash PMIs — Bearish NQ"
         ],
-        "trump": "Trump hosts Xi for dinner tonight (AI guardrails, tariff truce); called Huang 'a genius with a chip' amid NVDA weakness \u2014 no major new market shots",
+        "trump": "Trump hosts Xi for dinner tonight (AI guardrails, tariff truce); called Huang 'a genius with a chip' amid NVDA weakness — no major new market shots",
         "watch": "Wed Dec 16: Nov retail sales and core at 8:30 AM ET, industrial production 9:15, flash PMIs 9:45; VIX expiration; residual oil/Iran/Hormuz headlines; MU earnings Thu AMC as AI memory read",
         "forSite": []
       },
       {
         "at": "2026-12-16T01:26:56Z",
         "pulse": "NQ flat-to-soft overnight (~25,977) after cash Nasdaq -0.87% erased its 2026 gains on hot core PPI and hawkish Williams; after-hours NVDA -1.4% on fresh NYT Huang headlines adds pressure, offset only by lower yields (10Y 4.84%) and WTI at a 4-month low.",
-        "bias": "risk-off \u2014 sticky core PPI + hike talk and NVDA governance overhang keep tech heavy into Wednesday; softer oil/yields the only cushion",
+        "bias": "risk-off — sticky core PPI + hike talk and NVDA governance overhang keep tech heavy into Wednesday; softer oil/yields the only cushion",
         "items": [
-          "@unusual_whales (~4:45 PM ET): Nasdaq closed 23,106.43, now negative for 2026 (was +19% in Oct); Dow -786 pts (-1.6%) also red YTD \u2014 Bearish NQ",
-          "@aiinvestor2 (~8:06 PM ET): Close recap \u2014 core PPI +0.4% vs +0.2% est, QQQ -0.83% lost 630; AH QQQ -0.34%, VIX 25.4, WTI 75.90 (4-mo low), 10Y 4.84% (-2bp) \u2014 Bearish NQ",
-          "@WatcherGuru (~7:16 PM ET): NYT \u2014 Nvidia CEO Huang admits more affairs with foreign women in closed-door testimony; NVDA ~-1.4% AH after -3.6% close at 52-wk low \u2014 Bearish NQ",
-          "@unusual_whales (~6:41 PM ET): Semafor \u2014 NVDA shipped AMZN billions in GPUs months before power was ready, let it pay a year later to book revenue \u2014 Bearish NQ",
-          "@FirstSquawk (~7:47 PM ET): Kospi opens sharply lower on renewed AI concerns/inflation fears; Taiwan equities -2%+ \u2014 Bearish NQ"
+          "@unusual_whales (~4:45 PM ET): Nasdaq closed 23,106.43, now negative for 2026 (was +19% in Oct); Dow -786 pts (-1.6%) also red YTD — Bearish NQ",
+          "@aiinvestor2 (~8:06 PM ET): Close recap — core PPI +0.4% vs +0.2% est, QQQ -0.83% lost 630; AH QQQ -0.34%, VIX 25.4, WTI 75.90 (4-mo low), 10Y 4.84% (-2bp) — Bearish NQ",
+          "@WatcherGuru (~7:16 PM ET): NYT — Nvidia CEO Huang admits more affairs with foreign women in closed-door testimony; NVDA ~-1.4% AH after -3.6% close at 52-wk low — Bearish NQ",
+          "@unusual_whales (~6:41 PM ET): Semafor — NVDA shipped AMZN billions in GPUs months before power was ready, let it pay a year later to book revenue — Bearish NQ",
+          "@FirstSquawk (~7:47 PM ET): Kospi opens sharply lower on renewed AI concerns/inflation fears; Taiwan equities -2%+ — Bearish NQ"
         ],
         "trump": "On Huang's return to Nvidia: \"I watched Lehman take down a stock market. I don't want to be Herbert Hoover... The board did it. I didn't do it.\" Also claimed \"we solved\" affordability and \"We have Greenland now forever\"; Pentagon plans troops to Guantanamo as Trump pressures Cuba (NBC, no operation ordered).",
         "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET; VIX expiry Wed AM; NVDA/Huang headlines and Asia AI selloff overnight; Thu Dec 17: ACN BMO, MU and NKE AMC (MU = HBM/semis read)",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T03:05:00Z",
+        "pulse": "US equities closed lower on Dec 15 with S&P 500 -1.30% to 6,893 and Nasdaq -0.87% to 23,106 as hot core PPI and hawkish Fed signals on 2027 hikes outweighed Oracle's strong AI results, while oil fell to a four-month low near $76 on demand fears.",
+        "bias": "risk-off — sticky core inflation and elevated hike odds plus AI financing/NVDA weakness drive broad selling despite ORCL strength and softer energy prices",
+        "items": [
+          "Markets Today (~10:00 PM ET): Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; all sectors red, NVDA -3.6% to lows",
+          "Reuters/Straits Times (~4:20 PM ET): Stocks fall as energy drops with oil -2% to 4-mo low, Oracle gains fail to lift tech",
+          "CHOSUNBIZ (~4:22 PM ET): Inflation and AI investment fears weigh; Fed hike odds for Jan ~83%",
+          "STL News (~2:30 PM ET): NY Fed Williams sees more tightening in 2027; oil remains weak",
+          "JPM/Jefferies (~recent): Cut 2027 SPX targets to 7,700/8,200 on tighter conditions and AI uncertainty"
+        ],
+        "trump": "none",
+        "watch": "Wednesday Dec 16: November retail sales at 8:30 AM ET; Asia AI/semis reaction overnight; residual oil/Iran headlines; Thursday Micron earnings for AI memory read",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T03:33:59Z",
+        "pulse": "NQ futures flipped green overnight (+0.8% per FirstSquawk ~10:19 PM ET) as Asia trimmed early AI/inflation losses and Trump-Xi AI talks hit the tape, offset by a firmer dollar on sticky core inflation/Fed hike bets and a QQQ death cross.",
+        "bias": "mixed — overnight NQ bounce and Taiwan/Kospi recovery after Monday's -0.87% Nasdaq close vs hawkish Fed (Jan hike odds high), stronger DXY, GS recession odds 20% and retail sales risk at 8:30 AM",
+        "items": [
+          "@FirstSquawk (~10:19 PM ET): Wall St futures turn higher, led by +0.8% Nasdaq futures — Bullish NQ",
+          "@FirstSquawk (~10:17 PM ET): Trump and Xi meet in Florida, set to discuss AI safeguards — Mixed NQ",
+          "@FirstSquawk (~10:09 PM ET): Taiwan equities turn positive +1%, Kospi erases 2%+ drop (~9:51 PM) — Bullish NQ",
+          "@FirstSquawk (~9:28 PM ET): DXY bid as sticky core inflation fuels further Fed tightening bets — Bearish NQ",
+          "X News (~8:31 PM ET): Goldman lifts US recession odds to 20% on Warsh Fed hikes; QQQ prints first death cross since Apr 2025 (~10:23 PM) — Bearish NQ"
+        ],
+        "trump": "Meeting Xi in Florida with AI safeguards on the agenda (FirstSquawk ~10:17 PM ET); at G20 said Iran is 'on the balls of their ass' and desperate for a deal (~9:53 PM ET); met Japan PM Takaichi on security (~10:06 PM ET)",
+        "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET; Trump-Xi AI headlines overnight; Asia semis close (TSMC/Kospi); oil/Iran headlines with WTI near 4-mo low. Thu Dec 17: ACN BMO, MU and NKE AMC (MU = AI memory read for NQ)",
         "forSite": []
       }
     ]
