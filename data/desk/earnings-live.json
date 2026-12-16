@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "at": "2026-12-16T14:36:39Z",
+  "at": "2026-12-16T21:34:42Z",
   "items": [
     {
       "ticker": "ORCL",
@@ -18,7 +18,7 @@
       "date": "2026-12-16",
       "when": "BMO",
       "status": "reported",
-      "reaction": "~+15% at open",
+      "reaction": "+20.9% close Dec 16",
       "sentiment": "Bullish",
       "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
     },
@@ -27,7 +27,10 @@
       "company": "Lennar (LEN)",
       "date": "2026-12-16",
       "when": "AMC",
-      "status": "upcoming"
+      "status": "reported",
+      "reaction": "AH move pending at report time",
+      "sentiment": "Mixed",
+      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06); Q1 deliveries guide 15,500 vs 17,182 est, new orders 16,000 vs 18,585 — big miss, housing read; low NQ weight."
     },
     {
       "ticker": "ACN",
@@ -43,7 +46,7 @@
       "date": "2026-12-17",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Fiscal Q1 2027 results Dec 17 after close; key AI memory/HBM read for semis."
+      "why": "Fiscal Q1 2027 results Thu Dec 17 after close (call 4:30 PM ET); est ~$61.8B rev / ~$38.3 EPS per X previews; options imply ~±9.3%. Stock +7.9% Dec 16 on $8.5B Apple memory deal."
     },
     {
       "ticker": "NKE",
@@ -51,7 +54,23 @@
       "date": "2026-12-17",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Fiscal Q2 2027 results Thu Dec 17 after close; consumer/tariff read."
+      "why": "Fiscal Q2 2027 results Thu Dec 17 after close (call 5:00 PM ET); est ~$11.1B rev / $0.37 EPS per X previews; consumer/tariff read."
+    },
+    {
+      "ticker": "GIS",
+      "company": "General Mills (GIS)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Fiscal Q2 results Thu Dec 17 before the open; consumer staples read, low NQ weight."
+    },
+    {
+      "ticker": "KMX",
+      "company": "CarMax (KMX)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Q3 results Thu Dec 17 before the open; auto/consumer credit read, options imply ~±12%."
     }
   ]
 }

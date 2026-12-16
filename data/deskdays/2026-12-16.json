@@ -2,18 +2,18 @@
   "date": "2026-12-16",
   "grok": {
     "date": "2026-12-16",
-    "at": "2026-12-16T14:36:39Z",
-    "pulse": "NQ opened firmly bid (Nasdaq +1.0%, QQQ ~+1.4%) on a chip/memory rip led by MU-AAPL's $8.5B US memory deal and JBL's AI beat, offset by Bowman's hawkish 'inflation too high' tone and Iran ordering its military to break the US Hormuz blockade.",
-    "bias": "risk-on — semis (SMH ~+5%) and AI earnings lift NQ off Tuesday's YTD-erasing low, but hawkish Fed talk and Hormuz escalation cap upside; watch for a fade into 10 AM",
+    "at": "2026-12-16T21:34:42Z",
+    "pulse": "NQ closed at the highs of a big rebound day (Nasdaq Comp +1.48% to 23,448.50, NDX ~+2%, S&P +1.17% to 6,974, best day since Thanksgiving) on a SOX +6% chip rip (AMD +9%, MU +7.9% on the $8.5B Apple memory deal, ARM +9%) plus Trump's China chip-cooperation remarks; offsets are 10Y ~4.90%, a strong dollar, Fed hike chatter and oil +3% (Brent ~$86.5) on a crude draw and Mideast tanker attacks. VIX 23.77 (-6.4%).",
+    "bias": "risk-on — semis led a broad trend-up close with VIX back under 24, but yields ~4.90%, oil +3% and Micron AMC Thursday (implied ~±9%) cap follow-through; watch whether the chip bounce holds overnight",
     "items": [
-      "@FirstSquawk (~9:23 AM ET): Micron and Apple expand partnership for US-made LPDDR5X memory, ~$8.5B direct financing — Bullish NQ",
-      "@DeItaone (~9:25 AM ET): Fed's Bowman: inflation too high, supported last week's hike, wants to see how conditions react before the next move; flags data-center buildout risks — Mixed NQ",
-      "@FirstSquawk (~9:32 AM ET): Nasdaq +1.04% at 23,345.83, S&P +0.52% at 6,929.34, Dow -0.17% after the open — Bullish NQ",
-      "X News (~9:33 AM ET): JBL Q1 rev $12.5B (+51%) vs $11B est, core EPS $4.96 vs $4.05, FY rev guide raised to $50.4B; stock ~+15% at the open — Bullish NQ",
-      "X News (~9:12 AM ET): Iran's SNSC says the military has orders to break the US naval blockade in Hormuz, reported missile launches; SPR at a record low — Bearish NQ"
+      "@FirstSquawk (~4:04 PM ET): Close — Nasdaq +1.68% to 23,494.66 prelim (AP final +1.48% to 23,448.50), S&P +1.21% 6,977 prelim, Dow +253; NDX ~+2%, biggest gain in ~3 weeks on renewed AI optimism — Bullish NQ",
+      "@MarketVerdictAI (~4:22 PM ET): Philly Semis (SOX) +5.99%, biggest gain in 3+ weeks; AMD +9%, ARM +9%, MU +7.9% (Apple $8.5B memory deal), QCOM +6% — Bullish NQ",
+      "@FirstSquawk (~4:11 PM ET): Trump says US willing to cooperate with China on non-elite chips, discussed AI guardrails and North Korea with Xi — Bullish NQ",
+      "Reuters via @PopescuCo (~4:23 PM ET): Oil settles ~3% higher on surprise 2.1M bbl US crude draw and Middle East tanker attacks; Brent ~$86.5 — Bearish NQ",
+      "@LiveSquawk (~4:32 PM ET): $LEN Q4 miss — Rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41, Q1 deliveries guide 15.5K vs 17.2K est; housing weak with 10Y ~4.90% — Mixed NQ"
     ],
-    "trump": "No market-moving Trump posts this morning; he vowed Turkey will 'quickly receive' its first F-35s (via @zerohedge 9:30 AM ET), and the Supreme Court will hear his appeal of the $83M Carroll verdict.",
-    "watch": "9:45 AM ET PMI / industrial production; whether semis (MU, AMD, NVDA) hold into 10 AM; LEN earnings AMC today; Thu Dec 17: ACN BMO, MU and NKE AMC; Hormuz/Iran headlines and further Fed speakers.",
+    "trump": "Trump said the US is willing to cooperate with China on 'non-elite' chips and discussed AI guardrails with Xi (FirstSquawk ~4:11 PM ET); earlier at his summit news conference (~1:46 PM ET) he defended pushing for Nvidia CEO Jensen Huang's reinstatement. Supportive for the chip bounce.",
+    "watch": "Overnight: BoJ decision (expected hike, most in 37 yrs), Hormuz/Iran tanker headlines, oil. Thu 12/17: ACN, GIS, KMX BMO; jobless claims 8:30 AM ET; ECB presser 8:45 AM ET; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9.3%) and NKE AMC (call 5:00 PM ET). Fri 12/18: triple witching.",
     "forSite": [],
     "reports": [
       {
@@ -74,6 +74,36 @@
         ],
         "trump": "No market-moving Trump posts this morning; he vowed Turkey will 'quickly receive' its first F-35s (via @zerohedge 9:30 AM ET), and the Supreme Court will hear his appeal of the $83M Carroll verdict.",
         "watch": "9:45 AM ET PMI / industrial production; whether semis (MU, AMD, NVDA) hold into 10 AM; LEN earnings AMC today; Thu Dec 17: ACN BMO, MU and NKE AMC; Hormuz/Iran headlines and further Fed speakers.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T21:17:37Z",
+        "pulse": "Nasdaq and S&P closed sharply higher Wednesday with chips/AI leading a rebound after Trump-Xi chip cooperation comments and Micron's $8.5B Apple deal, offset by hawkish Fed signals and oil rising on Iran tensions.",
+        "bias": "risk-on — strong semis bounce (Nasdaq ~+1.5%) lifts indices off Tuesday's lows, but rising yields (~4.90%), oil (+3.7%), and Fed hike expectations keep the tone mixed",
+        "items": [
+          "@Tickeron (~3:40 PM ET): Nasdaq +1.79% to 23,519, S&P +1.41% on chip rally after China-Trump chip cooperation mention; VIX -8.3%, WTI ~$78.91 +3.7%",
+          "@tradewithnori (~4:16 PM ET): Close: Nasdaq Comp +1.48% to 23,448.50, S&P +1.17% to 6,974; retail sales flat, tech/XLK +3%, JBL +21%, MU +8% on Apple deal",
+          "@NodeWire (~4:15 PM ET): US stocks rally as tech lifts S&P >1% and Nasdaq 100 ~2% on renewed AI optimism amid yield and dollar rise",
+          "X news / Reuters (~close): Micron surges on $8.5B Apple US memory chip agreement; semis lead tech higher while Williams calls AI a persistent inflation driver",
+          "@firesidealpha (~4:17 PM ET): Trump says US willing to cooperate with China on non-elite chips and discussed Nvidia CEO Jensen Huang controversy with Xi"
+        ],
+        "trump": "Trump indicated willingness to cooperate with China on non-elite chips and discussed Jensen Huang issues with Xi at G20, helping fuel the chip rebound; no other major market posts noted.",
+        "watch": "Thursday: Micron earnings (key for AI memory), Commerce Sec Lutnick testimony on export controls, jobless claims, Philly Fed, housing; watch if chip bounce holds vs yields/oil/Iran headlines and any Fed follow-up.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T21:34:42Z",
+        "pulse": "NQ closed at the highs of a big rebound day (Nasdaq Comp +1.48% to 23,448.50, NDX ~+2%, S&P +1.17% to 6,974, best day since Thanksgiving) on a SOX +6% chip rip (AMD +9%, MU +7.9% on the $8.5B Apple memory deal, ARM +9%) plus Trump's China chip-cooperation remarks; offsets are 10Y ~4.90%, a strong dollar, Fed hike chatter and oil +3% (Brent ~$86.5) on a crude draw and Mideast tanker attacks. VIX 23.77 (-6.4%).",
+        "bias": "risk-on — semis led a broad trend-up close with VIX back under 24, but yields ~4.90%, oil +3% and Micron AMC Thursday (implied ~±9%) cap follow-through; watch whether the chip bounce holds overnight",
+        "items": [
+          "@FirstSquawk (~4:04 PM ET): Close — Nasdaq +1.68% to 23,494.66 prelim (AP final +1.48% to 23,448.50), S&P +1.21% 6,977 prelim, Dow +253; NDX ~+2%, biggest gain in ~3 weeks on renewed AI optimism — Bullish NQ",
+          "@MarketVerdictAI (~4:22 PM ET): Philly Semis (SOX) +5.99%, biggest gain in 3+ weeks; AMD +9%, ARM +9%, MU +7.9% (Apple $8.5B memory deal), QCOM +6% — Bullish NQ",
+          "@FirstSquawk (~4:11 PM ET): Trump says US willing to cooperate with China on non-elite chips, discussed AI guardrails and North Korea with Xi — Bullish NQ",
+          "Reuters via @PopescuCo (~4:23 PM ET): Oil settles ~3% higher on surprise 2.1M bbl US crude draw and Middle East tanker attacks; Brent ~$86.5 — Bearish NQ",
+          "@LiveSquawk (~4:32 PM ET): $LEN Q4 miss — Rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41, Q1 deliveries guide 15.5K vs 17.2K est; housing weak with 10Y ~4.90% — Mixed NQ"
+        ],
+        "trump": "Trump said the US is willing to cooperate with China on 'non-elite' chips and discussed AI guardrails with Xi (FirstSquawk ~4:11 PM ET); earlier at his summit news conference (~1:46 PM ET) he defended pushing for Nvidia CEO Jensen Huang's reinstatement. Supportive for the chip bounce.",
+        "watch": "Overnight: BoJ decision (expected hike, most in 37 yrs), Hormuz/Iran tanker headlines, oil. Thu 12/17: ACN, GIS, KMX BMO; jobless claims 8:30 AM ET; ECB presser 8:45 AM ET; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9.3%) and NKE AMC (call 5:00 PM ET). Fri 12/18: triple witching.",
         "forSite": []
       }
     ]
