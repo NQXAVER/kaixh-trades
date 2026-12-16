@@ -1,15 +1,7 @@
 {
   "date": "2026-12-16",
-  "at": "2026-12-16T12:27:15Z",
+  "at": "2026-12-16T14:36:39Z",
   "items": [
-    {
-      "ticker": "JBL",
-      "company": "Jabil (JBL)",
-      "date": "2026-12-16",
-      "when": "BMO",
-      "status": "upcoming",
-      "why": "AI data-center hardware/EMS bellwether; FQ1 report before the open"
-    },
     {
       "ticker": "ORCL",
       "company": "Oracle (ORCL)",
@@ -19,6 +11,23 @@
       "reaction": "+4% AH, faded; +9.9% close Dec 15",
       "sentiment": "Bullish",
       "why": "FQ2 rev $22.1B (+38%) vs $21.3B est, adj EPS $2.04 vs $1.89; OCI +146% to $10B, cloud +80% to $14.3B; Q3 guide above consensus, FY27 outlook kept; several PT cuts (Baird $150, Piper $175) despite beat"
+    },
+    {
+      "ticker": "JBL",
+      "company": "Jabil (JBL)",
+      "date": "2026-12-16",
+      "when": "BMO",
+      "status": "reported",
+      "reaction": "~+15% at open",
+      "sentiment": "Bullish",
+      "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
+    },
+    {
+      "ticker": "LEN",
+      "company": "Lennar (LEN)",
+      "date": "2026-12-16",
+      "when": "AMC",
+      "status": "upcoming"
     },
     {
       "ticker": "ACN",

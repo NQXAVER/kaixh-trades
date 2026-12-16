@@ -2,18 +2,18 @@
   "date": "2026-12-16",
   "grok": {
     "date": "2026-12-16",
-    "at": "2026-12-16T12:27:15Z",
-    "pulse": "NQ futures ~+1% bouncing off ~25,811 overnight low toward 26,000 on an AI/semis relief rally (NVDA, AMD, AVGO up premarket) after Tuesday's PPI-driven selloff; 8:30 AM retail sales and hawkish-Fed/yield risk cap the bounce.",
-    "bias": "mixed — AI/chip-led relief bounce (~+500 pts off lows) vs hawkish Fed hike pricing, DXY near 52-wk high and a data test at 8:30 AM that could resume Tuesday's selloff",
+    "at": "2026-12-16T14:36:39Z",
+    "pulse": "NQ opened firmly bid (Nasdaq +1.0%, QQQ ~+1.4%) on a chip/memory rip led by MU-AAPL's $8.5B US memory deal and JBL's AI beat, offset by Bowman's hawkish 'inflation too high' tone and Iran ordering its military to break the US Hormuz blockade.",
+    "bias": "risk-on — semis (SMH ~+5%) and AI earnings lift NQ off Tuesday's YTD-erasing low, but hawkish Fed talk and Hormuz escalation cap upside; watch for a fade into 10 AM",
     "items": [
-      "Reuters/X news (~4:10 AM ET): NQ futures climbed 500+ pts from ~25,811 overnight low to ~26,000; 26,280 flagged as resistance — Bullish NQ",
-      "@sports_lamb (~6:58 AM ET): premarket NQ +1% as AI names bounce after 2 down days: AMD +2.9%, AVGO +2%, NVDA +1.5%, META +1.4% — Bullish NQ",
-      "@FirstSquawk (~7:24 AM ET): Sen. Tillis says notion Huang is irreplaceable is a problem for NVDA; slams Lutnick over export-control policy, wants details tomorrow — Bearish NQ (NVDA headline risk)",
-      "Iran navy via X news (~7:10 AM ET): oil tanker hit a mine and caught fire in Strait of Hormuz — Mixed NQ (CL upside risk off 4-mo lows)",
-      "@FirstSquawk (~7:08 AM ET): four states sue OpenAI, Anthropic and Google to halt AI training — Bearish NQ (AI regulatory risk)"
+      "@FirstSquawk (~9:23 AM ET): Micron and Apple expand partnership for US-made LPDDR5X memory, ~$8.5B direct financing — Bullish NQ",
+      "@DeItaone (~9:25 AM ET): Fed's Bowman: inflation too high, supported last week's hike, wants to see how conditions react before the next move; flags data-center buildout risks — Mixed NQ",
+      "@FirstSquawk (~9:32 AM ET): Nasdaq +1.04% at 23,345.83, S&P +0.52% at 6,929.34, Dow -0.17% after the open — Bullish NQ",
+      "X News (~9:33 AM ET): JBL Q1 rev $12.5B (+51%) vs $11B est, core EPS $4.96 vs $4.05, FY rev guide raised to $50.4B; stock ~+15% at the open — Bullish NQ",
+      "X News (~9:12 AM ET): Iran's SNSC says the military has orders to break the US naval blockade in Hormuz, reported missile launches; SPR at a record low — Bearish NQ"
     ],
-    "trump": "No new market posts overnight; at the G20 close in Doral (Dec 15) he said the US could simply terminate trade with deficit countries like Switzerland rather than tariff them — trade-war tail risk.",
-    "watch": "8:30 AM ET Nov retail sales (consensus ~flat; hot print = hawkish); 9:45 AM flash PMIs; Fed's Bowman, industrial production; JBL BMO today, LEN AMC; Tillis/Lutnick NVDA export-control fallout; Hormuz tanker/oil headlines; Thu: ACN BMO, MU/NKE AMC",
+    "trump": "No market-moving Trump posts this morning; he vowed Turkey will 'quickly receive' its first F-35s (via @zerohedge 9:30 AM ET), and the Supreme Court will hear his appeal of the $83M Carroll verdict.",
+    "watch": "9:45 AM ET PMI / industrial production; whether semis (MU, AMD, NVDA) hold into 10 AM; LEN earnings AMC today; Thu Dec 17: ACN BMO, MU and NKE AMC; Hormuz/Iran headlines and further Fed speakers.",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +44,36 @@
         ],
         "trump": "No new market posts overnight; at the G20 close in Doral (Dec 15) he said the US could simply terminate trade with deficit countries like Switzerland rather than tariff them — trade-war tail risk.",
         "watch": "8:30 AM ET Nov retail sales (consensus ~flat; hot print = hawkish); 9:45 AM flash PMIs; Fed's Bowman, industrial production; JBL BMO today, LEN AMC; Tillis/Lutnick NVDA export-control fallout; Hormuz tanker/oil headlines; Thu: ACN BMO, MU/NKE AMC",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T14:26:00Z",
+        "pulse": "NQ and ES futures modestly higher Wednesday morning on an AI/semiconductor rebound after Tuesday's selloff erased YTD gains on hot PPI and hawkish Fed expectations, while oil edges up from four-month lows amid Iran tensions but remains capped by surplus fears.",
+        "bias": "mixed — AI/chip-led futures bounce versus elevated January hike odds (~80%) and sticky inflation after PPI",
+        "items": [
+          "@TradingTit18796 (~9:25 AM ET): Nov retail sales flat at 0.0% m/m (as expected), core ex-autos/gas +0.7%; futures firm pre-open on AI/chip bounce",
+          "@BubbleAnalytics (~9:25 AM ET): Premarket mixed with Nasdaq 100 futures +0.26%, S&P -0.11%, WTI crude +2.13%, VIX -4%",
+          "@Ramos_Btc (~9:24 AM ET): Fed's Bowman flags data-center expansion regulatory/financing risks and AI cyber threats while expecting AI adoption to boost productivity and ease inflation",
+          "Reuters (~7:00 AM ET): S&P and Nasdaq futures gain as AI trade picks up ahead of economic data; chips like NVDA, INTC, MU rebound",
+          "@warrenwhite123 (~9:25 AM ET): Dow and Nasdaq closed Tuesday below where they began 2026, erasing the year's gains amid worries over AI and inflation"
+        ],
+        "trump": "At G20 close in Doral, Trump said US and China would discuss AI guardrails, believed Putin wants a deal; no major fresh market posts this morning.",
+        "watch": "Open reaction to retail sales and industrial production data; whether AI/semis bounce holds against yields and high Jan Fed hike pricing; residual Hormuz/Iran oil headlines and any Fed speaker commentary.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-16T14:36:39Z",
+        "pulse": "NQ opened firmly bid (Nasdaq +1.0%, QQQ ~+1.4%) on a chip/memory rip led by MU-AAPL's $8.5B US memory deal and JBL's AI beat, offset by Bowman's hawkish 'inflation too high' tone and Iran ordering its military to break the US Hormuz blockade.",
+        "bias": "risk-on — semis (SMH ~+5%) and AI earnings lift NQ off Tuesday's YTD-erasing low, but hawkish Fed talk and Hormuz escalation cap upside; watch for a fade into 10 AM",
+        "items": [
+          "@FirstSquawk (~9:23 AM ET): Micron and Apple expand partnership for US-made LPDDR5X memory, ~$8.5B direct financing — Bullish NQ",
+          "@DeItaone (~9:25 AM ET): Fed's Bowman: inflation too high, supported last week's hike, wants to see how conditions react before the next move; flags data-center buildout risks — Mixed NQ",
+          "@FirstSquawk (~9:32 AM ET): Nasdaq +1.04% at 23,345.83, S&P +0.52% at 6,929.34, Dow -0.17% after the open — Bullish NQ",
+          "X News (~9:33 AM ET): JBL Q1 rev $12.5B (+51%) vs $11B est, core EPS $4.96 vs $4.05, FY rev guide raised to $50.4B; stock ~+15% at the open — Bullish NQ",
+          "X News (~9:12 AM ET): Iran's SNSC says the military has orders to break the US naval blockade in Hormuz, reported missile launches; SPR at a record low — Bearish NQ"
+        ],
+        "trump": "No market-moving Trump posts this morning; he vowed Turkey will 'quickly receive' its first F-35s (via @zerohedge 9:30 AM ET), and the Supreme Court will hear his appeal of the $83M Carroll verdict.",
+        "watch": "9:45 AM ET PMI / industrial production; whether semis (MU, AMD, NVDA) hold into 10 AM; LEN earnings AMC today; Thu Dec 17: ACN BMO, MU and NKE AMC; Hormuz/Iran headlines and further Fed speakers.",
         "forSite": []
       }
     ]
