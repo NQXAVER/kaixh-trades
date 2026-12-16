@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "grok": {
-    "at": "2026-12-15T03:04:00Z",
-    "pulse": "Wall Street closed lower Monday with Nasdaq -1.18% and S&P -1.15% on AI financing worries and Fed hike expectations, as oil holds near 4-month lows amid Iran/Hormuz risks while Asia opens soft on chip weakness.",
-    "bias": "risk-off — AI capex funding doubts and ~80% Jan Fed hike odds drove the US selloff, with Asia following on semis and oil capped by surplus fears despite Hormuz incidents",
+    "at": "2026-12-16T03:05:00Z",
+    "pulse": "US equities closed lower on Dec 15 with S&P 500 -1.30% to 6,893 and Nasdaq -0.87% to 23,106 as hot core PPI and hawkish Fed signals on 2027 hikes outweighed Oracle's strong AI results, while oil fell to a four-month low near $76 on demand fears.",
+    "bias": "risk-off \u2014 sticky core inflation and elevated hike odds plus AI financing/NVDA weakness drive broad selling despite ORCL strength and softer energy prices",
     "items": [
-      "Reuters (~4:00 PM ET): S&P 500 -1.15% to 6,984.58, Nasdaq -1.18% to 23,308.75, NVDA -3.1% as AI spending concerns persist",
-      "@iVyasa (~10:01 PM ET): Dow -1.01%, Nasdaq -1.18% erased early gains on AI capex worries; Brent ~$85.46 on Mideast alerts",
-      "OI Lens / market notes (~10:00 PM ET): Asia soft (KOSPI -3%, HSI -1.3%); Brent $84.66 near 4-mo lows; Oracle mixed AH on data-center spend",
-      "@Sams2k3 (~9:56 PM ET): Semis sold off hard (SOXX -3%+), NVDA near 50% off highs; Brent +1.7% to $84.47, VIX to 24.61",
-      "Various (~9:50 PM ET): US-India trade deal at G20 with 17% tariff; Trump defends tariffs vs Xi"
+      "Markets Today (~10:00 PM ET): Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; all sectors red, NVDA -3.6% to lows",
+      "Reuters/Straits Times (~4:20 PM ET): Stocks fall as energy drops with oil -2% to 4-mo low, Oracle gains fail to lift tech",
+      "CHOSUNBIZ (~4:22 PM ET): Inflation and AI investment fears weigh; Fed hike odds for Jan ~83%",
+      "STL News (~2:30 PM ET): NY Fed Williams sees more tightening in 2027; oil remains weak",
+      "JPM/Jefferies (~recent): Cut 2027 SPX targets to 7,700/8,200 on tighter conditions and AI uncertainty"
     ],
-    "trump": "At G20 in Miami/Doral signed India and Vietnam trade deals (India ~17% tariff, large US purchases incl. tech); defended tariffs; Iran described as weakened with no oil/money, blockade effective.",
-    "watch": "Tue open reaction to ORCL AH and Asia semis; Nov PPI at 8:30 AM ET; Iran/Hormuz and oil; Micron later in week; Friday quad witching.",
+    "trump": "none",
+    "watch": "Wednesday Dec 16: November retail sales at 8:30 AM ET; Asia AI/semis reaction overnight; residual oil/Iran headlines; Thursday Micron earnings for AI memory read",
     "forSite": []
   }
 }
