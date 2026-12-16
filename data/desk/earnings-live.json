@@ -1,7 +1,15 @@
 {
-  "date": "2026-12-15",
-  "at": "2026-12-16T03:33:59Z",
+  "date": "2026-12-16",
+  "at": "2026-12-16T12:27:15Z",
   "items": [
+    {
+      "ticker": "JBL",
+      "company": "Jabil (JBL)",
+      "date": "2026-12-16",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "AI data-center hardware/EMS bellwether; FQ1 report before the open"
+    },
     {
       "ticker": "ORCL",
       "company": "Oracle (ORCL)",
