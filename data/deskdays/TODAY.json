@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "grok": {
-    "at": "2026-12-16T03:05:00Z",
-    "pulse": "US equities closed lower on Dec 15 with S&P 500 -1.30% to 6,893 and Nasdaq -0.87% to 23,106 as hot core PPI and hawkish Fed signals on 2027 hikes outweighed Oracle's strong AI results, while oil fell to a four-month low near $76 on demand fears.",
-    "bias": "risk-off \u2014 sticky core inflation and elevated hike odds plus AI financing/NVDA weakness drive broad selling despite ORCL strength and softer energy prices",
+    "at": "2026-12-16T14:26:00Z",
+    "pulse": "NQ and ES futures modestly higher Wednesday morning on an AI/semiconductor rebound after Tuesday's selloff erased YTD gains on hot PPI and hawkish Fed expectations, while oil edges up from four-month lows amid Iran tensions but remains capped by surplus fears.",
+    "bias": "mixed — AI/chip-led futures bounce versus elevated January hike odds (~80%) and sticky inflation after PPI",
     "items": [
-      "Markets Today (~10:00 PM ET): Dow -1.62% to 47,714, S&P -1.30% to 6,893, Nasdaq -0.87% to 23,106; all sectors red, NVDA -3.6% to lows",
-      "Reuters/Straits Times (~4:20 PM ET): Stocks fall as energy drops with oil -2% to 4-mo low, Oracle gains fail to lift tech",
-      "CHOSUNBIZ (~4:22 PM ET): Inflation and AI investment fears weigh; Fed hike odds for Jan ~83%",
-      "STL News (~2:30 PM ET): NY Fed Williams sees more tightening in 2027; oil remains weak",
-      "JPM/Jefferies (~recent): Cut 2027 SPX targets to 7,700/8,200 on tighter conditions and AI uncertainty"
+      "@TradingTit18796 (~9:25 AM ET): Nov retail sales flat at 0.0% m/m (as expected), core ex-autos/gas +0.7%; futures firm pre-open on AI/chip bounce",
+      "@BubbleAnalytics (~9:25 AM ET): Premarket mixed with Nasdaq 100 futures +0.26%, S&P -0.11%, WTI crude +2.13%, VIX -4%",
+      "@Ramos_Btc (~9:24 AM ET): Fed's Bowman flags data-center expansion regulatory/financing risks and AI cyber threats while expecting AI adoption to boost productivity and ease inflation",
+      "Reuters (~7:00 AM ET): S&P and Nasdaq futures gain as AI trade picks up ahead of economic data; chips like NVDA, INTC, MU rebound",
+      "@warrenwhite123 (~9:25 AM ET): Dow and Nasdaq closed Tuesday below where they began 2026, erasing the year's gains amid worries over AI and inflation"
     ],
-    "trump": "none",
-    "watch": "Wednesday Dec 16: November retail sales at 8:30 AM ET; Asia AI/semis reaction overnight; residual oil/Iran headlines; Thursday Micron earnings for AI memory read",
+    "trump": "At G20 close in Doral, Trump said US and China would discuss AI guardrails, believed Putin wants a deal; no major fresh market posts this morning.",
+    "watch": "Open reaction to retail sales and industrial production data; whether AI/semis bounce holds against yields and high Jan Fed hike pricing; residual Hormuz/Iran oil headlines and any Fed speaker commentary.",
     "forSite": []
   }
 }

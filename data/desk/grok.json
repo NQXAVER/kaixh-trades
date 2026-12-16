@@ -1,48 +1,15 @@
 {
-  "date": "2026-12-16",
-  "at": "2026-12-16T12:27:15Z",
-  "pulse": "NQ futures ~+1% bouncing off ~25,811 overnight low toward 26,000 on an AI/semis relief rally (NVDA, AMD, AVGO up premarket) after Tuesday's PPI-driven selloff; 8:30 AM retail sales and hawkish-Fed/yield risk cap the bounce.",
-  "bias": "mixed — AI/chip-led relief bounce (~+500 pts off lows) vs hawkish Fed hike pricing, DXY near 52-wk high and a data test at 8:30 AM that could resume Tuesday's selloff",
+  "at": "2026-12-16T14:26:00Z",
+  "pulse": "NQ and ES futures modestly higher Wednesday morning on an AI/semiconductor rebound after Tuesday's selloff erased YTD gains on hot PPI and hawkish Fed expectations, while oil edges up from four-month lows amid Iran tensions but remains capped by surplus fears.",
+  "bias": "mixed — AI/chip-led futures bounce versus elevated January hike odds (~80%) and sticky inflation after PPI",
   "items": [
-    "Reuters/X news (~4:10 AM ET): NQ futures climbed 500+ pts from ~25,811 overnight low to ~26,000; 26,280 flagged as resistance — Bullish NQ",
-    "@sports_lamb (~6:58 AM ET): premarket NQ +1% as AI names bounce after 2 down days: AMD +2.9%, AVGO +2%, NVDA +1.5%, META +1.4% — Bullish NQ",
-    "@FirstSquawk (~7:24 AM ET): Sen. Tillis says notion Huang is irreplaceable is a problem for NVDA; slams Lutnick over export-control policy, wants details tomorrow — Bearish NQ (NVDA headline risk)",
-    "Iran navy via X news (~7:10 AM ET): oil tanker hit a mine and caught fire in Strait of Hormuz — Mixed NQ (CL upside risk off 4-mo lows)",
-    "@FirstSquawk (~7:08 AM ET): four states sue OpenAI, Anthropic and Google to halt AI training — Bearish NQ (AI regulatory risk)"
+    "@TradingTit18796 (~9:25 AM ET): Nov retail sales flat at 0.0% m/m (as expected), core ex-autos/gas +0.7%; futures firm pre-open on AI/chip bounce",
+    "@BubbleAnalytics (~9:25 AM ET): Premarket mixed with Nasdaq 100 futures +0.26%, S&P -0.11%, WTI crude +2.13%, VIX -4%",
+    "@Ramos_Btc (~9:24 AM ET): Fed's Bowman flags data-center expansion regulatory/financing risks and AI cyber threats while expecting AI adoption to boost productivity and ease inflation",
+    "Reuters (~7:00 AM ET): S&P and Nasdaq futures gain as AI trade picks up ahead of economic data; chips like NVDA, INTC, MU rebound",
+    "@warrenwhite123 (~9:25 AM ET): Dow and Nasdaq closed Tuesday below where they began 2026, erasing the year's gains amid worries over AI and inflation"
   ],
-  "trump": "No new market posts overnight; at the G20 close in Doral (Dec 15) he said the US could simply terminate trade with deficit countries like Switzerland rather than tariff them — trade-war tail risk.",
-  "watch": "8:30 AM ET Nov retail sales (consensus ~flat; hot print = hawkish); 9:45 AM flash PMIs; Fed's Bowman, industrial production; JBL BMO today, LEN AMC; Tillis/Lutnick NVDA export-control fallout; Hormuz tanker/oil headlines; Thu: ACN BMO, MU/NKE AMC",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-16T12:00:00Z",
-      "pulse": "US equity futures rebounding modestly Wednesday morning led by AI/chip names after Tuesday's broad selloff on hot core PPI and elevated Fed hike odds, while oil remains near four-month lows amid surplus fears despite Iran tensions.",
-      "bias": "mixed — relief bounce in NQ/ES futures (~+0.8% NDX) on AI recovery vs lingering hawkish Fed (Jan hike ~70-80%) and AI financing concerns",
-      "items": [
-        "@garyblack00 (~6:45 AM ET): U.S. equity futures rebounded (SPX +0.5%, NDX +0.8%) on Anthropic next-model speculation and upbeat chip-demand commentary, lifting AI names",
-        "@InvestmentGuru_ (~6:37 AM ET): Futures bouncing, led by beaten-down AI and semiconductor names; retail sales, Fed commentary and yields to decide if bounce has legs",
-        "@JungleReportFi (~6:29 AM ET): S&P 500 futures +0.7–0.9%, Nasdaq-100 +1.1%, NVDA +1.5% premarket; 8:30 AM retail sales key after hot PPI",
-        "Reuters (~5:20 AM ET): US stock futures rise as AI trade recovers; data on tap — NQ E-minis +0.96%",
-        "QuantAlgo (~7:05 PM ET prior): NQ/ES under pressure testing lows on sticky PPI/hawkish Fed; CL sliding to ~$75.9 on surplus outweighing Hormuz attacks"
-      ],
-      "trump": "none",
-      "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET and flash PMIs 9:45 AM; whether AI-led bounce holds into open or fades on yields/Fed hike pricing; residual oil/Iran headlines with WTI near 4-mo low",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-16T12:27:15Z",
-      "pulse": "NQ futures ~+1% bouncing off ~25,811 overnight low toward 26,000 on an AI/semis relief rally (NVDA, AMD, AVGO up premarket) after Tuesday's PPI-driven selloff; 8:30 AM retail sales and hawkish-Fed/yield risk cap the bounce.",
-      "bias": "mixed — AI/chip-led relief bounce (~+500 pts off lows) vs hawkish Fed hike pricing, DXY near 52-wk high and a data test at 8:30 AM that could resume Tuesday's selloff",
-      "items": [
-        "Reuters/X news (~4:10 AM ET): NQ futures climbed 500+ pts from ~25,811 overnight low to ~26,000; 26,280 flagged as resistance — Bullish NQ",
-        "@sports_lamb (~6:58 AM ET): premarket NQ +1% as AI names bounce after 2 down days: AMD +2.9%, AVGO +2%, NVDA +1.5%, META +1.4% — Bullish NQ",
-        "@FirstSquawk (~7:24 AM ET): Sen. Tillis says notion Huang is irreplaceable is a problem for NVDA; slams Lutnick over export-control policy, wants details tomorrow — Bearish NQ (NVDA headline risk)",
-        "Iran navy via X news (~7:10 AM ET): oil tanker hit a mine and caught fire in Strait of Hormuz — Mixed NQ (CL upside risk off 4-mo lows)",
-        "@FirstSquawk (~7:08 AM ET): four states sue OpenAI, Anthropic and Google to halt AI training — Bearish NQ (AI regulatory risk)"
-      ],
-      "trump": "No new market posts overnight; at the G20 close in Doral (Dec 15) he said the US could simply terminate trade with deficit countries like Switzerland rather than tariff them — trade-war tail risk.",
-      "watch": "8:30 AM ET Nov retail sales (consensus ~flat; hot print = hawkish); 9:45 AM flash PMIs; Fed's Bowman, industrial production; JBL BMO today, LEN AMC; Tillis/Lutnick NVDA export-control fallout; Hormuz tanker/oil headlines; Thu: ACN BMO, MU/NKE AMC",
-      "forSite": []
-    }
-  ]
+  "trump": "At G20 close in Doral, Trump said US and China would discuss AI guardrails, believed Putin wants a deal; no major fresh market posts this morning.",
+  "watch": "Open reaction to retail sales and industrial production data; whether AI/semis bounce holds against yields and high Jan Fed hike pricing; residual Hormuz/Iran oil headlines and any Fed speaker commentary.",
+  "forSite": []
 }
