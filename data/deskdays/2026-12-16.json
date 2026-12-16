@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "grok": {
+    "at": "2026-12-16T12:00:00Z",
+    "pulse": "US equity futures rebounding modestly Wednesday morning led by AI/chip names after Tuesday's broad selloff on hot core PPI and elevated Fed hike odds, while oil remains near four-month lows amid surplus fears despite Iran tensions.",
+    "bias": "mixed — relief bounce in NQ/ES futures (~+0.8% NDX) on AI recovery vs lingering hawkish Fed (Jan hike ~70-80%) and AI financing concerns",
+    "items": [
+      "@garyblack00 (~6:45 AM ET): U.S. equity futures rebounded (SPX +0.5%, NDX +0.8%) on Anthropic next-model speculation and upbeat chip-demand commentary, lifting AI names",
+      "@InvestmentGuru_ (~6:37 AM ET): Futures bouncing, led by beaten-down AI and semiconductor names; retail sales, Fed commentary and yields to decide if bounce has legs",
+      "@JungleReportFi (~6:29 AM ET): S&P 500 futures +0.7–0.9%, Nasdaq-100 +1.1%, NVDA +1.5% premarket; 8:30 AM retail sales key after hot PPI",
+      "Reuters (~5:20 AM ET): US stock futures rise as AI trade recovers; data on tap — NQ E-minis +0.96%",
+      "QuantAlgo (~7:05 PM ET prior): NQ/ES under pressure testing lows on sticky PPI/hawkish Fed; CL sliding to ~$75.9 on surplus outweighing Hormuz attacks"
+    ],
+    "trump": "none",
+    "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET and flash PMIs 9:45 AM; whether AI-led bounce holds into open or fades on yields/Fed hike pricing; residual oil/Iran headlines with WTI near 4-mo low",
+    "forSite": []
+  }
+}
