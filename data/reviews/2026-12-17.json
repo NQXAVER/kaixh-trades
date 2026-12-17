@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "entryUrl": "",
+  "summary": "No Notion journal entry today and nothing new in your xavier Journal thread, so there's no trade to review. Your check-in went in at 9:28 AM ET with the risk screenshot confirmed at 9:28, on time but only two minutes before the window closed, and 13 minutes later than yesterday. Your plan said 'forward testing today', but there's no Notion row or journal post showing what you forward tested. Yesterday's (Dec 16) End of Day card was never filed, and you were already on strike 2 of 3. Gmail had Apex 90% off, Tradeify Level Up and Alpha Funded promos today, and you bought none of them.",
+  "trade": "No trade. No account traded, no Notion entry. Discord plan: 'foward testing today'. Morning check-in 9:28 AM ET (on time), charts opened '9:28', risk screenshot confirmed 9:28 AM. End of Day card not posted as of about 4:15 PM ET. Dec 16 EOD card never filed. No eval or account purchase today.",
+  "rule": "Friday: file today's End of Day card tonight before midnight ('no trades, forward testing' plus one line on what you saw), then do Friday's check-in by 9:15 AM ET with charts open before you submit. Keep the break: no live orders on any account.",
+  "screenshots": [],
+  "good": [
+    "Morning check-in submitted at 9:28 AM ET with the risk screenshot confirmed at 9:28. No strike or late notice, and your streak shows 9 days.",
+    "Plan said forward testing and you placed no live trade. Plan and day match.",
+    "Apex's 90% off evaluations, Tradeify's one-day $99 Level Up and Alpha Funded promos all landed today, and no purchase receipt followed."
+  ],
+  "fix": [
+    "Dec 16 End of Day card was never filed. Only the 11:45 PM 'unfiled takes a strike' reminder shows. You were on strike 2 of 3, so check where your strikes stand now.",
+    "Today's End of Day card isn't in yet as of about 4:15 PM ET (deadline 12:00 AM ET). Two missed EOD cards in a row would be a pattern, not a slip.",
+    "Check-in at 9:28 with charts opened '9:28' means you opened the chart and submitted in the same minute. Yesterday you were in at 9:15. Get back to that buffer.",
+    "'Forward testing' with nothing written down doesn't count as forward testing. Put a 'No Trades' Notion row with the setup you'd have taken, the entry, the stop and the result."
+  ],
+  "questions": [
+    {
+      "q": "You wrote 'foward testing today'. Which setup did you forward test, and where did you write down the entry, stop and outcome so you can check it in January?"
+    },
+    {
+      "q": "Your Dec 16 End of Day card never got filed even though you were on strike 2 of 3. What got in the way last night, and what reminder are you setting so it doesn't happen tonight?"
+    },
+    {
+      "q": "Apex put evaluations at 90% off today. Your rule is to buy only from a payout. If one of these sales is still running after Christmas, what's your exact answer?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "\"9:28\" (check-in submitted 9:28 AM ET, on time; window closes 9:30)",
+    "plan": "\"foward testing today\"",
+    "risk": "Risk-settings screenshot posted and confirmed by SYNDICATOR at 9:28 AM ET ('your morning check-in for 2026-12-17 is complete'); no strike or late notice today; streak 9 days",
+    "eod": "Not posted yet as of about 4:15 PM ET (EOD prompt went out 11:00 AM, deadline 12:00 AM ET). Dec 16 EOD card was never filed; only the 11:45 PM 'unfiled takes a strike' reminder shows.",
+    "match": "Plan was forward testing with no live trade, and there's no Notion entry or journal post, so plan and day match, but nothing records what was forward tested. No chat with Bibz today.",
+    "journalChannel": "No post in the xavier Journal thread today; last post was Wed 12/9 at 3:28 PM ET."
+  },
+  "reviewedAt": "2026-12-17T21:14:56.826Z"
+}
