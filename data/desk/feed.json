@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:06:54Z",
+  "updatedAt": "2026-12-17T13:27:04Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -92,9 +92,9 @@
     {
       "id": "fed-all",
       "label": "Federal Reserve",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "id": "fed-monetary",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f35ff2eb8761e",
+      "headline": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+      "publishedAt": "2026-12-17T10:20:38Z",
+      "time": "Thu 5:20 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f4454d4cd1e6a",
       "headline": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
       "source": "OilPrice",
@@ -312,13 +324,13 @@
       "auto": true
     },
     {
-      "id": "f2b318a19b1a6",
-      "headline": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
-      "publishedAt": "2026-12-14T10:30:00Z",
-      "time": "Mon 5:30 AM",
-      "section": "war",
+      "id": "f7d8a526546f8",
+      "headline": "European Central Bank follows Fed with interest rate hike",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "publishedAt": "2026-12-17T13:24:48Z",
+      "time": "Thu 8:24 AM",
+      "section": "fed",
       "impact": "High",
       "lean": "risk-off",
       "auto": true
@@ -384,63 +396,51 @@
       "auto": true
     },
     {
-      "id": "f134bdbee08b8",
-      "headline": "Interest rate vote on knife-edge ahead of decision",
+      "id": "fb6fc110e6a78",
+      "headline": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "publishedAt": "2026-12-17T13:23:54Z",
+      "time": "Thu 8:23 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f98be0a0ac989",
+      "headline": "Bank of England leaves interest rates on hold at 4%",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "publishedAt": "2026-12-17T13:03:21Z",
+      "time": "Thu 8:03 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f9ba6b0184afe",
+      "headline": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T12:20:07Z",
+      "time": "Thu 7:20 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f5ef361244bfa",
+      "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T00:07:29Z",
-      "time": "Wed 7:07 PM",
+      "publishedAt": "2026-12-17T12:18:37Z",
+      "time": "Thu 7:18 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4a830eef3f78",
-      "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T22:31:12Z",
-      "time": "Wed 5:31 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f1eca51c31bad",
-      "headline": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-      "publishedAt": "2026-12-16T18:31:27Z",
-      "time": "Wed 1:31 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe46ee6f845be",
-      "headline": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-16T09:23:00Z",
-      "time": "Wed 4:23 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fdfd0cc631cc0",
-      "headline": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-      "publishedAt": "2026-12-15T19:00:46Z",
-      "time": "Tue 2:00 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": "risk-off",
       "auto": true
     },
     {
@@ -462,6 +462,18 @@
       "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
       "publishedAt": "2026-12-17T04:29:22Z",
       "time": "Wed 11:29 PM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ffb905c828c4e",
+      "headline": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T00:01:02Z",
+      "time": "Wed 7:01 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -522,18 +534,6 @@
       "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
       "publishedAt": "2026-12-14T15:54:59Z",
       "time": "Mon 10:54 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2495df9a8b92",
-      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-      "publishedAt": "2026-12-14T11:07:32Z",
-      "time": "Mon 6:07 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -660,6 +660,54 @@
       "auto": true
     },
     {
+      "id": "f152fc93b3df6",
+      "headline": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
+      "publishedAt": "2026-12-17T11:00:00Z",
+      "time": "Thu 6:00 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f534a0e46f65a",
+      "headline": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
+      "publishedAt": "2026-12-17T09:45:00Z",
+      "time": "Thu 4:45 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f86cf5cd79cbf",
+      "headline": "U.S. LNG Attracts Another Japanese Energy Giant",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+      "publishedAt": "2026-12-17T08:30:00Z",
+      "time": "Thu 3:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f7765384b2c1e",
+      "headline": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+      "publishedAt": "2026-12-17T07:30:00Z",
+      "time": "Thu 2:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f0689a504b0c7",
       "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
       "source": "New York Times",
@@ -672,51 +720,15 @@
       "auto": true
     },
     {
-      "id": "fd796dcfc02b7",
-      "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "publishedAt": "2026-12-17T01:02:48Z",
-      "time": "Wed 8:02 PM",
-      "section": "energy",
+      "id": "f858086c68b43",
+      "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-17T13:17:33Z",
+      "time": "Thu 8:17 AM",
+      "section": "markets",
       "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe86a3abfee20",
-      "headline": "Six Weeks That Will Decide Namibia's Oil Future",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "time": "Wed 7:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fc0ac7faf7f14",
-      "headline": "Oil Glut Forecasts Face a Major Wild Card in 2027",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
-      "publishedAt": "2026-12-16T23:00:00Z",
-      "time": "Wed 6:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6289838f5dee",
-      "headline": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-      "publishedAt": "2026-12-16T17:35:00Z",
-      "time": "Wed 12:35 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
+      "lean": "risk-off",
       "auto": true
     },
     {
