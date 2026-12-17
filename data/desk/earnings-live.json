@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "at": "2026-12-17T12:27:37Z",
+  "at": "2026-12-17T14:37:17Z",
   "items": [
     {
       "ticker": "ACN",
@@ -9,7 +9,8 @@
       "when": "BMO",
       "status": "reported",
       "sentiment": "Bullish",
-      "why": "FQ1 rev $19.4B (+4% y/y) above est, diluted EPS $4.06 beat; new bookings $21.5B incl. 32 large deals, AI-driven demand. Premarket move not yet confirmed."
+      "why": "FQ1 rev $19.44B vs $19.33B est, EPS $4.06 vs $3.94 est; new bookings $21.5B on AI demand; Q2 rev guide $17.85-18.50B below $18.67B consensus.",
+      "reaction": "~+7% premarket"
     },
     {
       "ticker": "GIS",
@@ -71,8 +72,10 @@
       "company": "CarMax (KMX)",
       "date": "2026-12-17",
       "when": "BMO",
-      "status": "upcoming",
-      "why": "Q3 results Thu Dec 17 before the open; auto/consumer credit read, options imply ~±12%."
+      "status": "reported",
+      "why": "Q3 adj EPS $0.76 vs $0.42 est, rev $6.7B (+15.7% y/y) slight beat; retail used units +14.4%; consumer/auto read, low NQ weight.",
+      "reaction": "~+7.5% premarket",
+      "sentiment": "Mixed"
     }
   ]
 }
