@@ -1,7 +1,27 @@
 {
   "date": "2026-12-17",
-  "at": "2026-12-17T14:37:17Z",
+  "at": "2026-12-17T21:28:57Z",
   "items": [
+    {
+      "ticker": "MU",
+      "company": "Micron (MU)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~-4% to -5% AH",
+      "sentiment": "Mixed",
+      "why": "Rev $63.61B vs ~$62.1B est (+366% y/y), adj EPS $39.93 vs ~$38.3-38.4 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B (above est); +$36B buyback; CY27 HBM sold out — sold off after +7.2% day on high bar/peak-margin worries"
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike (NKE)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "~-1.4% to -2% AH",
+      "sentiment": "Mixed",
+      "why": "FQ2 rev ~$11.0B (-11% y/y) vs ~$11.11B est; EPS $0.37 vs ~$0.39 est (vs $0.53 yr ago); GM 40.8% (+20bp); inventory $7.5B vs $7.43B est"
+    },
     {
       "ticker": "ACN",
       "company": "Accenture (ACN)",
@@ -20,14 +40,6 @@
       "status": "reported",
       "sentiment": "Mixed",
       "why": "FQ2 adj EPS $1.06 vs $0.94 est, net sales $4.7B in line, organic sales -2% vs -1.55% est; FY27 adj EPS guide $3.00-3.20 (lowered). Low NQ weight."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "FQ1 2027 results tonight after close (call 4:30 PM ET); company guided ~$61.5B rev, 86.25% GM, $38.15 EPS; most 2027 HBM supply locked in multi-year contracts; options imply ~±9%. Key AI memory test for NQ/SOXX."
     },
     {
       "ticker": "ORCL",
@@ -58,14 +70,6 @@
       "reaction": "-8% to -9.6% AH",
       "sentiment": "Mixed",
       "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
-    },
-    {
-      "ticker": "NKE",
-      "company": "Nike (NKE)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Fiscal Q2 2027 results Thu Dec 17 after close (call 5:00 PM ET); est ~$11.1B rev / $0.37 EPS per X previews; consumer/tariff read."
     },
     {
       "ticker": "KMX",
