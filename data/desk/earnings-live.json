@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-16",
-  "at": "2026-12-17T03:26:12Z",
+  "date": "2026-12-17",
+  "at": "2026-12-17T12:27:37Z",
   "items": [
+    {
+      "ticker": "ACN",
+      "company": "Accenture (ACN)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "reported",
+      "sentiment": "Bullish",
+      "why": "FQ1 rev $19.4B (+4% y/y) above est, diluted EPS $4.06 beat; new bookings $21.5B incl. 32 large deals, AI-driven demand. Premarket move not yet confirmed."
+    },
+    {
+      "ticker": "GIS",
+      "company": "General Mills (GIS)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "reported",
+      "sentiment": "Mixed",
+      "why": "FQ2 adj EPS $1.06 vs $0.94 est, net sales $4.7B in line, organic sales -2% vs -1.55% est; FY27 adj EPS guide $3.00-3.20 (lowered). Low NQ weight."
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron (MU)",
+      "date": "2026-12-17",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "FQ1 2027 results tonight after close (call 4:30 PM ET); company guided ~$61.5B rev, 86.25% GM, $38.15 EPS; most 2027 HBM supply locked in multi-year contracts; options imply ~±9%. Key AI memory test for NQ/SOXX."
+    },
     {
       "ticker": "ORCL",
       "company": "Oracle (ORCL)",
@@ -33,36 +59,12 @@
       "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
     },
     {
-      "ticker": "ACN",
-      "company": "Accenture (ACN)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "upcoming",
-      "why": "Fiscal Q1 2027 results Thu Dec 17 before the open; AI services/IT spend read."
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Fiscal Q1 2027 results Thu Dec 17 after close (call 4:30 PM ET); est ~$61.8B rev / ~$38.3 EPS per X previews; options imply ~±9.3%. Stock +7.9% Dec 16 on $8.5B Apple memory deal."
-    },
-    {
       "ticker": "NKE",
       "company": "Nike (NKE)",
       "date": "2026-12-17",
       "when": "AMC",
       "status": "upcoming",
       "why": "Fiscal Q2 2027 results Thu Dec 17 after close (call 5:00 PM ET); est ~$11.1B rev / $0.37 EPS per X previews; consumer/tariff read."
-    },
-    {
-      "ticker": "GIS",
-      "company": "General Mills (GIS)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "upcoming",
-      "why": "Fiscal Q2 results Thu Dec 17 before the open; consumer staples read, low NQ weight."
     },
     {
       "ticker": "KMX",
