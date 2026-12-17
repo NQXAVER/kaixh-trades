@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:59:39Z",
+  "updatedAt": "2026-12-17T06:06:54Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -444,12 +444,24 @@
       "auto": true
     },
     {
+      "id": "fdeb5d6a3e1ce",
+      "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+      "publishedAt": "2026-12-17T01:00:00Z",
+      "time": "Wed 8:00 PM",
+      "section": "econ",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "ff2151a55ef12",
       "headline": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "publishedAt": "2026-12-17T00:36:27Z",
-      "time": "Wed 7:36 PM",
+      "publishedAt": "2026-12-17T04:29:22Z",
+      "time": "Wed 11:29 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -588,6 +600,30 @@
       "auto": true
     },
     {
+      "id": "fb4b5dd3707ce",
+      "headline": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+      "publishedAt": "2026-12-17T05:40:00Z",
+      "time": "Thu 12:40 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f8de79de0ce43",
+      "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "publishedAt": "2026-12-17T03:52:12Z",
+      "time": "Wed 10:52 PM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f4acfce380447",
       "headline": "Oil tanker sunk, four crew missing after attack off Djibouti",
       "source": "Al Jazeera",
@@ -624,6 +660,30 @@
       "auto": true
     },
     {
+      "id": "f0689a504b0c7",
+      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "publishedAt": "2026-12-17T01:16:25Z",
+      "time": "Wed 8:16 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fd796dcfc02b7",
+      "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "publishedAt": "2026-12-17T01:02:48Z",
+      "time": "Wed 8:02 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fe86a3abfee20",
       "headline": "Six Weeks That Will Decide Namibia's Oil Future",
       "source": "OilPrice",
@@ -654,54 +714,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
       "publishedAt": "2026-12-16T17:35:00Z",
       "time": "Wed 12:35 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0689a504b0c7",
-      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "publishedAt": "2026-12-16T17:32:12Z",
-      "time": "Wed 12:32 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6d6e6e149d79",
-      "headline": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
-      "publishedAt": "2026-12-16T17:30:00Z",
-      "time": "Wed 12:30 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f85bea13b6090",
-      "headline": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
-      "publishedAt": "2026-12-16T16:30:00Z",
-      "time": "Wed 11:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f120deda9bc83",
-      "headline": "US Oil Inventory Rise Falters",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
-      "publishedAt": "2026-12-16T15:45:00Z",
-      "time": "Wed 10:45 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
