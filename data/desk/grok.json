@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "at": "2026-12-17T14:37:17Z",
-  "pulse": "NQ gaps up ~1.9% into the open as the chip rally runs to day 2 (NVDA +4%, AMD ~+3%, MU +2% ahead of earnings AMC), offset by 10y yields up to ~4.94%, Brent ~$88 and hawkish Fed-hike talk (Hammack, Goolsbee).",
-  "bias": "risk-on — semis/AI and Mag7 lead premarket, but rising yields, hot import prices, Fed hike talk and the MU AMC binary leave the gap open to a fade",
+  "at": "2026-12-17T21:09:00Z",
+  "pulse": "NQ closed strong on chip rally; MU just printed AMC with beat-and-raise on AI memory, mixed AH reaction after the run-up.",
+  "bias": "Bullish NQ on MU confirmation of AI memory demand, offset by yields and oil.",
   "items": [
     "CNBC (~8:37 AM ET): NQ futures +1.9%, ES +1.4%, YM +0.7%; NVDA +4%, AMD ~+3%, TSLA/MSFT/GOOGL/META ~+2% premarket — Bullish NQ",
     "CNBC (~8:30 AM ET): Jobless claims 181K, import prices +0.8% vs expected decline, housing starts -7.1% to 1.19M; 10y +4bp to 4.94% — Bearish NQ",
@@ -11,8 +11,16 @@
     "@zerohedge (~9:12 AM ET): Goolsbee: as long as AI keeps inflation hot the Fed keeps hiking; Hammack sees 'a few more' hikes next year — Bearish NQ"
   ],
   "trump": "No new market-moving Trump post this morning (WhiteHouse posts are on the Epstein bill); carry-over from earlier: Trump told Reuters he is open to AI safeguards if China agrees and to exporting non-advanced chips to China after his dinner with Xi.",
-  "watch": "9:30 AM ET cash open — does the +1.9% NQ gap hold; Lutnick Senate testimony on NVDA chips (live); MU FQ1 AMC (call 4:30 PM ET) — HBM/AI memory test, options ~±9%; NKE AMC (call 5:00 PM ET); 10y ~4.94% and Brent ~$88 on Hormuz headlines; Fri Dec 18 quad witching.",
+  "watch": "MU AH reaction and call (4:30 PM ET); NKE AMC; 10y ~4.94% and Brent ~$88 on Hormuz headlines; Fri Dec 18 quad witching.",
   "forSite": [],
+  "earnings": [
+    {
+      "ticker": "MU",
+      "reaction": "mixed ~-3% AH after +15% run-up",
+      "sentiment": "Bullish",
+      "why": "Beat and raised (rev $63.6B vs ~$62.2B, EPS $39.93 vs ~$38.5) on explosive AI memory demand; strong Q2 guide $68B/$43.50 and $36B buyback."
+    }
+  ],
   "reports": [
     {
       "at": "2026-12-17T12:00:00Z",
