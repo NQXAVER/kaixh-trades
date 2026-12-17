@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "grok": {
-    "at": "2026-12-17T01:10:00Z",
-    "pulse": "US stocks closed sharply higher Wednesday with chips and AI leading a rebound (Nasdaq +1.48% to 23,448.50, S&P +1.17% to 6,974) on the Micron-Apple $8.5B deal and Trump chip comments, while oil jumped ~3.5% on Middle East tanker attacks and January Fed hike odds stayed elevated near 83%.",
-    "bias": "mixed — strong semiconductor-led risk-on close offset by rising oil from Iran/Mideast tensions, yields near 4.90%, strong dollar, and high odds of further Fed tightening",
+    "at": "2026-12-17T12:00:00Z",
+    "pulse": "Nasdaq futures extend the AI-led rebound (+1.3%) ahead of Micron earnings while S&P futures +0.9%, but oil jumps on Hormuz tanker attacks and January Fed hike odds remain near 83%.",
+    "bias": "mixed — chip/AI risk-on bid in NQ futures versus oil/Iran supply risk and hawkish Fed pricing",
     "items": [
-      "@OnlyOTrades (~8:09 PM ET): Chips had their biggest day since Thanksgiving with SOX ripping; S&P best day in weeks; oil jumped on ship attacks near Iraq and Saudi Arabia, Brent +3.6% to $86; banks sank into bear market",
-      "@marketsday (~8:08 PM ET): Nasdaq led AI & semiconductor rebound; Comp +1.48% to 23,448.50, S&P +1.17% to 6,974.08, Dow +0.43% snapping five-session slide; NVDA +3.4%, AMD/ARM ~+9%",
-      "@aiinvestor2 (~8:00 PM ET): Evening outlook — SPY +1.10%, QQQ +1.98%; chips led (AMD +9.3%, MU +7.9%, NVDA +3.4% off 52w low); WTI +3.5% on Red Sea tanker attacks; 10Y 4.895%; VIX 23.77",
-      "@Armypiper (~8:08 PM ET): Wall Street rebounds (Nasdaq +1.48%, S&P +1.17%); AI comeback AMD +9.3% / MU +7.9% / NVDA +3.4% on Micron-Apple deal; oil rebounds, dollar to 21-month high, yields up; BTC lagging",
-      "@CaktusJxck (~8:09 PM ET): Asian markets rallying on semiconductor extension of Wednesday's rebound; Trump specified cooperation involving less advanced chips; overnight US futures modestly higher"
+      "@thePaoloTrulli (~6:58 AM ET): Chips lift futures as $MU and $NKE report; Nasdaq futures +1.3%, S&P +0.9%; Brent $87.69 on Hormuz tanker attacks",
+      "@hfmbroker (~4:30 AM ET): NASDAQ rallies on AI deals as oil climbs towards $88 and US Treasury yields approach 5.00%; Micron and central banks in focus",
+      "@AwakenedPrimate (~6:57 AM ET): Iran intensifying attacks on commercial shipping around Strait of Hormuz; Brent rebounded while Goldman notes pipelines could bypass 80% of Gulf exports by 2028",
+      "@quantalg0 (~12:10 AM ET): NQ and ES attempting recovery after sell-off, NQ toward 26,600; CL bounced on inventory draw and tanker-attack concerns",
+      "FXStreet (~3:46 AM ET): Dow/S&P/Nasdaq futures rise on AI optimism (NQ ~+1.35%); nearly 83% probability of 25bp Fed hike on Jan 27"
     ],
-    "trump": "Trump indicated US willingness to cooperate with China on non-elite/less advanced chips (supporting the semis bounce) and reports circulated of Amazon and Microsoft possibly signing the White House AI Accord (Truth Social ~6:49 PM ET).",
-    "watch": "Thursday: Micron earnings after close (key test of AI memory demand, implied ~9-10% move); 8:30 AM ET jobless claims and Philly Fed; BOE/ECB decisions; oil and Hormuz/Iran tanker headlines; whether the chip bounce holds against yields near 4.9% and ~83% odds of January Fed hike. Friday triple witching.",
+    "trump": "none",
+    "watch": "Thu 12/17: jobless claims + Philly Fed 8:30 AM ET; ECB/BoE decisions; Micron (MU) AMC (key AI memory test, large implied move) and NKE AMC; Hormuz/Iran oil headlines and whether futures bid holds into open vs yields/Fed hike odds. Fri quad witching.",
     "forSite": []
   }
 }
