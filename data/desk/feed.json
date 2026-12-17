@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:22:49Z",
+  "updatedAt": "2026-12-17T23:46:40Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -396,6 +396,30 @@
       "auto": true
     },
     {
+      "id": "f9d65334e65f3",
+      "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T20:47:12Z",
+      "time": "Thu 3:47 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fecff3213934e",
+      "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "publishedAt": "2026-12-17T20:30:00Z",
+      "time": "Thu 3:30 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fcac908d099b9",
       "headline": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
       "source": "CNBC",
@@ -420,30 +444,6 @@
       "auto": true
     },
     {
-      "id": "fbfe2433626ef",
-      "headline": "How will Andy Burnham pay for his 10-year plan for Britain?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-      "publishedAt": "2026-12-17T17:39:14Z",
-      "time": "Thu 12:39 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f98be0a0ac989",
-      "headline": "Bank of England leaves interest rates on hold at 4%",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-      "publishedAt": "2026-12-17T16:19:44Z",
-      "time": "Thu 11:19 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fdeb5d6a3e1ce",
       "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
       "source": "OilPrice",
@@ -452,6 +452,30 @@
       "time": "Wed 8:00 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa90d101a428f",
+      "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "publishedAt": "2026-12-17T23:38:20Z",
+      "time": "Thu 6:38 PM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f8fa35995e13b",
+      "headline": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "publishedAt": "2026-12-17T21:14:42Z",
+      "time": "Thu 4:14 PM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -564,6 +588,30 @@
       "auto": true
     },
     {
+      "id": "fed4949708887",
+      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "publishedAt": "2026-12-17T23:21:06Z",
+      "time": "Thu 6:21 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ffa9edabb46cc",
+      "headline": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "publishedAt": "2026-12-17T22:15:31Z",
+      "time": "Thu 5:15 PM",
+      "section": "tech",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fd9ec8238fa9c",
       "headline": "Nike is set to report earnings after the bell. Here's what to expect",
       "source": "CNBC",
@@ -582,18 +630,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
       "publishedAt": "2026-12-16T00:00:00Z",
       "time": "Tue 7:00 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8f0875f81e02",
-      "headline": "Oracle pops 10% as analysts applaud earnings momentum",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-      "publishedAt": "2026-12-15T21:01:02Z",
-      "time": "Tue 4:01 PM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -715,6 +751,18 @@
       "publishedAt": "2026-12-17T08:30:00Z",
       "time": "Thu 3:30 AM",
       "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "feacf5bba5e72",
+      "headline": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-17T22:27:00Z",
+      "time": "Thu 5:27 PM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
