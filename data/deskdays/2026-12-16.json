@@ -1,141 +1,18 @@
 {
   "date": "2026-12-16",
   "grok": {
-    "date": "2026-12-16",
-    "at": "2026-12-17T01:29:31Z",
-    "pulse": "NQ holding Wednesday's chip-led rip overnight (/NQ ~26,525-26,573, NQ ~+0.3% in early Globex) after Comp +1.48% / NDX ~+2% / SOX +6% on MU's $8.5B Apple deal and Trump's China chip remarks, with Taiwan +2% and Korea/Japan extending the semis bid; offsets are JGB yields up ~5bp into the BoJ (hike expected), 10Y ~4.90%, oil +3% on Mideast tanker attacks and LEN -8-10% AH on a big housing miss.",
-    "bias": "risk-on — semis momentum carrying into Asia and MSFT joining the White House AI accord support NQ, but /NQ is at resistance into BoJ, a ~4.9% 10Y, oil/Iran headlines and Micron AMC Thursday (implied ~±9%), so a fade from 26,600-26,650 is the risk",
+    "at": "2026-12-17T03:04:00Z",
+    "pulse": "Nasdaq and S&P closed higher Wednesday on a semiconductor and AI rebound led by Micron's Apple deal and Trump's China chip remarks, while oil rose sharply on Iran-linked tanker attacks in the Gulf and Fed hike expectations remain elevated.",
+    "bias": "mixed — strong chip-led risk-on close offset by rising oil from Hormuz/Iran tensions, yields near 4.9%, and high odds of further Fed tightening",
     "items": [
-      "@FirstSquawk (~8:13 PM ET): Microsoft becomes signatory to White House Superintelligence Accord, pledges to cooperate with task force (Brad Smith) — Bullish NQ",
-      "@FirstSquawk (~8:02 PM ET): Taiwan stocks +2% and Asia rallies as chip rebound extends; US overnight NQ ~+0.3% (@HandOfCompound ~8:14 PM ET) — Bullish NQ",
-      "@FirstSquawk (~8:01-8:13 PM ET): JGB yields jump ahead of BoJ — 10Y +5bp to 2.610%, 20Y +4.5bp to 3.480%; BoJ set for most hikes in 37 yrs (@LiveSquawk ~4:25 PM ET) — Bearish NQ",
-      "@marketsday (~8:24 PM ET): $LEN -8% to -9.6% AH on Q4 miss (rev $7.65B vs $8.69B, adj EPS $0.79 vs $1.41), $163M impairments, soft Q1 guide — Mixed NQ",
-      "@FirstSquawk (~7:34 PM ET): SCMP says China not ready to engage in AI guardrails talks, cooling Trump's chip-cooperation headline — Mixed NQ"
+      "@Market_Node_ (~10:03 PM ET): Nasdaq +1.48% to 23,448.50 and Asia rallying, but Brent +3.6% to $86.18 on tanker attacks and crude draw weighs on India cues — Mixed NQ",
+      "@mayaturner2097 (~10:03 PM ET): S&P Global Dec flash PMI missed across board (composite 51.3, 9-mo low), input prices up, complicating Fed path — Bearish NQ",
+      "@ryan_eminhizer (~10:03 PM ET): Reports of 4 oil tankers on fire in Strait of Hormuz; IRGC claims new phase of control over waterway — Bearish NQ (oil risk)",
+      "Reuters (~4:30 PM ET close): Tech/AI led rally with Nasdaq +1.48%, S&P +1.17% on semis rebound; oil +3% on inventory draw and Gulf attacks — Mixed NQ",
+      "@jaymesrosenthal (~10:02 PM ET): Chips led best day since Thanksgiving — AMD +9%, MU +7.9% on Apple $8.5B deal, NVDA +3.4%; Trump-Xi chip cooperation noted — Bullish NQ"
     ],
-    "trump": "Trump said the US is willing to cooperate with China on 'non-elite' chips and discussed AI guardrails with Xi (FirstSquawk ~4:11 PM ET); no tariff-truce extension announced after the Trump-Xi dinner; tonight SCMP reports China not ready for AI guardrails talks (~7:34 PM ET) and Microsoft joined the White House Superintelligence Accord (~8:13 PM ET).",
-    "watch": "Overnight: BoJ decision (hike expected), JGB yields, Hormuz/Iran tanker headlines and oil. Thu 12/17: ACN, GIS, KMX BMO; jobless claims + Philly Fed 8:30 AM ET; ECB decision/presser ~8:15/8:45 AM ET; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9.3%) and NKE AMC (call 5:00 PM ET). Fri 12/18: quad witching.",
-    "forSite": [],
-    "reports": [
-      {
-        "at": "2026-12-16T12:00:00Z",
-        "pulse": "US equity futures rebounding modestly Wednesday morning led by AI/chip names after Tuesday's broad selloff on hot core PPI and elevated Fed hike odds, while oil remains near four-month lows amid surplus fears despite Iran tensions.",
-        "bias": "mixed — relief bounce in NQ/ES futures (~+0.8% NDX) on AI recovery vs lingering hawkish Fed (Jan hike ~70-80%) and AI financing concerns",
-        "items": [
-          "@garyblack00 (~6:45 AM ET): U.S. equity futures rebounded (SPX +0.5%, NDX +0.8%) on Anthropic next-model speculation and upbeat chip-demand commentary, lifting AI names",
-          "@InvestmentGuru_ (~6:37 AM ET): Futures bouncing, led by beaten-down AI and semiconductor names; retail sales, Fed commentary and yields to decide if bounce has legs",
-          "@JungleReportFi (~6:29 AM ET): S&P 500 futures +0.7–0.9%, Nasdaq-100 +1.1%, NVDA +1.5% premarket; 8:30 AM retail sales key after hot PPI",
-          "Reuters (~5:20 AM ET): US stock futures rise as AI trade recovers; data on tap — NQ E-minis +0.96%",
-          "QuantAlgo (~7:05 PM ET prior): NQ/ES under pressure testing lows on sticky PPI/hawkish Fed; CL sliding to ~$75.9 on surplus outweighing Hormuz attacks"
-        ],
-        "trump": "none",
-        "watch": "Wed Dec 16: Nov retail sales 8:30 AM ET and flash PMIs 9:45 AM; whether AI-led bounce holds into open or fades on yields/Fed hike pricing; residual oil/Iran headlines with WTI near 4-mo low",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-16T12:27:15Z",
-        "pulse": "NQ futures ~+1% bouncing off ~25,811 overnight low toward 26,000 on an AI/semis relief rally (NVDA, AMD, AVGO up premarket) after Tuesday's PPI-driven selloff; 8:30 AM retail sales and hawkish-Fed/yield risk cap the bounce.",
-        "bias": "mixed — AI/chip-led relief bounce (~+500 pts off lows) vs hawkish Fed hike pricing, DXY near 52-wk high and a data test at 8:30 AM that could resume Tuesday's selloff",
-        "items": [
-          "Reuters/X news (~4:10 AM ET): NQ futures climbed 500+ pts from ~25,811 overnight low to ~26,000; 26,280 flagged as resistance — Bullish NQ",
-          "@sports_lamb (~6:58 AM ET): premarket NQ +1% as AI names bounce after 2 down days: AMD +2.9%, AVGO +2%, NVDA +1.5%, META +1.4% — Bullish NQ",
-          "@FirstSquawk (~7:24 AM ET): Sen. Tillis says notion Huang is irreplaceable is a problem for NVDA; slams Lutnick over export-control policy, wants details tomorrow — Bearish NQ (NVDA headline risk)",
-          "Iran navy via X news (~7:10 AM ET): oil tanker hit a mine and caught fire in Strait of Hormuz — Mixed NQ (CL upside risk off 4-mo lows)",
-          "@FirstSquawk (~7:08 AM ET): four states sue OpenAI, Anthropic and Google to halt AI training — Bearish NQ (AI regulatory risk)"
-        ],
-        "trump": "No new market posts overnight; at the G20 close in Doral (Dec 15) he said the US could simply terminate trade with deficit countries like Switzerland rather than tariff them — trade-war tail risk.",
-        "watch": "8:30 AM ET Nov retail sales (consensus ~flat; hot print = hawkish); 9:45 AM flash PMIs; Fed's Bowman, industrial production; JBL BMO today, LEN AMC; Tillis/Lutnick NVDA export-control fallout; Hormuz tanker/oil headlines; Thu: ACN BMO, MU/NKE AMC",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-16T14:26:00Z",
-        "pulse": "NQ and ES futures modestly higher Wednesday morning on an AI/semiconductor rebound after Tuesday's selloff erased YTD gains on hot PPI and hawkish Fed expectations, while oil edges up from four-month lows amid Iran tensions but remains capped by surplus fears.",
-        "bias": "mixed — AI/chip-led futures bounce versus elevated January hike odds (~80%) and sticky inflation after PPI",
-        "items": [
-          "@TradingTit18796 (~9:25 AM ET): Nov retail sales flat at 0.0% m/m (as expected), core ex-autos/gas +0.7%; futures firm pre-open on AI/chip bounce",
-          "@BubbleAnalytics (~9:25 AM ET): Premarket mixed with Nasdaq 100 futures +0.26%, S&P -0.11%, WTI crude +2.13%, VIX -4%",
-          "@Ramos_Btc (~9:24 AM ET): Fed's Bowman flags data-center expansion regulatory/financing risks and AI cyber threats while expecting AI adoption to boost productivity and ease inflation",
-          "Reuters (~7:00 AM ET): S&P and Nasdaq futures gain as AI trade picks up ahead of economic data; chips like NVDA, INTC, MU rebound",
-          "@warrenwhite123 (~9:25 AM ET): Dow and Nasdaq closed Tuesday below where they began 2026, erasing the year's gains amid worries over AI and inflation"
-        ],
-        "trump": "At G20 close in Doral, Trump said US and China would discuss AI guardrails, believed Putin wants a deal; no major fresh market posts this morning.",
-        "watch": "Open reaction to retail sales and industrial production data; whether AI/semis bounce holds against yields and high Jan Fed hike pricing; residual Hormuz/Iran oil headlines and any Fed speaker commentary.",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-16T14:36:39Z",
-        "pulse": "NQ opened firmly bid (Nasdaq +1.0%, QQQ ~+1.4%) on a chip/memory rip led by MU-AAPL's $8.5B US memory deal and JBL's AI beat, offset by Bowman's hawkish 'inflation too high' tone and Iran ordering its military to break the US Hormuz blockade.",
-        "bias": "risk-on — semis (SMH ~+5%) and AI earnings lift NQ off Tuesday's YTD-erasing low, but hawkish Fed talk and Hormuz escalation cap upside; watch for a fade into 10 AM",
-        "items": [
-          "@FirstSquawk (~9:23 AM ET): Micron and Apple expand partnership for US-made LPDDR5X memory, ~$8.5B direct financing — Bullish NQ",
-          "@DeItaone (~9:25 AM ET): Fed's Bowman: inflation too high, supported last week's hike, wants to see how conditions react before the next move; flags data-center buildout risks — Mixed NQ",
-          "@FirstSquawk (~9:32 AM ET): Nasdaq +1.04% at 23,345.83, S&P +0.52% at 6,929.34, Dow -0.17% after the open — Bullish NQ",
-          "X News (~9:33 AM ET): JBL Q1 rev $12.5B (+51%) vs $11B est, core EPS $4.96 vs $4.05, FY rev guide raised to $50.4B; stock ~+15% at the open — Bullish NQ",
-          "X News (~9:12 AM ET): Iran's SNSC says the military has orders to break the US naval blockade in Hormuz, reported missile launches; SPR at a record low — Bearish NQ"
-        ],
-        "trump": "No market-moving Trump posts this morning; he vowed Turkey will 'quickly receive' its first F-35s (via @zerohedge 9:30 AM ET), and the Supreme Court will hear his appeal of the $83M Carroll verdict.",
-        "watch": "9:45 AM ET PMI / industrial production; whether semis (MU, AMD, NVDA) hold into 10 AM; LEN earnings AMC today; Thu Dec 17: ACN BMO, MU and NKE AMC; Hormuz/Iran headlines and further Fed speakers.",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-16T21:17:37Z",
-        "pulse": "Nasdaq and S&P closed sharply higher Wednesday with chips/AI leading a rebound after Trump-Xi chip cooperation comments and Micron's $8.5B Apple deal, offset by hawkish Fed signals and oil rising on Iran tensions.",
-        "bias": "risk-on — strong semis bounce (Nasdaq ~+1.5%) lifts indices off Tuesday's lows, but rising yields (~4.90%), oil (+3.7%), and Fed hike expectations keep the tone mixed",
-        "items": [
-          "@Tickeron (~3:40 PM ET): Nasdaq +1.79% to 23,519, S&P +1.41% on chip rally after China-Trump chip cooperation mention; VIX -8.3%, WTI ~$78.91 +3.7%",
-          "@tradewithnori (~4:16 PM ET): Close: Nasdaq Comp +1.48% to 23,448.50, S&P +1.17% to 6,974; retail sales flat, tech/XLK +3%, JBL +21%, MU +8% on Apple deal",
-          "@NodeWire (~4:15 PM ET): US stocks rally as tech lifts S&P >1% and Nasdaq 100 ~2% on renewed AI optimism amid yield and dollar rise",
-          "X news / Reuters (~close): Micron surges on $8.5B Apple US memory chip agreement; semis lead tech higher while Williams calls AI a persistent inflation driver",
-          "@firesidealpha (~4:17 PM ET): Trump says US willing to cooperate with China on non-elite chips and discussed Nvidia CEO Jensen Huang controversy with Xi"
-        ],
-        "trump": "Trump indicated willingness to cooperate with China on non-elite chips and discussed Jensen Huang issues with Xi at G20, helping fuel the chip rebound; no other major market posts noted.",
-        "watch": "Thursday: Micron earnings (key for AI memory), Commerce Sec Lutnick testimony on export controls, jobless claims, Philly Fed, housing; watch if chip bounce holds vs yields/oil/Iran headlines and any Fed follow-up.",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-16T21:34:42Z",
-        "pulse": "NQ closed at the highs of a big rebound day (Nasdaq Comp +1.48% to 23,448.50, NDX ~+2%, S&P +1.17% to 6,974, best day since Thanksgiving) on a SOX +6% chip rip (AMD +9%, MU +7.9% on the $8.5B Apple memory deal, ARM +9%) plus Trump's China chip-cooperation remarks; offsets are 10Y ~4.90%, a strong dollar, Fed hike chatter and oil +3% (Brent ~$86.5) on a crude draw and Mideast tanker attacks. VIX 23.77 (-6.4%).",
-        "bias": "risk-on — semis led a broad trend-up close with VIX back under 24, but yields ~4.90%, oil +3% and Micron AMC Thursday (implied ~±9%) cap follow-through; watch whether the chip bounce holds overnight",
-        "items": [
-          "@FirstSquawk (~4:04 PM ET): Close — Nasdaq +1.68% to 23,494.66 prelim (AP final +1.48% to 23,448.50), S&P +1.21% 6,977 prelim, Dow +253; NDX ~+2%, biggest gain in ~3 weeks on renewed AI optimism — Bullish NQ",
-          "@MarketVerdictAI (~4:22 PM ET): Philly Semis (SOX) +5.99%, biggest gain in 3+ weeks; AMD +9%, ARM +9%, MU +7.9% (Apple $8.5B memory deal), QCOM +6% — Bullish NQ",
-          "@FirstSquawk (~4:11 PM ET): Trump says US willing to cooperate with China on non-elite chips, discussed AI guardrails and North Korea with Xi — Bullish NQ",
-          "Reuters via @PopescuCo (~4:23 PM ET): Oil settles ~3% higher on surprise 2.1M bbl US crude draw and Middle East tanker attacks; Brent ~$86.5 — Bearish NQ",
-          "@LiveSquawk (~4:32 PM ET): $LEN Q4 miss — Rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41, Q1 deliveries guide 15.5K vs 17.2K est; housing weak with 10Y ~4.90% — Mixed NQ"
-        ],
-        "trump": "Trump said the US is willing to cooperate with China on 'non-elite' chips and discussed AI guardrails with Xi (FirstSquawk ~4:11 PM ET); earlier at his summit news conference (~1:46 PM ET) he defended pushing for Nvidia CEO Jensen Huang's reinstatement. Supportive for the chip bounce.",
-        "watch": "Overnight: BoJ decision (expected hike, most in 37 yrs), Hormuz/Iran tanker headlines, oil. Thu 12/17: ACN, GIS, KMX BMO; jobless claims 8:30 AM ET; ECB presser 8:45 AM ET; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9.3%) and NKE AMC (call 5:00 PM ET). Fri 12/18: triple witching.",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-17T01:10:00Z",
-        "pulse": "US stocks closed sharply higher Wednesday with chips and AI leading a rebound (Nasdaq +1.48% to 23,448.50, S&P +1.17% to 6,974) on the Micron-Apple $8.5B deal and Trump chip comments, while oil jumped ~3.5% on Middle East tanker attacks and January Fed hike odds stayed elevated near 83%.",
-        "bias": "mixed — strong semiconductor-led risk-on close offset by rising oil from Iran/Mideast tensions, yields near 4.90%, strong dollar, and high odds of further Fed tightening",
-        "items": [
-          "@OnlyOTrades (~8:09 PM ET): Chips had their biggest day since Thanksgiving with SOX ripping; S&P best day in weeks; oil jumped on ship attacks near Iraq and Saudi Arabia, Brent +3.6% to $86; banks sank into bear market",
-          "@marketsday (~8:08 PM ET): Nasdaq led AI & semiconductor rebound; Comp +1.48% to 23,448.50, S&P +1.17% to 6,974.08, Dow +0.43% snapping five-session slide; NVDA +3.4%, AMD/ARM ~+9%",
-          "@aiinvestor2 (~8:00 PM ET): Evening outlook — SPY +1.10%, QQQ +1.98%; chips led (AMD +9.3%, MU +7.9%, NVDA +3.4% off 52w low); WTI +3.5% on Red Sea tanker attacks; 10Y 4.895%; VIX 23.77",
-          "@Armypiper (~8:08 PM ET): Wall Street rebounds (Nasdaq +1.48%, S&P +1.17%); AI comeback AMD +9.3% / MU +7.9% / NVDA +3.4% on Micron-Apple deal; oil rebounds, dollar to 21-month high, yields up; BTC lagging",
-          "@CaktusJxck (~8:09 PM ET): Asian markets rallying on semiconductor extension of Wednesday's rebound; Trump specified cooperation involving less advanced chips; overnight US futures modestly higher"
-        ],
-        "trump": "Trump indicated US willingness to cooperate with China on non-elite/less advanced chips (supporting the semis bounce) and reports circulated of Amazon and Microsoft possibly signing the White House AI Accord (Truth Social ~6:49 PM ET).",
-        "watch": "Thursday: Micron earnings after close (key test of AI memory demand, implied ~9-10% move); 8:30 AM ET jobless claims and Philly Fed; BOE/ECB decisions; oil and Hormuz/Iran tanker headlines; whether the chip bounce holds against yields near 4.9% and ~83% odds of January Fed hike. Friday triple witching.",
-        "forSite": []
-      },
-      {
-        "at": "2026-12-17T01:29:31Z",
-        "pulse": "NQ holding Wednesday's chip-led rip overnight (/NQ ~26,525-26,573, NQ ~+0.3% in early Globex) after Comp +1.48% / NDX ~+2% / SOX +6% on MU's $8.5B Apple deal and Trump's China chip remarks, with Taiwan +2% and Korea/Japan extending the semis bid; offsets are JGB yields up ~5bp into the BoJ (hike expected), 10Y ~4.90%, oil +3% on Mideast tanker attacks and LEN -8-10% AH on a big housing miss.",
-        "bias": "risk-on — semis momentum carrying into Asia and MSFT joining the White House AI accord support NQ, but /NQ is at resistance into BoJ, a ~4.9% 10Y, oil/Iran headlines and Micron AMC Thursday (implied ~±9%), so a fade from 26,600-26,650 is the risk",
-        "items": [
-          "@FirstSquawk (~8:13 PM ET): Microsoft becomes signatory to White House Superintelligence Accord, pledges to cooperate with task force (Brad Smith) — Bullish NQ",
-          "@FirstSquawk (~8:02 PM ET): Taiwan stocks +2% and Asia rallies as chip rebound extends; US overnight NQ ~+0.3% (@HandOfCompound ~8:14 PM ET) — Bullish NQ",
-          "@FirstSquawk (~8:01-8:13 PM ET): JGB yields jump ahead of BoJ — 10Y +5bp to 2.610%, 20Y +4.5bp to 3.480%; BoJ set for most hikes in 37 yrs (@LiveSquawk ~4:25 PM ET) — Bearish NQ",
-          "@marketsday (~8:24 PM ET): $LEN -8% to -9.6% AH on Q4 miss (rev $7.65B vs $8.69B, adj EPS $0.79 vs $1.41), $163M impairments, soft Q1 guide — Mixed NQ",
-          "@FirstSquawk (~7:34 PM ET): SCMP says China not ready to engage in AI guardrails talks, cooling Trump's chip-cooperation headline — Mixed NQ"
-        ],
-        "trump": "Trump said the US is willing to cooperate with China on 'non-elite' chips and discussed AI guardrails with Xi (FirstSquawk ~4:11 PM ET); no tariff-truce extension announced after the Trump-Xi dinner; tonight SCMP reports China not ready for AI guardrails talks (~7:34 PM ET) and Microsoft joined the White House Superintelligence Accord (~8:13 PM ET).",
-        "watch": "Overnight: BoJ decision (hike expected), JGB yields, Hormuz/Iran tanker headlines and oil. Thu 12/17: ACN, GIS, KMX BMO; jobless claims + Philly Fed 8:30 AM ET; ECB decision/presser ~8:15/8:45 AM ET; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9.3%) and NKE AMC (call 5:00 PM ET). Fri 12/18: quad witching.",
-        "forSite": []
-      }
-    ]
+    "trump": "Trump told Xi the US would export more chips to China / cooperate on non-elite chips, helping fuel the Wednesday semis rebound; no major new market posts overnight.",
+    "watch": "Thursday: Micron earnings AMC (key AI memory test, large implied move); 8:30 AM ET jobless claims and Philly Fed; BoE and ECB decisions; further Hormuz/Iran tanker and oil headlines; whether the chip bounce holds against yields near 4.9% and ~80%+ January Fed hike odds. Friday quad witching.",
+    "forSite": []
   }
 }
