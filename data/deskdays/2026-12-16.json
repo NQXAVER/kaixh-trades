@@ -1,18 +1,51 @@
 {
   "date": "2026-12-16",
   "grok": {
-    "at": "2026-12-17T03:04:00Z",
-    "pulse": "Nasdaq and S&P closed higher Wednesday on a semiconductor and AI rebound led by Micron's Apple deal and Trump's China chip remarks, while oil rose sharply on Iran-linked tanker attacks in the Gulf and Fed hike expectations remain elevated.",
-    "bias": "mixed — strong chip-led risk-on close offset by rising oil from Hormuz/Iran tensions, yields near 4.9%, and high odds of further Fed tightening",
+    "date": "2026-12-16",
+    "at": "2026-12-17T03:26:12Z",
+    "pulse": "NQ futures extending the chip rebound overnight (Nasdaq futs +0.9%, S&P +0.6% per FirstSquawk ~9:13 PM ET; Euro Stoxx/DAX futs +1%) on Wednesday's SOX/MU/AMD rip, but Iran widening maritime attacks keeps Brent ~$87 and a 21-month-high dollar plus BoJ hike risk cap the bid.",
+    "bias": "risk-on — tech is leading overnight with NQ outpacing ES, but NQ looks extended into Thursday 8:30 AM data, the ECB and Micron AMC, while oil/Iran shipping headlines and yen carry risk around the BoJ are the downside triggers",
     "items": [
-      "@Market_Node_ (~10:03 PM ET): Nasdaq +1.48% to 23,448.50 and Asia rallying, but Brent +3.6% to $86.18 on tanker attacks and crude draw weighs on India cues — Mixed NQ",
-      "@mayaturner2097 (~10:03 PM ET): S&P Global Dec flash PMI missed across board (composite 51.3, 9-mo low), input prices up, complicating Fed path — Bearish NQ",
-      "@ryan_eminhizer (~10:03 PM ET): Reports of 4 oil tankers on fire in Strait of Hormuz; IRGC claims new phase of control over waterway — Bearish NQ (oil risk)",
-      "Reuters (~4:30 PM ET close): Tech/AI led rally with Nasdaq +1.48%, S&P +1.17% on semis rebound; oil +3% on inventory draw and Gulf attacks — Mixed NQ",
-      "@jaymesrosenthal (~10:02 PM ET): Chips led best day since Thanksgiving — AMD +9%, MU +7.9% on Apple $8.5B deal, NVDA +3.4%; Trump-Xi chip cooperation noted — Bullish NQ"
+      "@FirstSquawk (~9:13 PM ET): Nasdaq and S&P 500 futures climb 0.9% and 0.6%; European futures +1% (Euro Stoxx 50, DAX) — Bullish NQ",
+      "@FirstSquawk (~10:21 PM ET): WSJ — Iran widens maritime attacks to ships carrying gas and livestock; Brent ~$87 — Bearish NQ",
+      "@unusual_whales (~9:58 PM ET): Deutsche Bank says foreign flows into US AI stocks are propping up the dollar and could reverse fast if the AI trade breaks — Mixed NQ",
+      "@FirstSquawk (~9:52 PM ET): Anthropic suspends Mercor partnership after hack at the data-labelling firm; no evidence its models or customer data were accessed — Mixed NQ",
+      "@zerohedge (~9:14 PM ET): Odds of Jensen Huang leaving Nvidia by end-2027 spiked after NYT piece then fully erased — Bullish NQ"
     ],
-    "trump": "Trump told Xi the US would export more chips to China / cooperate on non-elite chips, helping fuel the Wednesday semis rebound; no major new market posts overnight.",
-    "watch": "Thursday: Micron earnings AMC (key AI memory test, large implied move); 8:30 AM ET jobless claims and Philly Fed; BoE and ECB decisions; further Hormuz/Iran tanker and oil headlines; whether the chip bounce holds against yields near 4.9% and ~80%+ January Fed hike odds. Friday quad witching.",
-    "forSite": []
+    "trump": "No new market-moving Trump posts since ~8 PM ET; Wednesday's line that the US is willing to cooperate with China on 'non-elite' chips (FirstSquawk ~4:11 PM ET) is still underpinning semis, with no tariff-truce extension announced. WSJ (~10:22 PM ET): House panel opens a probe into a top Trump inauguration donor (not market-moving).",
+    "watch": "Thu 12/17: ACN, GIS, KMX BMO; jobless claims + Philly Fed 8:30 AM ET; ECB decision/presser ~8:15/8:45 AM ET and BoE; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9%) and NKE AMC (call 5:00 PM ET). BoJ decision lands Fri around midday Tokyo (Thu night ET), with a hike expected and USD/JPY ~162. Overnight: Iran shipping attacks and oil. Fri 12/18: quad witching.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-17T03:04:00Z",
+        "pulse": "Nasdaq and S&P closed higher Wednesday on a semiconductor and AI rebound led by Micron's Apple deal and Trump's China chip remarks, while oil rose sharply on Iran-linked tanker attacks in the Gulf and Fed hike expectations remain elevated.",
+        "bias": "mixed — strong chip-led risk-on close offset by rising oil from Hormuz/Iran tensions, yields near 4.9%, and high odds of further Fed tightening",
+        "items": [
+          "@Market_Node_ (~10:03 PM ET): Nasdaq +1.48% to 23,448.50 and Asia rallying, but Brent +3.6% to $86.18 on tanker attacks and crude draw weighs on India cues — Mixed NQ",
+          "@mayaturner2097 (~10:03 PM ET): S&P Global Dec flash PMI missed across board (composite 51.3, 9-mo low), input prices up, complicating Fed path — Bearish NQ",
+          "@ryan_eminhizer (~10:03 PM ET): Reports of 4 oil tankers on fire in Strait of Hormuz; IRGC claims new phase of control over waterway — Bearish NQ (oil risk)",
+          "Reuters (~4:30 PM ET close): Tech/AI led rally with Nasdaq +1.48%, S&P +1.17% on semis rebound; oil +3% on inventory draw and Gulf attacks — Mixed NQ",
+          "@jaymesrosenthal (~10:02 PM ET): Chips led best day since Thanksgiving — AMD +9%, MU +7.9% on Apple $8.5B deal, NVDA +3.4%; Trump-Xi chip cooperation noted — Bullish NQ"
+        ],
+        "trump": "Trump told Xi the US would export more chips to China / cooperate on non-elite chips, helping fuel the Wednesday semis rebound; no major new market posts overnight.",
+        "watch": "Thursday: Micron earnings AMC (key AI memory test, large implied move); 8:30 AM ET jobless claims and Philly Fed; BoE and ECB decisions; further Hormuz/Iran tanker and oil headlines; whether the chip bounce holds against yields near 4.9% and ~80%+ January Fed hike odds. Friday quad witching.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-17T03:26:12Z",
+        "pulse": "NQ futures extending the chip rebound overnight (Nasdaq futs +0.9%, S&P +0.6% per FirstSquawk ~9:13 PM ET; Euro Stoxx/DAX futs +1%) on Wednesday's SOX/MU/AMD rip, but Iran widening maritime attacks keeps Brent ~$87 and a 21-month-high dollar plus BoJ hike risk cap the bid.",
+        "bias": "risk-on — tech is leading overnight with NQ outpacing ES, but NQ looks extended into Thursday 8:30 AM data, the ECB and Micron AMC, while oil/Iran shipping headlines and yen carry risk around the BoJ are the downside triggers",
+        "items": [
+          "@FirstSquawk (~9:13 PM ET): Nasdaq and S&P 500 futures climb 0.9% and 0.6%; European futures +1% (Euro Stoxx 50, DAX) — Bullish NQ",
+          "@FirstSquawk (~10:21 PM ET): WSJ — Iran widens maritime attacks to ships carrying gas and livestock; Brent ~$87 — Bearish NQ",
+          "@unusual_whales (~9:58 PM ET): Deutsche Bank says foreign flows into US AI stocks are propping up the dollar and could reverse fast if the AI trade breaks — Mixed NQ",
+          "@FirstSquawk (~9:52 PM ET): Anthropic suspends Mercor partnership after hack at the data-labelling firm; no evidence its models or customer data were accessed — Mixed NQ",
+          "@zerohedge (~9:14 PM ET): Odds of Jensen Huang leaving Nvidia by end-2027 spiked after NYT piece then fully erased — Bullish NQ"
+        ],
+        "trump": "No new market-moving Trump posts since ~8 PM ET; Wednesday's line that the US is willing to cooperate with China on 'non-elite' chips (FirstSquawk ~4:11 PM ET) is still underpinning semis, with no tariff-truce extension announced. WSJ (~10:22 PM ET): House panel opens a probe into a top Trump inauguration donor (not market-moving).",
+        "watch": "Thu 12/17: ACN, GIS, KMX BMO; jobless claims + Philly Fed 8:30 AM ET; ECB decision/presser ~8:15/8:45 AM ET and BoE; LEN call 11:00 AM ET; MU AMC (call 4:30 PM ET, implied ~±9%) and NKE AMC (call 5:00 PM ET). BoJ decision lands Fri around midday Tokyo (Thu night ET), with a hike expected and USD/JPY ~162. Overnight: Iran shipping attacks and oil. Fri 12/18: quad witching.",
+        "forSite": []
+      }
+    ]
   }
 }
