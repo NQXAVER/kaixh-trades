@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "at": "2026-12-16T21:34:42Z",
+  "at": "2026-12-17T01:29:31Z",
   "items": [
     {
       "ticker": "ORCL",
@@ -28,9 +28,9 @@
       "date": "2026-12-16",
       "when": "AMC",
       "status": "reported",
-      "reaction": "AH move pending at report time",
+      "reaction": "-8% to -9.6% AH",
       "sentiment": "Mixed",
-      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06); Q1 deliveries guide 15,500 vs 17,182 est, new orders 16,000 vs 18,585 — big miss, housing read; low NQ weight."
+      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
     },
     {
       "ticker": "ACN",
