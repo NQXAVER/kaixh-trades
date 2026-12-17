@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "at": "2026-12-17T22:15:00Z",
-  "pulse": "NQ ripped into the close (Nasdaq Comp +4.14% to 24,420, S&P +3.19% to 7,197, SOX ~+8.6%) on a chip-led AI rebound (NVDA ~+11.8%) after Lutnick's testimony eased export fears; offsets are MU fading ~4-5% AH despite a record beat-and-raise, WTI +4% to ~$81.5 on Iran, and the 10y ~4.99%.",
-  "bias": "risk-on — broad 11/11-sector rally with VIX -14% to ~20.3 and chips leading, but MU's sell-the-news AH, 10y near 5% and oil/Iran risk cap follow-through into Friday's quad witching.",
+  "at": "2026-12-17T23:11:00Z",
+  "pulse": "NQ ripped into the close (Nasdaq Comp +4.14% to 24,420, S&P +3.19% to 7,197, SOX ~+8.6%) on a chip-led AI rebound (NVDA ~+11.8%) after Lutnick's testimony eased export fears; offsets are MU fading ~6.7% AH despite a record beat-and-raise, WTI +4% to ~$81.5 on Iran, and the 10y ~4.99%.",
+  "bias": "risk-on — broad 11/11-sector rally with VIX -14% to ~20.3 and chips leading, but MU's sell-the-news ~-6.7% AH, 10y near 5% and oil/Iran risk cap follow-through into Friday's quad witching.",
   "items": [
     "@grpositions (~4:26 PM ET): Close: S&P +3.2% 7,196.60, Nasdaq Comp +4.1%, Dow +2.2%; NVDA +11.9%, SOX +8.6%; VIX -14.5% to 20.32 — Bullish NQ",
     "@FinanceDailyUS (~4:25 PM ET): 10y 4.99%, WTI $81.51 (+4.05%) even as Dow +1,000 pts on chip surge — Mixed NQ",
@@ -11,14 +11,14 @@
     "@DeItaone (~2:22 PM ET): Iran FM: no serious negotiation process with the US, only messages exchanged — Bearish NQ (oil risk)"
   ],
   "trump": "Trump said he's disappointed with Fed Chair Kevin Warsh so far (@WatcherGuru ~3:11 PM ET) — Fed-pressure headline; chip rally fed by Lutnick's testimony easing AI export fears.",
-  "watch": "NQ overnight reaction to MU -4-5% AH and NKE ~-1-2% AH; Fri Dec 18 quad witching into the 4 PM ET close; 10y ~5% and Jan Fed hike odds; oil/Iran Hormuz headlines (WTI ~$81.5); BB AMC tonight; Asia open 6-8 PM ET (SK Hynix/Samsung read-through from MU).",
+  "watch": "NQ overnight reaction to MU -6.7% AH and NKE ~-1-2% AH; Fri Dec 18 quad witching into the 4 PM ET close; 10y ~5% and Jan Fed hike odds; oil/Iran Hormuz headlines (WTI ~$81.5); BB AMC tonight; Asia open 6-8 PM ET (SK Hynix/Samsung read-through from MU).",
   "forSite": [],
   "earnings": [
     {
       "ticker": "MU",
-      "reaction": "-4.5% AH",
-      "sentiment": "Neutral",
-      "why": "Record Q1 beat (EPS $39.93 vs ~$38.4, rev $63.61B vs ~$62.2B) and above-Street Q2 guide, but sold AH after +7% run-up and high expectations on AI memory demand."
+      "reaction": "-6.7% AH",
+      "sentiment": "Bearish",
+      "why": "Record Q1 beat-and-raise (EPS $39.93 vs ~$38.4, rev $63.61B, Q2 guide ~$68B) but sold hard AH on high expectations after a big pre-print run-up; pressures the semi complex."
     }
   ],
   "reports": [
