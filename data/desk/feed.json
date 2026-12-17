@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:27:04Z",
+  "updatedAt": "2026-12-17T15:39:59Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -86,15 +86,15 @@
       "id": "eia",
       "label": "EIA",
       "ok": true,
-      "items": 18,
+      "items": 19,
       "error": null
     },
     {
       "id": "fed-all",
       "label": "Federal Reserve",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "fed-monetary",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "fad3d1a692fef",
+      "headline": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "time": "Thu 10:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f35ff2eb8761e",
       "headline": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
       "source": "Al Jazeera",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "f47cfe6370e00",
-      "headline": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-      "publishedAt": "2026-12-15T01:00:39Z",
-      "time": "Mon 8:00 PM",
-      "section": "war",
+      "id": "fba6567609c10",
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "publishedAt": "2026-12-17T15:09:51Z",
+      "time": "Thu 10:09 AM",
+      "section": "fed",
       "impact": "High",
-      "lean": null,
+      "lean": "risk-off",
       "auto": true
     },
     {
@@ -396,48 +408,36 @@
       "auto": true
     },
     {
-      "id": "fb6fc110e6a78",
-      "headline": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-      "publishedAt": "2026-12-17T13:23:54Z",
-      "time": "Thu 8:23 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f98be0a0ac989",
-      "headline": "Bank of England leaves interest rates on hold at 4%",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-      "publishedAt": "2026-12-17T13:03:21Z",
-      "time": "Thu 8:03 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f9ba6b0184afe",
-      "headline": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:20:07Z",
-      "time": "Thu 7:20 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f5ef361244bfa",
       "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T12:18:37Z",
-      "time": "Thu 7:18 AM",
+      "publishedAt": "2026-12-17T15:34:08Z",
+      "time": "Thu 10:34 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fb6fc110e6a78",
+      "headline": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "publishedAt": "2026-12-17T15:17:31Z",
+      "time": "Thu 10:17 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fba2b829c9357",
+      "headline": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
+      "publishedAt": "2026-12-17T15:06:04Z",
+      "time": "Thu 10:06 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -452,6 +452,18 @@
       "time": "Wed 8:00 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f9476b5fd65dc",
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "publishedAt": "2026-12-17T14:32:08Z",
+      "time": "Thu 9:32 AM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -564,18 +576,6 @@
       "auto": true
     },
     {
-      "id": "f3443644e898d",
-      "headline": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-13T15:00:00Z",
-      "time": "Sun 10:00 AM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fdea27bbfb269",
       "headline": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
       "source": "OilPrice",
@@ -660,6 +660,30 @@
       "auto": true
     },
     {
+      "id": "f8ef70232b51b",
+      "headline": "Global seaborne diesel exports recovered in October",
+      "source": "EIA",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "publishedAt": "2026-12-17T14:00:00Z",
+      "time": "Thu 9:00 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0689a504b0c7",
+      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "publishedAt": "2026-12-17T13:59:09Z",
+      "time": "Thu 8:59 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f152fc93b3df6",
       "headline": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
       "source": "OilPrice",
@@ -696,36 +720,12 @@
       "auto": true
     },
     {
-      "id": "f7765384b2c1e",
-      "headline": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
-      "publishedAt": "2026-12-17T07:30:00Z",
-      "time": "Thu 2:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0689a504b0c7",
-      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "publishedAt": "2026-12-17T01:16:25Z",
-      "time": "Wed 8:16 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f858086c68b43",
       "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-      "publishedAt": "2026-12-17T13:17:33Z",
-      "time": "Thu 8:17 AM",
+      "publishedAt": "2026-12-17T14:44:56Z",
+      "time": "Thu 9:44 AM",
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
