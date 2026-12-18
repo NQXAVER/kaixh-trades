@@ -1,15 +1,48 @@
 {
-  "at": "2026-12-18T12:00:00Z",
-  "pulse": "NQ and ES futures slip ~0.5% in premarket after Thursday's sharp AI-led rally (Nasdaq +4.14%, S&P +3.19%) as Micron's cautious guidance fades the chip bid despite a solid beat, while oil stays elevated on Iran Hormuz attacks amid tight global rates.",
-  "bias": "mixed — residual AI/chip momentum from yesterday's surge offset by Micron guidance caution, profit-taking into quad witching, oil/Iran risk, and higher yields near 5%",
+  "date": "2026-12-18",
+  "at": "2026-12-18T12:34:36Z",
+  "pulse": "NQ futures slip ~0.5% in premarket (paring early losses) after Thursday's +4.39% NDX / +8.65% SOXX surge as MU (-5% PM) sell-the-news and BoJ's 25bp hike to 1.50% weigh on tech, partially offset by Bessent's China H200 export comments.",
+  "bias": "mixed — post-rally profit-taking, MU (-5% PM) digestion, hawkish global central banks (BoJ +25bp, ECB), and Iran tanker attacks offset by Bessent signaling higher China H200 chip limits and NQ futures paring losses",
   "items": [
-    "WSJ/Reuters (~5:00 AM ET): Micron guidance disappoints despite solid beat, NQ futures ~-0.5%, concerns AI memory boom may be peaking; MU -5%+ premarket",
-    "@FluxOfficials (~7:00 AM ET): Brent rally has legs; ship strikes spill beyond Hormuz as Dubai premium creeps up, BoJ hikes again",
-    "@Moompufd (~7:00 AM ET): $SPY watch: triple witching meets the 7,200 test; S&P closed +3.19% at 7,196.60, overnight futures slipped ~0.5%",
-    "Globe and Mail (~5:00 AM ET): U.S. futures slip as AI concerns persist; Nasdaq futures -0.64%, S&P -0.44% after Thursday's surge",
-    "News (~4:50 AM ET): Oil slightly lower early but remains supported by Iran tanker attacks; WTI ~$81, Brent ~$89"
+    "@FirstSquawk (~7:09 AM ET): NQ & ES futures pare early losses (Reuters: NQ -0.51%, ES -0.23%) after Thu's NDX +4.39% / SOXX +8.65% surge; MU -5% PM despite Q1 beat ($63.61B rev, $39.93 EPS, $25B NY HBM fab) — Mixed NQ",
+    "@unusual_whales (~6:57 AM ET): Treasury Sec Bessent says NVDA H200 is the most advanced chip US will sell to China, but export limits will rise — Bullish NQ",
+    "@DeItaone (~6:18 AM ET): DOJ sought to question senior Commerce official Jeffrey Kessler (Lutnick aide) over an NVDA chip-smuggling probe (Reuters) — Bearish NQ",
+    "@WatcherGuru (~10:01 PM ET Dec 17): BoJ hikes rates 25bp to 1.50% (31-year high); @FirstSquawk (~7:04 AM ET): ECB's Wunsch warns more tightening may be needed to hit 2% goal — Bearish NQ",
+    "X News / @DeItaone (~6:56 AM ET): Iran struck a record 8 oil tankers in 24h across Hormuz/Basra/Fujairah; Goldman sees Brent-WTI spread (~$8/bbl) staying elevated through 2027 — Bearish NQ"
   ],
-  "trump": "none",
-  "watch": "Friday Dec 18 quad witching into 4 PM ET close; 8:30 AM ET PCE/personal income data; Micron guidance digestion and chip sector follow-through; oil/Iran Hormuz headlines; 10Y near 5% and any Fed speak.",
-  "forSite": []
+  "trump": "At America Business Forum (Dec 17), Trump criticized Fed Chair Kevin Warsh for hiking rates to 4%-4.25% ('inflation yips'); Beijing also reported Trump told Xi the US is open to exporting more 'non-elite chips' to China.",
+  "watch": "Fri Dec 18 triple/quad witching expirations & index rebalances into 4:00 PM ET close; 8:30 AM ET US International Transactions; CCL BMO earnings; MU/SOXX open follow-through; Strait of Hormuz / Iran tanker & oil headlines.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-18T12:00:00Z",
+      "pulse": "NQ and ES futures slip ~0.5% in premarket after Thursday's sharp AI-led rally (Nasdaq +4.14%, S&P +3.19%) as Micron's cautious guidance fades the chip bid despite a solid beat, while oil stays elevated on Iran Hormuz attacks amid tight global rates.",
+      "bias": "mixed — residual AI/chip momentum from yesterday's surge offset by Micron guidance caution, profit-taking into quad witching, oil/Iran risk, and higher yields near 5%",
+      "items": [
+        "WSJ/Reuters (~5:00 AM ET): Micron guidance disappoints despite solid beat, NQ futures ~-0.5%, concerns AI memory boom may be peaking; MU -5%+ premarket",
+        "@FluxOfficials (~7:00 AM ET): Brent rally has legs; ship strikes spill beyond Hormuz as Dubai premium creeps up, BoJ hikes again",
+        "@Moompufd (~7:00 AM ET): $SPY watch: triple witching meets the 7,200 test; S&P closed +3.19% at 7,196.60, overnight futures slipped ~0.5%",
+        "Globe and Mail (~5:00 AM ET): U.S. futures slip as AI concerns persist; Nasdaq futures -0.64%, S&P -0.44% after Thursday's surge",
+        "News (~4:50 AM ET): Oil slightly lower early but remains supported by Iran tanker attacks; WTI ~$81, Brent ~$89"
+      ],
+      "trump": "none",
+      "watch": "Friday Dec 18 quad witching into 4 PM ET close; 8:30 AM ET PCE/personal income data; Micron guidance digestion and chip sector follow-through; oil/Iran Hormuz headlines; 10Y near 5% and any Fed speak.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T12:34:36Z",
+      "pulse": "NQ futures slip ~0.5% in premarket (paring early losses) after Thursday's +4.39% NDX / +8.65% SOXX surge as MU (-5% PM) sell-the-news and BoJ's 25bp hike to 1.50% weigh on tech, partially offset by Bessent's China H200 export comments.",
+      "bias": "mixed — post-rally profit-taking, MU (-5% PM) digestion, hawkish global central banks (BoJ +25bp, ECB), and Iran tanker attacks offset by Bessent signaling higher China H200 chip limits and NQ futures paring losses",
+      "items": [
+        "@FirstSquawk (~7:09 AM ET): NQ & ES futures pare early losses (Reuters: NQ -0.51%, ES -0.23%) after Thu's NDX +4.39% / SOXX +8.65% surge; MU -5% PM despite Q1 beat ($63.61B rev, $39.93 EPS, $25B NY HBM fab) — Mixed NQ",
+        "@unusual_whales (~6:57 AM ET): Treasury Sec Bessent says NVDA H200 is the most advanced chip US will sell to China, but export limits will rise — Bullish NQ",
+        "@DeItaone (~6:18 AM ET): DOJ sought to question senior Commerce official Jeffrey Kessler (Lutnick aide) over an NVDA chip-smuggling probe (Reuters) — Bearish NQ",
+        "@WatcherGuru (~10:01 PM ET Dec 17): BoJ hikes rates 25bp to 1.50% (31-year high); @FirstSquawk (~7:04 AM ET): ECB's Wunsch warns more tightening may be needed to hit 2% goal — Bearish NQ",
+        "X News / @DeItaone (~6:56 AM ET): Iran struck a record 8 oil tankers in 24h across Hormuz/Basra/Fujairah; Goldman sees Brent-WTI spread (~$8/bbl) staying elevated through 2027 — Bearish NQ"
+      ],
+      "trump": "At America Business Forum (Dec 17), Trump criticized Fed Chair Kevin Warsh for hiking rates to 4%-4.25% ('inflation yips'); Beijing also reported Trump told Xi the US is open to exporting more 'non-elite chips' to China.",
+      "watch": "Fri Dec 18 triple/quad witching expirations & index rebalances into 4:00 PM ET close; 8:30 AM ET US International Transactions; CCL BMO earnings; MU/SOXX open follow-through; Strait of Hormuz / Iran tanker & oil headlines.",
+      "forSite": []
+    }
+  ]
 }
