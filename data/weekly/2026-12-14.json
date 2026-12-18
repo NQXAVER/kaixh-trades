@@ -1,0 +1,8 @@
+{
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
+  "updatedAt": "2026-12-18T21:49:25Z",
+  "note": "No journaled NY executions this week (Mon Dec 14 \u2013 Fri Dec 18). Mon\u2013Thu had no trades (on break, tape reading, and forward testing; only AB Recap rows in Notion) and Fri Dec 18 had no Notion journal entry logged (three LucidFlex 50K evals were purchased across Dec 17 night and Dec 18 midday, $285.10 total, against the no-more-evals rule). Left out of index.json so the tab doesn't default to empty cards.",
+  "best": null,
+  "worst": null
+}
