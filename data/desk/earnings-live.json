@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "at": "2026-12-18T12:34:36Z",
+  "at": "2026-12-18T14:36:35Z",
   "items": [
     {
       "ticker": "DRI",
@@ -8,19 +8,19 @@
       "date": "2026-12-18",
       "when": "BMO",
       "status": "reported",
-      "reaction": "~+2.8% premarket",
+      "reaction": "+5.8% premarket",
       "sentiment": "Mixed",
       "why": "FQ2 FY27 adj EPS $2.21 missed $2.26 est, sales $3.287B (+6% y/y) beat $3.272B est; updated FY27 outlook. Consumer/dining read, low NQ weight."
     },
     {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
+      "ticker": "CCL",
+      "company": "Carnival (CCL)",
+      "date": "2026-12-18",
+      "when": "BMO",
       "status": "reported",
-      "reaction": "~-5% premarket",
+      "reaction": "+3% premarket",
       "sentiment": "Mixed",
-      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out — sell-the-news after +7.2% close on high bar & softer near-term NAND"
+      "why": "Q4 adj EPS $0.24 vs $0.22 est beat, rev $6.46B (+2.1% y/y) vs $6.47B est slight miss, adj EBITDA $1.33B vs $1.32B est; FY27 adj EPS guide ~$2.50 (below ~$2.56 est), Q1 net yields -0.9% cc; raised quarterly dividend 33% to $0.20; low NQ weight."
     },
     {
       "ticker": "NKE",
@@ -33,23 +33,14 @@
       "why": "FQ2 rev $11.02B (-11% y/y) vs ~$11.11B est, GAAP EPS $0.37 vs ~$0.39 est (vs $0.53 yr ago); GM 40.8% (+20bp); inventory $7.5B vs $7.43B est"
     },
     {
-      "ticker": "ACN",
-      "company": "Accenture (ACN)",
+      "ticker": "MU",
+      "company": "Micron (MU)",
       "date": "2026-12-17",
-      "when": "BMO",
+      "when": "AMC",
       "status": "reported",
-      "reaction": "~+7% premarket",
-      "sentiment": "Bullish",
-      "why": "FQ1 rev $19.44B vs $19.33B est, EPS $4.06 vs $3.94 est; new bookings $21.5B on AI demand; Q2 rev guide $17.85-18.50B below $18.67B consensus."
-    },
-    {
-      "ticker": "GIS",
-      "company": "General Mills (GIS)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "reported",
+      "reaction": "-7% to -8% at open",
       "sentiment": "Mixed",
-      "why": "FQ2 adj EPS $1.06 vs $0.94 est, net sales $4.7B in line, organic sales -2% vs -1.55% est; FY27 adj EPS guide $3.00-3.20 (lowered). Low NQ weight."
+      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out — sell-the-news after +7.2% close on high bar & softer near-term NAND"
     },
     {
       "ticker": "KMX",
@@ -62,14 +53,23 @@
       "why": "Q3 adj EPS $0.76 vs $0.42 est, rev $6.7B (+15.7% y/y) slight beat; retail used units +14.4%; consumer/auto read, low NQ weight."
     },
     {
-      "ticker": "JBL",
-      "company": "Jabil (JBL)",
-      "date": "2026-12-16",
+      "ticker": "GIS",
+      "company": "General Mills (GIS)",
+      "date": "2026-12-17",
       "when": "BMO",
       "status": "reported",
-      "reaction": "+20.9% close Dec 16",
+      "sentiment": "Mixed",
+      "why": "FQ2 adj EPS $1.06 vs $0.94 est, net sales $4.7B in line, organic sales -2% vs -1.55% est; FY27 adj EPS guide $3.00-3.20 (lowered). Low NQ weight."
+    },
+    {
+      "ticker": "ACN",
+      "company": "Accenture (ACN)",
+      "date": "2026-12-17",
+      "when": "BMO",
+      "status": "reported",
+      "reaction": "~+7% premarket",
       "sentiment": "Bullish",
-      "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
+      "why": "FQ1 rev $19.44B vs $19.33B est, EPS $4.06 vs $3.94 est; new bookings $21.5B on AI demand; Q2 rev guide $17.85-18.50B below $18.67B consensus."
     },
     {
       "ticker": "LEN",
@@ -82,12 +82,14 @@
       "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
     },
     {
-      "ticker": "CCL",
-      "company": "Carnival (CCL)",
-      "date": "2026-12-18",
+      "ticker": "JBL",
+      "company": "Jabil (JBL)",
+      "date": "2026-12-16",
       "when": "BMO",
-      "status": "upcoming",
-      "why": "Travel/consumer discretionary bellwether reporting Fri Dec 18 BMO (est EPS $0.22, rev $6.47B); low NQ weight"
+      "status": "reported",
+      "reaction": "+20.9% close Dec 16",
+      "sentiment": "Bullish",
+      "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
     },
     {
       "ticker": "PAYX",
