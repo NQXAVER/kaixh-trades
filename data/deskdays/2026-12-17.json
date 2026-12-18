@@ -2,18 +2,18 @@
   "date": "2026-12-17",
   "grok": {
     "date": "2026-12-17",
-    "at": "2026-12-18T01:38:19Z",
-    "pulse": "NQ futures slipped ~0.7%–0.8% overnight (ES -0.3%) after a +4.14% Nasdaq Composite cash surge led by NVDA (+11.75%) and SOX (+8.7%), as MU faded ~6% AH on high expectations and 10Y yields hit 4.99% alongside Brent >$89 on Iran tanker strikes.",
-    "bias": "mixed — massive chip-led cash relief rally and JPM's upgraded $140B year-end equity rebalance tailwind are offset by MU sell-the-news AH, 10Y at 4.99%, Brent >$89 on Iran strikes, and hawkish Fed hike talk into Friday quad witching.",
+    "at": "2026-12-18T03:28:51Z",
+    "pulse": "NQ futures slipped ~0.9% overnight after Nasdaq Composite's +4.14% cash surge (NVDA +11.75%, S&P +3.19%), as a hawkish BoJ hike to 1.50%, MU's ~-6% AH sell-the-news fade, and Brent ~$89 on Iran tanker strikes offset a firm Asia open (Nikkei +1.0%).",
+    "bias": "mixed — AI/chip cash momentum and firm Asia follow-through offset by BoJ's 25bp hike to a 31-year high, MU AH fade, Brent ~$89 on Hormuz strikes, and 10Y yields near 4.99%",
     "items": [
-      "@FirstSquawk (~7:25 PM ET): NQ futures -0.7% (ES -0.3%) after Nasdaq closed +4.14% (24,420.18), S&P +3.19% (7,196.60), VIX -14.5% to 20.33, SOX +8.7%, NVDA +11.75%, AVGO +7.87%; MU -6% AH despite Q1 rev $63.61B (+366% y/y), EPS $39.93, 87% GM & $25B US HBM fab; NKE -1.5% to -2% AH on rev/EPS miss — Mixed NQ",
-      "@FirstSquawk (~7:11 PM ET): 10Y yield jumped +9 bps to 4.99% (JGB 10Y +6 bps to 2.715% at 7:31 PM ET) as Brent topped $89 (WTI $80.63, +3.45%) with Iran striking 8 oil tankers in 24h near Basra/Fujairah/Hormuz and Cleveland Fed Hammack flagging 'a few more' 2027 hikes — Bearish NQ",
-      "@FirstSquawk (~7:11 PM ET): JPMorgan raised year-end global portfolio rebalancing estimate to ~$140B in equity buying (from $100B), warning of heightened volatility from thin holiday tape and Friday's record quad-witching opex — Bullish NQ",
-      "@WatcherGuru (~7:25 PM ET): WSJ reports US banks face a major wave of AI-powered cyberattacks suspected from China (after 6:10 PM ET report that Chinese AI weapon 'ARTEX' breached 81 US gov servers); NYC also passed first US regulation on AMZN delivery ops (~4:56 PM ET) — Bearish NQ",
-      "@WatcherGuru (~3:11 PM ET): Trump said he is disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes, while Lutnick faced Senate Banking grilling on NVDA/China chip exports after Trump-Xi 'non-elite chip' optimism drove semis — Mixed NQ"
+      "@WatcherGuru (~10:01 PM ET): BoJ hiked 25 bps to 1.50% (7-2 vote), highest in 31 years, and signaled further hikes (@FirstSquawk 10:01 PM ET); USD/JPY held ~161.30 ahead of Gov. Ueda's 1:30 AM ET presser — Bearish NQ",
+      "@zerohedge (~10:05 PM ET): Iran struck at least 8 oil tankers in 24h near Strait of Hormuz; Goldman flags pricey Brent right-tail risk with Brent holding ~$89.30-$89.66 and 10Y yields near 4.99% — Bearish NQ",
+      "@Rekter (~10:24 PM ET): NQ futures -0.9% overnight as MU fades ~-6% AH on high expectations despite record $63.61B Q1 rev beat, while Asia opens firm (Nikkei +1.0% to 60,352, Kospi +0.5%) — Mixed NQ",
+      "@WatcherGuru (~7:25 PM ET): US banks face major wave of suspected China-linked AI cyberattacks (WSJ), after Chinese AI tool ARTEX breached 81 US government servers — Bearish NQ",
+      "@WatcherGuru (~3:11 PM ET): Trump said he is disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes — Mixed NQ"
     ],
-    "trump": "Trump said he's disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes (saying each 1% cut saves ~$650B on debt); reports Trump told Xi the US is open to exporting more 'non-elite chips' to China sparked the chip rally, while Lutnick deflected Senate Banking grilling on NVDA exports to Trump and Bessent.",
-    "watch": "Fri Dec 18: record quad-witching opex into 4:00 PM ET close + JPM $140B year-end equity rebalance; BMO earnings CCL & DRI; overnight NQ follow-through on MU (-6% AH) & NKE (-2% AH) and Asia semis (Nikkei +1.9%); 10Y near 5% & JGB yield spike; Iran/Hormuz tanker strikes (Brent >$89, WTI ~$80.6); Tue Dec 22 BMO PAYX.",
+    "trump": "Trump said he is disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes, arguing lower rates would save ~$650B per percentage point on US debt.",
+    "watch": "1:30 AM ET (15:30 JST): BoJ Gov. Ueda press conference; Fri Dec 18 BMO earnings: CCL, DRI; Fri Dec 18: record quad-witching opex into close; ongoing Iran/Hormuz tanker & Brent ~$89 headlines; 10Y yield 5.0% test & Jan FOMC hike odds.",
     "forSite": [],
     "reports": [
       {
@@ -179,6 +179,36 @@
         ],
         "trump": "Trump said he's disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes (saying each 1% cut saves ~$650B on debt); reports Trump told Xi the US is open to exporting more 'non-elite chips' to China sparked the chip rally, while Lutnick deflected Senate Banking grilling on NVDA exports to Trump and Bessent.",
         "watch": "Fri Dec 18: record quad-witching opex into 4:00 PM ET close + JPM $140B year-end equity rebalance; BMO earnings CCL & DRI; overnight NQ follow-through on MU (-6% AH) & NKE (-2% AH) and Asia semis (Nikkei +1.9%); 10Y near 5% & JGB yield spike; Iran/Hormuz tanker strikes (Brent >$89, WTI ~$80.6); Tue Dec 22 BMO PAYX.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-18T03:05:45Z",
+        "pulse": "NQ futures eased ~0.7-0.8% overnight after Nasdaq Composite's +4.14% close (S&P +3.19% to 7,196.60) on AI/chip rally led by NVDA +11.75%, with MU fading ~6% AH despite record beat as oil stays elevated on Iran Hormuz tanker strikes and 10Y near 4.99%.",
+        "bias": "mixed — strong chip-led risk-on close and Asia follow-through offset by MU sell-the-news, elevated oil/Iran risk, yields near 5%, and Friday quad witching",
+        "items": [
+          "@chrisochoa (~10:02 PM ET): Chipmakers drove S&P to second-best day of 2026 (Nasdaq +4.14%, S&P +3.19%); oil climbed after Iran struck ≥8 tankers near Hormuz; Lutnick Nvidia hearing; MU -6.6% AH",
+          "@stocks_atharv (~10:03 PM ET): Wall Street fires up with Nasdaq +4.1%, S&P +3.2%, Dow +2.2%; Asian markets follow positive; crude near $89 remains risk",
+          "@EchoCloud911 (~10:02 PM ET): S&P ripping higher on the AI boom; Lutnick in hot seat over chips to China; NVIDIA rocketing back",
+          "@gustdesk (~4:44 PM ET): Nasdaq 100 ripped 4.4% on AI while 10-year +9bp to 4.99% and Brent ~$89 on Middle East supply risk — stagflation setup",
+          "Reuters: Nasdaq jumps 4% as AI-linked shares rally, oil +4% on tanker attacks near Hormuz, yields rise amid solid labor data"
+        ],
+        "trump": "Trump said he's disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes.",
+        "watch": "Friday Dec 18: record quad-witching opex into close; Asia open reaction to MU ~-6% AH and chip rally; oil/Iran Hormuz tanker headlines (Brent ~$89); 10Y near 5% and Jan Fed hike odds ~83-86%; BoJ policy decision.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-18T03:28:51Z",
+        "pulse": "NQ futures slipped ~0.9% overnight after Nasdaq Composite's +4.14% cash surge (NVDA +11.75%, S&P +3.19%), as a hawkish BoJ hike to 1.50%, MU's ~-6% AH sell-the-news fade, and Brent ~$89 on Iran tanker strikes offset a firm Asia open (Nikkei +1.0%).",
+        "bias": "mixed — AI/chip cash momentum and firm Asia follow-through offset by BoJ's 25bp hike to a 31-year high, MU AH fade, Brent ~$89 on Hormuz strikes, and 10Y yields near 4.99%",
+        "items": [
+          "@WatcherGuru (~10:01 PM ET): BoJ hiked 25 bps to 1.50% (7-2 vote), highest in 31 years, and signaled further hikes (@FirstSquawk 10:01 PM ET); USD/JPY held ~161.30 ahead of Gov. Ueda's 1:30 AM ET presser — Bearish NQ",
+          "@zerohedge (~10:05 PM ET): Iran struck at least 8 oil tankers in 24h near Strait of Hormuz; Goldman flags pricey Brent right-tail risk with Brent holding ~$89.30-$89.66 and 10Y yields near 4.99% — Bearish NQ",
+          "@Rekter (~10:24 PM ET): NQ futures -0.9% overnight as MU fades ~-6% AH on high expectations despite record $63.61B Q1 rev beat, while Asia opens firm (Nikkei +1.0% to 60,352, Kospi +0.5%) — Mixed NQ",
+          "@WatcherGuru (~7:25 PM ET): US banks face major wave of suspected China-linked AI cyberattacks (WSJ), after Chinese AI tool ARTEX breached 81 US government servers — Bearish NQ",
+          "@WatcherGuru (~3:11 PM ET): Trump said he is disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes — Mixed NQ"
+        ],
+        "trump": "Trump said he is disappointed with Fed Chair Kevin Warsh so far and called the Fed 'highly political' over rate hikes, arguing lower rates would save ~$650B per percentage point on US debt.",
+        "watch": "1:30 AM ET (15:30 JST): BoJ Gov. Ueda press conference; Fri Dec 18 BMO earnings: CCL, DRI; Fri Dec 18: record quad-witching opex into close; ongoing Iran/Hormuz tanker & Brent ~$89 headlines; 10Y yield 5.0% test & Jan FOMC hike odds.",
         "forSite": []
       }
     ]
