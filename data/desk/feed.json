@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:38:55Z",
+  "updatedAt": "2026-12-18T20:23:14Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f479b06c8ac87",
+      "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "publishedAt": "2026-12-18T20:06:55Z",
+      "time": "Fri 3:06 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f798d02b724a3",
+      "headline": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "time": "Fri 11:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f4da1ae5026d2",
       "headline": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
       "source": "OilPrice",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "f35ff2eb8761e",
-      "headline": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-      "publishedAt": "2026-12-17T10:20:38Z",
-      "time": "Thu 5:20 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4454d4cd1e6a",
-      "headline": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "time": "Wed 3:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fba6567609c10",
       "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "source": "CNBC",
@@ -372,36 +372,48 @@
       "auto": true
     },
     {
-      "id": "f9be7faebe893",
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "publishedAt": "2026-12-18T15:02:49Z",
-      "time": "Fri 10:02 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f614efbd2bd6b",
       "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "publishedAt": "2026-12-18T14:48:16Z",
-      "time": "Fri 9:48 AM",
+      "publishedAt": "2026-12-18T19:54:20Z",
+      "time": "Fri 2:54 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
       "auto": true
     },
     {
-      "id": "fd76745f5a79f",
-      "headline": "The Tug of War Between A.I. and Interest Rates",
+      "id": "f9be7faebe893",
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "publishedAt": "2026-12-18T17:11:02Z",
+      "time": "Fri 12:11 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f70a6f9781b3a",
+      "headline": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "publishedAt": "2026-12-18T16:35:25Z",
+      "time": "Fri 11:35 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f75e50e1bc91a",
+      "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "publishedAt": "2026-12-18T10:02:40Z",
-      "time": "Fri 5:02 AM",
+      "publishedAt": "2026-12-18T16:34:31Z",
+      "time": "Fri 11:34 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -432,18 +444,6 @@
       "auto": true
     },
     {
-      "id": "f729dd3c90b74",
-      "headline": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "publishedAt": "2026-12-18T06:19:28Z",
-      "time": "Fri 1:19 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fdeb5d6a3e1ce",
       "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
       "source": "OilPrice",
@@ -462,6 +462,18 @@
       "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
       "publishedAt": "2026-12-18T13:15:02Z",
       "time": "Fri 8:15 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f251ecc44c316",
+      "headline": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+      "publishedAt": "2026-12-18T09:41:21Z",
+      "time": "Fri 4:41 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -546,18 +558,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-16T09:11:30Z",
       "time": "Wed 4:11 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0dd7becf811c",
-      "headline": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-      "publishedAt": "2026-12-16T08:27:48Z",
-      "time": "Wed 3:27 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -720,6 +720,30 @@
       "auto": true
     },
     {
+      "id": "f8a7b35b30195",
+      "headline": "U.S. Oil Drilling Continues to Increase",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
+      "publishedAt": "2026-12-18T19:00:00Z",
+      "time": "Fri 2:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f67b4c89de213",
+      "headline": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "publishedAt": "2026-12-18T15:52:14Z",
+      "time": "Fri 10:52 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "ffb59d6e9913b",
       "headline": "Angola’s Oil Production Dips Below Government Target",
       "source": "OilPrice",
@@ -732,25 +756,13 @@
       "auto": true
     },
     {
-      "id": "f7f241d94f8c9",
-      "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "id": "f7c06d89a3206",
+      "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "publishedAt": "2026-12-18T15:21:21Z",
-      "time": "Fri 10:21 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f00e40f50676f",
-      "headline": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Why-Cheaper-Oil-Wont-Bring-Down-Your-Electricity-Bill.html",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "time": "Fri 10:00 AM",
-      "section": "energy",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "publishedAt": "2026-12-18T19:31:31Z",
+      "time": "Fri 2:31 PM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
