@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "grok": {
+    "at": "2026-12-18T12:00:00Z",
+    "pulse": "NQ and ES futures slip ~0.5% in premarket after Thursday's sharp AI-led rally (Nasdaq +4.14%, S&P +3.19%) as Micron's cautious guidance fades the chip bid despite a solid beat, while oil stays elevated on Iran Hormuz attacks amid tight global rates.",
+    "bias": "mixed — residual AI/chip momentum from yesterday's surge offset by Micron guidance caution, profit-taking into quad witching, oil/Iran risk, and higher yields near 5%",
+    "items": [
+      "WSJ/Reuters (~5:00 AM ET): Micron guidance disappoints despite solid beat, NQ futures ~-0.5%, concerns AI memory boom may be peaking; MU -5%+ premarket",
+      "@FluxOfficials (~7:00 AM ET): Brent rally has legs; ship strikes spill beyond Hormuz as Dubai premium creeps up, BoJ hikes again",
+      "@Moompufd (~7:00 AM ET): $SPY watch: triple witching meets the 7,200 test; S&P closed +3.19% at 7,196.60, overnight futures slipped ~0.5%",
+      "Globe and Mail (~5:00 AM ET): U.S. futures slip as AI concerns persist; Nasdaq futures -0.64%, S&P -0.44% after Thursday's surge",
+      "News (~4:50 AM ET): Oil slightly lower early but remains supported by Iran tanker attacks; WTI ~$81, Brent ~$89"
+    ],
+    "trump": "none",
+    "watch": "Friday Dec 18 quad witching into 4 PM ET close; 8:30 AM ET PCE/personal income data; Micron guidance digestion and chip sector follow-through; oil/Iran Hormuz headlines; 10Y near 5% and any Fed speak.",
+    "forSite": []
+  }
+}
