@@ -1,14 +1,30 @@
 {
   "date": "2026-12-18",
-  "at": "2026-12-18T14:36:35Z",
+  "at": "2026-12-18T21:30:27Z",
   "items": [
+    {
+      "ticker": "KBH",
+      "company": "KB Home (KBH)",
+      "date": "2026-12-22",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q4 FY26 results ahead of 5:00 PM ET call; housing/rate-sensitivity read with 10Y yields near 5%."
+    },
+    {
+      "ticker": "PAYX",
+      "company": "Paychex (PAYX)",
+      "date": "2026-12-22",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Q2 FY27 results ahead of 9:30 AM ET call; SMB payroll/labor read during holiday-shortened week."
+    },
     {
       "ticker": "DRI",
       "company": "Darden Restaurants (DRI)",
       "date": "2026-12-18",
       "when": "BMO",
       "status": "reported",
-      "reaction": "+5.8% premarket",
+      "reaction": "+6.0% close",
       "sentiment": "Mixed",
       "why": "FQ2 FY27 adj EPS $2.21 missed $2.26 est, sales $3.287B (+6% y/y) beat $3.272B est; updated FY27 outlook. Consumer/dining read, low NQ weight."
     },
@@ -28,8 +44,8 @@
       "date": "2026-12-17",
       "when": "AMC",
       "status": "reported",
-      "reaction": "~-1.5% to -2% AH",
-      "sentiment": "Mixed",
+      "reaction": "-6.7% close (lowest since Aug 2013)",
+      "sentiment": "Bearish",
       "why": "FQ2 rev $11.02B (-11% y/y) vs ~$11.11B est, GAAP EPS $0.37 vs ~$0.39 est (vs $0.53 yr ago); GM 40.8% (+20bp); inventory $7.5B vs $7.43B est"
     },
     {
@@ -38,9 +54,9 @@
       "date": "2026-12-17",
       "when": "AMC",
       "status": "reported",
-      "reaction": "-7% to -8% at open",
+      "reaction": "-6.2% close",
       "sentiment": "Mixed",
-      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out — sell-the-news after +7.2% close on high bar & softer near-term NAND"
+      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B \u00b1$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out \u2014 sell-the-news after +7.2% Thu close"
     },
     {
       "ticker": "KMX",
@@ -79,7 +95,7 @@
       "status": "reported",
       "reaction": "-8% to -9.6% AH",
       "sentiment": "Mixed",
-      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
+      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 \u2014 housing weak; low NQ weight."
     },
     {
       "ticker": "JBL",
@@ -90,14 +106,6 @@
       "reaction": "+20.9% close Dec 16",
       "sentiment": "Bullish",
       "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
-    },
-    {
-      "ticker": "PAYX",
-      "company": "Paychex (PAYX)",
-      "date": "2026-12-22",
-      "when": "BMO",
-      "status": "upcoming",
-      "why": "SMB payroll/labor-market proxy reporting Tue Dec 22 BMO (est EPS $1.28, rev $1.62B; largest S&P/NDX print of Christmas week)"
     }
   ]
 }

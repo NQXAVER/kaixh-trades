@@ -1,15 +1,108 @@
 {
-  "at": "2026-12-18T21:18:37Z",
-  "pulse": "US indices closed higher for a third straight session with Dow +1.23%, S&P +1.46% and Nasdaq +1.92% as broadening gains and falling VIX overcame Micron's post-earnings drop, while oil held above $81 on Iran Hormuz tanker risks and 10Y yields lingered near 5%.",
-  "bias": "mixed — residual AI momentum and improved breadth/VIX after Thursday's surge offset by Micron sell-the-news, elevated oil from Iran attacks, yields near 5%, and post-quad-witching uncertainty",
+  "date": "2026-12-18",
+  "at": "2026-12-18T21:30:27Z",
+  "pulse": "NQ/NDX +1.5% and Nasdaq Composite +1.92% (24,888) led a third straight rally alongside SPX +1.46% (7,301) as VIX plunged 15.5% to 17.22 and Anthropic surged 12.5%+ above $2T ahead of Monday's NDX rebalance, offsetting MU -6.2% (SOXX flat -0.03% at 148.74), WTI ~$81.50 / Brent ~$89.70 on Mideast risks, and late Trump Fed/trade headlines.",
+  "bias": "risk-on \u2014 broad quad-witching melt-up (81% SPX breadth, VIX -15.5% to 17.22, SOXX erasing an early dip despite MU -6.2%), tempered by oil above $81, 10Y near 5%, and Trump talking Fed firing and Jan 10 China truce concessions",
   "items": [
-    "@tradewithnori (~4:17 PM ET): Close Dow +1.23% to 49574, S&P +1.46% to 7301, Nasdaq +1.92% to 24888; VIX -15% to 17.23, WTI held $81.60, 10Y 4.987%",
-    "@shlomiz (~4:02 PM ET): Market close S&P +1.46% (7301.55), Nasdaq +1.92% (24888), Dow +1.23%; Middle East shipping/Iran sanctions kept oil risks in focus",
-    "Reuters (~11:49 AM ET): Wall St rises with Dow +1.77%, S&P +1.60%, Nasdaq +1.54% as megacaps and financials offset Micron warning impact",
-    "@gustdesk (~4:44 PM ET Dec 17): Nasdaq 100 ripped 4.4% on AI while 10Y climbed to 4.99% and Brent ~$89 on Middle East supply risk",
-    "Afterlight News (~11:05 AM ET): Iran Guards report 4 tankers hit in Hormuz; oil +3% earlier as attacks keep geopolitical premium alive"
+    "@FirstSquawk (~4:04 PM ET): SPX (+1.46% to 7,301) & NDX (+1.5%, Nasdaq Comp +1.92% to 24,888) closed sharply higher for a 3rd straight session; VIX -15.5% to 17.22, SOXX flat (-0.03%) off lows despite MU -6.2% \u2014 Bullish NQ",
+    "@WatcherGuru (~4:09 PM ET): Anthropic ($ANT) surged 12.5%+ to close above $2T market cap ahead of Monday's Nasdaq-100 entry, helping add $1.1T to US equities today \u2014 Bullish NQ",
+    "@DeItaone (~4:15 PM ET): Trump said he \"would like to fire Lisa Cook\" (Fed Governor), reviving Fed-independence overhang with 10Y yields lingering near 4.99% \u2014 Bearish NQ",
+    "@FirstSquawk (~4:21 PM ET): Trump said the US is seeking trade concessions ahead of the Jan 10 China truce deadline, said \"there's nothing Canada has that we need,\" and flagged DOJ as an \"automatic guardrail\" for AI \u2014 Mixed NQ",
+    "@FirstSquawk (~3:49 PM ET): Houthi strike sparked a fire at a Saudi Jazan power station (operations restored, no casualties) as WTI held ~$81.50 and Brent ~$89.70 on Iran/Hormuz tanker risks \u2014 Bearish NQ"
   ],
-  "trump": "none",
-  "watch": "Post-opex follow-through and breadth into shortened holiday week; Wed Dec 23 PCE/personal income & GDP; oil/Iran Hormuz tanker headlines (WTI ~$81, Brent ~$89); 10Y near 5% and any Fed speak; AI/chip digestion after Micron.",
-  "forSite": []
+  "trump": "At his working visit with South Korean President Lee (~4:14\u20134:25 PM ET), Trump said he \"would like to fire Lisa Cook,\" is seeking trade concessions ahead of the Jan 10 China truce deadline, said \"there's nothing Canada has that we need\" while calling ties with Xi \"extraordinary,\" and said the DOJ would serve as an \"automatic guardrail\" for AI while exploring bipartisan safeguards.",
+  "watch": "Mon Dec 21: Nasdaq-100 annual rebalance effective (ANT in, CoreWeave out) & post-quad-witching follow-through; Tue Dec 22: PAYX (BMO), KBH (AMC); Wed Dec 23: PCE/Personal Income & GDP (8:30 AM ET); Thu Dec 24: 1:00 PM ET early close (Christmas Eve); Iran/Hormuz oil headlines (WTI ~$81.50, Brent ~$89.70) & 10Y near 5%.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-18T12:00:00Z",
+      "pulse": "NQ and ES futures slip ~0.5% in premarket after Thursday's sharp AI-led rally (Nasdaq +4.14%, S&P +3.19%) as Micron's cautious guidance fades the chip bid despite a solid beat, while oil stays elevated on Iran Hormuz attacks amid tight global rates.",
+      "bias": "mixed \u2014 residual AI/chip momentum from yesterday's surge offset by Micron guidance caution, profit-taking into quad witching, oil/Iran risk, and higher yields near 5%",
+      "items": [
+        "WSJ/Reuters (~5:00 AM ET): Micron guidance disappoints despite solid beat, NQ futures ~-0.5%, concerns AI memory boom may be peaking; MU -5%+ premarket",
+        "@FluxOfficials (~7:00 AM ET): Brent rally has legs; ship strikes spill beyond Hormuz as Dubai premium creeps up, BoJ hikes again",
+        "@Moompufd (~7:00 AM ET): $SPY watch: triple witching meets the 7,200 test; S&P closed +3.19% at 7,196.60, overnight futures slipped ~0.5%",
+        "Globe and Mail (~5:00 AM ET): U.S. futures slip as AI concerns persist; Nasdaq futures -0.64%, S&P -0.44% after Thursday's surge",
+        "News (~4:50 AM ET): Oil slightly lower early but remains supported by Iran tanker attacks; WTI ~$81, Brent ~$89"
+      ],
+      "trump": "none",
+      "watch": "Friday Dec 18 quad witching into 4 PM ET close; 8:30 AM ET PCE/personal income data; Micron guidance digestion and chip sector follow-through; oil/Iran Hormuz headlines; 10Y near 5% and any Fed speak.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T12:34:36Z",
+      "pulse": "NQ futures slip ~0.5% in premarket (paring early losses) after Thursday's +4.39% NDX / +8.65% SOXX surge as MU (-5% PM) sell-the-news and BoJ's 25bp hike to 1.50% weigh on tech, partially offset by Bessent's China H200 export comments.",
+      "bias": "mixed \u2014 post-rally profit-taking, MU (-5% PM) digestion, hawkish global central banks (BoJ +25bp, ECB), and Iran tanker attacks offset by Bessent signaling higher China H200 chip limits and NQ futures paring losses",
+      "items": [
+        "@FirstSquawk (~7:09 AM ET): NQ & ES futures pare early losses (Reuters: NQ -0.51%, ES -0.23%) after Thu's NDX +4.39% / SOXX +8.65% surge; MU -5% PM despite Q1 beat ($63.61B rev, $39.93 EPS, $25B NY HBM fab) \u2014 Mixed NQ",
+        "@unusual_whales (~6:57 AM ET): Treasury Sec Bessent says NVDA H200 is the most advanced chip US will sell to China, but export limits will rise \u2014 Bullish NQ",
+        "@DeItaone (~6:18 AM ET): DOJ sought to question senior Commerce official Jeffrey Kessler (Lutnick aide) over an NVDA chip-smuggling probe (Reuters) \u2014 Bearish NQ",
+        "@WatcherGuru (~10:01 PM ET Dec 17): BoJ hikes rates 25bp to 1.50% (31-year high); @FirstSquawk (~7:04 AM ET): ECB's Wunsch warns more tightening may be needed to hit 2% goal \u2014 Bearish NQ",
+        "X News / @DeItaone (~6:56 AM ET): Iran struck a record 8 oil tankers in 24h across Hormuz/Basra/Fujairah; Goldman sees Brent-WTI spread (~$8/bbl) staying elevated through 2027 \u2014 Bearish NQ"
+      ],
+      "trump": "At America Business Forum (Dec 17), Trump criticized Fed Chair Kevin Warsh for hiking rates to 4%-4.25% ('inflation yips'); Beijing also reported Trump told Xi the US is open to exporting more 'non-elite chips' to China.",
+      "watch": "Fri Dec 18 triple/quad witching expirations & index rebalances into 4:00 PM ET close; 8:30 AM ET US International Transactions; CCL BMO earnings; MU/SOXX open follow-through; Strait of Hormuz / Iran tanker & oil headlines.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T14:31:19Z",
+      "pulse": "Nasdaq and S&P futures soften after Thursday's AI-driven surge as Micron's cautious guidance prompts profit-taking, while oil eases from Iran-related spikes amid hawkish Fed hike bets near 81% for January.",
+      "bias": "mixed \u2014 residual AI/chip momentum from yesterday's +4% Nasdaq offset by Micron sell-the-news, elevated yields near 5%, oil/Iran risks, and triple witching volatility",
+      "items": [
+        "@jinshidata (~9:30 AM ET): US stocks open mixed, Dow +0.38%, S&P +0.04%, Nasdaq -0.08%; Micron -7%+, SK Hynix -5.3%, NVDA -0.73% after earnings",
+        "@DeItaone (~9:30 AM ET): January Fed hike odds hit 81% as AI boom fuels inflation; NY Fed's Williams signals further hikes, AI spending strong through 2027",
+        "@marketsbriefing (~9:30 AM ET): Micron quadrupled revenue and beat but stock fell anyway; Iran hit at least 8 tankers in 24h, attacks spreading beyond Hormuz, Brent near $89 up >5% week",
+        "Reuters/Yahoo (~9:30 AM ET): S&P/Nasdaq futures muted after chip-led rally; Micron slides on weak demand outlook, Nike falls; triple witching could add volatility",
+        "@YahooNews (~9:30 AM ET): Trump expressed frustration with Fed for raising rates, disappointed in Chairman Kevin Warsh, called Fed 'highly political'"
+      ],
+      "trump": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh and called the Fed 'highly political'.",
+      "watch": "Friday Dec 18 triple witching expirations into 4 PM ET close; Micron/chip sector follow-through and AI trade digestion; oil/Iran Hormuz tanker headlines (WTI ~$81, Brent ~$89); UMich consumer sentiment; 10Y yields near 5% and any further Fed signals.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T14:36:35Z",
+      "pulse": "NQ opens soft (~-0.2% to -0.4%) after Thursday's +4.39% NDX / +8.65% SOXX surge as MU (-7% to -8% at open) sell-the-news drags semis (SMH -1.9%, NVDA -1.1%) and Jan Fed hike odds hit 81%, partially offset by S&P/Dow stability (ES flat, YM +0.4%) and easing oil off Middle East highs.",
+      "bias": "mixed \u2014 MU (-7% to -8%) semi digestion, 81% Jan Fed hike odds (Williams flagging AI-driven inflation), Iran tanker escalation, and record triple-witching negative gamma offset by resilient S&P/Dow open and residual post-Thursday AI momentum",
+      "items": [
+        "@DeItaone (~9:30 AM ET): Jan Fed hike odds hit 81% as NY Fed's Williams warns massive AI capex is fueling demand faster than capacity and signals further rate hikes \u2014 Bearish NQ",
+        "@zerohedge (~8:59 AM ET): Goldman Delta-One on MU (-7% to -8% at open, SMH -1.9%): Q1 rev $63.61B beat & $68B Q2 guide below whisper as sequential growth slows (74%\u219231%\u219217%\u21927%) and GM plateaus at 87% \u2014 Bearish NQ",
+        "@zerohedge (~9:28 AM ET): Record triple-witching opex with record negative gamma hits the open alongside Nasdaq-100 rebalance flows \u2014 Mixed NQ",
+        "X News (~9:15 AM ET): Iran struck 8 oil tankers in 24h (highest single-day total of the war) across Basra and Fujairah, keeping Brent near $89 / WTI ~$81 \u2014 Bearish NQ",
+        "@unusual_whales (~8:57 AM ET): 2s10s Treasury curve narrows to +17bp nearing inversion as Fed hikes bite, though Williams (~8:50 AM ET) says markets aren't signaling recession fears \u2014 Mixed NQ"
+      ],
+      "trump": "At the America Business Forum (Thu night), Trump blasted Fed Chair Kevin Warsh over rate hikes to 4.00%-4.25%, calling the Fed 'highly political' with the 'inflation yips'; meets South Korean President Lee at 4:00 PM ET today in Palm Beach.",
+      "watch": "10:00 AM ET UMich Consumer Sentiment; 4:00 PM ET Trump\u2013South Korea President Lee meeting & triple-witching / NDX rebalance close; MU/SOXX dip-buy vs fade follow-through; 2s10s curve & 10Y yields near 5%; Iran/Hormuz tanker headlines (WTI ~$81, Brent ~$89).",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T21:18:37Z",
+      "pulse": "US indices closed higher for a third straight session with Dow +1.23%, S&P +1.46% and Nasdaq +1.92% as broadening gains and falling VIX overcame Micron's post-earnings drop, while oil held above $81 on Iran Hormuz tanker risks and 10Y yields lingered near 5%.",
+      "bias": "mixed \u2014 residual AI momentum and improved breadth/VIX after Thursday's surge offset by Micron sell-the-news, elevated oil from Iran attacks, yields near 5%, and post-quad-witching uncertainty",
+      "items": [
+        "@tradewithnori (~4:17 PM ET): Close Dow +1.23% to 49574, S&P +1.46% to 7301, Nasdaq +1.92% to 24888; VIX -15% to 17.23, WTI held $81.60, 10Y 4.987%",
+        "@shlomiz (~4:02 PM ET): Market close S&P +1.46% (7301.55), Nasdaq +1.92% (24888), Dow +1.23%; Middle East shipping/Iran sanctions kept oil risks in focus",
+        "Reuters (~11:49 AM ET): Wall St rises with Dow +1.77%, S&P +1.60%, Nasdaq +1.54% as megacaps and financials offset Micron warning impact",
+        "@gustdesk (~4:44 PM ET Dec 17): Nasdaq 100 ripped 4.4% on AI while 10Y climbed to 4.99% and Brent ~$89 on Middle East supply risk",
+        "Afterlight News (~11:05 AM ET): Iran Guards report 4 tankers hit in Hormuz; oil +3% earlier as attacks keep geopolitical premium alive"
+      ],
+      "trump": "none",
+      "watch": "Post-opex follow-through and breadth into shortened holiday week; Wed Dec 23 PCE/personal income & GDP; oil/Iran Hormuz tanker headlines (WTI ~$81, Brent ~$89); 10Y near 5% and any Fed speak; AI/chip digestion after Micron.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-18T21:30:27Z",
+      "pulse": "NQ/NDX +1.5% and Nasdaq Composite +1.92% (24,888) led a third straight rally alongside SPX +1.46% (7,301) as VIX plunged 15.5% to 17.22 and Anthropic surged 12.5%+ above $2T ahead of Monday's NDX rebalance, offsetting MU -6.2% (SOXX flat -0.03% at 148.74), WTI ~$81.50 / Brent ~$89.70 on Mideast risks, and late Trump Fed/trade headlines.",
+      "bias": "risk-on \u2014 broad quad-witching melt-up (81% SPX breadth, VIX -15.5% to 17.22, SOXX erasing an early dip despite MU -6.2%), tempered by oil above $81, 10Y near 5%, and Trump talking Fed firing and Jan 10 China truce concessions",
+      "items": [
+        "@FirstSquawk (~4:04 PM ET): SPX (+1.46% to 7,301) & NDX (+1.5%, Nasdaq Comp +1.92% to 24,888) closed sharply higher for a 3rd straight session; VIX -15.5% to 17.22, SOXX flat (-0.03%) off lows despite MU -6.2% \u2014 Bullish NQ",
+        "@WatcherGuru (~4:09 PM ET): Anthropic ($ANT) surged 12.5%+ to close above $2T market cap ahead of Monday's Nasdaq-100 entry, helping add $1.1T to US equities today \u2014 Bullish NQ",
+        "@DeItaone (~4:15 PM ET): Trump said he \"would like to fire Lisa Cook\" (Fed Governor), reviving Fed-independence overhang with 10Y yields lingering near 4.99% \u2014 Bearish NQ",
+        "@FirstSquawk (~4:21 PM ET): Trump said the US is seeking trade concessions ahead of the Jan 10 China truce deadline, said \"there's nothing Canada has that we need,\" and flagged DOJ as an \"automatic guardrail\" for AI \u2014 Mixed NQ",
+        "@FirstSquawk (~3:49 PM ET): Houthi strike sparked a fire at a Saudi Jazan power station (operations restored, no casualties) as WTI held ~$81.50 and Brent ~$89.70 on Iran/Hormuz tanker risks \u2014 Bearish NQ"
+      ],
+      "trump": "At his working visit with South Korean President Lee (~4:14\u20134:25 PM ET), Trump said he \"would like to fire Lisa Cook,\" is seeking trade concessions ahead of the Jan 10 China truce deadline, said \"there's nothing Canada has that we need\" while calling ties with Xi \"extraordinary,\" and said the DOJ would serve as an \"automatic guardrail\" for AI while exploring bipartisan safeguards.",
+      "watch": "Mon Dec 21: Nasdaq-100 annual rebalance effective (ANT in, CoreWeave out) & post-quad-witching follow-through; Tue Dec 22: PAYX (BMO), KBH (AMC); Wed Dec 23: PCE/Personal Income & GDP (8:30 AM ET); Thu Dec 24: 1:00 PM ET early close (Christmas Eve); Iran/Hormuz oil headlines (WTI ~$81.50, Brent ~$89.70) & 10Y near 5%.",
+      "forSite": []
+    }
+  ]
 }
