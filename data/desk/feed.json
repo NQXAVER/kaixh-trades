@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:23:14Z",
+  "updatedAt": "2026-12-18T23:49:33Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "ff28400ee0939",
+      "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "publishedAt": "2026-12-18T21:30:00Z",
+      "time": "Fri 4:30 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f479b06c8ac87",
       "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "fad3d1a692fef",
-      "headline": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
-      "publishedAt": "2026-12-17T15:00:00Z",
-      "time": "Thu 10:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fba6567609c10",
       "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "source": "CNBC",
@@ -372,6 +372,30 @@
       "auto": true
     },
     {
+      "id": "f75e50e1bc91a",
+      "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "publishedAt": "2026-12-18T21:26:27Z",
+      "time": "Fri 4:26 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f70a6f9781b3a",
+      "headline": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "publishedAt": "2026-12-18T20:49:02Z",
+      "time": "Fri 3:49 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f614efbd2bd6b",
       "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC",
@@ -390,30 +414,6 @@
       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "publishedAt": "2026-12-18T17:11:02Z",
       "time": "Fri 12:11 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f70a6f9781b3a",
-      "headline": "Fed Vote on Bank Rules Shows Trump’s Influence",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-      "publishedAt": "2026-12-18T16:35:25Z",
-      "time": "Fri 11:35 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f75e50e1bc91a",
-      "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "publishedAt": "2026-12-18T16:34:31Z",
-      "time": "Fri 11:34 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -444,6 +444,18 @@
       "auto": true
     },
     {
+      "id": "fb18586556d73",
+      "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "publishedAt": "2026-12-18T22:43:57Z",
+      "time": "Fri 5:43 PM",
+      "section": "econ",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fdeb5d6a3e1ce",
       "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
       "source": "OilPrice",
@@ -452,6 +464,18 @@
       "time": "Wed 8:00 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f190a7927734c",
+      "headline": "US government to extend Trump tariff refunds to small importers",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "publishedAt": "2026-12-18T22:14:40Z",
+      "time": "Fri 5:14 PM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -534,30 +558,6 @@
       "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
       "publishedAt": "2026-12-17T04:29:22Z",
       "time": "Wed 11:29 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ffb905c828c4e",
-      "headline": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T00:01:02Z",
-      "time": "Wed 7:01 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f32791c5c10ce",
-      "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T09:11:30Z",
-      "time": "Wed 4:11 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -756,6 +756,18 @@
       "auto": true
     },
     {
+      "id": "fde67e123e146",
+      "headline": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-18T20:47:00Z",
+      "time": "Fri 3:47 PM",
+      "section": "markets",
+      "impact": "Medium",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f7c06d89a3206",
       "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
       "source": "CNBC",
@@ -801,18 +813,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f5e38ec65817a",
-      "headline": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-16T21:54:00Z",
-      "time": "Wed 4:54 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
