@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:46:40Z",
+  "updatedAt": "2026-12-18T05:36:53Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "ff8033a2c1e08",
+      "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "time": "Thu 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f679fed4daa88",
       "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -306,18 +318,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
       "publishedAt": "2026-12-16T02:09:22Z",
       "time": "Tue 9:09 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fd790c41de789",
-      "headline": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
-      "publishedAt": "2026-12-15T20:00:00Z",
-      "time": "Tue 3:00 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -436,7 +436,7 @@
       "headline": "European Central Bank Raises Rates for Third Time This Year",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "publishedAt": "2026-12-17T19:06:37Z",
+      "publishedAt": "2026-12-17T19:06:38Z",
       "time": "Thu 2:06 PM",
       "section": "fed",
       "impact": "Medium",
@@ -452,6 +452,18 @@
       "time": "Wed 8:00 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fbddf837ade3f",
+      "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "publishedAt": "2026-12-18T03:58:03Z",
+      "time": "Thu 10:58 PM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -552,18 +564,6 @@
       "auto": true
     },
     {
-      "id": "f4d1693c37050",
-      "headline": "UK wage growth grinds to halt and unemployment rises",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-      "publishedAt": "2026-12-15T08:24:26Z",
-      "time": "Tue 3:24 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f428951a97704",
       "headline": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
       "source": "MarketWatch",
@@ -584,6 +584,18 @@
       "time": "Mon 1:49 AM",
       "section": "tech",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f5d76fc4cbaf4",
+      "headline": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-18T01:07:00Z",
+      "time": "Thu 8:07 PM",
+      "section": "tech",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -618,18 +630,6 @@
       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
       "publishedAt": "2026-12-17T17:00:01Z",
       "time": "Thu 12:00 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fdea27bbfb269",
-      "headline": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "time": "Tue 7:00 PM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -696,6 +696,18 @@
       "auto": true
     },
     {
+      "id": "f1d8956f43477",
+      "headline": "Oil's Wildest Trading Days of 2026",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oils-Wildest-Trading-Days-of-2026.html",
+      "publishedAt": "2026-12-18T01:00:00Z",
+      "time": "Thu 8:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f8ef70232b51b",
       "headline": "Global seaborne diesel exports recovered in October",
       "source": "EIA",
@@ -741,18 +753,6 @@
       "section": "energy",
       "impact": "Medium",
       "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f86cf5cd79cbf",
-      "headline": "U.S. LNG Attracts Another Japanese Energy Giant",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
-      "publishedAt": "2026-12-17T08:30:00Z",
-      "time": "Thu 3:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     },
     {
