@@ -2,18 +2,18 @@
   "date": "2026-12-18",
   "grok": {
     "date": "2026-12-18",
-    "at": "2026-12-19T01:27:40Z",
-    "pulse": "NQ surged ~2.7% to ~28,126 (Nasdaq +1.92% to 24,888, S&P +1.46% to 7,301, VIX -14.67% to 17.39) through $7.6T OpEx on an AI/tech relief rally, but evening Iran tanker attacks and a US carrier extension inject weekend oil/geopolitical gap risk.",
-    "bias": "mixed — AI/tech momentum ($ANT >$2T, AMZN nuclear deal) vs fresh Hormuz tanker strikes and Trump-Korea trade friction into weekend",
+    "at": "2026-12-19T03:34:59Z",
+    "pulse": "NQ closed Friday's triple-witching rally at ~28,126 (+2.7%) with $1.1T added to US equities on AI/hyperscaler momentum (AMZN-Vistra nuclear deal, $ANT >$2T into Mon NDX rebalance), offset by weekend Hormuz naval-mining escalation and looming Wed 8:30 AM ET PCE/GDP risk.",
+    "bias": "mixed — AI/tech momentum ($ANT joining NDX Mon, AMZN nuclear power deal, BTC $47k, VIX ~17.4) supports dip-buying into Monday's open, but Iran Hormuz naval mining (8 tankers hit) and Wed 8:30 AM ET PCE/GDP keep Sunday 6 PM ET gap risk elevated",
     "items": [
-      "@zerohedge (~8:20 PM ET): USS George H.W. Bush carrier deployment extended a 3rd time as Iran operations persist; Iran struck at least 8 oil tankers near the Strait of Hormuz in 24h (largest single-day toll since Feb war start), while US moved to advance ~$7B in arms to Israel (NYT) — Bearish NQ",
-      "@zerohedge (~8:06 PM ET): Amazon (AMZN) plans to back Vistra (VST) nuclear power project in Pennsylvania, reinforcing hyperscaler AI/data-center power buildout — Bullish NQ",
-      "@unusual_whales (~7:25 PM ET): Trump threatened to withdraw US troops from South Korea unless Seoul pays more and eliminates its US trade surplus (Reuters), adding trade/geopolitical friction with a key semis partner — Bearish NQ",
-      "@WatcherGuru (~6:31 PM ET): SEC rescinded the 2005 Reg NMS 'trade-through' rule requiring trades to honor best displayed quotes across exchanges (Chair Paul Atkins; best-execution duty remains) — Mixed NQ",
-      "@WatcherGuru (~4:09 PM ET): Anthropic ($ANT) closed above $2T market cap (+12.5%+) as $1.1T was added to US equities; Nasdaq +1.92% (24,888.18), S&P +1.46% (7,301.33), VIX -14.67% (17.39), WTI $81.07 (+0.20%) — Bullish NQ"
+      "@zerohedge (~8:06 PM ET): Amazon plans to back Vistra nuclear power project in Pennsylvania, reinforcing hyperscaler AI power demand — Bullish NQ",
+      "@WatcherGuru (~8:38 PM ET): Bitcoin prints $47,000 alongside $1.1T added to US equities on Friday's triple-witching surge — Bullish NQ",
+      "@zerohedge (~9:00 PM ET): Anthropic ($ANT, >$2T mcap, joining NDX Mon) expanding Claude safeguards to block AI pretraining research starting with next Opus model — Mixed NQ",
+      "@FirstSquawk (~10:19 PM ET): Seoul readout says Trump and SK Pres Lee agreed to keep consulting on widening trade deficit and reaffirmed shipbuilding cooperation, softening earlier US troop-withdrawal threat — Mixed NQ",
+      "X News (~10:29 PM ET): Iran deployed naval mines in Strait of Hormuz after hitting 8 oil tankers in 24h (war high) while US extended Bush carrier deployment, keeping WTI ~$81.5/Brent ~$89 — Bearish NQ"
     ],
-    "trump": "Threatened to withdraw US troops from South Korea unless Seoul pays more and eliminates its US trade surplus (Reuters, ~7:25 PM ET) despite touting $200B in Korean US energy investment during today's working visit; admin moved to advance ~$7B in arms to Israel (NYT, ~8:07 PM ET) and extended tax-free off-road dyed diesel for highway use through March 2027.",
-    "watch": "Weekend Hormuz tanker/US carrier headlines ahead of Sun 6:00 PM ET NQ/CL open; Mon Dec 21 S&P 500 rebalance; Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Wed Dec 23 8:30 AM ET Nov Core PCE & Final Q3 GDP; Thu Dec 24 1:00 PM ET early close.",
+    "trump": "After threatening US troop withdrawal over South Korea's trade surplus/defense costs (~7:25 PM ET), Seoul's ~10:19 PM ET readout said Trump and Pres Lee agreed to keep consulting on the deficit and shipbuilding; admin also moved to advance nearly $7B in arms to Israel (~8:07 PM ET).",
+    "watch": "Sun 6:00 PM ET NQ/CL open (Hormuz mining & Iran/US carrier weekend headlines); Mon Dec 21 NDX annual rebalance (Anthropic in, CoreWeave out) & 8:30 AM ET Chicago Fed NAI; Tue Dec 22 PAYX (BMO), 10:00 AM ET Consumer Confidence, KBH (AMC); Wed Dec 23 8:30 AM ET Nov PCE/Core PCE, Q3 Final GDP & Durable Goods; Thu Dec 24 8:30 AM ET Jobless Claims & 1:00 PM ET early equity close (Fri Dec 25 closed).",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Threatened to withdraw US troops from South Korea unless Seoul pays more and eliminates its US trade surplus (Reuters, ~7:25 PM ET) despite touting $200B in Korean US energy investment during today's working visit; admin moved to advance ~$7B in arms to Israel (NYT, ~8:07 PM ET) and extended tax-free off-road dyed diesel for highway use through March 2027.",
         "watch": "Weekend Hormuz tanker/US carrier headlines ahead of Sun 6:00 PM ET NQ/CL open; Mon Dec 21 S&P 500 rebalance; Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Wed Dec 23 8:30 AM ET Nov Core PCE & Final Q3 GDP; Thu Dec 24 1:00 PM ET early close.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-19T03:10:35Z",
+        "pulse": "NQ/ES closed a strong third-day rally (Nasdaq +1.92% to 24,888, S&P +1.46% to 7,301, VIX -15% to ~17.4) on residual AI momentum despite Micron's post-earnings drop, but elevated oil from ongoing Iran Hormuz tanker attacks and Trump's Korea/Fed rhetoric inject weekend gap risk.",
+        "bias": "mixed — broad equity melt-up and AI residual strength (Anthropic >$2T, falling VIX) offset by Iran-driven oil premium, yields near 5%, and Trump trade/Fed pressure into holiday weekend",
+        "items": [
+          "AP/CNBC (~4:00 PM ET): S&P +1.46% to 7301, Nasdaq +1.92% to 24888, Dow +1.23% for third straight gain; VIX plunged to 17.39 as AI optimism outweighed Micron's -6% slide — Bullish NQ",
+          "Reuters/Al Jazeera (~various): Iran hit at least 8 oil tankers in 24h (record since war start) near Hormuz/Basra/Fujairah, IRGC declaring 'new phase' of control; WTI ~$81.5, Brent ~$89 — Bearish NQ",
+          "Yonhap/SED (~6:00-7:00 PM ET): Trump at Mar-a-Lago summit with SK Pres Lee threatened US troop withdrawal over $90B trade deficit and defense costs, while reiterating desire to fire Fed Gov Lisa Cook — Mixed NQ",
+          "TradingView/Haverell (~8:57 PM ET): NQ closed ~28,132, constructive above 28,049 POC post-opex; overnight futures firm — Bullish NQ",
+          "News (~evening): Amazon nuclear deal with Vistra for AI power and Anthropic joining NDX Monday reinforce hyperscaler demand — Bullish NQ"
+        ],
+        "trump": "At Mar-a-Lago with SK President Lee (~afternoon-evening ET), threatened possible US troop withdrawal over $90B trade deficit and defense cost-sharing (claiming 45k troops get nothing), reiterated desire to fire Fed Governor Lisa Cook as 'incompetent,' and said he may meet Kim Jong-un next year.",
+        "watch": "Weekend Iran Hormuz tanker/US carrier headlines for Sunday 6PM ET NQ/CL open gap risk; Mon Dec 21 Nasdaq-100 rebalance (Anthropic in); shortened holiday week with Thu Dec 24 early close; oil/yields near 5% and any Fed independence noise.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-19T03:34:59Z",
+        "pulse": "NQ closed Friday's triple-witching rally at ~28,126 (+2.7%) with $1.1T added to US equities on AI/hyperscaler momentum (AMZN-Vistra nuclear deal, $ANT >$2T into Mon NDX rebalance), offset by weekend Hormuz naval-mining escalation and looming Wed 8:30 AM ET PCE/GDP risk.",
+        "bias": "mixed — AI/tech momentum ($ANT joining NDX Mon, AMZN nuclear power deal, BTC $47k, VIX ~17.4) supports dip-buying into Monday's open, but Iran Hormuz naval mining (8 tankers hit) and Wed 8:30 AM ET PCE/GDP keep Sunday 6 PM ET gap risk elevated",
+        "items": [
+          "@zerohedge (~8:06 PM ET): Amazon plans to back Vistra nuclear power project in Pennsylvania, reinforcing hyperscaler AI power demand — Bullish NQ",
+          "@WatcherGuru (~8:38 PM ET): Bitcoin prints $47,000 alongside $1.1T added to US equities on Friday's triple-witching surge — Bullish NQ",
+          "@zerohedge (~9:00 PM ET): Anthropic ($ANT, >$2T mcap, joining NDX Mon) expanding Claude safeguards to block AI pretraining research starting with next Opus model — Mixed NQ",
+          "@FirstSquawk (~10:19 PM ET): Seoul readout says Trump and SK Pres Lee agreed to keep consulting on widening trade deficit and reaffirmed shipbuilding cooperation, softening earlier US troop-withdrawal threat — Mixed NQ",
+          "X News (~10:29 PM ET): Iran deployed naval mines in Strait of Hormuz after hitting 8 oil tankers in 24h (war high) while US extended Bush carrier deployment, keeping WTI ~$81.5/Brent ~$89 — Bearish NQ"
+        ],
+        "trump": "After threatening US troop withdrawal over South Korea's trade surplus/defense costs (~7:25 PM ET), Seoul's ~10:19 PM ET readout said Trump and Pres Lee agreed to keep consulting on the deficit and shipbuilding; admin also moved to advance nearly $7B in arms to Israel (~8:07 PM ET).",
+        "watch": "Sun 6:00 PM ET NQ/CL open (Hormuz mining & Iran/US carrier weekend headlines); Mon Dec 21 NDX annual rebalance (Anthropic in, CoreWeave out) & 8:30 AM ET Chicago Fed NAI; Tue Dec 22 PAYX (BMO), 10:00 AM ET Consumer Confidence, KBH (AMC); Wed Dec 23 8:30 AM ET Nov PCE/Core PCE, Q3 Final GDP & Durable Goods; Thu Dec 24 8:30 AM ET Jobless Claims & 1:00 PM ET early equity close (Fri Dec 25 closed).",
         "forSite": []
       }
     ]
