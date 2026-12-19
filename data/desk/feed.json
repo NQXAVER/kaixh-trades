@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:05:36Z",
+  "updatedAt": "2026-12-19T21:18:37Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -372,18 +372,6 @@
       "auto": true
     },
     {
-      "id": "f5da156a7ad11",
-      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "publishedAt": "2026-12-15T20:34:26Z",
-      "time": "Tue 3:34 PM",
-      "section": "fed",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f75e50e1bc91a",
       "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
       "source": "New York Times",
@@ -438,6 +426,18 @@
       "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
       "publishedAt": "2026-12-18T08:44:43Z",
       "time": "Fri 3:44 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f61085856bf5c",
+      "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T08:12:12Z",
+      "time": "Fri 3:12 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -708,6 +708,18 @@
       "auto": true
     },
     {
+      "id": "fd5e70eb8762c",
+      "headline": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+      "publishedAt": "2026-12-19T20:00:00Z",
+      "time": "Sat 3:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f8a7b35b30195",
       "headline": "U.S. Oil Drilling Continues to Increase",
       "source": "OilPrice",
@@ -732,15 +744,15 @@
       "auto": true
     },
     {
-      "id": "ffb59d6e9913b",
-      "headline": "Angola’s Oil Production Dips Below Government Target",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
-      "publishedAt": "2026-12-18T15:30:00Z",
-      "time": "Fri 10:30 AM",
-      "section": "energy",
+      "id": "f43a952ceb62c",
+      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "publishedAt": "2026-12-19T18:19:58Z",
+      "time": "Sat 1:19 PM",
+      "section": "markets",
       "impact": "Medium",
-      "lean": null,
+      "lean": "mixed",
       "auto": true
     },
     {
@@ -801,18 +813,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f858086c68b43",
-      "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-      "publishedAt": "2026-12-17T18:06:30Z",
-      "time": "Thu 1:06 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-off",
       "auto": true
     }
   ]
