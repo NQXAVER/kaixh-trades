@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:12:53Z",
+  "updatedAt": "2026-12-19T17:05:36Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f0b06d0c8c4d0",
+      "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+      "publishedAt": "2026-12-19T13:29:43Z",
+      "time": "Sat 8:29 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "ff28400ee0939",
       "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
       "source": "OilPrice",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "f94f60e92b501",
-      "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "publishedAt": "2026-12-17T15:43:36Z",
-      "time": "Thu 10:43 AM",
-      "section": "war",
+      "id": "fbacfa32f47e3",
+      "headline": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+      "publishedAt": "2026-12-19T12:37:30Z",
+      "time": "Sat 7:37 AM",
+      "section": "fed",
       "impact": "High",
-      "lean": "risk-off",
+      "lean": null,
       "auto": true
     },
     {
@@ -432,18 +444,6 @@
       "auto": true
     },
     {
-      "id": "f61085856bf5c",
-      "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T08:12:12Z",
-      "time": "Fri 3:12 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fb18586556d73",
       "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
       "source": "Al Jazeera",
@@ -464,6 +464,18 @@
       "time": "Wed 8:00 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f2e566d011bad",
+      "headline": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "time": "Sat 9:00 AM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -552,18 +564,6 @@
       "auto": true
     },
     {
-      "id": "ff2151a55ef12",
-      "headline": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "publishedAt": "2026-12-17T04:29:22Z",
-      "time": "Wed 11:29 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fc5dd7a3e5083",
       "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
       "source": "CNBC",
@@ -618,18 +618,6 @@
       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
       "publishedAt": "2026-12-17T22:15:31Z",
       "time": "Thu 5:15 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd9ec8238fa9c",
-      "headline": "Nike is set to report earnings after the bell. Here's what to expect",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "publishedAt": "2026-12-17T17:00:01Z",
-      "time": "Thu 12:00 PM",
       "section": "tech",
       "impact": "Medium",
       "lean": null,
@@ -753,6 +741,18 @@
       "section": "energy",
       "impact": "Medium",
       "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f546f5480bbe0",
+      "headline": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-19T13:31:00Z",
+      "time": "Sat 8:31 AM",
+      "section": "markets",
+      "impact": "Medium",
+      "lean": "risk-off",
       "auto": true
     },
     {
