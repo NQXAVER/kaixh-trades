@@ -1,18 +1,18 @@
 {
   "date": "2026-12-18",
   "grok": {
-    "at": "2026-12-18T14:31:19Z",
-    "pulse": "Nasdaq and S&P futures soften after Thursday's AI-driven surge as Micron's cautious guidance prompts profit-taking, while oil eases from Iran-related spikes amid hawkish Fed hike odds near 81% for January.",
-    "bias": "mixed — residual AI/chip momentum from yesterday's +4% Nasdaq offset by Micron sell-the-news, elevated yields near 5%, oil/Iran risks, and triple witching volatility",
+    "at": "2026-12-19T03:10:35Z",
+    "pulse": "NQ/ES closed a strong third-day rally (Nasdaq +1.92% to 24,888, S&P +1.46% to 7,301, VIX -15% to ~17.4) on residual AI momentum despite Micron's post-earnings drop, but elevated oil from ongoing Iran Hormuz tanker attacks and Trump's Korea/Fed rhetoric inject weekend gap risk.",
+    "bias": "mixed — broad equity melt-up and AI residual strength (Anthropic >$2T, falling VIX) offset by Iran-driven oil premium, yields near 5%, and Trump trade/Fed pressure into holiday weekend",
     "items": [
-      "@jinshidata (~9:30 AM ET): US stocks open mixed, Dow +0.38%, S&P +0.04%, Nasdaq -0.08%; Micron -7%+, SK Hynix -5.3%, NVDA -0.73% after earnings",
-      "@DeItaone (~9:30 AM ET): January Fed hike odds hit 81% as AI boom fuels inflation; NY Fed's Williams signals further hikes, AI spending strong through 2027",
-      "@marketsbriefing (~9:30 AM ET): Micron quadrupled revenue and beat but stock fell anyway; Iran hit at least 8 tankers in 24h, attacks spreading beyond Hormuz, Brent near $89 up >5% week",
-      "Reuters/Yahoo (~9:30 AM ET): S&P/Nasdaq futures muted after chip-led rally; Micron slides on weak demand outlook, Nike falls; triple witching could add volatility",
-      "@YahooNews (~9:30 AM ET): Trump expressed frustration with Fed for raising rates, disappointed in Chairman Kevin Warsh, called Fed 'highly political'"
+      "AP/CNBC (~4:00 PM ET): S&P +1.46% to 7301, Nasdaq +1.92% to 24888, Dow +1.23% for third straight gain; VIX plunged to 17.39 as AI optimism outweighed Micron's -6% slide — Bullish NQ",
+      "Reuters/Al Jazeera (~various): Iran hit at least 8 oil tankers in 24h (record since war start) near Hormuz/Basra/Fujairah, IRGC declaring 'new phase' of control; WTI ~$81.5, Brent ~$89 — Bearish NQ",
+      "Yonhap/SED (~6:00-7:00 PM ET): Trump at Mar-a-Lago summit with SK Pres Lee threatened US troop withdrawal over $90B trade deficit and defense costs, while reiterating desire to fire Fed Gov Lisa Cook — Mixed NQ",
+      "TradingView/Haverell (~8:57 PM ET): NQ closed ~28,132, constructive above 28,049 POC post-opex; overnight futures firm — Bullish NQ",
+      "News (~evening): Amazon nuclear deal with Vistra for AI power and Anthropic joining NDX Monday reinforce hyperscaler demand — Bullish NQ"
     ],
-    "trump": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh and called the Fed 'highly political'.",
-    "watch": "Friday Dec 18 triple witching expirations into 4 PM ET close; Micron/chip sector follow-through and AI trade digestion; oil/Iran Hormuz tanker headlines (WTI ~$81, Brent ~$89); UMich consumer sentiment; 10Y yields near 5% and any further Fed signals.",
+    "trump": "At Mar-a-Lago with SK President Lee (~afternoon-evening ET), threatened possible US troop withdrawal over $90B trade deficit and defense cost-sharing (claiming 45k troops get nothing), reiterated desire to fire Fed Governor Lisa Cook as 'incompetent,' and said he may meet Kim Jong-un next year.",
+    "watch": "Weekend Iran Hormuz tanker/US carrier headlines for Sunday 6PM ET NQ/CL open gap risk; Mon Dec 21 Nasdaq-100 rebalance (Anthropic in); shortened holiday week with Thu Dec 24 early close; oil/yields near 5% and any Fed independence noise.",
     "forSite": []
   }
 }
