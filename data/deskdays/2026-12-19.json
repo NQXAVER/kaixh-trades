@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "grok": {
+    "date": "2026-12-19",
+    "at": "2026-12-19T12:32:43Z",
+    "pulse": "Futures are closed for the weekend after NQ's Friday triple-witching surge (Nasdaq Composite +7.7% 3-day gain to 24,888.18, SPX 7,301.33, $ANT record $155 >$2T ahead of Mon NDX add), offset overnight by Hormuz tanker strikes/naval mines, Taiwan's US-blacklist AI-chip smuggling probe, and German fiscal/AAA rating pressure.",
+    "bias": "mixed — strong tech/AI momentum (QQQ +8% 3-day breakout, NVDA >$140, $ANT passive NDX-add bid Mon) supports dip-buying into Sunday's 6 PM ET open, but Iran's Hormuz mining (8 tankers hit), fresh US/Taiwan AI-chip export scrutiny, and European sovereign-borrowing yield pressure keep gap risk elevated",
+    "items": [
+      "X News (~7:25 AM ET): S&P 500 (7,301.33) and Nasdaq Composite (+7.7% to 24,888.18) logged best 3-day rally in 20 months through Fri close; $ANT hit record $155 (>$2T mcap) ahead of Mon Dec 21 NDX rebalance — Bullish NQ",
+      "X News (~7:24 AM ET): Iran's IRGC struck 8 oil tankers in Strait of Hormuz in 24h (war high) with naval mines reported; @FirstSquawk (~7:10 AM ET) Iranian president defiant on economic pressure, keeping Sun 6 PM ET CL/NQ gap risk high — Bearish NQ",
+      "@FirstSquawk (~5:28 AM ET): Taiwan's Ministry of Economic Affairs to probe local firms added to US trade blacklist over alleged AI chip smuggling to China, adding semis/export-control overhang after Senate scrutiny of Lutnick on NVDA — Bearish NQ",
+      "@FirstSquawk (~5:19 AM ET): Germany's AAA credit rating under pressure as Chancellor Merz ramps up record borrowing/wider deficit (France passed 2027 budget ~5:31 AM ET amid fiscal strain), keeping global sovereign yields firm — Bearish NQ",
+      "X News (~4:11 AM ET): Major US banks facing unprecedented AI-driven cyberattacks from suspected China/Iran state actors (plus @WatcherGuru ~7:21 AM ET: India's Bank of Maharashtra hit by cyberattack) — Mixed NQ"
+    ],
+    "trump": "At Mar-a-Lago ahead of meeting South Korea's Pres Lee, Trump highlighted US reliance on overseas advanced semis ('made in Taiwan, to be exact', ~6:13 AM ET coverage), floated eliminating federal income tax for earners under $150k funded by tariffs (~1:35 AM ET), and said he is open to bipartisan AI guardrails only if China joins (~9:46 PM ET Fri).",
+    "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz mining & Iran/US carrier weekend headlines); Mon Dec 21 NDX annual rebalance ($ANT in, CoreWeave out) & 8:30 AM ET Chicago Fed NAI; Tue Dec 22 PAYX (BMO), 10:00 AM ET Consumer Confidence, KBH (AMC); Wed Dec 23 8:30 AM ET Nov PCE/Core PCE, Q3 Final GDP & Durable Goods; Thu Dec 24 8:30 AM ET Jobless Claims & 1:00 PM ET early equity close (Fri Dec 25 closed).",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-19T12:32:43Z",
+        "pulse": "Futures are closed for the weekend after NQ's Friday triple-witching surge (Nasdaq Composite +7.7% 3-day gain to 24,888.18, SPX 7,301.33, $ANT record $155 >$2T ahead of Mon NDX add), offset overnight by Hormuz tanker strikes/naval mines, Taiwan's US-blacklist AI-chip smuggling probe, and German fiscal/AAA rating pressure.",
+        "bias": "mixed — strong tech/AI momentum (QQQ +8% 3-day breakout, NVDA >$140, $ANT passive NDX-add bid Mon) supports dip-buying into Sunday's 6 PM ET open, but Iran's Hormuz mining (8 tankers hit), fresh US/Taiwan AI-chip export scrutiny, and European sovereign-borrowing yield pressure keep gap risk elevated",
+        "items": [
+          "X News (~7:25 AM ET): S&P 500 (7,301.33) and Nasdaq Composite (+7.7% to 24,888.18) logged best 3-day rally in 20 months through Fri close; $ANT hit record $155 (>$2T mcap) ahead of Mon Dec 21 NDX rebalance — Bullish NQ",
+          "X News (~7:24 AM ET): Iran's IRGC struck 8 oil tankers in Strait of Hormuz in 24h (war high) with naval mines reported; @FirstSquawk (~7:10 AM ET) Iranian president defiant on economic pressure, keeping Sun 6 PM ET CL/NQ gap risk high — Bearish NQ",
+          "@FirstSquawk (~5:28 AM ET): Taiwan's Ministry of Economic Affairs to probe local firms added to US trade blacklist over alleged AI chip smuggling to China, adding semis/export-control overhang after Senate scrutiny of Lutnick on NVDA — Bearish NQ",
+          "@FirstSquawk (~5:19 AM ET): Germany's AAA credit rating under pressure as Chancellor Merz ramps up record borrowing/wider deficit (France passed 2027 budget ~5:31 AM ET amid fiscal strain), keeping global sovereign yields firm — Bearish NQ",
+          "X News (~4:11 AM ET): Major US banks facing unprecedented AI-driven cyberattacks from suspected China/Iran state actors (plus @WatcherGuru ~7:21 AM ET: India's Bank of Maharashtra hit by cyberattack) — Mixed NQ"
+        ],
+        "trump": "At Mar-a-Lago ahead of meeting South Korea's Pres Lee, Trump highlighted US reliance on overseas advanced semis ('made in Taiwan, to be exact', ~6:13 AM ET coverage), floated eliminating federal income tax for earners under $150k funded by tariffs (~1:35 AM ET), and said he is open to bipartisan AI guardrails only if China joins (~9:46 PM ET Fri).",
+        "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz mining & Iran/US carrier weekend headlines); Mon Dec 21 NDX annual rebalance ($ANT in, CoreWeave out) & 8:30 AM ET Chicago Fed NAI; Tue Dec 22 PAYX (BMO), 10:00 AM ET Consumer Confidence, KBH (AMC); Wed Dec 23 8:30 AM ET Nov PCE/Core PCE, Q3 Final GDP & Durable Goods; Thu Dec 24 8:30 AM ET Jobless Claims & 1:00 PM ET early equity close (Fri Dec 25 closed).",
+        "forSite": []
+      }
+    ]
+  }
+}
