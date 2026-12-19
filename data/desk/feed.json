@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:49:33Z",
+  "updatedAt": "2026-12-19T05:12:53Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -376,7 +376,7 @@
       "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "publishedAt": "2026-12-18T21:26:27Z",
+      "publishedAt": "2026-12-18T21:26:28Z",
       "time": "Fri 4:26 PM",
       "section": "fed",
       "impact": "Medium",
