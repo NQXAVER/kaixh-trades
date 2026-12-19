@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "at": "2026-12-19T12:32:43Z",
+  "at": "2026-12-19T14:28:04Z",
   "items": [
     {
       "ticker": "KBH",
@@ -56,7 +56,7 @@
       "status": "reported",
       "reaction": "-6.2% close",
       "sentiment": "Mixed",
-      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out — sell-the-news after +7.2% Thu close"
+      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B \u00b1$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out \u2014 sell-the-news after +7.2% Thu close"
     },
     {
       "ticker": "KMX",
@@ -95,7 +95,7 @@
       "status": "reported",
       "reaction": "-8% to -9.6% AH",
       "sentiment": "Mixed",
-      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
+      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 \u2014 housing weak; low NQ weight."
     },
     {
       "ticker": "JBL",
