@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:18:37Z",
+  "updatedAt": "2026-12-19T23:54:29Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -612,18 +612,6 @@
       "auto": true
     },
     {
-      "id": "ffa9edabb46cc",
-      "headline": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "publishedAt": "2026-12-17T22:15:31Z",
-      "time": "Thu 5:15 PM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -801,18 +789,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "feacf5bba5e72",
-      "headline": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-17T22:27:00Z",
-      "time": "Thu 5:27 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
