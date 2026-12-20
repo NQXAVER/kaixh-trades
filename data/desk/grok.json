@@ -1,17 +1,17 @@
 {
   "date": "2026-12-19",
-  "at": "2026-12-20T01:33:22Z",
-  "pulse": "Weekend futures remain shut after NDX's +8% 4-day surge and SPX's best 3-day rally since Apr 2025 (Nasdaq +1.92% Fri, VIX 17.39), with bullish 2027 AI infra demand and Mon's NDX rebalance (+$ANT) offset by IRGC Hormuz tanker strikes, Musk's $META corporate-debt warning, and Trump's $90B South Korea trade-deficit push.",
-  "bias": "mixed — Fri's 4-day NDX breakout (+8%, QQQ above downtrend, VIX 17.39) and strong 2027 AI infra growth estimates support NQ into Sun 6:00 PM ET open, but IRGC Hormuz tanker strikes (8 vessels/24h), Musk's $META credit-market warning, Ackman's Fed policy-mistake call, and Trump's South Korea trade/troop threats keep Sunday gap risk two-sided",
+  "at": "2026-12-20T03:28:28Z",
+  "pulse": "Into Sun 6:00 PM ET futures open after NDX's +8% 4-day breakout, SecState Rubio's comment that Strait of Hormuz shipping routes are largely reopened and Google's cheaper Gemini Helium model ease gap-down risk, offset by Houthi threats against Saudi ports, $NVDA-vs-$AVGO rotation debate, and House Democrats' tariff-repeal push.",
+  "bias": "mixed — Rubio saying Hormuz shipping is largely reopened (~9:52 PM ET) and Lebanon-Israel peace progress (~10:02 PM ET) plus $GOOGL Gemini Helium efficiency gains ease Friday's oil-gap tail risk ahead of Sun 6:00 PM ET NQ/CL open, but Houthi threats to Saudi ports (~8:34 PM ET), Saudi airstrikes in Sanaa, and $NVDA GPU-rental vs $AVGO rotation chatter keep Sunday open two-sided",
   "items": [
-    "X News (~6:35 PM ET): IRGC Navy claimed strikes on at least 8 oil tankers in 24h, with 4 tankers catching fire Saturday in the Strait of Hormuz (IRGC blamed mines; AFP cited drone/missile strikes) — Bearish NQ",
-    "@unusual_whales (~8:01 PM ET): Elon Musk said a debt crisis is 'already here,' warning that if even $META with 'Niagara Falls levels of free cash flow' has trouble raising debt, non-investment-grade borrowers have little hope — Bearish NQ",
-    "X News (~4:42 PM ET): Bill Ackman warned the Fed's 2% inflation target risks recession as 1Y inflation swaps drop to 1.6% amid tariffs, geopolitics, and AI capex, compounding rate jitters after BoJ's hike to 1.5% — Bearish NQ",
-    "X News (~7:56 PM ET): Trump pressed South Korea at Mar-a-Lago over its $90B US trade surplus and threatened to withdraw 28,500 US troops unless Seoul pays more, while calling for more time to probe alleged Chinese interference (@FirstSquawk ~7:13 PM ET) — Bearish NQ",
-    "X News (~7:58 PM ET): S&P 500 capped its biggest 3-day rally since Apr 2025 with NDX +8% over 4 sessions (SPY reclaimed 50W MA, QQQ broke downtrend), backed by surging 2027 AI infra growth estimates (Nebius +286%, IREN +229%, ~5:40 PM ET) — Bullish NQ"
+    "@FirstSquawk (~9:52 PM ET): US SecState Rubio said Strait of Hormuz shipping routes are largely reopened, with only Iranian oil still unable to move out, while highlighting major progress toward a Lebanon-Israel peace deal (~10:02 PM ET) — Bullish NQ",
+    "@FirstSquawk (~8:34 PM ET): Yemen's Houthi group issued threats against Saudi ports in response to the Ras Isa operation, putting Red Sea alternative oil shipping costs in focus as Saudi-led airstrikes hit Sanaa (X News ~10:17 PM ET) — Bearish NQ",
+    "X News (~9:51 PM ET): Google ($GOOGL) launched Gemini Helium for high-volume agentic and coding tasks, cutting output tokens 40% and lowering costs 20-30% — Bullish NQ",
+    "X News (~9:24 PM ET): Traders weighed $NVDA's pivot to renting GPUs via cloud partners against $AVGO's AI momentum after J.P. Morgan named Broadcom a top large-cap tech pick for 2027 — Mixed NQ",
+    "X News (~10:04 PM ET): Incoming House Dem leader Hakeem Jeffries outlined three initial bills in a private call to reverse Medicaid cuts, end the Iran conflict, and repeal Trump's tariffs — Bullish NQ"
   ],
-  "trump": "Pressed South Korea at Mar-a-Lago over its $90B US trade surplus and threatened to withdraw 28,500 US troops unless Seoul pays more (~7:56 PM ET); also called for more time to probe alleged Chinese interference (@FirstSquawk ~7:13 PM ET).",
-  "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz tanker/oil gap & BoJ 1.5% yen-carry reaction); Mon Dec 21 NDX rebalance ($ANT addition); Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Thu Dec 24 1:00 PM ET early US close (Fri Dec 25 closed).",
+  "trump": "No new market-moving remarks since the Mar-a-Lago South Korea summit concluded (@FirstSquawk ~9:17 PM ET); incoming House Dem leader Hakeem Jeffries outlined a bill to repeal Trump's tariffs (X News ~10:04 PM ET).",
+  "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz reopening vs Houthi Saudi-port threats & WTI ~$81 / Brent ~$88 gap check); Mon Dec 21 NDX rebalance ($ANT addition); Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Thu Dec 24 1:00 PM ET early US close; Fri Dec 25 US markets closed (Christmas).",
   "forSite": [],
   "reports": [
     {
@@ -72,6 +72,21 @@
       ],
       "trump": "Pressed South Korea at Mar-a-Lago over its $90B US trade surplus and threatened to withdraw 28,500 US troops unless Seoul pays more (~7:56 PM ET); also called for more time to probe alleged Chinese interference (@FirstSquawk ~7:13 PM ET).",
       "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz tanker/oil gap & BoJ 1.5% yen-carry reaction); Mon Dec 21 NDX rebalance ($ANT addition); Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Thu Dec 24 1:00 PM ET early US close (Fri Dec 25 closed).",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-20T03:28:28Z",
+      "pulse": "Into Sun 6:00 PM ET futures open after NDX's +8% 4-day breakout, SecState Rubio's comment that Strait of Hormuz shipping routes are largely reopened and Google's cheaper Gemini Helium model ease gap-down risk, offset by Houthi threats against Saudi ports, $NVDA-vs-$AVGO rotation debate, and House Democrats' tariff-repeal push.",
+      "bias": "mixed — Rubio saying Hormuz shipping is largely reopened (~9:52 PM ET) and Lebanon-Israel peace progress (~10:02 PM ET) plus $GOOGL Gemini Helium efficiency gains ease Friday's oil-gap tail risk ahead of Sun 6:00 PM ET NQ/CL open, but Houthi threats to Saudi ports (~8:34 PM ET), Saudi airstrikes in Sanaa, and $NVDA GPU-rental vs $AVGO rotation chatter keep Sunday open two-sided",
+      "items": [
+        "@FirstSquawk (~9:52 PM ET): US SecState Rubio said Strait of Hormuz shipping routes are largely reopened, with only Iranian oil still unable to move out, while highlighting major progress toward a Lebanon-Israel peace deal (~10:02 PM ET) — Bullish NQ",
+        "@FirstSquawk (~8:34 PM ET): Yemen's Houthi group issued threats against Saudi ports in response to the Ras Isa operation, putting Red Sea alternative oil shipping costs in focus as Saudi-led airstrikes hit Sanaa (X News ~10:17 PM ET) — Bearish NQ",
+        "X News (~9:51 PM ET): Google ($GOOGL) launched Gemini Helium for high-volume agentic and coding tasks, cutting output tokens 40% and lowering costs 20-30% — Bullish NQ",
+        "X News (~9:24 PM ET): Traders weighed $NVDA's pivot to renting GPUs via cloud partners against $AVGO's AI momentum after J.P. Morgan named Broadcom a top large-cap tech pick for 2027 — Mixed NQ",
+        "X News (~10:04 PM ET): Incoming House Dem leader Hakeem Jeffries outlined three initial bills in a private call to reverse Medicaid cuts, end the Iran conflict, and repeal Trump's tariffs — Bullish NQ"
+      ],
+      "trump": "No new market-moving remarks since the Mar-a-Lago South Korea summit concluded (@FirstSquawk ~9:17 PM ET); incoming House Dem leader Hakeem Jeffries outlined a bill to repeal Trump's tariffs (X News ~10:04 PM ET).",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz reopening vs Houthi Saudi-port threats & WTI ~$81 / Brent ~$88 gap check); Mon Dec 21 NDX rebalance ($ANT addition); Tue Dec 22 PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Thu Dec 24 1:00 PM ET early US close; Fri Dec 25 US markets closed (Christmas).",
       "forSite": []
     }
   ]
