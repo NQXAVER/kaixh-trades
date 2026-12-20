@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:16:52Z",
+  "updatedAt": "2026-12-20T17:21:32Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,42 @@
   ],
   "items": [
     {
+      "id": "fdb03eaa73b2b",
+      "headline": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+      "publishedAt": "2026-12-20T16:00:00Z",
+      "time": "Sun 11:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f4c7a2216c0d8",
+      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+      "publishedAt": "2026-12-20T15:29:28Z",
+      "time": "Sun 10:29 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fa19ee16db40a",
+      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "publishedAt": "2026-12-20T14:12:40Z",
+      "time": "Sun 9:12 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "f0b06d0c8c4d0",
       "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
       "source": "Al Jazeera",
@@ -282,42 +318,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
       "publishedAt": "2026-12-18T10:35:35Z",
       "time": "Fri 5:35 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f534a8b591ad7",
-      "headline": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
-      "publishedAt": "2026-12-18T05:50:00Z",
-      "time": "Fri 12:50 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "ff8033a2c1e08",
-      "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "time": "Thu 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f679fed4daa88",
-      "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "publishedAt": "2026-12-17T19:47:04Z",
-      "time": "Thu 2:47 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -564,30 +564,6 @@
       "auto": true
     },
     {
-      "id": "fc5dd7a3e5083",
-      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "publishedAt": "2026-12-18T15:00:53Z",
-      "time": "Fri 10:00 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f1df13d35f84f",
-      "headline": "Micron’s days of blowout earnings forecasts may be in the past",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-18T14:32:00Z",
-      "time": "Fri 9:32 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -660,6 +636,18 @@
       "auto": true
     },
     {
+      "id": "f7f241d94f8c9",
+      "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "publishedAt": "2026-12-20T13:08:38Z",
+      "time": "Sun 8:08 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f8623b0a65ffd",
       "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
       "source": "New York Times",
@@ -690,18 +678,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
       "publishedAt": "2026-12-18T19:00:00Z",
       "time": "Fri 2:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f67b4c89de213",
-      "headline": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "publishedAt": "2026-12-18T15:52:14Z",
-      "time": "Fri 10:52 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
