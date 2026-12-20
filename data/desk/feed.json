@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:54:29Z",
+  "updatedAt": "2026-12-20T12:16:52Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -588,30 +588,6 @@
       "auto": true
     },
     {
-      "id": "fed4949708887",
-      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "publishedAt": "2026-12-18T10:25:10Z",
-      "time": "Fri 5:25 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f01a68298356e",
-      "headline": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-18T09:07:00Z",
-      "time": "Fri 4:07 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -684,15 +660,15 @@
       "auto": true
     },
     {
-      "id": "f9472f41abc1c",
-      "headline": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
-      "publishedAt": "2026-12-16T07:30:00Z",
-      "time": "Wed 2:30 AM",
+      "id": "f8623b0a65ffd",
+      "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "publishedAt": "2026-12-20T10:00:38Z",
+      "time": "Sun 5:00 AM",
       "section": "energy",
-      "impact": "High",
-      "lean": "risk-on",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -777,18 +753,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8aaae92967e2",
-      "headline": "Micron earnings test tech-fueled stock market rally",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "publishedAt": "2026-12-18T11:14:04Z",
-      "time": "Fri 6:14 AM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-on",
       "auto": true
     }
   ]
