@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-20",
+  "grok": {
+    "at": "2026-12-20T12:00:00Z",
+    "pulse": "Weekend markets closed ahead of Sun 6 PM ET futures open after Fri tech/AI rebound (NDX ~+1.5% to ~27.8k, SPX +1.5%), with Anthropic NDX addition Mon and Tom Lee buying AI dip, offset by Iran Hormuz ship attacks keeping Brent ~$90 / WTI ~$81 and Fed Williams AI-inflation hike warnings.",
+    "bias": "mixed — Friday's AI/tech recovery and Monday's ~$12.7B NDX rebalance flows (Anthropic in) support risk-on into open, but persistent Iranian tanker attacks in Hormuz (Rubio notes ~80% flows restored, only Iranian oil blocked) plus hawkish Fed on AI-driven inflation keep oil and rate-hike risk elevated",
+    "items": [
+      "@UnbAlpha (~7:00 AM ET): SecState Rubio says Hormuz energy flows back to 80% with only Iranian oil blocked — Mixed NQ",
+      "@Mark4XX (~3:42 AM ET): Expects oil open Monday 'not in a good place' as Iran raises Hormuz/Persian Gulf pressure to force Trump response — Bearish NQ",
+      "TipRanks (~12:00 AM ET): NY Fed Williams warns AI spending boom may require higher rates; tech stocks recovered ~$1.5T Fri on Lutnick NVDA-China comments — Mixed NQ",
+      "@alexmas155 (~6:56 AM ET): Holiday week catalysts include Mon Anthropic NDX add (~$12.7B passive flows), Wed Nov Core PCE (exp ~3.3% YoY) and Q3 GDP — Watch NQ",
+      "@AdityaMoneyUK (~3:23 AM ET): NatGas/oil Sunday macro: fresh Iran sanctions + tight Hormuz vs warm weather outlook for Monday open — Mixed"
+    ],
+    "trump": "none",
+    "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz attack headlines & oil gap); Mon Dec 21 Anthropic joins Nasdaq 100 pre-open; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
+    "forSite": []
+  }
+}
