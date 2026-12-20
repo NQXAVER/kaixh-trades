@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "at": "2026-12-20T03:28:28Z",
+  "date": "2026-12-20",
+  "at": "2026-12-20T12:30:25Z",
   "items": [
     {
       "ticker": "KBH",
@@ -86,26 +86,6 @@
       "reaction": "~+7% premarket",
       "sentiment": "Bullish",
       "why": "FQ1 rev $19.44B vs $19.33B est, EPS $4.06 vs $3.94 est; new bookings $21.5B on AI demand; Q2 rev guide $17.85-18.50B below $18.67B consensus."
-    },
-    {
-      "ticker": "LEN",
-      "company": "Lennar (LEN)",
-      "date": "2026-12-16",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "-8% to -9.6% AH",
-      "sentiment": "Mixed",
-      "why": "Q4 rev $7.65B vs $8.69B est, adj EPS $0.79 vs $1.41 est (GAAP $0.06, net income -97% to $14M), $163M inventory impairments; Q1 deliveries guide 15,500 vs 17,182 est, orders 16,000 vs 18,585 — housing weak; low NQ weight."
-    },
-    {
-      "ticker": "JBL",
-      "company": "Jabil (JBL)",
-      "date": "2026-12-16",
-      "when": "BMO",
-      "status": "reported",
-      "reaction": "+20.9% close Dec 16",
-      "sentiment": "Bullish",
-      "why": "Q1 rev $12.5B (+51% y/y) vs ~$11B est, core EPS $4.96 vs $4.05 est; FY rev outlook raised to $50.4B on AI demand."
     }
   ]
 }
