@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:21:32Z",
+  "updatedAt": "2026-12-20T21:36:57Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f3d9ae01a7d7a",
+      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "publishedAt": "2026-12-20T17:39:17Z",
+      "time": "Sun 12:39 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "fdb03eaa73b2b",
       "headline": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
       "source": "OilPrice",
@@ -306,18 +318,6 @@
       "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
       "publishedAt": "2026-12-18T12:30:00Z",
       "time": "Fri 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f940308bb3563",
-      "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-      "publishedAt": "2026-12-18T10:35:35Z",
-      "time": "Fri 5:35 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -540,30 +540,6 @@
       "auto": true
     },
     {
-      "id": "f8fa35995e13b",
-      "headline": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
-      "publishedAt": "2026-12-17T21:14:42Z",
-      "time": "Thu 4:14 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f9476b5fd65dc",
-      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "publishedAt": "2026-12-17T19:40:59Z",
-      "time": "Thu 2:40 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -624,15 +600,15 @@
       "auto": true
     },
     {
-      "id": "f616e19e5a58f",
-      "headline": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "time": "Wed 3:00 PM",
+      "id": "f8623b0a65ffd",
+      "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "publishedAt": "2026-12-20T20:59:44Z",
+      "time": "Sun 3:59 PM",
       "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -648,36 +624,12 @@
       "auto": true
     },
     {
-      "id": "f8623b0a65ffd",
-      "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "publishedAt": "2026-12-20T10:00:38Z",
-      "time": "Sun 5:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fd5e70eb8762c",
       "headline": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
       "source": "OilPrice",
       "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
       "publishedAt": "2026-12-19T20:00:00Z",
       "time": "Sat 3:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8a7b35b30195",
-      "headline": "U.S. Oil Drilling Continues to Increase",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
-      "publishedAt": "2026-12-18T19:00:00Z",
-      "time": "Fri 2:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
@@ -705,30 +657,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fde67e123e146",
-      "headline": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-18T20:47:00Z",
-      "time": "Fri 3:47 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f7c06d89a3206",
-      "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "publishedAt": "2026-12-18T19:31:31Z",
-      "time": "Fri 2:31 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
