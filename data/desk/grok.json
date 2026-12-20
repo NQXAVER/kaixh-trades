@@ -1,15 +1,78 @@
 {
-  "at": "2026-12-20T14:24:15Z",
-  "pulse": "Weekend markets closed ahead of Sun 6 PM ET futures open after Friday's strong AI/tech rebound (S&P +1.46% to 7301, Nasdaq +1.92%), with Anthropic set for Monday Nasdaq-100 inclusion amid fresh Gulf tanker attacks keeping oil risk elevated and hawkish Fed backdrop into Wed PCE.",
-  "bias": "mixed — Friday's broad three-day tech surge and expected ~$19B passive flows from Anthropic's Monday NDX addition lean risk-on for the open, but persistent Iranian/Gulf tanker incidents, NY Fed Williams AI-inflation warnings, and 10Y yields near 5% into Wednesday's Core PCE keep rate and oil risks capping upside",
+  "date": "2026-12-20",
+  "at": "2026-12-20T14:32:51Z",
+  "pulse": "Sunday ahead of 6 PM ET futures open: NQ carries Friday's strong tech/AI surge (Nasdaq +1.92%, SPX +1.46% to 7301) and Monday's Anthropic NDX add (~$18.7B est passive flows), but fresh Gulf tanker and Jeddah gas strikes plus FT's OpenAI lender-pressure report keep crude and AI-credit risks elevated into Wed PCE.",
+  "bias": "mixed — Friday's 3-day tech rebound (+7.7% Nasdaq) and Anthropic's Monday NDX inclusion lean risk-on, offset by new Al-Faw tanker and Houthi Jeddah gas attacks, FT report of harsher lender demands on OpenAI, and 10Y near 5% into Wed 8:30 AM ET Core PCE",
   "items": [
-    "@InvezzPortal (~9:23 AM ET): Oil tanker hit and damaged by unknown projectile 22.5 nm south of Al-Faw, Iraq; Brent/WTI face tense 6 PM ET open amid Gulf risk",
-    "@thelevelbreaker (~9:22 AM ET): $ANT joins Nasdaq-100 Monday at >$2T with ~$18.7B estimated passive buying; real test is Wednesday PCE with 10Y at 4.98%",
-    "@Gary_Gonsler (~9:23 AM ET): Fed voted 12-0 to hike to 4.00-4.25% ten days ago on hot inflation, yet S&P pushed past 7300 — market ignoring the referee",
-    "@Zhou_financial (~9:20 AM ET): Extremely bullish long-term on Anthropic but bearish short-term at $155 ahead of large Jan/Feb share unlocks and high valuation vs revenue growth",
-    "@Aclosmurf (~9:22 AM ET): Unidentified projectile struck oil tanker off Al-Faw; Gulf oil-lane risk can bid crude and lean $SPY risk-off if it spreads"
+    "@FirstSquawk (~9:17 AM ET): UKMTO reports oil tanker hit and damaged by unidentified projectile 22.5 nm south of Al-Faw, Iraq — Bearish NQ",
+    "@FirstSquawk (~9:15 AM ET): Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (CNBC), adding crude gap risk for 6 PM ET open — Bearish NQ",
+    "@FirstSquawk (~8:41 AM ET): OpenAI faces harsher demands from lenders as doubts about its future grow (FT) — Bearish NQ",
+    "@WatcherGuru (~8:15 AM ET): NRG Energy hit by cyberattack exposing personal data of current and prospective customers — Mixed NQ",
+    "@unusual_whales (~8:15 AM ET): Trump admin pushing through nearly $7B in weapons sales to Israel over top Democrats' objections (NYT) — Bearish NQ"
   ],
-  "trump": "none",
-  "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz/oil gap and tanker headlines); Mon Dec 21 Anthropic joins Nasdaq-100 with rebalance flows; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP final; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
-  "forSite": []
+  "trump": "Admin pushing through nearly $7B in weapons sales to Israel over top Democrats' objections (NYT); SecState Rubio credited Trump on Fox News for restoring Strait of Hormuz energy flows to ~80% with only Iranian oil blocked.",
+  "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Gulf tanker & Jeddah strike crude gap); Mon Dec 21 Anthropic ($ANT) joins NDX; Tue Dec 22 PAYX (BMO) & KBH (AMC) earnings; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP final; Thu Dec 24 1:00 PM ET early close, Fri Dec 25 closed.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-20T12:00:00Z",
+      "pulse": "Weekend markets closed ahead of Sun 6 PM ET futures open after Fri tech/AI rebound (NDX ~+1.5% to ~27.8k, SPX +1.5%), with Anthropic NDX addition Mon and Tom Lee buying AI dip, offset by Iran Hormuz ship attacks keeping Brent ~$90 / WTI ~$81 and Fed Williams AI-inflation hike warnings.",
+      "bias": "mixed — Friday's AI/tech recovery and Monday's ~$12.7B NDX rebalance flows (Anthropic in) support risk-on into open, but persistent Iranian tanker attacks in Hormuz (Rubio notes ~80% flows restored, only Iranian oil blocked) plus hawkish Fed on AI-driven inflation keep oil and rate-hike risk elevated",
+      "items": [
+        "@UnbAlpha (~7:00 AM ET): SecState Rubio says Hormuz energy flows back to 80% with only Iranian oil blocked — Mixed NQ",
+        "@Mark4XX (~3:42 AM ET): Expects oil open Monday 'not in a good place' as Iran raises Hormuz/Persian Gulf pressure to force Trump response — Bearish NQ",
+        "TipRanks (~12:00 AM ET): NY Fed Williams warns AI spending boom may require higher rates; tech stocks recovered ~$1.5T Fri on Lutnick NVDA-China comments — Mixed NQ",
+        "@alexmas155 (~6:56 AM ET): Holiday week catalysts include Mon Anthropic NDX add (~$12.7B passive flows), Wed Nov Core PCE (exp ~3.3% YoY) and Q3 GDP — Watch NQ",
+        "@AdityaMoneyUK (~3:23 AM ET): NatGas/oil Sunday macro: fresh Iran sanctions + tight Hormuz vs warm weather outlook for Monday open — Mixed"
+      ],
+      "trump": "none",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz attack headlines & oil gap); Mon Dec 21 Anthropic joins Nasdaq 100 pre-open; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-20T12:30:25Z",
+      "pulse": "Markets closed ahead of Sun 6 PM ET futures open after Fri's tech-led rebound (SPX +1.46% to ~7,301; 3-day SPX +5.9% / Nasdaq +7.7%), supported by Mon's Anthropic NDX add and Rubio reporting Hormuz flows back to ~80%, offset by FT's OpenAI lender-crunch report, BoJ hiking to 1.5% (highest since 1995), and 10Y yields near 5% into Wed Core PCE.",
+      "bias": "mixed — Friday's 3-day tech surge (+7.7% Nasdaq) and Rubio's ~80% Hormuz oil-flow recovery plus Monday's Anthropic NDX rebalance flows lean constructive for the 6 PM ET open, but FT's OpenAI credit-tightening warning, BoJ's hike to 1.5% (carry-trade headwind), and Wed Nov Core PCE (~3.3% YoY) with 10Y near 5% cap upside",
+      "items": [
+        "@FirstSquawk (~6:27 AM ET): FT reports OpenAI faces harsher demands from lenders (3-yr terms, chip-backed contracts) amid projected $45B loss and doubts over its future — Bearish NQ",
+        "Fox News (~7:01 AM ET): SecState Rubio says Strait of Hormuz energy flows recovered to ~80% of prior levels (20-30 ships nightly) with only Iranian oil blocked; Iran's Qom oil warehouse fire reported (~7:00 AM ET) — Mixed NQ",
+        "X News (~5:23 AM ET): BoJ hiked rates 25 bps to 1.5% (7-2 vote, highest since 1995, 3rd hike in 2026) as sticky inflation and weak yen pressure global yields/carry — Bearish NQ",
+        "@unusual_whales (~8:01 PM ET Sat): Elon Musk says a debt crisis is 'Already here,' warning that if even $META with 'Niagara Falls levels of free cash flow' faces debt friction, non-IG borrowers are in trouble — Bearish NQ",
+        "X News (~6:38 AM ET): SPX notched its strongest 3-day gain since Apr 2025 (+5.9% to ~7,301; Nasdaq +7.7%) heading into Mon's Anthropic NDX addition and Santa Claus Rally window — Bullish NQ"
+      ],
+      "trump": "SecState Rubio credited Trump on Fox News (~7:01 AM ET) for restoring ~80% of Hormuz oil flows with only Iranian oil blocked; no new tariff or Fed remarks overnight.",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz/oil gap & OpenAI credit headlines); Mon Dec 21 pre-open Anthropic joins Nasdaq-100; Tue Dec 22 PAYX (BMO) & KBH (AMC); Wed Dec 23 8:30 AM ET Nov PCE/Core PCE (Fed's top gauge), Q3 GDP final & durable goods; Thu Dec 24 1:00 PM ET early close, Fri Dec 25 closed.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-20T14:24:15Z",
+      "pulse": "Weekend markets closed ahead of Sun 6 PM ET futures open after Friday's strong AI/tech rebound (S&P +1.46% to 7301, Nasdaq +1.92%), with Anthropic set for Monday Nasdaq-100 inclusion amid fresh Gulf tanker attacks keeping oil risk elevated and hawkish Fed backdrop into Wed PCE.",
+      "bias": "mixed — Friday's broad three-day tech surge and expected ~$19B passive flows from Anthropic's Monday NDX addition lean risk-on for the open, but persistent Iranian/Gulf tanker incidents, NY Fed Williams AI-inflation warnings, and 10Y yields near 5% into Wednesday's Core PCE keep rate and oil risks capping upside",
+      "items": [
+        "@InvezzPortal (~9:23 AM ET): Oil tanker hit and damaged by unknown projectile 22.5 nm south of Al-Faw, Iraq; Brent/WTI face tense 6 PM ET open amid Gulf risk",
+        "@thelevelbreaker (~9:22 AM ET): $ANT joins Nasdaq-100 Monday at >$2T with ~$18.7B estimated passive buying; real test is Wednesday PCE with 10Y at 4.98%",
+        "@Gary_Gonsler (~9:23 AM ET): Fed voted 12-0 to hike to 4.00-4.25% ten days ago on hot inflation, yet S&P pushed past 7300 — market ignoring the referee",
+        "@Zhou_financial (~9:20 AM ET): Extremely bullish long-term on Anthropic but bearish short-term at $155 ahead of large Jan/Feb share unlocks and high valuation vs revenue growth",
+        "@Aclosmurf (~9:22 AM ET): Unidentified projectile struck oil tanker off Al-Faw; Gulf oil-lane risk can bid crude and lean $SPY risk-off if it spreads"
+      ],
+      "trump": "none",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz/oil gap and tanker headlines); Mon Dec 21 Anthropic joins Nasdaq-100 with rebalance flows; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP final; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-20T14:32:51Z",
+      "pulse": "Sunday ahead of 6 PM ET futures open: NQ carries Friday's strong tech/AI surge (Nasdaq +1.92%, SPX +1.46% to 7301) and Monday's Anthropic NDX add (~$18.7B est passive flows), but fresh Gulf tanker and Jeddah gas strikes plus FT's OpenAI lender-pressure report keep crude and AI-credit risks elevated into Wed PCE.",
+      "bias": "mixed — Friday's 3-day tech rebound (+7.7% Nasdaq) and Anthropic's Monday NDX inclusion lean risk-on, offset by new Al-Faw tanker and Houthi Jeddah gas attacks, FT report of harsher lender demands on OpenAI, and 10Y near 5% into Wed 8:30 AM ET Core PCE",
+      "items": [
+        "@FirstSquawk (~9:17 AM ET): UKMTO reports oil tanker hit and damaged by unidentified projectile 22.5 nm south of Al-Faw, Iraq — Bearish NQ",
+        "@FirstSquawk (~9:15 AM ET): Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (CNBC), adding crude gap risk for 6 PM ET open — Bearish NQ",
+        "@FirstSquawk (~8:41 AM ET): OpenAI faces harsher demands from lenders as doubts about its future grow (FT) — Bearish NQ",
+        "@WatcherGuru (~8:15 AM ET): NRG Energy hit by cyberattack exposing personal data of current and prospective customers — Mixed NQ",
+        "@unusual_whales (~8:15 AM ET): Trump admin pushing through nearly $7B in weapons sales to Israel over top Democrats' objections (NYT) — Bearish NQ"
+      ],
+      "trump": "Admin pushing through nearly $7B in weapons sales to Israel over top Democrats' objections (NYT); SecState Rubio credited Trump on Fox News for restoring Strait of Hormuz energy flows to ~80% with only Iranian oil blocked.",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Gulf tanker & Jeddah strike crude gap); Mon Dec 21 Anthropic ($ANT) joins NDX; Tue Dec 22 PAYX (BMO) & KBH (AMC) earnings; Wed Dec 23 8:30 AM ET Nov PCE/Core PCE & Q3 GDP final; Thu Dec 24 1:00 PM ET early close, Fri Dec 25 closed.",
+      "forSite": []
+    }
+  ]
 }
