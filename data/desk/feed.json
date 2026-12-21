@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:47:21Z",
+  "updatedAt": "2026-12-21T18:42:42Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -208,8 +208,8 @@
       "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "publishedAt": "2026-12-21T14:10:04Z",
-      "time": "Mon 9:10 AM",
+      "publishedAt": "2026-12-21T16:02:38Z",
+      "time": "Mon 11:02 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -336,6 +336,18 @@
       "auto": true
     },
     {
+      "id": "fec0e6401cb6e",
+      "headline": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "publishedAt": "2026-12-21T17:05:01Z",
+      "time": "Mon 12:05 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f84b4c93b3209",
       "headline": "Treasury yields rise as holiday-shortened week begins",
       "source": "CNBC",
@@ -390,18 +402,6 @@
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "publishedAt": "2026-12-18T19:54:20Z",
       "time": "Fri 2:54 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f9be7faebe893",
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "publishedAt": "2026-12-18T17:11:02Z",
-      "time": "Fri 12:11 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -597,18 +597,6 @@
       "section": "markets",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f43a952ceb62c",
-      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "publishedAt": "2026-12-19T18:19:58Z",
-      "time": "Sat 1:19 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": "mixed",
       "auto": true
     }
   ]
