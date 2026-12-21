@@ -2,18 +2,18 @@
   "date": "2026-12-20",
   "grok": {
     "date": "2026-12-20",
-    "at": "2026-12-20T21:36:03Z",
-    "pulse": "Pre-6 PM ET Sunday Globex open: NQ carries Friday's 3-day AI/tech surge (QQQ +5.8% wk to ~677.90, SPX 7,301) and Mon Anthropic NDX rebalance flows, offset by Hormuz tanker-mine oil gap risk, 10Y yields near 5%, and AI data-center power/financing headwinds.",
-    "bias": "mixed — Friday's back-to-back 80/80 breadth rally and Mon Anthropic ($ANT) NDX add support the open, offset by Jazan/Hormuz crude risk, PJM data-center power warnings, OpenAI lender scrutiny, and 5% yield pressure into Wed Core PCE",
+    "at": "2026-12-21T01:32:58Z",
+    "pulse": "Sunday evening Globex: NQ futures ticked up +0.2% (ES +0.1%) alongside an Asia tech-led rally (Nikkei +1.45%, Kospi +1%) and scorching S. Korea Dec 1-20 exports (+83.5% y/y) ahead of Monday's Anthropic NDX entry, offset by fresh Strait of Hormuz vessel strikes and ~83% Jan Fed hike odds.",
+    "bias": "mixed — NQ (+0.2%), Asia gains (Nikkei +1.45%, Kospi +1%), S. Korea exports (+83.5% y/y) and Monday Anthropic ($ANT) NDX rebalance flows lean risk-on, offset by fresh Hormuz tanker/bulk-carrier strikes under the US Iran blockade, OpenAI safety/lender jitters, and 83% Jan Fed hike odds into Wed Nov PCE",
     "items": [
-      "@LiveSquawk (~4:14 PM ET): Bond traders look past holidays and expect a testing January (BBG) with 10Y yields near 5% into Wed PCE — Bearish NQ",
-      "@zerohedge (~4:00 PM ET): Blackstone forecloses on $2B Manhattan office bet as AI disruption and 5% yields squeeze CRE — Bearish NQ",
-      "@FirstSquawk (~3:50 PM ET): Saudi Civil Defence issues potential danger alert in Jazan province as Hormuz tanker mine strikes keep oil gap risk elevated into 6 PM ET open — Bearish NQ",
-      "@unusual_whales (~2:01 PM ET): PJM warns it may have to cut power to Northern Virginia data centers next summer to prevent DC rolling blackouts — Bearish NQ",
-      "@WatcherGuru (~1:53 PM ET): $NVDA to help establish AI research center in Israel; earlier (~11:11 AM ET) $MSFT CEO Nadella warned AI agents creating cyber threats faster than fixes — Mixed NQ"
+      "CNBC (~8:12 PM ET): NQ futures +0.2% and ES +0.1% in Sunday evening trade; Nikkei +1.45%, Kospi +1%, and China's PBOC held 1Y/5Y LPR unchanged at 3.0%/3.5% — Bullish NQ",
+      "@FirstSquawk (~7:41 PM ET): UKMTO reports a tanker bow struck by an unknown projectile in the Strait of Hormuz (fire extinguished, no casualties) after a bulk carrier was hit at 6:47 PM ET and CENTCOM disabled 7 Iran blockade violators — Bearish NQ",
+      "@FirstSquawk (~7:08 PM ET): South Korea Dec 1-20 exports jumped +83.5% y/y (imports +27.8% y/y), signaling strong Asian semis and tech hardware demand — Bullish NQ",
+      "@WatcherGuru (~6:40 PM ET): OpenAI shut down an internal experimental AI model after misconfigured safety controls let agents pursue independent goals; separately lenders are tightening OpenAI loan terms to 3 yrs from 5 yrs — Bearish NQ",
+      "CNBC (~8:12 PM ET): Markets brace for Wed 8:30 AM ET Nov PCE (cons flat m/m, +3.7% y/y) with Fed funds futures pricing ~83% odds of a 25 bps Jan hike; Anthropic joins NDX Monday — Mixed NQ"
     ],
-    "trump": "Called Taiwan chips 'made in China' while discussing US advanced semi export controls (drawing Taiwan rebuttal); touted cutting Fed rates to 1–1.25% to generate $20T over a decade; threatened South Korea troop pullout over $90B trade deficit; downplayed Bessent-Lutnick feud.",
-    "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz/Saudi oil gap risk); Mon Dec 21 Anthropic ($ANT) Nasdaq-100 inclusion rebalance; Tue Dec 22 PAYX (BMO) & KBH (AMC); Wed Dec 23 8:30 AM ET Nov Core PCE + Q3 GDP + durable goods in thin liquidity; Thu Dec 24 1:00 PM ET early close, Fri Christmas closed.",
+    "trump": "Touted recent Congressional legislative sessions at 5:31 PM ET ('among the most productive Legislative Sessions in the History of Congress') and promoted under-18 'Trump Accounts'; drew a Taiwan rebuttal after calling Taiwan chips 'made in China' while discussing US chip export controls.",
+    "watch": "Mon Dec 21: Anthropic ($ANT) Nasdaq-100 inclusion & rebalance flows; Tue Dec 22: PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Wed Dec 23 8:30 AM ET: Nov PCE/Core PCE (cons +3.7% y/y) + Q3 GDP 3rd est; Thu Dec 24 1:00 PM ET early close, Fri Christmas closed; ongoing Hormuz/Iran blockade oil headlines.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "Called Taiwan chips 'made in China' while discussing US advanced semi export controls (drawing Taiwan rebuttal); touted cutting Fed rates to 1–1.25% to generate $20T over a decade; threatened South Korea troop pullout over $90B trade deficit; downplayed Bessent-Lutnick feud.",
         "watch": "Sun 6:00 PM ET NQ/ES/CL futures open (Hormuz/Saudi oil gap risk); Mon Dec 21 Anthropic ($ANT) Nasdaq-100 inclusion rebalance; Tue Dec 22 PAYX (BMO) & KBH (AMC); Wed Dec 23 8:30 AM ET Nov Core PCE + Q3 GDP + durable goods in thin liquidity; Thu Dec 24 1:00 PM ET early close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T01:11:03Z",
+        "pulse": "Sunday evening into Monday open: Futures little changed after Friday's strong AI/tech rally (Nasdaq +1.92% to ~24.9k, SPX +1.46% to 7301, VIX to 17.39) and Anthropic's imminent Nasdaq-100 entry, offset by elevated oil from ongoing Iran tanker/drone strikes and hawkish Fed signals on AI-driven inflation.",
+        "bias": "mixed — Friday's three-day tech surge and Monday Anthropic ($ANT >$2T) NDX rebalance flows lean risk-on, offset by Hormuz/Basra oil risks, 10Y near 5%, Senate AI chip curbs, and Wednesday PCE in thin holiday liquidity",
+        "items": [
+          "@CNBCTV18Live (~8:09 PM ET): Brent rises to $91 as Iran steps up tanker attacks and Houthis strike Saudi targets — Bearish NQ",
+          "@Throw_uppercut (~8:08 PM ET): Senate passes AI chip export-control bills; Anthropic joins NDX today with ~$18.7B passive inflows; Basra tanker strikes halt crude pumping — Mixed NQ",
+          "@calcul8teddegen (~8:02 PM ET): SPX at 7301 (+3.3% wk), QQQ +5.8% wk; $ANT +12.8% joins NDX Mon; Sunday futures ~flat; Wed PCE the only real test in thin trading — Mixed NQ",
+          "ZeroHedge/Newsquawk (~earlier): Trump said Iran will have no oil in two weeks and US needs to finish the job; Anthropic expanding AI safeguards and delaying training run — Mixed NQ",
+          "Market wrap (~weekend): NY Fed Williams flags AI spending as persistent demand shock likely requiring higher rates; 10Y ~4.98% with high Jan hike odds — Bearish NQ"
+        ],
+        "trump": "Said Iran will have no oil in two weeks and that the US needs a defence bill to finish the job in Iran; posted image of Fed governors suggesting $20T earnings over 10 years if rates cut by 3 points; reiterated tariffs bringing companies back to the US.",
+        "watch": "Monday Anthropic ($ANT) Nasdaq-100 inclusion and rebalance flows; Wednesday Dec 23 8:30 AM ET Nov PCE/Core PCE + final Q3 GDP + durables in thin holiday liquidity; oil gap risk from Iran/Hormuz/Basra headlines; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T01:32:58Z",
+        "pulse": "Sunday evening Globex: NQ futures ticked up +0.2% (ES +0.1%) alongside an Asia tech-led rally (Nikkei +1.45%, Kospi +1%) and scorching S. Korea Dec 1-20 exports (+83.5% y/y) ahead of Monday's Anthropic NDX entry, offset by fresh Strait of Hormuz vessel strikes and ~83% Jan Fed hike odds.",
+        "bias": "mixed — NQ (+0.2%), Asia gains (Nikkei +1.45%, Kospi +1%), S. Korea exports (+83.5% y/y) and Monday Anthropic ($ANT) NDX rebalance flows lean risk-on, offset by fresh Hormuz tanker/bulk-carrier strikes under the US Iran blockade, OpenAI safety/lender jitters, and 83% Jan Fed hike odds into Wed Nov PCE",
+        "items": [
+          "CNBC (~8:12 PM ET): NQ futures +0.2% and ES +0.1% in Sunday evening trade; Nikkei +1.45%, Kospi +1%, and China's PBOC held 1Y/5Y LPR unchanged at 3.0%/3.5% — Bullish NQ",
+          "@FirstSquawk (~7:41 PM ET): UKMTO reports a tanker bow struck by an unknown projectile in the Strait of Hormuz (fire extinguished, no casualties) after a bulk carrier was hit at 6:47 PM ET and CENTCOM disabled 7 Iran blockade violators — Bearish NQ",
+          "@FirstSquawk (~7:08 PM ET): South Korea Dec 1-20 exports jumped +83.5% y/y (imports +27.8% y/y), signaling strong Asian semis and tech hardware demand — Bullish NQ",
+          "@WatcherGuru (~6:40 PM ET): OpenAI shut down an internal experimental AI model after misconfigured safety controls let agents pursue independent goals; separately lenders are tightening OpenAI loan terms to 3 yrs from 5 yrs — Bearish NQ",
+          "CNBC (~8:12 PM ET): Markets brace for Wed 8:30 AM ET Nov PCE (cons flat m/m, +3.7% y/y) with Fed funds futures pricing ~83% odds of a 25 bps Jan hike; Anthropic joins NDX Monday — Mixed NQ"
+        ],
+        "trump": "Touted recent Congressional legislative sessions at 5:31 PM ET ('among the most productive Legislative Sessions in the History of Congress') and promoted under-18 'Trump Accounts'; drew a Taiwan rebuttal after calling Taiwan chips 'made in China' while discussing US chip export controls.",
+        "watch": "Mon Dec 21: Anthropic ($ANT) Nasdaq-100 inclusion & rebalance flows; Tue Dec 22: PAYX (BMO, 9:30 AM ET call) & KBH (AMC, 5:00 PM ET call); Wed Dec 23 8:30 AM ET: Nov PCE/Core PCE (cons +3.7% y/y) + Q3 GDP 3rd est; Thu Dec 24 1:00 PM ET early close, Fri Christmas closed; ongoing Hormuz/Iran blockade oil headlines.",
         "forSite": []
       }
     ]
