@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "at": "2026-12-21T03:33:05Z",
+  "date": "2026-12-21",
+  "at": "2026-12-21T12:33:58Z",
   "items": [
     {
       "ticker": "KBH",
@@ -37,55 +37,6 @@
       "reaction": "+3% premarket",
       "sentiment": "Mixed",
       "why": "Q4 adj EPS $0.24 vs $0.22 est beat, rev $6.46B (+2.1% y/y) vs $6.47B est slight miss, adj EBITDA $1.33B vs $1.32B est; FY27 adj EPS guide ~$2.50 (below ~$2.56 est), Q1 net yields -0.9% cc; raised quarterly dividend 33% to $0.20; low NQ weight."
-    },
-    {
-      "ticker": "NKE",
-      "company": "Nike (NKE)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "-6.7% close (lowest since Aug 2013)",
-      "sentiment": "Bearish",
-      "why": "FQ2 rev $11.02B (-11% y/y) vs ~$11.11B est, GAAP EPS $0.37 vs ~$0.39 est (vs $0.53 yr ago); GM 40.8% (+20bp); inventory $7.5B vs $7.43B est"
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron (MU)",
-      "date": "2026-12-17",
-      "when": "AMC",
-      "status": "reported",
-      "reaction": "-6.2% close",
-      "sentiment": "Mixed",
-      "why": "Q1 FY27 rev $63.61B vs $62.12B est (+366% y/y), adj EPS $39.93 vs $38.34 est, non-GAAP GM 87%; Q2 guide ~$68B ±$1.5B, +$36B buyback & $25B US HBM fab; CY27 HBM sold out — sell-the-news after +7.2% Thu close"
-    },
-    {
-      "ticker": "KMX",
-      "company": "CarMax (KMX)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "reported",
-      "reaction": "~+7.5% premarket",
-      "sentiment": "Mixed",
-      "why": "Q3 adj EPS $0.76 vs $0.42 est, rev $6.7B (+15.7% y/y) slight beat; retail used units +14.4%; consumer/auto read, low NQ weight."
-    },
-    {
-      "ticker": "GIS",
-      "company": "General Mills (GIS)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "reported",
-      "sentiment": "Mixed",
-      "why": "FQ2 adj EPS $1.06 vs $0.94 est, net sales $4.7B in line, organic sales -2% vs -1.55% est; FY27 adj EPS guide $3.00-3.20 (lowered). Low NQ weight."
-    },
-    {
-      "ticker": "ACN",
-      "company": "Accenture (ACN)",
-      "date": "2026-12-17",
-      "when": "BMO",
-      "status": "reported",
-      "reaction": "~+7% premarket",
-      "sentiment": "Bullish",
-      "why": "FQ1 rev $19.44B vs $19.33B est, EPS $4.06 vs $3.94 est; new bookings $21.5B on AI demand; Q2 rev guide $17.85-18.50B below $18.67B consensus."
     }
   ]
 }

@@ -1,18 +1,51 @@
 {
   "date": "2026-12-21",
   "grok": {
-    "at": "2026-12-21T12:00:00Z",
-    "pulse": "Monday open futures higher (NQ ~+0.6%, ES ~+0.4%) extending Friday's AI/tech rebound (Nasdaq +5.5% wk) and Anthropic NDX entry, while oil stays elevated on Hormuz/IRGC tanker attacks and hawkish Fed (83% Jan hike odds) into Wed PCE.",
-    "bias": "mixed — risk-on equities from AI momentum and rebalance flows, offset by Middle East oil risk and rate-hike pricing into holiday-thin PCE",
+    "date": "2026-12-21",
+    "at": "2026-12-21T12:33:58Z",
+    "pulse": "Premarket NQ (+0.65%, +183 pts; ES +0.41%) extends Friday's AI/semi rebound (GOOGL +4.1%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%) ahead of Anthropic's NDX debut today, tempered by a tanker strike off Oman keeping oil risk alive, a House vote on Senate-passed AI chip export curbs, and hawkish Fed/PCE jitters into Wed.",
+    "bias": "mixed — premarket megacap/semi bid and NDX rebalance tailwinds offset by Oman tanker strike oil risk, House AI chip export-control vote, and sticky core PCE/hawkish Fed fears",
     "items": [
-      "@PenneyInvests (~7:00 AM ET): Futures pointing higher — Dow +0.28%, S&P +0.47%, Nasdaq +0.59%; oil supported by tanker/Saudi facility attacks (WTI ~$81.60, Brent ~$90.24)",
-      "Benzinga/FXStreet (~5:00 AM ET): Trump calls for 3-point Fed rate cut projecting $20T benefits over a decade; futures up on AI/chip strength (NVDA etc.) despite hawkish Fed",
-      "WorldOrderWatcher (~earlier): Weekend pulse — Nasdaq +1.92% Fri to ~24.9k, S&P +1.46% to 7301 on AI optimism overpowering Micron caution; Brent $88-90 on Hormuz",
-      "QSG Research (~5:48 AM ET): Premarket SPY +0.5%, QQQ +0.4%; Hormuz shipping slowed after attacks, Senate tighter AI chip export controls",
-      "@ErikaDuBuq5f (~7:00 AM ET): $NVDA up ~4% premarket on AI rally strength, watching volume and resistance"
+      "@FirstSquawk (~6:46 AM ET): GOOGL extends premarket gains to session high +4.1%; Reuters (~5:20 AM ET) reports NQ +0.65% (+183 pts), ES +0.41%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%, AMD +0.7% ahead of Anthropic (ANT -1.8%) joining Nasdaq-100 today — Bullish NQ",
+      "@FirstSquawk (~6:49 AM ET): UKMTO reports unknown projectile struck tanker off Oman on Dec 21 (crew safe), alongside Goldman Sachs seeing upside risk for oil after its $30 drop — Bearish NQ",
+      "@FirstSquawk (~7:11 AM ET): Sticky core PCE inflation and rising inflation breadth expected to strengthen hawkish Fed officials' resolve ahead of Wed 8:30 AM ET Nov PCE — Bearish NQ",
+      "Reuters / The Guardian (~6:00 AM ET): US House expected to vote today on Senate-passed AI chip export-control bill (chip tracking, tighter China/ASML curbs) after Sunday's unanimous Senate passage — Bearish NQ",
+      "@unusual_whales (~6:37 AM ET): COST using ~$490M in tariff refunds (after SCOTUS struck down Trump emergency tariffs) to cut consumer prices; @LiveSquawk (~6:59 AM ET): US bank regulators shelve liquidity rules (Reuters) — Bullish NQ"
     ],
-    "trump": "Projected $20 trillion in benefits over a decade if the Fed cuts rates by three percentage points; no fresh posts on markets overnight.",
-    "watch": "Wed 8:30 AM ET Nov PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines; Anthropic Nasdaq-100 inclusion flows; Thu early 1 PM ET close, Fri Christmas closed.",
-    "forSite": []
+    "trump": "No fresh market-moving posts overnight from @realDonaldTrump or @WhiteHouse (latest posts touted Congressional legislative wins and Trump Accounts).",
+    "watch": "Mon Dec 21: No major US econ releases; watch Anthropic (ANT) NDX inclusion flows at 9:30 AM ET open, House vote on Senate AI chip export-control bill, and Oman/Hormuz oil headlines. Tue Dec 22: PAYX (BMO), KBH (AMC). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-21T12:00:00Z",
+        "pulse": "Monday open futures higher (NQ ~+0.6%, ES ~+0.4%) extending Friday's AI/tech rebound (Nasdaq +5.5% wk) and Anthropic NDX entry, while oil stays elevated on Hormuz/IRGC tanker attacks and hawkish Fed (83% Jan hike odds) into Wed PCE.",
+        "bias": "mixed — risk-on equities from AI momentum and rebalance flows, offset by Middle East oil risk and rate-hike pricing into holiday-thin PCE",
+        "items": [
+          "@PenneyInvests (~7:00 AM ET): Futures pointing higher — Dow +0.28%, S&P +0.47%, Nasdaq +0.59%; oil supported by tanker/Saudi facility attacks (WTI ~$81.60, Brent ~$90.24)",
+          "Benzinga/FXStreet (~5:00 AM ET): Trump calls for 3-point Fed rate cut projecting $20T benefits over a decade; futures up on AI/chip strength (NVDA etc.) despite hawkish Fed",
+          "WorldOrderWatcher (~earlier): Weekend pulse — Nasdaq +1.92% Fri to ~24.9k, S&P +1.46% to 7301 on AI optimism overpowering Micron caution; Brent $88-90 on Hormuz",
+          "QSG Research (~5:48 AM ET): Premarket SPY +0.5%, QQQ +0.4%; Hormuz shipping slowed after attacks, Senate tighter AI chip export controls",
+          "@ErikaDuBuq5f (~7:00 AM ET): $NVDA up ~4% premarket on AI rally strength, watching volume and resistance"
+        ],
+        "trump": "Projected $20 trillion in benefits over a decade if the Fed cuts rates by three percentage points; no fresh posts on markets overnight.",
+        "watch": "Wed 8:30 AM ET Nov PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines; Anthropic Nasdaq-100 inclusion flows; Thu early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T12:33:58Z",
+        "pulse": "Premarket NQ (+0.65%, +183 pts; ES +0.41%) extends Friday's AI/semi rebound (GOOGL +4.1%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%) ahead of Anthropic's NDX debut today, tempered by a tanker strike off Oman keeping oil risk alive, a House vote on Senate-passed AI chip export curbs, and hawkish Fed/PCE jitters into Wed.",
+        "bias": "mixed — premarket megacap/semi bid and NDX rebalance tailwinds offset by Oman tanker strike oil risk, House AI chip export-control vote, and sticky core PCE/hawkish Fed fears",
+        "items": [
+          "@FirstSquawk (~6:46 AM ET): GOOGL extends premarket gains to session high +4.1%; Reuters (~5:20 AM ET) reports NQ +0.65% (+183 pts), ES +0.41%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%, AMD +0.7% ahead of Anthropic (ANT -1.8%) joining Nasdaq-100 today — Bullish NQ",
+          "@FirstSquawk (~6:49 AM ET): UKMTO reports unknown projectile struck tanker off Oman on Dec 21 (crew safe), alongside Goldman Sachs seeing upside risk for oil after its $30 drop — Bearish NQ",
+          "@FirstSquawk (~7:11 AM ET): Sticky core PCE inflation and rising inflation breadth expected to strengthen hawkish Fed officials' resolve ahead of Wed 8:30 AM ET Nov PCE — Bearish NQ",
+          "Reuters / The Guardian (~6:00 AM ET): US House expected to vote today on Senate-passed AI chip export-control bill (chip tracking, tighter China/ASML curbs) after Sunday's unanimous Senate passage — Bearish NQ",
+          "@unusual_whales (~6:37 AM ET): COST using ~$490M in tariff refunds (after SCOTUS struck down Trump emergency tariffs) to cut consumer prices; @LiveSquawk (~6:59 AM ET): US bank regulators shelve liquidity rules (Reuters) — Bullish NQ"
+        ],
+        "trump": "No fresh market-moving posts overnight from @realDonaldTrump or @WhiteHouse (latest posts touted Congressional legislative wins and Trump Accounts).",
+        "watch": "Mon Dec 21: No major US econ releases; watch Anthropic (ANT) NDX inclusion flows at 9:30 AM ET open, House vote on Senate AI chip export-control bill, and Oman/Hormuz oil headlines. Tue Dec 22: PAYX (BMO), KBH (AMC). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+        "forSite": []
+      }
+    ]
   }
 }
