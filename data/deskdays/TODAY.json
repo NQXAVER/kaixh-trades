@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "grok": {
-    "at": "2026-12-19T03:10:35Z",
-    "pulse": "NQ/ES closed a strong third-day rally (Nasdaq +1.92% to 24,888, S&P +1.46% to 7,301, VIX -15% to ~17.4) on residual AI momentum despite Micron's post-earnings drop, but elevated oil from ongoing Iran Hormuz tanker attacks and Trump's Korea/Fed rhetoric inject weekend gap risk.",
-    "bias": "mixed — broad equity melt-up and AI residual strength (Anthropic >$2T, falling VIX) offset by Iran-driven oil premium, yields near 5%, and Trump trade/Fed pressure into holiday weekend",
+    "at": "2026-12-21T01:11:03Z",
+    "pulse": "Sunday evening into Monday open: Futures little changed after Friday's strong AI/tech rally (Nasdaq +1.92% to ~24.9k, SPX +1.46% to 7301, VIX to 17.39) and Anthropic's imminent Nasdaq-100 entry, offset by elevated oil from ongoing Iran tanker/drone strikes and hawkish Fed signals on AI-driven inflation.",
+    "bias": "mixed — Friday's three-day tech surge and Monday Anthropic ($ANT >$2T) NDX rebalance flows lean risk-on, offset by Hormuz/Basra oil risks, 10Y near 5%, Senate AI chip curbs, and Wednesday PCE in thin holiday liquidity",
     "items": [
-      "AP/CNBC (~4:00 PM ET): S&P +1.46% to 7301, Nasdaq +1.92% to 24888, Dow +1.23% for third straight gain; VIX plunged to 17.39 as AI optimism outweighed Micron's -6% slide — Bullish NQ",
-      "Reuters/Al Jazeera (~various): Iran hit at least 8 oil tankers in 24h (record since war start) near Hormuz/Basra/Fujairah, IRGC declaring 'new phase' of control; WTI ~$81.5, Brent ~$89 — Bearish NQ",
-      "Yonhap/SED (~6:00-7:00 PM ET): Trump at Mar-a-Lago summit with SK Pres Lee threatened US troop withdrawal over $90B trade deficit and defense costs, while reiterating desire to fire Fed Gov Lisa Cook — Mixed NQ",
-      "TradingView/Haverell (~8:57 PM ET): NQ closed ~28,132, constructive above 28,049 POC post-opex; overnight futures firm — Bullish NQ",
-      "News (~evening): Amazon nuclear deal with Vistra for AI power and Anthropic joining NDX Monday reinforce hyperscaler demand — Bullish NQ"
+      "@CNBCTV18Live (~8:09 PM ET): Brent rises to $91 as Iran steps up tanker attacks and Houthis strike Saudi targets — Bearish NQ",
+      "@Throw_uppercut (~8:08 PM ET): Senate passes AI chip export-control bills; Anthropic joins NDX today with ~$18.7B passive inflows; Basra tanker strikes halt crude pumping — Mixed NQ",
+      "@calcul8teddegen (~8:02 PM ET): SPX at 7301 (+3.3% wk), QQQ +5.8% wk; $ANT +12.8% joins NDX Mon; Sunday futures ~flat; Wed PCE the only real test in thin trading — Mixed NQ",
+      "ZeroHedge/Newsquawk (~earlier): Trump said Iran will have no oil in two weeks and US needs to finish the job; Anthropic expanding AI safeguards and delaying training run — Mixed NQ",
+      "Market wrap (~weekend): NY Fed Williams flags AI spending as persistent demand shock likely requiring higher rates; 10Y ~4.98% with high Jan hike odds — Bearish NQ"
     ],
-    "trump": "At Mar-a-Lago with SK President Lee (~afternoon-evening ET), threatened possible US troop withdrawal over $90B trade deficit and defense cost-sharing (claiming 45k troops get nothing), reiterated desire to fire Fed Governor Lisa Cook as 'incompetent,' and said he may meet Kim Jong-un next year.",
-    "watch": "Weekend Iran Hormuz tanker/US carrier headlines for Sunday 6PM ET NQ/CL open gap risk; Mon Dec 21 Nasdaq-100 rebalance (Anthropic in); shortened holiday week with Thu Dec 24 early close; oil/yields near 5% and any Fed independence noise.",
+    "trump": "Said Iran will have no oil in two weeks and that the US needs a defence bill to finish the job in Iran; posted image of Fed governors suggesting $20T earnings over 10 years if rates cut by 3 points; reiterated tariffs bringing companies back to the US.",
+    "watch": "Monday Anthropic ($ANT) Nasdaq-100 inclusion and rebalance flows; Wednesday Dec 23 8:30 AM ET Nov PCE/Core PCE + final Q3 GDP + durables in thin holiday liquidity; oil gap risk from Iran/Hormuz/Basra headlines; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
     "forSite": []
   }
 }
