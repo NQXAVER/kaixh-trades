@@ -1,17 +1,17 @@
 {
   "date": "2026-12-21",
-  "at": "2026-12-21T12:33:58Z",
-  "pulse": "Premarket NQ (+0.65%, +183 pts; ES +0.41%) extends Friday's AI/semi rebound (GOOGL +4.1%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%) ahead of Anthropic's NDX debut today, tempered by a tanker strike off Oman keeping oil risk alive, a House vote on Senate-passed AI chip export curbs, and hawkish Fed/PCE jitters into Wed.",
-  "bias": "mixed — premarket megacap/semi bid and NDX rebalance tailwinds offset by Oman tanker strike oil risk, House AI chip export-control vote, and sticky core PCE/hawkish Fed fears",
+  "at": "2026-12-21T14:37:11Z",
+  "pulse": "NQ (+0.44% to 28,241.50; ES +0.56%, VIX 17.34) opens green as semis/AI rebound on OpenAI/Anthropic frontier-model deals and AMZN's 20-yr Beaver Valley nuclear pact, tempered by climbing Treasury yields, WTI oil up ~1% to $81.46, and BTC sliding -3.1%.",
+  "bias": "mixed — semi/megacap AI momentum and Anthropic's NDX debut support NQ at the open, offset by rising Treasury yields, firmer crude, and S&P 500 200-DMA overhead resistance",
   "items": [
-    "@FirstSquawk (~6:46 AM ET): GOOGL extends premarket gains to session high +4.1%; Reuters (~5:20 AM ET) reports NQ +0.65% (+183 pts), ES +0.41%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%, AMD +0.7% ahead of Anthropic (ANT -1.8%) joining Nasdaq-100 today — Bullish NQ",
-    "@FirstSquawk (~6:49 AM ET): UKMTO reports unknown projectile struck tanker off Oman on Dec 21 (crew safe), alongside Goldman Sachs seeing upside risk for oil after its $30 drop — Bearish NQ",
-    "@FirstSquawk (~7:11 AM ET): Sticky core PCE inflation and rising inflation breadth expected to strengthen hawkish Fed officials' resolve ahead of Wed 8:30 AM ET Nov PCE — Bearish NQ",
-    "Reuters / The Guardian (~6:00 AM ET): US House expected to vote today on Senate-passed AI chip export-control bill (chip tracking, tighter China/ASML curbs) after Sunday's unanimous Senate passage — Bearish NQ",
-    "@unusual_whales (~6:37 AM ET): COST using ~$490M in tariff refunds (after SCOTUS struck down Trump emergency tariffs) to cut consumer prices; @LiveSquawk (~6:59 AM ET): US bank regulators shelve liquidity rules (Reuters) — Bullish NQ"
+    "@Briefingcom (~9:22 AM ET): Semis and high-beta stocks lead a broad premarket rebound as AI concerns fail to derail momentum, though S&P 500 faces key 200-day moving average resistance (NQ +0.44% at 28,241.50, ES +0.56%, VIX 17.34 per WiseView 8:31 AM ET) — Bullish NQ",
+    "@WatcherGuru (~8:59 AM ET): OpenAI to sell early access to unreleased frontier AI models (incl. chip-design model GPT-Ada to SHOP, Mazda, Epic Games per @FirstSquawk ~8:45 AM ET) for millions, with Anthropic ($ANT) weighing similar deals; @zerohedge (~9:33 AM ET): AMZN takes all of Beaver Valley nuclear power for 20 yrs and pencils in 12 X-Energy reactors — Bullish NQ",
+    "@FirstSquawk (~9:28 AM ET): US Treasury yields extend climb into the open as equities and crude advance (WTI $81.46, +0.95%) — Bearish NQ",
+    "@FirstSquawk (~9:32 AM ET): Trump posts on Truth Social that Iran is 'losing badly and desperate to surrender, or make a deal,' while slamming Democrats for blocking the annual Defense Authorization Bill — Mixed NQ",
+    "@zerohedge (~9:30 AM ET): Nscale's $45B flagship AI data center suffers windstorm 'partial collapse'; @WatcherGuru (~8:03 AM ET): Strategy buys 1,500 BTC ($67M) as BTC drops ~3.1% to $44,970 — Bearish NQ"
   ],
-  "trump": "No fresh market-moving posts overnight from @realDonaldTrump or @WhiteHouse (latest posts touted Congressional legislative wins and Trump Accounts).",
-  "watch": "Mon Dec 21: No major US econ releases; watch Anthropic (ANT) NDX inclusion flows at 9:30 AM ET open, House vote on Senate AI chip export-control bill, and Oman/Hormuz oil headlines. Tue Dec 22: PAYX (BMO), KBH (AMC). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+  "trump": "On Truth Social (~9:32 AM ET): \"Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a 'Hope Certificate' by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN.\" @WhiteHouse (~9:30 AM ET) also touted robust 2026 holiday shopping.",
+  "watch": "Mon Dec 21: 9:30 AM ET cash open with Anthropic ($ANT) NDX inclusion flows, S&P 500 200-DMA test, House vote on Senate AI chip export-control bill, yields & Oman/Iran oil headlines. Tue Dec 22: PAYX (BMO, 9:30 AM ET call), KBH (AMC, 5:00 PM ET call). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "No fresh market-moving posts overnight from @realDonaldTrump or @WhiteHouse (latest posts touted Congressional legislative wins and Trump Accounts).",
       "watch": "Mon Dec 21: No major US econ releases; watch Anthropic (ANT) NDX inclusion flows at 9:30 AM ET open, House vote on Senate AI chip export-control bill, and Oman/Hormuz oil headlines. Tue Dec 22: PAYX (BMO), KBH (AMC). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-21T14:37:11Z",
+      "pulse": "NQ (+0.44% to 28,241.50; ES +0.56%, VIX 17.34) opens green as semis/AI rebound on OpenAI/Anthropic frontier-model deals and AMZN's 20-yr Beaver Valley nuclear pact, tempered by climbing Treasury yields, WTI oil up ~1% to $81.46, and BTC sliding -3.1%.",
+      "bias": "mixed — semi/megacap AI momentum and Anthropic's NDX debut support NQ at the open, offset by rising Treasury yields, firmer crude, and S&P 500 200-DMA overhead resistance",
+      "items": [
+        "@Briefingcom (~9:22 AM ET): Semis and high-beta stocks lead a broad premarket rebound as AI concerns fail to derail momentum, though S&P 500 faces key 200-day moving average resistance (NQ +0.44% at 28,241.50, ES +0.56%, VIX 17.34 per WiseView 8:31 AM ET) — Bullish NQ",
+        "@WatcherGuru (~8:59 AM ET): OpenAI to sell early access to unreleased frontier AI models (incl. chip-design model GPT-Ada to SHOP, Mazda, Epic Games per @FirstSquawk ~8:45 AM ET) for millions, with Anthropic ($ANT) weighing similar deals; @zerohedge (~9:33 AM ET): AMZN takes all of Beaver Valley nuclear power for 20 yrs and pencils in 12 X-Energy reactors — Bullish NQ",
+        "@FirstSquawk (~9:28 AM ET): US Treasury yields extend climb into the open as equities and crude advance (WTI $81.46, +0.95%) — Bearish NQ",
+        "@FirstSquawk (~9:32 AM ET): Trump posts on Truth Social that Iran is 'losing badly and desperate to surrender, or make a deal,' while slamming Democrats for blocking the annual Defense Authorization Bill — Mixed NQ",
+        "@zerohedge (~9:30 AM ET): Nscale's $45B flagship AI data center suffers windstorm 'partial collapse'; @WatcherGuru (~8:03 AM ET): Strategy buys 1,500 BTC ($67M) as BTC drops ~3.1% to $44,970 — Bearish NQ"
+      ],
+      "trump": "On Truth Social (~9:32 AM ET): \"Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a 'Hope Certificate' by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN.\" @WhiteHouse (~9:30 AM ET) also touted robust 2026 holiday shopping.",
+      "watch": "Mon Dec 21: 9:30 AM ET cash open with Anthropic ($ANT) NDX inclusion flows, S&P 500 200-DMA test, House vote on Senate AI chip export-control bill, yields & Oman/Iran oil headlines. Tue Dec 22: PAYX (BMO, 9:30 AM ET call), KBH (AMC, 5:00 PM ET call). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
       "forSite": []
     }
   ]
