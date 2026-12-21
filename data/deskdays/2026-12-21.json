@@ -1,18 +1,111 @@
 {
   "date": "2026-12-21",
   "grok": {
-    "at": "2026-12-21T21:17:00Z",
-    "pulse": "Equities closed higher for a fourth straight session (S&P +0.66% to ~7349, Nasdaq Composite +0.52%) led by AI megacaps such as GOOGL +2.7%, while oil stays firm (WTI ~$82, Brent ~$90) on Middle East tanker risks and 10Y yields hold above 5% ahead of Wednesday PCE amid hawkish Fed pricing (~83% Jan hike odds).",
-    "bias": "mixed — risk-on from AI megacap rebound and falling VIX, offset by elevated Treasury yields near 5%, Senate chip-export curbs, and oil geopolitics from Iran/Hormuz",
+    "date": "2026-12-21",
+    "at": "2026-12-21T21:33:19Z",
+    "pulse": "S&P 500 +0.66% (7,349.16) and Nasdaq Composite +0.52% (25,017.28) logged a fourth straight gain with VIX down 2.24% to 17.01 as AI megacaps (GOOGL +2.72%, META +1.41%) carried the close, while semis lagged (SOXX -0.82% to 147.52), Anthropic ($ANT -4.24%) faded on its NDX debut, WTI ($81.77, +0.64%)/Brent ($90.61, +0.66%) stayed bid on Hormuz attacks, and 10Y yields held above 5%.",
+    "bias": "mixed — megacap AI strength and VIX sliding to 17 support NQ into the holiday week, offset by SOXX (-0.82%) weakness, White House indecision on chip export curbs, 10Y yields >5%, and Hormuz tanker risk keeping crude bid",
     "items": [
-      "Trade With Nori (~4:16 PM ET): Stocks extended rebound to fourth session; S&P +0.66%, energy outperformed on firm oil, 10Y >5%, chips mixed, watch PCE Wednesday",
-      "stockswithaaron (~4:16 PM ET): Megacaps (GOOGL +2.72%) carried indices higher as 10Y crossed 5%; equal-weight lagged, semis mixed on export controls, oil up",
-      "Top Percentile (~4:16 PM ET): Close: S&P +0.66%, Nasdaq 100 +0.26%, VIX 17 down; leaders Comm Services +1.09% and Energy +0.83%",
-      "BSD | Markets (~4:15 PM ET): Dow +0.45% to 49,800, Brent settled +0.66% at $90.61 on Middle East attacks; tomorrow CB Consumer Confidence",
-      "NasdaqNewss (~4:16 PM ET): Nasdaq futures pushing higher — buyers hold breakout or liquidity grab? Confirmation matters"
+      "@LiveSquawk (~4:06 PM ET): White House undecided on AI chip export-control legislation (Semafor), keeping semis overhang alive after SOXX closed -0.82% — Bearish NQ",
+      "@FirstSquawk (~4:10 PM ET): Fed to maintain large banks' additional capital requirements at 2026 levels through 2027, keeping financial conditions steady — Bullish NQ",
+      "@FirstSquawk (~3:55 PM ET): Michael Burry says he sold his NVDA call options and holds no position in the stock as NVDA finished +0.16% — Mixed NQ",
+      "@WatcherGuru (~2:05 PM ET): Anthropic ($ANT) launched Claude Opus 5.6 and Sonnet 5.6 on its Nasdaq-100 debut, but shares closed -4.24% at $148.50 on post-rebalance profit-taking — Mixed NQ",
+      "@FirstSquawk (~3:53 PM ET): White House official says Trump and Israeli PM Eisenkot will discuss Iran and Gaza tomorrow, keeping Hormuz crude bid (WTI $81.77, Brent $90.61) — Bearish NQ"
     ],
-    "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83% odds of January hike.",
-    "watch": "Tue Dec 22: consumer confidence + Richmond Fed manufacturing (10 AM ET). Wed Dec 23 8:30 AM ET: November PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; House vote on AI chip export-control bill; ongoing Iran/Hormuz oil headlines. Thu early 1 PM ET close, Fri Christmas closed.",
-    "forSite": []
+    "trump": "White House says Trump and Israeli PM Eisenkot will discuss Iran and Gaza Tuesday (Dec 22); separately, Trump promoted 'Trump Accounts' tax-free child investment accounts with Uber matching the $1,000 government contribution, while the White House remains undecided on AI chip-export legislation.",
+    "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call), CB Consumer Confidence & Richmond Fed Mfg (10:00 AM ET), Trump-Eisenkot Iran/Gaza talks, KBH AMC (5:00 PM ET call). Wed Dec 23 8:30 AM ET: Nov PCE (core +0.2% m/m, 3.3% y/y est), Q3 GDP 3rd est, durable goods; House vote watch on AI chip export bill. Thu Dec 24 early 1:00 PM ET close; Fri Dec 25 Christmas closed.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-21T12:00:00Z",
+        "pulse": "Monday open futures higher (NQ ~+0.6%, ES ~+0.4%) extending Friday's AI/tech rebound (Nasdaq +5.5% wk) and Anthropic NDX entry, while oil stays elevated on Hormuz/IRGC tanker attacks and hawkish Fed (83% Jan hike odds) into Wed PCE.",
+        "bias": "mixed — risk-on equities from AI momentum and rebalance flows, offset by Middle East oil risk and rate-hike pricing into holiday-thin PCE",
+        "items": [
+          "@PenneyInvests (~7:00 AM ET): Futures pointing higher — Dow +0.28%, S&P +0.47%, Nasdaq +0.59%; oil supported by tanker/Saudi facility attacks (WTI ~$81.60, Brent ~$90.24)",
+          "Benzinga/FXStreet (~5:00 AM ET): Trump calls for 3-point Fed rate cut projecting $20T benefits over a decade; futures up on AI/chip strength (NVDA etc.) despite hawkish Fed",
+          "WorldOrderWatcher (~earlier): Weekend pulse — Nasdaq +1.92% Fri to ~24.9k, S&P +1.46% to 7301 on AI optimism overpowering Micron caution; Brent $88-90 on Hormuz",
+          "QSG Research (~5:48 AM ET): Premarket SPY +0.5%, QQQ +0.4%; Hormuz shipping slowed after attacks, Senate tighter AI chip export controls",
+          "@ErikaDuBuq5f (~7:00 AM ET): $NVDA up ~4% premarket on AI rally strength, watching volume and resistance"
+        ],
+        "trump": "Projected $20 trillion in benefits over a decade if the Fed cuts rates by three percentage points; no fresh posts on markets overnight.",
+        "watch": "Wed 8:30 AM ET Nov PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines; Anthropic Nasdaq-100 inclusion flows; Thu early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T12:33:58Z",
+        "pulse": "Premarket NQ (+0.65%, +183 pts; ES +0.41%) extends Friday's AI/semi rebound (GOOGL +4.1%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%) ahead of Anthropic's NDX debut today, tempered by a tanker strike off Oman keeping oil risk alive, a House vote on Senate-passed AI chip export curbs, and hawkish Fed/PCE jitters into Wed.",
+        "bias": "mixed — premarket megacap/semi bid and NDX rebalance tailwinds offset by Oman tanker strike oil risk, House AI chip export-control vote, and sticky core PCE/hawkish Fed fears",
+        "items": [
+          "@FirstSquawk (~6:46 AM ET): GOOGL extends premarket gains to session high +4.1%; Reuters (~5:20 AM ET) reports NQ +0.65% (+183 pts), ES +0.41%, NVDA +3.1%, TSLA +2.1%, META +1.9%, MU +1.4%, AMD +0.7% ahead of Anthropic (ANT -1.8%) joining Nasdaq-100 today — Bullish NQ",
+          "@FirstSquawk (~6:49 AM ET): UKMTO reports unknown projectile struck tanker off Oman on Dec 21 (crew safe), alongside Goldman Sachs seeing upside risk for oil after its $30 drop — Bearish NQ",
+          "@FirstSquawk (~7:11 AM ET): Sticky core PCE inflation and rising inflation breadth expected to strengthen hawkish Fed officials' resolve ahead of Wed 8:30 AM ET Nov PCE — Bearish NQ",
+          "Reuters / The Guardian (~6:00 AM ET): US House expected to vote today on Senate-passed AI chip export-control bill (chip tracking, tighter China/ASML curbs) after Sunday's unanimous Senate passage — Bearish NQ",
+          "@unusual_whales (~6:37 AM ET): COST using ~$490M in tariff refunds (after SCOTUS struck down Trump emergency tariffs) to cut consumer prices; @LiveSquawk (~6:59 AM ET): US bank regulators shelve liquidity rules (Reuters) — Bullish NQ"
+        ],
+        "trump": "No fresh market-moving posts overnight from @realDonaldTrump or @WhiteHouse (latest posts touted Congressional legislative wins and Trump Accounts).",
+        "watch": "Mon Dec 21: No major US econ releases; watch Anthropic (ANT) NDX inclusion flows at 9:30 AM ET open, House vote on Senate AI chip export-control bill, and Oman/Hormuz oil headlines. Tue Dec 22: PAYX (BMO), KBH (AMC). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T14:37:11Z",
+        "pulse": "NQ (+0.44% to 28,241.50; ES +0.56%, VIX 17.34) opens green as semis/AI rebound on OpenAI/Anthropic frontier-model deals and AMZN's 20-yr Beaver Valley nuclear pact, tempered by climbing Treasury yields, WTI oil up ~1% to $81.46, and BTC sliding -3.1%.",
+        "bias": "mixed — semi/megacap AI momentum and Anthropic's NDX debut support NQ at the open, offset by rising Treasury yields, firmer crude, and S&P 500 200-DMA overhead resistance",
+        "items": [
+          "@Briefingcom (~9:22 AM ET): Semis and high-beta stocks lead a broad premarket rebound as AI concerns fail to derail momentum, though S&P 500 faces key 200-day moving average resistance (NQ +0.44% at 28,241.50, ES +0.56%, VIX 17.34 per WiseView 8:31 AM ET) — Bullish NQ",
+          "@WatcherGuru (~8:59 AM ET): OpenAI to sell early access to unreleased frontier AI models (incl. chip-design model GPT-Ada to SHOP, Mazda, Epic Games per @FirstSquawk ~8:45 AM ET) for millions, with Anthropic ($ANT) weighing similar deals; @zerohedge (~9:33 AM ET): AMZN takes all of Beaver Valley nuclear power for 20 yrs and pencils in 12 X-Energy reactors — Bullish NQ",
+          "@FirstSquawk (~9:28 AM ET): US Treasury yields extend climb into the open as equities and crude advance (WTI $81.46, +0.95%) — Bearish NQ",
+          "@FirstSquawk (~9:32 AM ET): Trump posts on Truth Social that Iran is 'losing badly and desperate to surrender, or make a deal,' while slamming Democrats for blocking the annual Defense Authorization Bill — Mixed NQ",
+          "@zerohedge (~9:30 AM ET): Nscale's $45B flagship AI data center suffers windstorm 'partial collapse'; @WatcherGuru (~8:03 AM ET): Strategy buys 1,500 BTC ($67M) as BTC drops ~3.1% to $44,970 — Bearish NQ"
+        ],
+        "trump": "On Truth Social (~9:32 AM ET): \"Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a 'Hope Certificate' by, incredibly, blocking the annual Defense Authorization Bill. This move will cost us time and lives. But have no fear. We will WIN.\" @WhiteHouse (~9:30 AM ET) also touted robust 2026 holiday shopping.",
+        "watch": "Mon Dec 21: 9:30 AM ET cash open with Anthropic ($ANT) NDX inclusion flows, S&P 500 200-DMA test, House vote on Senate AI chip export-control bill, yields & Oman/Iran oil headlines. Tue Dec 22: PAYX (BMO, 9:30 AM ET call), KBH (AMC, 5:00 PM ET call). Wed Dec 23 8:30 AM ET: Nov PCE & Q3 GDP. Thu Dec 24: 1:00 PM ET early close; Fri Dec 25: Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T14:45:00Z",
+        "pulse": "NQ/ES futures green extending AI/tech rebound (NQ ~+0.5-0.65%, ES ~+0.4-0.5%) into holiday week as megacaps/semis (NVDA/GOOGL) shrug Senate chip export curbs and Anthropic joins NDX, while oil stays firm ~$81-90 on Iran/Hormuz tanker strikes and Fed priced for 83% January hike into Wednesday PCE.",
+        "bias": "mixed — risk-on from AI momentum, futures bid and rebalance flows, offset by elevated oil geopolitics, 10Y yields near 5%, and hawkish Fed expectations",
+        "items": [
+          "@onurbeyaz10 (~9:45 AM ET): US pre-market AI rally faces reality check with NVDA/Alphabet attracting interest but Anthropic down ~2% on NDX join, tighter chip export scrutiny risk, next macro test Wed GDP/PCE",
+          "@croat154 (~9:02 AM ET): Futures point to 4th straight gain S&P +~0.5% Nasdaq-100 +~0.65%; oil holding weekend bid Brent ~$90 on Hormuz bulk carrier strike; 10Y ~5% and ~83% Jan hike odds",
+          "@wall2dalal (~9:03 AM ET): SPY +0.47%, GOOGL +3.5%, NVDA +3.2% shrugging Senate AI chip export bill; Anthropic joins Nasdaq-100 today; 10Y near 4.99%",
+          "@TheMarketDrop (~9:45 AM ET): Trump wants 3-point Fed rate cut but Polymarket 84.5%/Kalshi 85% price January HIKE (60% another in March)",
+          "Reuters/FXStreet (~early AM ET): Wall St futures edge up on chips/megacaps fueling year-end rally hopes despite AI caution and hawkish Fed bets ahead of Nov PCE"
+        ],
+        "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83-85% odds of January hike.",
+        "watch": "Wednesday Dec 23 8:30 AM ET November PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; House vote on AI chip export-control bill; ongoing Iran/Hormuz oil headlines; Thu early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T21:17:00Z",
+        "pulse": "Equities closed higher for a fourth straight session (S&P +0.66% to ~7349, Nasdaq Composite +0.52%) led by AI megacaps such as GOOGL +2.7%, while oil stays firm (WTI ~$82, Brent ~$90) on Middle East tanker risks and 10Y yields hold above 5% ahead of Wednesday PCE amid hawkish Fed pricing (~83% Jan hike odds).",
+        "bias": "mixed — risk-on from AI megacap rebound and falling VIX, offset by elevated Treasury yields near 5%, Senate chip-export curbs, and oil geopolitics from Iran/Hormuz",
+        "items": [
+          "Trade With Nori (~4:16 PM ET): Stocks extended rebound to fourth session; S&P +0.66%, energy outperformed on firm oil, 10Y >5%, chips mixed, watch PCE Wednesday",
+          "stockswithaaron (~4:16 PM ET): Megacaps (GOOGL +2.72%) carried indices higher as 10Y crossed 5%; equal-weight lagged, semis mixed on export controls, oil up",
+          "Top Percentile (~4:16 PM ET): Close: S&P +0.66%, Nasdaq 100 +0.26%, VIX 17 down; leaders Comm Services +1.09% and Energy +0.83%",
+          "BSD | Markets (~4:15 PM ET): Dow +0.45% to 49,800, Brent settled +0.66% at $90.61 on Middle East attacks; tomorrow CB Consumer Confidence",
+          "NasdaqNewss (~4:16 PM ET): Nasdaq futures pushing higher — buyers hold breakout or liquidity grab? Confirmation matters"
+        ],
+        "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83% odds of January hike.",
+        "watch": "Tue Dec 22: consumer confidence + Richmond Fed manufacturing (10 AM ET). Wed Dec 23 8:30 AM ET: November PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; House vote on AI chip export-control bill; ongoing Iran/Hormuz oil headlines. Thu early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-21T21:33:19Z",
+        "pulse": "S&P 500 +0.66% (7,349.16) and Nasdaq Composite +0.52% (25,017.28) logged a fourth straight gain with VIX down 2.24% to 17.01 as AI megacaps (GOOGL +2.72%, META +1.41%) carried the close, while semis lagged (SOXX -0.82% to 147.52), Anthropic ($ANT -4.24%) faded on its NDX debut, WTI ($81.77, +0.64%)/Brent ($90.61, +0.66%) stayed bid on Hormuz attacks, and 10Y yields held above 5%.",
+        "bias": "mixed — megacap AI strength and VIX sliding to 17 support NQ into the holiday week, offset by SOXX (-0.82%) weakness, White House indecision on chip export curbs, 10Y yields >5%, and Hormuz tanker risk keeping crude bid",
+        "items": [
+          "@LiveSquawk (~4:06 PM ET): White House undecided on AI chip export-control legislation (Semafor), keeping semis overhang alive after SOXX closed -0.82% — Bearish NQ",
+          "@FirstSquawk (~4:10 PM ET): Fed to maintain large banks' additional capital requirements at 2026 levels through 2027, keeping financial conditions steady — Bullish NQ",
+          "@FirstSquawk (~3:55 PM ET): Michael Burry says he sold his NVDA call options and holds no position in the stock as NVDA finished +0.16% — Mixed NQ",
+          "@WatcherGuru (~2:05 PM ET): Anthropic ($ANT) launched Claude Opus 5.6 and Sonnet 5.6 on its Nasdaq-100 debut, but shares closed -4.24% at $148.50 on post-rebalance profit-taking — Mixed NQ",
+          "@FirstSquawk (~3:53 PM ET): White House official says Trump and Israeli PM Eisenkot will discuss Iran and Gaza tomorrow, keeping Hormuz crude bid (WTI $81.77, Brent $90.61) — Bearish NQ"
+        ],
+        "trump": "White House says Trump and Israeli PM Eisenkot will discuss Iran and Gaza Tuesday (Dec 22); separately, Trump promoted 'Trump Accounts' tax-free child investment accounts with Uber matching the $1,000 government contribution, while the White House remains undecided on AI chip-export legislation.",
+        "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call), CB Consumer Confidence & Richmond Fed Mfg (10:00 AM ET), Trump-Eisenkot Iran/Gaza talks, KBH AMC (5:00 PM ET call). Wed Dec 23 8:30 AM ET: Nov PCE (core +0.2% m/m, 3.3% y/y est), Q3 GDP 3rd est, durable goods; House vote watch on AI chip export bill. Thu Dec 24 early 1:00 PM ET close; Fri Dec 25 Christmas closed.",
+        "forSite": []
+      }
+    ]
   }
 }
