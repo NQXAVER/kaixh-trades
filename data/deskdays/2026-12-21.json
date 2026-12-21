@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "grok": {
+    "at": "2026-12-21T12:00:00Z",
+    "pulse": "Monday open futures higher (NQ ~+0.6%, ES ~+0.4%) extending Friday's AI/tech rebound (Nasdaq +5.5% wk) and Anthropic NDX entry, while oil stays elevated on Hormuz/IRGC tanker attacks and hawkish Fed (83% Jan hike odds) into Wed PCE.",
+    "bias": "mixed — risk-on equities from AI momentum and rebalance flows, offset by Middle East oil risk and rate-hike pricing into holiday-thin PCE",
+    "items": [
+      "@PenneyInvests (~7:00 AM ET): Futures pointing higher — Dow +0.28%, S&P +0.47%, Nasdaq +0.59%; oil supported by tanker/Saudi facility attacks (WTI ~$81.60, Brent ~$90.24)",
+      "Benzinga/FXStreet (~5:00 AM ET): Trump calls for 3-point Fed rate cut projecting $20T benefits over a decade; futures up on AI/chip strength (NVDA etc.) despite hawkish Fed",
+      "WorldOrderWatcher (~earlier): Weekend pulse — Nasdaq +1.92% Fri to ~24.9k, S&P +1.46% to 7301 on AI optimism overpowering Micron caution; Brent $88-90 on Hormuz",
+      "QSG Research (~5:48 AM ET): Premarket SPY +0.5%, QQQ +0.4%; Hormuz shipping slowed after attacks, Senate tighter AI chip export controls",
+      "@ErikaDuBuq5f (~7:00 AM ET): $NVDA up ~4% premarket on AI rally strength, watching volume and resistance"
+    ],
+    "trump": "Projected $20 trillion in benefits over a decade if the Fed cuts rates by three percentage points; no fresh posts on markets overnight.",
+    "watch": "Wed 8:30 AM ET Nov PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines; Anthropic Nasdaq-100 inclusion flows; Thu early 1 PM ET close, Fri Christmas closed.",
+    "forSite": []
+  }
+}
