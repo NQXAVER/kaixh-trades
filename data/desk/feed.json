@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:36:57Z",
+  "updatedAt": "2026-12-21T01:21:43Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f7ee9bbceb4ab",
+      "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "time": "Sun 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f167755106691",
+      "headline": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+      "publishedAt": "2026-12-20T22:00:00Z",
+      "time": "Sun 5:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f3d9ae01a7d7a",
       "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
       "source": "Al Jazeera",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "f4da1ae5026d2",
-      "headline": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
-      "publishedAt": "2026-12-18T12:30:00Z",
-      "time": "Fri 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f33a6918ed93a",
-      "headline": "The Red Sea Could Become the Next Strait of Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
-      "publishedAt": "2026-12-18T12:30:00Z",
-      "time": "Fri 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fbacfa32f47e3",
       "headline": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
       "source": "NPR",
@@ -354,18 +354,6 @@
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "publishedAt": "2026-12-17T13:24:48Z",
       "time": "Thu 8:24 AM",
-      "section": "fed",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fa251cbc2e52c",
-      "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "publishedAt": "2026-12-17T00:01:01Z",
-      "time": "Wed 7:01 PM",
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
@@ -456,18 +444,6 @@
       "auto": true
     },
     {
-      "id": "fdeb5d6a3e1ce",
-      "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
-      "publishedAt": "2026-12-17T01:00:00Z",
-      "time": "Wed 8:00 PM",
-      "section": "econ",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f2e566d011bad",
       "headline": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
       "source": "MarketWatch",
@@ -528,18 +504,6 @@
       "auto": true
     },
     {
-      "id": "fa90d101a428f",
-      "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "publishedAt": "2026-12-17T23:38:20Z",
-      "time": "Thu 6:38 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -588,14 +552,14 @@
       "auto": true
     },
     {
-      "id": "f4acfce380447",
-      "headline": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "publishedAt": "2026-12-16T23:57:32Z",
-      "time": "Wed 6:57 PM",
+      "id": "f89a14e0c3f53",
+      "headline": "SpaceX aborts Starship test flight due to fuel leak",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "publishedAt": "2026-12-20T22:39:30Z",
+      "time": "Sun 5:39 PM",
       "section": "energy",
-      "impact": "High",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
