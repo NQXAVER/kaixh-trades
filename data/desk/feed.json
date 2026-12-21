@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:21:43Z",
+  "updatedAt": "2026-12-21T05:53:44Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f4afea7f05b1f",
+      "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "publishedAt": "2026-12-21T05:04:04Z",
+      "time": "Mon 12:04 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f2670e985c748",
+      "headline": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "publishedAt": "2026-12-21T02:25:07Z",
+      "time": "Sun 9:25 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f7ee9bbceb4ab",
       "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
       "source": "OilPrice",
@@ -294,30 +318,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
       "publishedAt": "2026-12-18T21:30:00Z",
       "time": "Fri 4:30 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f479b06c8ac87",
-      "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "publishedAt": "2026-12-18T20:06:55Z",
-      "time": "Fri 3:06 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f798d02b724a3",
-      "headline": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-      "publishedAt": "2026-12-18T16:00:00Z",
-      "time": "Fri 11:00 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -492,18 +492,6 @@
       "auto": true
     },
     {
-      "id": "fbddf837ade3f",
-      "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "publishedAt": "2026-12-18T03:58:03Z",
-      "time": "Thu 10:58 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f15368322b023",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "source": "CNBC",
@@ -528,27 +516,15 @@
       "auto": true
     },
     {
-      "id": "fb4b5dd3707ce",
-      "headline": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
-      "publishedAt": "2026-12-17T05:40:00Z",
-      "time": "Thu 12:40 AM",
+      "id": "f0398efc7570e",
+      "headline": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:28:22Z",
+      "time": "Sun 7:28 PM",
       "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f8de79de0ce43",
-      "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "publishedAt": "2026-12-17T03:52:12Z",
-      "time": "Wed 10:52 PM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
