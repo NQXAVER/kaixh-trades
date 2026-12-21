@@ -1,18 +1,18 @@
 {
   "date": "2026-12-21",
   "grok": {
-    "at": "2026-12-21T03:04:59Z",
-    "pulse": "Sunday night Globex: NQ futures +0.2% (ES +0.1%) after last week's strong AI/tech rebound (Nasdaq +5.5% wk, SPX +3.3%), with Anthropic set to join Nasdaq-100 Monday, offset by Iran Hormuz tanker attacks keeping Brent near $90 and hawkish Fed signals into Wednesday PCE.",
-    "bias": "mixed — Friday's three-day tech surge and Monday Anthropic NDX rebalance flows lean risk-on, offset by elevated oil from ongoing Iran/Hormuz strikes, 10Y yields near 5%, Senate AI chip curbs, and ~83% odds of January Fed hike",
+    "at": "2026-12-21T14:45:00Z",
+    "pulse": "NQ/ES futures green extending AI/tech rebound (NQ ~+0.5-0.65%, ES ~+0.4-0.5%) into holiday week as megacaps/semis (NVDA/GOOGL) shrug Senate chip export curbs and Anthropic joins NDX, while oil stays firm ~$81-90 on Iran/Hormuz tanker strikes and Fed priced for 83% January hike into Wednesday PCE.",
+    "bias": "mixed — risk-on from AI momentum, futures bid and rebalance flows, offset by elevated oil geopolitics, 10Y yields near 5%, and hawkish Fed expectations",
     "items": [
-      "@myequityempire (~10:03 PM ET): BIG WEEK AHEAD — Mon Anthropic $ANT joins NDX; Wed Nov PCE inflation + Q3 GDP; markets close early Thu, closed Fri Christmas — Mixed NQ",
-      "@Ty5257ty (~10:02 PM ET): Senate passed tighter AI chip export controls overnight (unanimous); Nasdaq futures still +0.2% after 5.8% week — Mixed NQ",
-      "@StayInformedNow (~multiple): Wall Street AI roar (Nasdaq +1.92% Fri) vs oil chokehold (Brent ~$88-90 on IRGC tanker strikes in Hormuz) — Mixed NQ",
-      "CNBC/Reuters (~evening): US futures little changed to slightly higher; Asia tech-led gains; Brent above $90 on Middle East attacks — Mixed NQ",
-      "Market wrap: NY Fed Williams flags AI spending as persistent demand shock likely needing higher rates; 10Y ~4.98% — Bearish NQ"
+      "@onurbeyaz10 (~9:45 AM ET): US pre-market AI rally faces reality check with NVDA/Alphabet attracting interest but Anthropic down ~2% on NDX join, tighter chip export scrutiny risk, next macro test Wed GDP/PCE",
+      "@croat154 (~9:02 AM ET): Futures point to 4th straight gain S&P +~0.5% Nasdaq-100 +~0.65%; oil holding weekend bid Brent ~$90 on Hormuz bulk carrier strike; 10Y ~5% and ~83% Jan hike odds",
+      "@wall2dalal (~9:03 AM ET): SPY +0.47%, GOOGL +3.5%, NVDA +3.2% shrugging Senate AI chip export bill; Anthropic joins Nasdaq-100 today; 10Y near 4.99%",
+      "@TheMarketDrop (~9:45 AM ET): Trump wants 3-point Fed rate cut but Polymarket 84.5%/Kalshi 85% price January HIKE (60% another in March)",
+      "Reuters/FXStreet (~early AM ET): Wall St futures edge up on chips/megacaps fueling year-end rally hopes despite AI caution and hawkish Fed bets ahead of Nov PCE"
     ],
-    "trump": "none",
-    "watch": "Monday Anthropic ($ANT) Nasdaq-100 inclusion and rebalance flows; Wednesday Dec 23 8:30 AM ET Nov PCE/Core PCE + final Q3 GDP in thin holiday liquidity; ongoing Iran/Hormuz oil headlines; Thu Dec 24 early 1 PM ET close, Fri Christmas closed.",
+    "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83-85% odds of January hike.",
+    "watch": "Wednesday Dec 23 8:30 AM ET November PCE inflation (headline ~3.7% YoY) and Q3 GDP in thin holiday volume; House vote on AI chip export-control bill; ongoing Iran/Hormuz oil headlines; Thu early 1 PM ET close, Fri Christmas closed.",
     "forSite": []
   }
 }
