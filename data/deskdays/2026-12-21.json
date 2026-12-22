@@ -2,18 +2,18 @@
   "date": "2026-12-21",
   "grok": {
     "date": "2026-12-21",
-    "at": "2026-12-22T01:31:48Z",
-    "pulse": "S&P 500 (+0.66% to 7,349) and Nasdaq (+0.52% to 25,017; NQ 28,177) logged a fourth straight gain on megacap AI strength (GOOGL +2.7%, AVGO +2.2%, AMZN +2.0%, MSFT +1.5%), but evening headlines turned heavier with a US Commerce Dept rule targeting Chinese access to US cloud, a new 100% anthracite coal tariff, and Brent holding >$90/bbl on Hormuz tensions.",
-    "bias": "mixed — year-end megacap AI bid and four-day equity streak support NQ, offset by US cloud-export curb headlines, fresh Trump tariffs, and >$90 Brent stoking inflation/hawkish-Fed concerns into Wed PCE",
+    "at": "2026-12-22T03:31:51Z",
+    "pulse": "NQ setup into Tuesday leans cautious after Monday's fourth straight equity gain (SPX +0.66%, Nasdaq Composite +0.52%, NQ close 28,176.75), as a unanimous 331-0 House AI chip export-control vote drags Asian semis overnight while Brent near $90.75 and 10Y yields above 5% cap upside ahead of Wednesday's Core PCE and GDP.",
+    "bias": "mixed — four-day megacap AI rally and Korea's chip-led growth upgrade support NQ, offset by the 331-0 House AI chip export bill, Asia tech selling (ChiNext -2%, KOSPI -1.5% to -2%), Brent >$90 on Hormuz tanker attacks, and 10Y yields at 5.02% with ~85% Jan Fed hike odds.",
     "items": [
-      "@LiveSquawk (~7:38 PM ET): Commerce Dept readies rule to bar Chinese firms from US cloud access (per Bloomberg), adding export-curb risk for hyperscalers/AI compute — Bearish NQ",
-      "@Reuters (~8:30 PM ET): Trump announces 100% Section 232 tariff on US anthracite coal imports on national security grounds (eff. Jan 11), keeping trade/inflation risk elevated — Bearish NQ",
-      "@FirstSquawk (~7:37 PM ET): Rising oil (Brent >$90/bbl) renews inflation concerns as RBA notes half its CPI forecast miss stemmed from Iran and Asian equities open muted after SPX/NDX's 4-day rally — Bearish NQ",
-      "@unusual_whales (~7:05 PM ET): Anthropic ($ANT) launched Claude Opus & Sonnet 5.6 and rewrote Claude's constitution while OpenAI unveiled invite-only GPT-Ada claiming up to 4.64x GB300 GPU kernel throughput gains — Mixed NQ",
-      "@WatcherGuru (~3:46 PM ET): DeepSeek V4.1 Flash shown hacking web apps in <5 min for <$0.25; cash close saw GOOGL +2.7%, AVGO +2.2%, MSFT +1.5% offset semi-equip lag (AMAT -3.2%, LRCX -3.1%, AMD -1.5%) — Mixed NQ"
+      "@FirstSquawk (~10:21 PM ET): China's ChiNext slides 2.0% to 2,317.90 as Asian tech/semis sell off overnight (KOSPI -1.5% to -2%, Samsung/SK Hynix off ~3%) after the US chip-export vote — Bearish NQ",
+      "UKMTO / X News (~10:13 PM ET): Fresh oil tanker and bulk-carrier strikes reported in the Strait of Hormuz and off Sohar, Oman, keeping Brent pinned near $90.75 and inflation pressure elevated — Bearish NQ",
+      "@LiveSquawk (~9:32 PM ET): South Korea raises growth outlook as AI chip boom boosts domestic demand (BBG), while Japan's Nikkei (+0.1%) and TOPIX (+0.6%) hold green — Bullish NQ",
+      "@zerohedge (~5:07 PM ET): US House votes 331-0 to pass the Export Controls Modernization Act (after Senate approval Sunday), sending tighter AI chip export controls to Trump and raising China retaliation risk for NVDA/SOXX — Bearish NQ",
+      "@DeItaone (~5:10 PM ET): Trump signs Section 232 proclamation imposing a 100% tariff on US anthracite coal imports effective Jan 11, 2027 (small direct volume, adds trade-policy headline risk) — Mixed NQ"
     ],
-    "trump": "Signed a Section 232 proclamation imposing a 100% tariff on US anthracite coal imports (effective Jan 11, 2027) on national security grounds; White House also touted Uber matching $1,000 for Trump Accounts.",
-    "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call) & KBH AMC (5:00 PM ET call) — only >$2B reports this week; Wed Dec 23 8:30 AM ET: Nov PCE inflation & Q3 GDP in thin holiday volume; Thu 1:00 PM ET early close, Fri Christmas closed; watch Commerce Dept China-cloud rule details & Hormuz oil headlines.",
+    "trump": "Signed a Section 232 proclamation imposing a 100% tariff on US anthracite coal imports effective Jan 11, 2027; now receives Congress's unanimous AI chip export-controls bill (331-0 House) for signature.",
+    "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call, cons EPS $1.28-1.29), KBH AMC (5:00 PM ET call, cons EPS $1.19-1.20), Trump action on AI chip export bill, Strait of Hormuz tanker/Brent $90+ headlines, and US 10Y yield >5.0% (~85% Jan 27 Fed hike odds). Wed Dec 23: Core PCE & GDP (8:30 AM ET).",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Signed a Section 232 proclamation imposing a 100% tariff on US anthracite coal imports (effective Jan 11, 2027) on national security grounds; White House also touted Uber matching $1,000 for Trump Accounts.",
         "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call) & KBH AMC (5:00 PM ET call) — only >$2B reports this week; Wed Dec 23 8:30 AM ET: Nov PCE inflation & Q3 GDP in thin holiday volume; Thu 1:00 PM ET early close, Fri Christmas closed; watch Commerce Dept China-cloud rule details & Hormuz oil headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-22T03:05:24Z",
+        "pulse": "Equities closed a fourth straight higher session with S&P 500 +0.66% to ~7,349 and Nasdaq Composite +0.52% on AI megacap gains led by Alphabet +2.7%, while oil held firm near Brent $90.6 on Iran-linked tanker and Houthi attacks and 10-year yields stayed above 5% ahead of Wednesday PCE amid ~83-85% January hike odds.",
+        "bias": "mixed — risk-on from AI year-end squeeze and VIX easing to 17, offset by elevated oil geopolitics from Hormuz tensions, chip export curbs, and hawkish Fed pricing",
+        "items": [
+          "@EDGEJOURNALAPP (~10:04 PM ET): US Senate unanimously passes AI chip export bill. House vote pending; implications for Nvidia and Nasdaq.",
+          "@Kosrmjv0 (~10:03 PM ET): U.S. MARKET BRIEF after four straight gains — S&P +0.66% to 7,349, Nasdaq +0.52% to 25,017; 10Y near 5.02%; constructive but selective bias ahead of PCE.",
+          "@_HandsomeBear (~10:03 PM ET): $ES / $SPX up over 450 points in 4 sessions, AKA Bear market rally; zero chance anyone stays long without hedging for pullback.",
+          "@Tesla_Optimus_K (~5:20 PM ET): Stocks rise on year-end rally talk as Senate clamps AI chips; oil held gains on Iran-aligned hits on shipping and Houthis Saudi port attack.",
+          "@GryphonIAB (~9:30 AM ET): Williams ties AI demand shock to higher rates as January hike pricing reaches 85%; equities pay for AI capex while rates markets charge for inflation."
+        ],
+        "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83-85% odds of January hike. Also signed 100% tariff on anthracite coal imports.",
+        "watch": "Tue Dec 22: consumer confidence + Richmond Fed manufacturing (10 AM ET), PAYX BMO, KBH AMC, Trump-Israel talks on Iran/Gaza. Wed Dec 23 8:30 AM ET: Nov PCE inflation & Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines. Thu early 1 PM ET close, Fri Christmas closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-22T03:31:51Z",
+        "pulse": "NQ setup into Tuesday leans cautious after Monday's fourth straight equity gain (SPX +0.66%, Nasdaq Composite +0.52%, NQ close 28,176.75), as a unanimous 331-0 House AI chip export-control vote drags Asian semis overnight while Brent near $90.75 and 10Y yields above 5% cap upside ahead of Wednesday's Core PCE and GDP.",
+        "bias": "mixed — four-day megacap AI rally and Korea's chip-led growth upgrade support NQ, offset by the 331-0 House AI chip export bill, Asia tech selling (ChiNext -2%, KOSPI -1.5% to -2%), Brent >$90 on Hormuz tanker attacks, and 10Y yields at 5.02% with ~85% Jan Fed hike odds.",
+        "items": [
+          "@FirstSquawk (~10:21 PM ET): China's ChiNext slides 2.0% to 2,317.90 as Asian tech/semis sell off overnight (KOSPI -1.5% to -2%, Samsung/SK Hynix off ~3%) after the US chip-export vote — Bearish NQ",
+          "UKMTO / X News (~10:13 PM ET): Fresh oil tanker and bulk-carrier strikes reported in the Strait of Hormuz and off Sohar, Oman, keeping Brent pinned near $90.75 and inflation pressure elevated — Bearish NQ",
+          "@LiveSquawk (~9:32 PM ET): South Korea raises growth outlook as AI chip boom boosts domestic demand (BBG), while Japan's Nikkei (+0.1%) and TOPIX (+0.6%) hold green — Bullish NQ",
+          "@zerohedge (~5:07 PM ET): US House votes 331-0 to pass the Export Controls Modernization Act (after Senate approval Sunday), sending tighter AI chip export controls to Trump and raising China retaliation risk for NVDA/SOXX — Bearish NQ",
+          "@DeItaone (~5:10 PM ET): Trump signs Section 232 proclamation imposing a 100% tariff on US anthracite coal imports effective Jan 11, 2027 (small direct volume, adds trade-policy headline risk) — Mixed NQ"
+        ],
+        "trump": "Signed a Section 232 proclamation imposing a 100% tariff on US anthracite coal imports effective Jan 11, 2027; now receives Congress's unanimous AI chip export-controls bill (331-0 House) for signature.",
+        "watch": "Tue Dec 22: PAYX BMO (9:30 AM ET call, cons EPS $1.28-1.29), KBH AMC (5:00 PM ET call, cons EPS $1.19-1.20), Trump action on AI chip export bill, Strait of Hormuz tanker/Brent $90+ headlines, and US 10Y yield >5.0% (~85% Jan 27 Fed hike odds). Wed Dec 23: Core PCE & GDP (8:30 AM ET).",
         "forSite": []
       }
     ]

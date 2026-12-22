@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "at": "2026-12-22T01:31:48Z",
+  "at": "2026-12-22T03:31:51Z",
   "items": [
     {
       "ticker": "PAYX",
@@ -8,7 +8,7 @@
       "date": "2026-12-22",
       "when": "BMO",
       "status": "upcoming",
-      "why": "Q2 FY27 results ahead of 9:30 AM ET call (cons EPS $1.29 vs $1.26 yr ago); SMB payroll/labor read during holiday-shortened week."
+      "why": "Q2 FY27 results ahead of 9:30 AM ET call (cons EPS $1.28-$1.29 vs $1.26 yr ago); SMB payroll/labor read during holiday-shortened week."
     },
     {
       "ticker": "KBH",
@@ -16,7 +16,7 @@
       "date": "2026-12-22",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Q4 FY26 results ahead of 5:00 PM ET call (cons EPS $1.19 vs $1.92 yr ago); housing/rate-sensitivity read with mortgage rates >7% and 10Y yields near 5%."
+      "why": "Q4 FY26 results ahead of 5:00 PM ET call (cons EPS $1.19-$1.20 vs $1.92 yr ago); housing/rate-sensitivity read with 10Y yields >5%."
     },
     {
       "ticker": "DRI",
