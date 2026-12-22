@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-22",
+  "grok": {
+    "at": "2026-12-22T12:00:33Z",
+    "pulse": "Nasdaq and S&P futures slip as the House-passed AI chip export controls weigh on tech semis, while oil rises on Middle East shipping risks and 10Y yields hold near 5% into Wednesday's PCE.",
+    "bias": "risk-off — AI export-control bill and elevated yields pressure equities, with oil geopolitics adding inflation risk",
+    "items": [
+      "Reuters (~7:10 AM ET): Oil prices rise as shipping risks offset rising supply in Middle East",
+      "Econographs (~7:00 AM ET): US House voted 331-0 on China AI chip crackdown package; Nvidia and ASML slumped in premarket",
+      "BCS_scanner (~7:00 AM ET): Nasdaq 100 futures down 1.01% and S&P 500 futures -0.30% after China AI chip curbs passed",
+      "Reuters (~7:10 AM ET): Trump hosts Israel's new PM Gadi Eisenkot at Mar-a-Lago with Iran, Gaza agenda",
+      "Gerardo Pérez Nessi (~7:00 AM ET): Fourth green day yesterday but chips and 5% yields examine the bounce; NVDA -4.39% premarket"
+    ],
+    "trump": "Hosting Israel's new prime minister Gadi Eisenkot at Mar-a-Lago for first face-to-face, focusing on Iran, Gaza, Syria and Lebanon",
+    "watch": "US cash open reaction to AI chip export bill and NVDA premarket weakness; Wednesday 8:30 AM ET Nov PCE inflation and Q3 GDP; ongoing Middle East oil/shipping risks",
+    "forSite": []
+  }
+}
