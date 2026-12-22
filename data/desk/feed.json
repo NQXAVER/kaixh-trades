@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:13:38Z",
+  "updatedAt": "2026-12-22T06:51:12Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "fab668ba2b881",
+      "headline": "Drone Strike in Iraq Kills Several Iranians",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+      "publishedAt": "2026-12-22T03:32:58Z",
+      "time": "Mon 10:32 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f9e03a9e55709",
       "headline": "North Korea adopts new measures to strengthen nuclear arsenal",
       "source": "Al Jazeera",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f3d9ae01a7d7a",
-      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-      "publishedAt": "2026-12-20T17:39:17Z",
-      "time": "Sun 12:39 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "fbacfa32f47e3",
       "headline": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
       "source": "NPR",
@@ -332,6 +332,18 @@
       "time": "Sat 7:37 AM",
       "section": "fed",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fed6e0868ba75",
+      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "publishedAt": "2026-12-22T02:48:32Z",
+      "time": "Mon 9:48 PM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -492,6 +504,18 @@
       "auto": true
     },
     {
+      "id": "f5d8e2b987177",
+      "headline": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+      "publishedAt": "2026-12-22T05:50:00Z",
+      "time": "Tue 12:50 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fdc2ceb735710",
       "headline": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
       "source": "OilPrice",
@@ -546,18 +570,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
       "publishedAt": "2026-12-21T15:30:00Z",
       "time": "Mon 10:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f387cc312fa07",
-      "headline": "EU natural gas storage levels are the lowest since 2012",
-      "source": "EIA",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
-      "publishedAt": "2026-12-21T14:00:00Z",
-      "time": "Mon 9:00 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
