@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:31:39Z",
+  "updatedAt": "2026-12-22T21:50:11Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -208,11 +208,23 @@
       "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T15:18:27Z",
-      "time": "Tue 10:18 AM",
+      "publishedAt": "2026-12-22T21:32:03Z",
+      "time": "Tue 4:32 PM",
       "section": "war",
       "impact": "High",
       "lean": "mixed",
+      "auto": true
+    },
+    {
+      "id": "f573308d72b53",
+      "headline": "What we know about Ukraine's new ballistic missile",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T20:04:03Z",
+      "time": "Tue 3:04 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
       "auto": true
     },
     {
@@ -309,18 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb8a67c0a682f",
-      "headline": "Iraq condemns drone strike amid suspicion of assassination",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-      "publishedAt": "2026-12-21T23:38:01Z",
-      "time": "Mon 6:38 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
       "auto": true
     },
     {
@@ -424,8 +424,8 @@
       "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "publishedAt": "2026-12-22T16:30:11Z",
-      "time": "Tue 11:30 AM",
+      "publishedAt": "2026-12-22T21:02:42Z",
+      "time": "Tue 4:02 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -468,6 +468,18 @@
       "auto": true
     },
     {
+      "id": "f958b4388ad05",
+      "headline": "Brent Surges to $94 in Pre-Christmas Rally",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+      "publishedAt": "2026-12-22T16:39:00Z",
+      "time": "Tue 11:39 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "f94482d7eb313",
       "headline": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
       "source": "OilPrice",
@@ -501,6 +513,30 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1ba838df36f7",
+      "headline": "OPEC Loses Its Grip on Oil Markets After Iran War",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+      "publishedAt": "2026-12-22T21:00:00Z",
+      "time": "Tue 4:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fc6f064f68870",
+      "headline": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+      "publishedAt": "2026-12-22T20:00:00Z",
+      "time": "Tue 3:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -552,37 +588,13 @@
       "auto": true
     },
     {
-      "id": "f4c76dd110bdd",
-      "headline": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
-      "publishedAt": "2026-12-22T07:30:00Z",
-      "time": "Tue 2:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f5d8e2b987177",
-      "headline": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
-      "publishedAt": "2026-12-22T05:50:00Z",
-      "time": "Tue 12:50 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fdc2ceb735710",
-      "headline": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
-      "publishedAt": "2026-12-21T21:00:00Z",
-      "time": "Mon 4:00 PM",
-      "section": "energy",
+      "id": "ff8f12d539d61",
+      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "publishedAt": "2026-12-22T18:18:48Z",
+      "time": "Tue 1:18 PM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
