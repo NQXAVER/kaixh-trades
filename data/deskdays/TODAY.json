@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "grok": {
-    "at": "2026-12-22T03:05:24Z",
-    "pulse": "Equities closed a fourth straight higher session with S&P 500 +0.66% to ~7,349 and Nasdaq Composite +0.52% on AI megacap gains led by Alphabet +2.7%, while oil held firm near Brent $90.6 on Iran-linked tanker and Houthi attacks and 10-year yields stayed above 5% ahead of Wednesday PCE amid ~83-85% January hike odds.",
-    "bias": "mixed — risk-on from AI year-end squeeze and VIX easing to 17, offset by elevated oil geopolitics from Hormuz tensions, chip export curbs, and hawkish Fed pricing",
+    "at": "2026-12-22T14:30:26Z",
+    "pulse": "Nasdaq 100 futures slide about 1% premarket as House-passed AI chip export controls hit NVDA, AMD and semis hard, while oil climbs on Iran-linked Middle East shipping risks and 10-year yields hold above 5% into Wednesday's PCE.",
+    "bias": "risk-off — unanimous House AI chip curbs and elevated yields pressure tech/AI trade, with oil geopolitics from Iran/Hormuz adding inflation risk",
     "items": [
-      "@EDGEJOURNALAPP (~10:04 PM ET): US Senate unanimously passes AI chip export bill. House vote pending; implications for Nvidia and Nasdaq.",
-      "@Kosrmjv0 (~10:03 PM ET): U.S. MARKET BRIEF after four straight gains — S&P +0.66% to 7,349, Nasdaq +0.52% to 25,017; 10Y near 5.02%; constructive but selective bias ahead of PCE.",
-      "@_HandsomeBear (~10:03 PM ET): $ES / $SPX up over 450 points in 4 sessions, AKA Bear market rally; zero chance anyone stays long without hedging for pullback.",
-      "@Tesla_Optimus_K (~5:20 PM ET): Stocks rise on year-end rally talk as Senate clamps AI chips; oil held gains on Iran-aligned hits on shipping and Houthis Saudi port attack.",
-      "@GryphonIAB (~9:30 AM ET): Williams ties AI demand shock to higher rates as January hike pricing reaches 85%; equities pay for AI capex while rates markets charge for inflation."
+      "@AxiomBrief (~9:30 AM ET): Nasdaq 100 futures down 1.4% as chip stocks fall after new AI chip export curbs; consumer confidence due at 10 AM ET.",
+      "@Newsquawk (~1:37 AM ET): House unanimously passed chip export controls to Trump; China's MOFCOM warned of countermeasures; NQ underperforms while crude holds above $90.",
+      "@Kalshi_Finance (~8:15 PM ET Mon): S&P +0.66%, Nasdaq +0.52% on megacap AI gains despite ANT debut drop; oil up on Middle East concerns, 10Y topped 5%.",
+      "@itsfabtrading (~7:45 AM ET): House passed MATCH Act on China chips; NQ futures down ~1.3% with NVDA/ASML dragging, Brent past $91, 10Y over 5%.",
+      "@World_At_War_6 (~9:30 AM ET): Israeli PM Eisenkot heads to Mar-a-Lago with warning on Iran's nuclear drive; priority is stopping enriched uranium with US coordination."
     ],
-    "trump": "Sunday Truth Social: claimed a three-percentage-point Fed rate cut would be worth $20 trillion over ten years; market pricing opposite with ~83-85% odds of January hike. Also signed 100% tariff on anthracite coal imports.",
-    "watch": "Tue Dec 22: consumer confidence + Richmond Fed manufacturing (10 AM ET), PAYX BMO, KBH AMC, Trump-Israel talks on Iran/Gaza. Wed Dec 23 8:30 AM ET: Nov PCE inflation & Q3 GDP in thin holiday volume; ongoing Hormuz/oil headlines. Thu early 1 PM ET close, Fri Christmas closed.",
+    "trump": "AI chip export-control bill now on Trump's desk after House 331-0 vote; hosting Israeli PM Gadi Eisenkot at Mar-a-Lago focused on Iran nuclear and Gaza; previously called for large Fed rate cuts and imposed 100% anthracite coal tariff.",
+    "watch": "Today: 10 AM ET consumer confidence and Richmond Fed, 1 PM ET 20Y Treasury auction, cash open reaction to chips/oil. Wed 8:30 AM ET: Nov PCE inflation and Q3 GDP in thin holiday volume; ongoing Iran/oil shipping headlines. Early close Thu, closed Fri.",
     "forSite": []
   }
 }
