@@ -1,18 +1,51 @@
 {
   "date": "2026-12-22",
   "grok": {
-    "at": "2026-12-22T12:00:33Z",
-    "pulse": "Nasdaq and S&P futures slip as the House-passed AI chip export controls weigh on tech semis, while oil rises on Middle East shipping risks and 10Y yields hold near 5% into Wednesday's PCE.",
-    "bias": "risk-off — AI export-control bill and elevated yields pressure equities, with oil geopolitics adding inflation risk",
+    "date": "2026-12-22",
+    "at": "2026-12-22T12:31:34Z",
+    "pulse": "NQ futures slide ~1.1-1.2% premarket (ES -0.3%, Dow +0.2%, VIX +0.74 to 17.74) as Congress's unanimous 331-0 China AI chip export-control bill sinks NVDA (-5.3%), AMD/MU/ASML (~-5%) and 10Y yields hold above 5%, partially offset by Dow rotation and Intel's $22B China AI chip pledges.",
+    "bias": "risk-off — unanimous House China AI chip curbs (331-0) and Beijing retaliation threats hit semis hard while 10Y yields >5% and Middle East shipping strikes keep macro/oil pressure elevated",
     "items": [
-      "Reuters (~7:10 AM ET): Oil prices rise as shipping risks offset rising supply in Middle East",
-      "Econographs (~7:00 AM ET): US House voted 331-0 on China AI chip crackdown package; Nvidia and ASML slumped in premarket",
-      "BCS_scanner (~7:00 AM ET): Nasdaq 100 futures down 1.01% and S&P 500 futures -0.30% after China AI chip curbs passed",
-      "Reuters (~7:10 AM ET): Trump hosts Israel's new PM Gadi Eisenkot at Mar-a-Lago with Iran, Gaza agenda",
-      "Gerardo Pérez Nessi (~7:00 AM ET): Fourth green day yesterday but chips and 5% yields examine the bounce; NVDA -4.39% premarket"
+      "Reuters (~7:18 AM ET): US House unanimously (331-0) passed sweeping China AI chip export-control bill (AI Overwatch, Chip Security & MATCH Acts) and sent it to Trump; NVDA -5.3% (~$133.8), AMD/MU/ASML ~-5% premarket, NQ -1.1% to -1.2% — Bearish NQ",
+      "@zerohedge (~7:20 AM ET): Beijing threatens 'resolute countermeasures' as US escalates chip war, raising critical-materials retaliation risk; EU also pushed back on MATCH Act (~6:18 AM ET) — Bearish NQ",
+      "Reuters (~7:05 AM ET): Intel (INTC) lined up commitments from ByteDance, Alibaba, and Tencent for >2M Crescent Island AI chips worth up to $22B following NVDA's RTX Pro 5500 China halt — Mixed NQ",
+      "@FirstSquawk (~6:19 AM ET): Unknown projectile struck cargo ship east of Khor Fakkan (UKMTO), lifting WTI/Brent oil alongside Iran's 'painful revenge' warnings after Tehran/Iraq strikes — Bearish NQ",
+      "@LiveSquawk / Market wires (~7:16 AM ET): 10Y Treasury yield holding at 5.02%-5.04% ahead of 10:00 AM ET Consumer Confidence and 1:00 PM ET $13B 20Y auction, though Fed resumed $4.2B T-bill reserve buys (~6:39 AM ET) — Bearish NQ"
     ],
-    "trump": "Hosting Israel's new prime minister Gadi Eisenkot at Mar-a-Lago for first face-to-face, focusing on Iran, Gaza, Syria and Lebanon",
-    "watch": "US cash open reaction to AI chip export bill and NVDA premarket weakness; Wednesday 8:30 AM ET Nov PCE inflation and Q3 GDP; ongoing Middle East oil/shipping risks",
-    "forSite": []
+    "trump": "Export-control chip bill now on Trump's desk for signature or veto; signed proclamation imposing 100% tariff on US anthracite coal imports effective January (national security/steel, ~5:10 PM ET Mon); hosting Israeli PM Gadi Eisenkot at Mar-a-Lago on Iran/Gaza",
+    "watch": "Cash open reaction in NVDA/SOXX/ASML and whether NQ holds premarket lows; PAYX earnings (BMO), 10:00 AM ET Dec Consumer Confidence (prev 103.3), 1:00 PM ET $13B 20Y Treasury auction, KBH (AMC); Wed 8:30 AM ET Nov PCE & Q3 GDP; oil/Middle East shipping headlines",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-22T12:00:33Z",
+        "pulse": "Nasdaq and S&P futures slip as the House-passed AI chip export controls weigh on tech semis, while oil rises on Middle East shipping risks and 10Y yields hold near 5% into Wednesday's PCE.",
+        "bias": "risk-off — AI export-control bill and elevated yields pressure equities, with oil geopolitics adding inflation risk",
+        "items": [
+          "Reuters (~7:10 AM ET): Oil prices rise as shipping risks offset rising supply in Middle East",
+          "Econographs (~7:00 AM ET): US House voted 331-0 on China AI chip crackdown package; Nvidia and ASML slumped in premarket",
+          "BCS_scanner (~7:00 AM ET): Nasdaq 100 futures down 1.01% and S&P 500 futures -0.30% after China AI chip curbs passed",
+          "Reuters (~7:10 AM ET): Trump hosts Israel's new PM Gadi Eisenkot at Mar-a-Lago with Iran, Gaza agenda",
+          "Gerardo Pérez Nessi (~7:00 AM ET): Fourth green day yesterday but chips and 5% yields examine the bounce; NVDA -4.39% premarket"
+        ],
+        "trump": "Hosting Israel's new prime minister Gadi Eisenkot at Mar-a-Lago for first face-to-face, focusing on Iran, Gaza, Syria and Lebanon",
+        "watch": "US cash open reaction to AI chip export bill and NVDA premarket weakness; Wednesday 8:30 AM ET Nov PCE inflation and Q3 GDP; ongoing Middle East oil/shipping risks",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-22T12:31:34Z",
+        "pulse": "NQ futures slide ~1.1-1.2% premarket (ES -0.3%, Dow +0.2%, VIX +0.74 to 17.74) as Congress's unanimous 331-0 China AI chip export-control bill sinks NVDA (-5.3%), AMD/MU/ASML (~-5%) and 10Y yields hold above 5%, partially offset by Dow rotation and Intel's $22B China AI chip pledges.",
+        "bias": "risk-off — unanimous House China AI chip curbs (331-0) and Beijing retaliation threats hit semis hard while 10Y yields >5% and Middle East shipping strikes keep macro/oil pressure elevated",
+        "items": [
+          "Reuters (~7:18 AM ET): US House unanimously (331-0) passed sweeping China AI chip export-control bill (AI Overwatch, Chip Security & MATCH Acts) and sent it to Trump; NVDA -5.3% (~$133.8), AMD/MU/ASML ~-5% premarket, NQ -1.1% to -1.2% — Bearish NQ",
+          "@zerohedge (~7:20 AM ET): Beijing threatens 'resolute countermeasures' as US escalates chip war, raising critical-materials retaliation risk; EU also pushed back on MATCH Act (~6:18 AM ET) — Bearish NQ",
+          "Reuters (~7:05 AM ET): Intel (INTC) lined up commitments from ByteDance, Alibaba, and Tencent for >2M Crescent Island AI chips worth up to $22B following NVDA's RTX Pro 5500 China halt — Mixed NQ",
+          "@FirstSquawk (~6:19 AM ET): Unknown projectile struck cargo ship east of Khor Fakkan (UKMTO), lifting WTI/Brent oil alongside Iran's 'painful revenge' warnings after Tehran/Iraq strikes — Bearish NQ",
+          "@LiveSquawk / Market wires (~7:16 AM ET): 10Y Treasury yield holding at 5.02%-5.04% ahead of 10:00 AM ET Consumer Confidence and 1:00 PM ET $13B 20Y auction, though Fed resumed $4.2B T-bill reserve buys (~6:39 AM ET) — Bearish NQ"
+        ],
+        "trump": "Export-control chip bill now on Trump's desk for signature or veto; signed proclamation imposing 100% tariff on US anthracite coal imports effective January (national security/steel, ~5:10 PM ET Mon); hosting Israeli PM Gadi Eisenkot at Mar-a-Lago on Iran/Gaza",
+        "watch": "Cash open reaction in NVDA/SOXX/ASML and whether NQ holds premarket lows; PAYX earnings (BMO), 10:00 AM ET Dec Consumer Confidence (prev 103.3), 1:00 PM ET $13B 20Y Treasury auction, KBH (AMC); Wed 8:30 AM ET Nov PCE & Q3 GDP; oil/Middle East shipping headlines",
+        "forSite": []
+      }
+    ]
   }
 }
