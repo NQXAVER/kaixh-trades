@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:57:22Z",
+  "updatedAt": "2026-12-22T16:31:39Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -424,8 +424,8 @@
       "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "publishedAt": "2026-12-22T15:37:27Z",
-      "time": "Tue 10:37 AM",
+      "publishedAt": "2026-12-22T16:30:11Z",
+      "time": "Tue 11:30 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -468,6 +468,18 @@
       "auto": true
     },
     {
+      "id": "f94482d7eb313",
+      "headline": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "time": "Tue 11:00 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f122855a712fa",
       "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
       "source": "OilPrice",
@@ -489,6 +501,18 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f7462106e1da8",
+      "headline": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+      "publishedAt": "2026-12-22T16:30:00Z",
+      "time": "Tue 11:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -558,30 +582,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
       "publishedAt": "2026-12-21T21:00:00Z",
       "time": "Mon 4:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3b4bdad0b776",
-      "headline": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
-      "publishedAt": "2026-12-21T20:00:00Z",
-      "time": "Mon 3:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb45bb3dc35d0",
-      "headline": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
-      "publishedAt": "2026-12-21T19:30:00Z",
-      "time": "Mon 2:30 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
