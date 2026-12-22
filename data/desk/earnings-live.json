@@ -1,24 +1,26 @@
 {
   "date": "2026-12-22",
-  "at": "2026-12-22T14:32:32Z",
+  "at": "2026-12-22T21:34:49Z",
   "items": [
+    {
+      "ticker": "KBH",
+      "company": "KB Home (KBH)",
+      "date": "2026-12-22",
+      "when": "AMC",
+      "status": "reported",
+      "reaction": "-5% AH",
+      "sentiment": "Bearish",
+      "why": "Q4 FY26 missed on both lines (GAAP EPS $1.07 vs $1.20-$1.21 est, -31% y/y; rev $1.54B vs $1.55B-$1.56B est, -9% y/y) with net orders -24% y/y; Q1 FY27 rev guide $900M-$950M (vs ~$1.05B est) and housing gross margin guide 11.2%-12.8% flagged rate-driven affordability drag."
+    },
     {
       "ticker": "PAYX",
       "company": "Paychex (PAYX)",
       "date": "2026-12-22",
       "when": "BMO",
       "status": "reported",
-      "reaction": "+2.4% PM",
+      "reaction": "+1.9% close",
       "sentiment": "Mixed",
       "why": "Q2 FY27 adj EPS $1.30 vs $1.28 est on $1.63B rev vs $1.62B est (+4% y/y); PEO & Insurance grew 11% with FY27 PEO guide raised to 8.5%-9.5% and adj EPS growth tightened up to 8%-9%, offset by core Management Solutions guide cut to 4%-4.5% (from 5%-6%) signaling cooler SMB payroll growth."
-    },
-    {
-      "ticker": "KBH",
-      "company": "KB Home (KBH)",
-      "date": "2026-12-22",
-      "when": "AMC",
-      "status": "upcoming",
-      "why": "Q4 FY26 results AMC ahead of 5:00 PM ET call (cons EPS $1.19-$1.20 vs $1.92 yr ago); housing/rate-sensitivity read with 10Y yields >5%."
     }
   ]
 }
