@@ -1,14 +1,16 @@
 {
   "date": "2026-12-22",
-  "at": "2026-12-22T12:31:34Z",
+  "at": "2026-12-22T14:32:32Z",
   "items": [
     {
       "ticker": "PAYX",
       "company": "Paychex (PAYX)",
       "date": "2026-12-22",
       "when": "BMO",
-      "status": "upcoming",
-      "why": "Q2 FY27 results ahead of 9:30 AM ET call (cons adj EPS $1.28 on $1.62B rev, +4% y/y; options imply +/-7.1%); SMB payroll/labor read in holiday-shortened week."
+      "status": "reported",
+      "reaction": "+2.4% PM",
+      "sentiment": "Mixed",
+      "why": "Q2 FY27 adj EPS $1.30 vs $1.28 est on $1.63B rev vs $1.62B est (+4% y/y); PEO & Insurance grew 11% with FY27 PEO guide raised to 8.5%-9.5% and adj EPS growth tightened up to 8%-9%, offset by core Management Solutions guide cut to 4%-4.5% (from 5%-6%) signaling cooler SMB payroll growth."
     },
     {
       "ticker": "KBH",
@@ -16,7 +18,7 @@
       "date": "2026-12-22",
       "when": "AMC",
       "status": "upcoming",
-      "why": "Q4 FY26 results ahead of 5:00 PM ET call (cons EPS $1.19-$1.20 vs $1.92 yr ago); housing/rate-sensitivity read with 10Y yields >5%."
+      "why": "Q4 FY26 results AMC ahead of 5:00 PM ET call (cons EPS $1.19-$1.20 vs $1.92 yr ago); housing/rate-sensitivity read with 10Y yields >5%."
     }
   ]
 }
