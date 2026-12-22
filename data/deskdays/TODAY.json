@@ -1,18 +1,18 @@
 {
   "date": "2026-12-22",
   "grok": {
-    "at": "2026-12-22T14:30:26Z",
-    "pulse": "Nasdaq 100 futures slide about 1% premarket as House-passed AI chip export controls hit NVDA, AMD and semis hard, while oil climbs on Iran-linked Middle East shipping risks and 10-year yields hold above 5% into Wednesday's PCE.",
-    "bias": "risk-off — unanimous House AI chip curbs and elevated yields pressure tech/AI trade, with oil geopolitics from Iran/Hormuz adding inflation risk",
+    "at": "2026-12-22T21:18:39Z",
+    "pulse": "Nasdaq closed down 1.08% and S&P 0.42% after the House chip export-control bill hit semis and AI trade, while oil jumped over 3% on Iran-linked Hormuz tanker fires and yields stayed elevated into Wednesday's PCE.",
+    "bias": "risk-off — chip export curbs and Middle East oil spike pressure the AI/tech complex with inflation data looming",
     "items": [
-      "@AxiomBrief (~9:30 AM ET): Nasdaq 100 futures down 1.4% as chip stocks fall after new AI chip export curbs; consumer confidence due at 10 AM ET.",
-      "@Newsquawk (~1:37 AM ET): House unanimously passed chip export controls to Trump; China's MOFCOM warned of countermeasures; NQ underperforms while crude holds above $90.",
-      "@Kalshi_Finance (~8:15 PM ET Mon): S&P +0.66%, Nasdaq +0.52% on megacap AI gains despite ANT debut drop; oil up on Middle East concerns, 10Y topped 5%.",
-      "@itsfabtrading (~7:45 AM ET): House passed MATCH Act on China chips; NQ futures down ~1.3% with NVDA/ASML dragging, Brent past $91, 10Y over 5%.",
-      "@World_At_War_6 (~9:30 AM ET): Israeli PM Eisenkot heads to Mar-a-Lago with warning on Iran's nuclear drive; priority is stopping enriched uranium with US coordination."
+      "@Themediachamp (~4:18 PM ET): Market close recap: Nasdaq -1.08% to 24,745.98, S&P -0.42% to 7,318.10, Dow nearly flat as new US chip export restrictions weighed heavily on tech.",
+      "@DroppedCurb (~4:18 PM ET): SOX chips -4.6%, Nasdaq -1.1%, energy +1.3% on oil +3.4% from Middle East tensions; VIX only 17.3, calling it rotation not panic, with PCE tomorrow.",
+      "@ME_Observer_ (~4:17 PM ET): Iran's Army Navy says two non-compliant oil tankers caught fire east of the Strait of Hormuz after colliding with a naval mine.",
+      "@IrnaEnglish (~4:16 PM ET): Iran's Army Navy reports a second tanker east of Hormuz struck a naval mine and burst into flames.",
+      "@tenet_research (~4:18 PM ET): Rare earth stocks closed sharply higher (AREC +20%, MP +14%) on China's threat of retaliation against US AI chip export restrictions."
     ],
-    "trump": "AI chip export-control bill now on Trump's desk after House 331-0 vote; hosting Israeli PM Gadi Eisenkot at Mar-a-Lago focused on Iran nuclear and Gaza; previously called for large Fed rate cuts and imposed 100% anthracite coal tariff.",
-    "watch": "Today: 10 AM ET consumer confidence and Richmond Fed, 1 PM ET 20Y Treasury auction, cash open reaction to chips/oil. Wed 8:30 AM ET: Nov PCE inflation and Q3 GDP in thin holiday volume; ongoing Iran/oil shipping headlines. Early close Thu, closed Fri.",
+    "trump": "AI chip export-control package (passed 331-0 by House) sits on Trump's desk; no fresh market-specific posts today.",
+    "watch": "Wednesday 8:30 AM ET Nov core PCE inflation and Q3 GDP in thin holiday volume; ongoing Hormuz/Iran oil shipping headlines and any Trump reaction to the chip bill.",
     "forSite": []
   }
 }
