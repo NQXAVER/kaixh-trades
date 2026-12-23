@@ -1,1 +1,15 @@
-PLACEHOLDER
+{
+  "at": "2026-12-23T03:04:00Z",
+  "pulse": "Nasdaq closed down 1.08% and S&P 0.42% as the House-passed China AI chip export-control bill slammed semis (NVDA -4.6%, SOX -4.6%) and oil jumped over 3% on Iran-linked Hormuz tanker fires, with 10Y yields near 5% and consumer confidence plunging to 92.2 ahead of Wednesday's PCE.",
+  "bias": "risk-off — chip export curbs and Middle East oil spike pressure the AI/tech complex with inflation data looming",
+  "items": [
+    "@the_ind_bull (~10:04 PM ET): S&P 500 slipped below November close after 0.42% drop; oil jumped 3.6% on tanker attacks, Anthropic -7.2%, consumer confidence 92.2, Asia mixed with Taiwan -3%.",
+    "@Faisalwaqas (~10:03 PM ET): Nasdaq -1.08% to 24,745.98, S&P -0.42% to 7,318.07, Dow nearly flat; chips fell after Congress passed China AI export curbs and S&P cut NVDA rating to AA-.",
+    "@kabukiti1000 (~10:03 PM ET): SOX index -4.57%, energy and rare earths rose on oil +3% and China retaliation fears, 10Y yield held at 5.01%.",
+    "@neilsethi (~2:30 PM ET): Nasdaq-100 futures slid 1.4% as chip stocks sank after Congress passed China export curbs; oil up 4% on tanker attacks.",
+    "@TapeAndTicker (~1:30 PM ET): Nasdaq 100 futures dropped as much as 1.7% after House passed tougher China AI chip export curbs while Hormuz tanker attacks sent WTI jumping toward $85."
+  ],
+  "trump": "Noncommittal on signing Congress's 331-0 China chip export-control bill ('We'll see, I'm looking at it now. I just got it.'), warning it could drive chip stocks down 'very substantially'.",
+  "watch": "Wednesday 8:30 AM ET: Nov Core PCE (est +0.2% m/m) and Final Q3 GDP in thin holiday volume; any Trump sign/veto signal on the China chip bill; Hormuz/Iran oil shipping headlines and WTI levels; early close Thu Dec 24.",
+  "forSite": []
+}
