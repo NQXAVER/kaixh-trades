@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "grok": {
-    "at": "2026-12-23T01:09:00Z",
-    "pulse": "Nasdaq closed down 1.08% and S&P 0.42% as the House-passed AI chip export-control bill slammed semis (NVDA -4.6%, SOX -4.6%) and oil surged over 3% on Iran-linked Hormuz tanker fires, with 10Y yields elevated ahead of Wednesday's PCE.",
-    "bias": "risk-off — chip export curbs and Middle East oil spike pressure the AI/tech complex with inflation data looming",
+    "at": "2026-12-23T21:21:00Z",
+    "pulse": "Equities absorbed hot 3.4% core PCE and rallied into the close as oil dropped 3% on Trump ruling out immediate Iran action and the US-China trade truce was extended six months.",
+    "bias": "mixed — Hot PCE and 10Y near 5% keep yield pressure alive, offset by oil de-escalation, trade truce relief, and chip bounce in thin holiday liquidity.",
     "items": [
-      "@Tradeverse_WW (~8:09 PM ET): Wall Street’s three major indexes ended their four-day winning streak, with the Nasdaq falling over 1%. Nvidia plunged 4.6%, while Anthropic dropped more than 7%.",
-      "@calcul8teddegen (~8:09 PM ET): Streak ends at four: S&P 500 -0.42%, Nasdaq Composite -1.08%, Dow -0.04%, Energy +1.49% on WTI +3.16%, Technology -2.28%; consumer confidence printed 92.2 vs 103.3 expected.",
-      "Reuters (~4:00 PM ET): S&P 500 ended -0.42% and Nasdaq -1.08% on chip-export curbs and Nvidia downgrade to AA-; SOX fell 4.6%.",
-      "@TheDeskAlert (~8:09 PM ET): Nvidia's credit rating cut to AA- by S&P Global Ratings as shares fell 4.6% amid new export-control legislation.",
-      "Middle East wires (~3:30-4:00 PM ET): Iran's IRGC reported four tankers on fire after explosives in the Strait of Hormuz; WTI settled around $83.88-$84.45, up ~2.7-3.4%."
+      "@stockswithaaron (~4:18 PM ET): Stocks shook off 3.4% core inflation and ripped back; oil fell 3.59% after Trump no immediate Iran action, chips bounced with NVDA +4.36%.",
+      "@PopescuCo (~4:19 PM ET): Oil prices settle 3% lower after Trump rules out immediate military action against Iran.",
+      "@Hamad331Fahad (~4:20 PM ET): Core PCE hit 3.4% 3-year high yet Dow broke 50k, SPX +0.82%, Nasdaq reclaimed higher on institutional absorption.",
+      "@BlueCrewViking (~4:20 PM ET): U.S., China extend trade truce by six months as Trump weighs AI chip export bill.",
+      "MarketTrendES (~4:17 PM ET): MNQ NY session gate paid T1 after 28,077 broke to 28,129 on data day."
     ],
-    "trump": "none",
-    "watch": "Wednesday 8:30 AM ET Nov Core PCE inflation (est +0.2% m/m) and Q3 GDP final in thin holiday volume; ongoing Hormuz/Iran oil shipping headlines and any Trump move on the China chip bill. Early close Thu Dec 24, closed Fri Dec 25.",
+    "trump": "Ruled out immediate military action against Iran (oil -3%), extended US-China trade truce six months while weighing AI chip export bill that could spark trade war; previously opposed broad curbs favoring only Blackwell limits.",
+    "watch": "Christmas Eve half-day session (1 PM ET early close) with thin liquidity; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields holding above 5%; residual Hormuz/oil headlines into holiday close.",
     "forSite": []
   }
 }
