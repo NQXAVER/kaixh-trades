@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:15:53Z",
+  "updatedAt": "2026-12-23T14:01:41Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "error": null
     },
     {
@@ -204,15 +204,75 @@
   ],
   "items": [
     {
-      "id": "f0fa692036103",
-      "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "id": "f6a8635f1c2a5",
+      "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T03:54:52Z",
-      "time": "Tue 10:54 PM",
+      "publishedAt": "2026-12-23T13:37:26Z",
+      "time": "Wed 8:37 AM",
       "section": "war",
       "impact": "High",
-      "lean": "mixed",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f8a2c8e25922f",
+      "headline": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+      "publishedAt": "2026-12-23T13:00:00Z",
+      "time": "Wed 8:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f23eec9606c9c",
+      "headline": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "time": "Wed 7:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1a9b09023755",
+      "headline": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+      "publishedAt": "2026-12-23T10:00:00Z",
+      "time": "Wed 5:00 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fbee4ee1bd019",
+      "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "publishedAt": "2026-12-23T09:44:20Z",
+      "time": "Wed 4:44 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f3846348c73a9",
+      "headline": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T09:22:23Z",
+      "time": "Wed 4:22 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
       "auto": true
     },
     {
@@ -264,74 +324,14 @@
       "auto": true
     },
     {
-      "id": "f74866704bcf7",
-      "headline": "Oil price jumps over 3% after latest Middle East tanker attacks – as it happened",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-      "publishedAt": "2026-12-22T15:00:20Z",
-      "time": "Tue 10:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f5258aca9f636",
-      "headline": "Israeli drone strike kills three in central Gaza",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-      "publishedAt": "2026-12-22T13:36:01Z",
-      "time": "Tue 8:36 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fdbc7af0899fe",
-      "headline": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "publishedAt": "2026-12-22T13:13:23Z",
-      "time": "Tue 8:13 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb0414a373865",
-      "headline": "Iran blames US for deadly drone strike in Iraq",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T12:47:13Z",
-      "time": "Tue 7:47 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f1303272d9fd9",
-      "headline": "Bodies of Iranians killed in drone strike arrive in Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-      "publishedAt": "2026-12-22T12:12:33Z",
-      "time": "Tue 7:12 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fbacfa32f47e3",
-      "headline": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
-      "publishedAt": "2026-12-19T12:37:30Z",
-      "time": "Sat 7:37 AM",
+      "id": "f3eb0553664f2",
+      "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-23T13:59:30Z",
+      "time": "Wed 8:59 AM",
       "section": "fed",
-      "impact": "High",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -408,6 +408,30 @@
       "auto": true
     },
     {
+      "id": "f4d3ba0f79852",
+      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "publishedAt": "2026-12-23T13:58:37Z",
+      "time": "Wed 8:58 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0367b70d0938",
+      "headline": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-23T13:36:00Z",
+      "time": "Wed 8:36 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f074f350069e4",
       "headline": "Why TV prices are beating inflation",
       "source": "BBC",
@@ -452,18 +476,6 @@
       "time": "Mon 10:33 AM",
       "section": "tech",
       "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fa6c5e7b9a479",
-      "headline": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "publishedAt": "2026-12-21T13:15:01Z",
-      "time": "Mon 8:15 AM",
-      "section": "tech",
-      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -516,6 +528,30 @@
       "auto": true
     },
     {
+      "id": "f81f014c8f419",
+      "headline": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-23T12:59:00Z",
+      "time": "Wed 7:59 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f57d2fc5858b4",
+      "headline": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+      "publishedAt": "2026-12-23T07:35:00Z",
+      "time": "Wed 2:35 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "ff393194d9f94",
       "headline": "Industry Surveys Point To Higher Oil for Longer",
       "source": "OilPrice",
@@ -564,48 +600,12 @@
       "auto": true
     },
     {
-      "id": "f7462106e1da8",
-      "headline": "France Urges Fuel Retailers to Maintain Discounts until End of February",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
-      "publishedAt": "2026-12-22T16:30:00Z",
-      "time": "Tue 11:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb8b699b8efe6",
-      "headline": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
-      "publishedAt": "2026-12-22T12:30:00Z",
-      "time": "Tue 7:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "ff8f12d539d61",
       "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
       "publishedAt": "2026-12-22T18:18:48Z",
       "time": "Tue 1:18 PM",
-      "section": "markets",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f6aa7a77d6ba5",
-      "headline": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-      "publishedAt": "2026-12-21T10:29:41Z",
-      "time": "Mon 5:29 AM",
       "section": "markets",
       "impact": "Medium",
       "lean": null,
