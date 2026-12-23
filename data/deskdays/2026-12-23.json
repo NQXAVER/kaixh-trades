@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "grok": {
+    "at": "2026-12-23T12:00:23Z",
+    "pulse": "NQ holds near 27,832 premarket into 8:30 AM ET Core PCE and final Q3 GDP as Hormuz tanker mine incidents keep oil bid near $91 despite a $3 Brent drop on Trump de-escalation comments, while AI chip export curbs continue to weigh on tech.",
+    "bias": "mixed — Trump Iran de-escalation hopes ease oil and risk tone, offset by ongoing Hormuz supply risks, elevated yields, and caution ahead of PCE/GDP in thin holiday liquidity",
+    "items": [
+      "@FirstSquawk (~6:16 AM ET): IRAN ARMY CLAIMS 3 MORE TANKERS HIT MINES IN HORMUZ WEDS: FARS",
+      "@FirstSquawk (~5:05 AM ET): NOVAK SAYS GLOBAL OIL MARKET FACES SHORTAGES BECAUSE OF PROBLEMS IN THE STRAIT OF HORMUZ",
+      "@FirstSquawk (~4:32 AM ET): BRENT CRUDE FUTURES EXTEND LOSSES, DOWN $3 TO $90.90 A BARREL, ON DE-ESCALATION HOPES AFTER TRUMP'S IRAN COMMENTS",
+      "@AlphaWolf_Tradr (~6:59 AM ET): NQ 27,832 at 6:40 AM, −51 vs Tue 5 PM; 8:30 AM Core PCE (Nov) + GDP (Q3)",
+      "@funding4trdrs (~7:00 AM ET): Pre-market alerts: massive 8:30 AM EST stack with Nov Core PCE (exp +0.2% MoM), final Q3 GDP (4.3%), Durable Goods ahead of early close Thu"
+    ],
+    "trump": "Says Iran needs to behave itself following strikes on Kuwait; de-escalation comments triggered Brent drop of $3 to $90.90 on hopes of reduced Hormuz risk.",
+    "watch": "8:30 AM ET Nov Core PCE (exp +0.2% m/m), final Q3 GDP (4.3%), Durable Goods and claims in thin holiday liquidity; Hormuz tanker headlines and any further Trump Iran signals; AI chip bill status; early close Thu Dec 24 at 1 PM ET, closed Fri.",
+    "forSite": []
+  }
+}
