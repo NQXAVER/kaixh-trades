@@ -2,18 +2,18 @@
   "date": "2026-12-22",
   "grok": {
     "date": "2026-12-22",
-    "at": "2026-12-22T21:34:49Z",
-    "pulse": "Nasdaq Composite snapped its 4-day rally, closing -1.08% (24,745.98; SPX -0.42% to 7,318.07, Dow -0.04%, VIX 17.37) as the House's 331-0 China AI chip export-control bill hammered semis (SOX -4.6% to -4.95%, NVDA -4.6%, AMD -5.8%+) and Hormuz tanker/mine escalations drove WTI +3.4% ($84.45) and Brent +3.2% ($91.42), partially offset by rotation into energy (XLE +1.49%), staples, and a BTC short squeeze above $47K.",
-    "bias": "risk-off — unanimous House China AI chip export curbs slammed semis into the close while Strait of Hormuz mine/vessel escalations spiked crude >3% ahead of Wednesday's 8:30 AM ET Core PCE and Q3 GDP",
+    "at": "2026-12-23T01:32:38Z",
+    "pulse": "Nasdaq (-1.08% to 24,746; SOX -4.6%, NVDA -4.6% to $134.93) snapped its 4-day win streak on Congress's 331-0 China chip bill, S&P's NVDA downgrade to AA-, and Hormuz oil (+3%), though overnight NQ futures and Asia (KOSPI +2%) bounced after Trump signaled caution on signing the chip curbs.",
+    "bias": "mixed — Trump's hesitation on the China chip bill and a BTC short-squeeze sparked an overnight relief bid, offset by S&P's NVDA AA- downgrade, 10Y yields >5% on Hormuz oil, and BoJ hawkishness ahead of 8:30 AM ET Core PCE",
     "items": [
-      "@FirstSquawk (~4:04 PM ET): US equities closed lower with tech lagging sharply — Nasdaq Composite -1.08% (24,745.98), SPX -0.42% (7,318.07), Dow -0.04% (49,781.23), VIX 17.37 (-0.12%), as SOX semis fell ~4.6%-4.95% (NVDA -4.6%, AMD -5.8%+, MU -3.3% to -5%) on the House's 331-0 China AI chip export-control package — Bearish NQ",
-      "@zerohedge (~4:01 PM ET): Anthropic shares fell 11% in their worst two-day decline since IPO amid AI safety/safeguards scrutiny, adding to AI-complex pressure alongside semi export curbs — Bearish NQ",
-      "@FirstSquawk (~3:36–3:57 PM ET): Iran's Mizan News claimed a tanker struck a mine in the eastern Strait of Hormuz and the US military confirmed disabling Panama-flagged vessel M/V Ken G in the Gulf of Oman with precision munitions; WTI settled +3.40% ($84.45) and Brent +3.19% ($91.42), lifting XLE +1.49% — Bearish NQ",
-      "@FirstSquawk (~4:10–4:12 PM ET): PJM Interconnection's latest US power auction hit a record $337.83/MW-day as projected grid power shortfall nearly doubled to 16,313 MW, underscoring AI data-center power bottlenecks and rising energy costs — Mixed NQ",
-      "@WatcherGuru (~3:36–3:54 PM ET): Anthropic published AI research on quantum-resistant cryptography upgrades for Bitcoin and crypto (calling Zcash's cryptography 'perhaps the most sophisticated ever deployed', sending ZEC +20% to $729) as $100M in crypto shorts liquidated in 30 mins and BTC climbed past $47K — Mixed NQ"
+      "@FirstSquawk (~7:48 PM ET): Asian equities (KOSPI +1.9% to +2.0%) and US equity futures rose after Trump signaled caution on Congress's China AI chip export-control bill, easing AI supply-chain fears — Bullish NQ",
+      "Reuters / S&P Global (~8:25 PM ET): S&P downgraded $NVDA one notch from AA to AA- (negative outlook), citing internal-control weaknesses, executive oversight gaps, and export-control investigations after $NVDA closed -4.6% ($134.93) — Bearish NQ",
+      "@FirstSquawk (~7:48 PM ET) & @LiveSquawk (~7:33 PM ET): 10Y Treasury yields held above 5% on Hormuz oil/inflation pressure (U.S. CENTCOM disabled blockade-runner M/V Ken G in Gulf of Oman ~7:33 PM ET) while Oct BoJ minutes confirmed board agreement to keep hiking (10Y JGB 2.725%) — Bearish NQ",
+      "@WatcherGuru (~8:23 PM ET): Apple ($AAPL) warned hackers may have exploited an iPhone security flaw in an 'extremely sophisticated attack' — Bearish NQ",
+      "@WatcherGuru (~5:29 PM ET) & @FirstSquawk (~7:02 PM ET): Crypto short-squeeze lifted $BTC +5.7% toward $48K–$49K ($180M liquidated in 60 min) after Anthropic published quantum-resistant cryptography research, aiding overnight risk tone — Bullish NQ"
     ],
-    "trump": "House-passed China AI chip export-control package (331-0, bundling Export Controls Modernization & MATCH Acts) sits on Trump's desk; @WhiteHouse (4:16 PM ET) highlighted passage of a bipartisan healthcare package and (12:22 PM ET) FISA Section 702 extension; no new tariff or market-specific posts from @realDonaldTrump today.",
-    "watch": "5:00 PM ET KBH Q4 earnings call (stock ~-5% AH on rev/EPS miss & soft Q1 guide); Wed 8:30 AM ET Nov Core PCE (est +0.2% m/m), Personal Income/Spending & Q3 GDP final in thin pre-Christmas volume (early close Thu Dec 24, closed Fri Dec 25); Hormuz/Iran oil shipping headlines and any Trump move on the China chip bill.",
+    "trump": "Noncommittal at Mar-a-Lago on signing Congress's 331-0 China chip export-control bill (\"We'll see, I'm looking at it now. I just got it.\"), warning it could drive chip stocks down \"very substantially\" — sparking the overnight NQ/Asia bounce; also signed a 100% Section 232 tariff on most anthracite coal imports (eff. Jan 11, 2027) and hosted Israeli PM Gadi Eisenkot.",
+    "watch": "Wed Dec 23 8:30 AM ET: Nov Core PCE (exp +0.2% m/m vs 0.3% prior, 3.3% y/y), Final Q3 GDP, Jobless Claims; any Trump sign/veto signal on the China chip bill & Beijing retaliation headlines; NVDA/SOXX follow-through on S&P AA- cut; Hormuz/Gulf of Oman shipping & WTI ($85 area); Thu Dec 24 1:00 PM ET early close.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "House-passed China AI chip export-control package (331-0, bundling Export Controls Modernization & MATCH Acts) sits on Trump's desk; @WhiteHouse (4:16 PM ET) highlighted passage of a bipartisan healthcare package and (12:22 PM ET) FISA Section 702 extension; no new tariff or market-specific posts from @realDonaldTrump today.",
         "watch": "5:00 PM ET KBH Q4 earnings call (stock ~-5% AH on rev/EPS miss & soft Q1 guide); Wed 8:30 AM ET Nov Core PCE (est +0.2% m/m), Personal Income/Spending & Q3 GDP final in thin pre-Christmas volume (early close Thu Dec 24, closed Fri Dec 25); Hormuz/Iran oil shipping headlines and any Trump move on the China chip bill.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-23T01:09:00Z",
+        "pulse": "Nasdaq closed down 1.08% and S&P 0.42% as the House-passed AI chip export-control bill slammed semis (NVDA -4.6%, SOX -4.6%) and oil surged over 3% on Iran-linked Hormuz tanker fires, with 10Y yields elevated ahead of Wednesday's PCE.",
+        "bias": "risk-off — chip export curbs and Middle East oil spike pressure the AI/tech complex with inflation data looming",
+        "items": [
+          "@Tradeverse_WW (~8:09 PM ET): Wall Street’s three major indexes ended their four-day winning streak, with the Nasdaq falling over 1%. Nvidia plunged 4.6%, while Anthropic dropped more than 7%.",
+          "@calcul8teddegen (~8:09 PM ET): Streak ends at four: S&P 500 -0.42%, Nasdaq Composite -1.08%, Dow -0.04%, Energy +1.49% on WTI +3.16%, Technology -2.28%; consumer confidence printed 92.2 vs 103.3 expected.",
+          "Reuters (~4:00 PM ET): S&P 500 ended -0.42% and Nasdaq -1.08% on chip-export curbs and Nvidia downgrade to AA-; SOX fell 4.6%.",
+          "@TheDeskAlert (~8:09 PM ET): Nvidia's credit rating cut to AA- by S&P Global Ratings as shares fell 4.6% amid new export-control legislation.",
+          "Middle East wires (~3:30-4:00 PM ET): Iran's IRGC reported four tankers on fire after explosives in the Strait of Hormuz; WTI settled around $83.88-$84.45, up ~2.7-3.4%."
+        ],
+        "trump": "none",
+        "watch": "Wednesday 8:30 AM ET Nov Core PCE inflation (est +0.2% m/m) and Q3 GDP final in thin holiday volume; ongoing Hormuz/Iran oil shipping headlines and any Trump move on the China chip bill. Early close Thu Dec 24, closed Fri Dec 25.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-23T01:32:38Z",
+        "pulse": "Nasdaq (-1.08% to 24,746; SOX -4.6%, NVDA -4.6% to $134.93) snapped its 4-day win streak on Congress's 331-0 China chip bill, S&P's NVDA downgrade to AA-, and Hormuz oil (+3%), though overnight NQ futures and Asia (KOSPI +2%) bounced after Trump signaled caution on signing the chip curbs.",
+        "bias": "mixed — Trump's hesitation on the China chip bill and a BTC short-squeeze sparked an overnight relief bid, offset by S&P's NVDA AA- downgrade, 10Y yields >5% on Hormuz oil, and BoJ hawkishness ahead of 8:30 AM ET Core PCE",
+        "items": [
+          "@FirstSquawk (~7:48 PM ET): Asian equities (KOSPI +1.9% to +2.0%) and US equity futures rose after Trump signaled caution on Congress's China AI chip export-control bill, easing AI supply-chain fears — Bullish NQ",
+          "Reuters / S&P Global (~8:25 PM ET): S&P downgraded $NVDA one notch from AA to AA- (negative outlook), citing internal-control weaknesses, executive oversight gaps, and export-control investigations after $NVDA closed -4.6% ($134.93) — Bearish NQ",
+          "@FirstSquawk (~7:48 PM ET) & @LiveSquawk (~7:33 PM ET): 10Y Treasury yields held above 5% on Hormuz oil/inflation pressure (U.S. CENTCOM disabled blockade-runner M/V Ken G in Gulf of Oman ~7:33 PM ET) while Oct BoJ minutes confirmed board agreement to keep hiking (10Y JGB 2.725%) — Bearish NQ",
+          "@WatcherGuru (~8:23 PM ET): Apple ($AAPL) warned hackers may have exploited an iPhone security flaw in an 'extremely sophisticated attack' — Bearish NQ",
+          "@WatcherGuru (~5:29 PM ET) & @FirstSquawk (~7:02 PM ET): Crypto short-squeeze lifted $BTC +5.7% toward $48K–$49K ($180M liquidated in 60 min) after Anthropic published quantum-resistant cryptography research, aiding overnight risk tone — Bullish NQ"
+        ],
+        "trump": "Noncommittal at Mar-a-Lago on signing Congress's 331-0 China chip export-control bill (\"We'll see, I'm looking at it now. I just got it.\"), warning it could drive chip stocks down \"very substantially\" — sparking the overnight NQ/Asia bounce; also signed a 100% Section 232 tariff on most anthracite coal imports (eff. Jan 11, 2027) and hosted Israeli PM Gadi Eisenkot.",
+        "watch": "Wed Dec 23 8:30 AM ET: Nov Core PCE (exp +0.2% m/m vs 0.3% prior, 3.3% y/y), Final Q3 GDP, Jobless Claims; any Trump sign/veto signal on the China chip bill & Beijing retaliation headlines; NVDA/SOXX follow-through on S&P AA- cut; Hormuz/Gulf of Oman shipping & WTI ($85 area); Thu Dec 24 1:00 PM ET early close.",
         "forSite": []
       }
     ]

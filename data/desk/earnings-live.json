@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "at": "2026-12-22T21:34:49Z",
+  "at": "2026-12-23T01:32:38Z",
   "items": [
     {
       "ticker": "KBH",
@@ -10,7 +10,7 @@
       "status": "reported",
       "reaction": "-5% AH",
       "sentiment": "Bearish",
-      "why": "Q4 FY26 missed on both lines (GAAP EPS $1.07 vs $1.20-$1.21 est, -31% y/y; rev $1.54B vs $1.55B-$1.56B est, -9% y/y) with net orders -24% y/y; Q1 FY27 rev guide $900M-$950M (vs ~$1.05B est) and housing gross margin guide 11.2%-12.8% flagged rate-driven affordability drag."
+      "why": "Q4 FY26 missed on both lines (GAAP EPS $1.07 vs $1.20-$1.21 est, -31% y/y; rev $1.54B vs $1.55B-$1.56B est, -9% y/y) with deliveries -10% and net orders -24% y/y (25% cancel rate); Q1 FY27 rev guide $900M-$950M (vs ~$1.05B est) and gross margin guide 11.2%-12.8% flagged high-rate affordability drag."
     },
     {
       "ticker": "PAYX",
