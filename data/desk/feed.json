@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:50:11Z",
+  "updatedAt": "2026-12-23T01:59:15Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f3e9f3bbb1035",
+      "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-23T00:18:25Z",
+      "time": "Tue 7:18 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "fb964f69974ac",
       "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "source": "BBC",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f9e03a9e55709",
-      "headline": "North Korea adopts new measures to strengthen nuclear arsenal",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-      "publishedAt": "2026-12-21T23:43:42Z",
-      "time": "Mon 6:43 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fbacfa32f47e3",
       "headline": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
       "source": "NPR",
@@ -408,15 +408,15 @@
       "auto": true
     },
     {
-      "id": "fb18586556d73",
-      "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-      "publishedAt": "2026-12-18T22:43:57Z",
-      "time": "Fri 5:43 PM",
+      "id": "f074f350069e4",
+      "headline": "Why TV prices are beating inflation",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T00:01:37Z",
+      "time": "Tue 7:01 PM",
       "section": "econ",
-      "impact": "High",
-      "lean": "risk-off",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -516,6 +516,30 @@
       "auto": true
     },
     {
+      "id": "ff393194d9f94",
+      "headline": "Industry Surveys Point To Higher Oil for Longer",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+      "publishedAt": "2026-12-23T01:00:00Z",
+      "time": "Tue 8:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f4efc4bf554f6",
+      "headline": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "time": "Tue 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f1ba838df36f7",
       "headline": "OPEC Loses Its Grip on Oil Markets After Iran War",
       "source": "OilPrice",
@@ -558,30 +582,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
       "publishedAt": "2026-12-22T12:30:00Z",
       "time": "Tue 7:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2259a742c103",
-      "headline": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "time": "Tue 6:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f0b7f6ed7caa6",
-      "headline": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
-      "publishedAt": "2026-12-22T10:01:37Z",
-      "time": "Tue 5:01 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
