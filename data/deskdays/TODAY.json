@@ -1,18 +1,18 @@
 {
   "date": "2026-12-22",
   "grok": {
-    "at": "2026-12-22T21:18:39Z",
-    "pulse": "Nasdaq closed down 1.08% and S&P 0.42% after the House chip export-control bill hit semis and AI trade, while oil jumped over 3% on Iran-linked Hormuz tanker fires and yields stayed elevated into Wednesday's PCE.",
+    "at": "2026-12-23T01:09:00Z",
+    "pulse": "Nasdaq closed down 1.08% and S&P 0.42% as the House-passed AI chip export-control bill slammed semis (NVDA -4.6%, SOX -4.6%) and oil surged over 3% on Iran-linked Hormuz tanker fires, with 10Y yields elevated ahead of Wednesday's PCE.",
     "bias": "risk-off — chip export curbs and Middle East oil spike pressure the AI/tech complex with inflation data looming",
     "items": [
-      "@Themediachamp (~4:18 PM ET): Market close recap: Nasdaq -1.08% to 24,745.98, S&P -0.42% to 7,318.10, Dow nearly flat as new US chip export restrictions weighed heavily on tech.",
-      "@DroppedCurb (~4:18 PM ET): SOX chips -4.6%, Nasdaq -1.1%, energy +1.3% on oil +3.4% from Middle East tensions; VIX only 17.3, calling it rotation not panic, with PCE tomorrow.",
-      "@ME_Observer_ (~4:17 PM ET): Iran's Army Navy says two non-compliant oil tankers caught fire east of the Strait of Hormuz after colliding with a naval mine.",
-      "@IrnaEnglish (~4:16 PM ET): Iran's Army Navy reports a second tanker east of Hormuz struck a naval mine and burst into flames.",
-      "@tenet_research (~4:18 PM ET): Rare earth stocks closed sharply higher (AREC +20%, MP +14%) on China's threat of retaliation against US AI chip export restrictions."
+      "@Tradeverse_WW (~8:09 PM ET): Wall Street’s three major indexes ended their four-day winning streak, with the Nasdaq falling over 1%. Nvidia plunged 4.6%, while Anthropic dropped more than 7%.",
+      "@calcul8teddegen (~8:09 PM ET): Streak ends at four: S&P 500 -0.42%, Nasdaq Composite -1.08%, Dow -0.04%, Energy +1.49% on WTI +3.16%, Technology -2.28%; consumer confidence printed 92.2 vs 103.3 expected.",
+      "Reuters (~4:00 PM ET): S&P 500 ended -0.42% and Nasdaq -1.08% on chip-export curbs and Nvidia downgrade to AA-; SOX fell 4.6%.",
+      "@TheDeskAlert (~8:09 PM ET): Nvidia's credit rating cut to AA- by S&P Global Ratings as shares fell 4.6% amid new export-control legislation.",
+      "Middle East wires (~3:30-4:00 PM ET): Iran's IRGC reported four tankers on fire after explosives in the Strait of Hormuz; WTI settled around $83.88-$84.45, up ~2.7-3.4%."
     ],
-    "trump": "AI chip export-control package (passed 331-0 by House) sits on Trump's desk; no fresh market-specific posts today.",
-    "watch": "Wednesday 8:30 AM ET Nov core PCE inflation and Q3 GDP in thin holiday volume; ongoing Hormuz/Iran oil shipping headlines and any Trump reaction to the chip bill.",
+    "trump": "none",
+    "watch": "Wednesday 8:30 AM ET Nov Core PCE inflation (est +0.2% m/m) and Q3 GDP final in thin holiday volume; ongoing Hormuz/Iran oil shipping headlines and any Trump move on the China chip bill. Early close Thu Dec 24, closed Fri Dec 25.",
     "forSite": []
   }
 }
