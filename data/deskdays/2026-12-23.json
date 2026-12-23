@@ -1,18 +1,19 @@
 {
   "date": "2026-12-23",
   "grok": {
-    "at": "2026-12-23T14:22:00Z",
-    "pulse": "NQ and ES futures hold steady-to-firmer premarket into post-PCE trade as oil slides ~3% after Trump rules out immediate Iran action, while AI chip export bill uncertainty and China's rare-earth threat keep tech capped in thin holiday volume.",
-    "bias": "mixed — Oil dip and Trump Iran de-escalation plus selective chip curb stance support risk, offset by high yields near 5%, sticky inflation path, and AI export limbo ahead of holiday close.",
+    "date": "2026-12-23",
+    "at": "2026-12-23T14:30:44Z",
+    "pulse": "QQQ (-0.19%) and semis (SMH -1.21%, NVDA -0.51%) fade premarket after Nov Core PCE YoY printed hot at 3.4% (vs 3.3% est) and Supercore accelerated to 0.362% MoM, offsetting oil's dip below $82 on Trump's Iran de-escalation stance and NYT's $250B SpaceX-Nvidia chip report.",
+    "bias": "risk-off — Hotter 3.4% YoY Core PCE and 0.362% Supercore reinforce sticky-inflation/yield pressure while China's rare-earth threat and fresh Hormuz mine headlines weigh on semis and NQ into thin holiday liquidity.",
     "items": [
-      "@UncommonMkts (~7:43 AM ET): NQ coiled dead flat at 27,814 into Core PCE, ES holds firmer at 7,392; 27,577 key support line.",
-      "@DideM__Kurt (~9:21 AM ET): NVDA smashed -4.6% yesterday, dip-buyers lining up but not a clean bounce amid unanimous chip export bill and rating cut.",
-      "WSJ/Reuters (~early AM ET): Stock futures muted/slightly higher; oil drops after Trump no immediate Iran strikes; PCE in focus.",
-      "@snnfinalnd (~9:21 AM ET): Trump hints at vetoing Congress chip-export restrictions, warning of large-scale trade war and chip stocks down substantially.",
-      "Market prints (~8:30 AM ET): Core PCE y/y 3.4% in line, final Q3 GDP 4.3% in line; 10Y yield ~5.03%."
+      "@DeItaone (~8:54 AM ET): Nov Core PCE YoY rose to 3.4% (vs 3.3% est, highest since Nov 2023) and Headline YoY hit 3.8% (vs 3.7% est), while @FirstSquawk (~8:45 AM ET) flagged Supercore MoM jumping to 0.362% (vs 0.270% prior); QQQ flipped to -0.19% and SMH to -1.21% premarket — Bearish NQ",
+      "@zerohedge (~9:21 AM ET): Final Q3 GDP held at 4.3% ann. with AI/info-processing equipment surging 41.9% ann. (AI + inventories = 85% of growth), but Core Durable Goods biz spending plunged most since Feb 2023 (~9:19 AM ET) — Mixed NQ",
+      "@FirstSquawk (~9:18 AM ET): Iran's army claims a gas-carrying vessel hit a mine in the Strait of Hormuz (Tasnim), rekindling supply risk after WTI had slipped below $82 (-2%+) on Trump ruling out immediate Iran strikes — Bearish NQ",
+      "@DeItaone (~5:40 AM ET): Trump told WSJ he opposes Congress's broad AI chip export bill and wants curbs limited to NVDA Blackwell and future elite chips, while Reuters (~5:42 AM ET) reports China threatens sweeping rare-earth export curbs if signed — Mixed NQ",
+      "@WatcherGuru (~5:55 AM ET): NYT reports Elon Musk's SpaceX ($SPCX) is on track to account for ~35% ($250B) of Nvidia's projected $700B 2027 sales, underscoring massive AI chip demand despite NVDA -0.51% premarket — Bullish NQ"
     ],
-    "trump": "Told WSJ no immediate plans for Iran military action and that US should only curb sales of Nvidia Blackwell and future elite chips to China, fearing broad bill would crash chip market and spark trade war.",
-    "watch": "Post-PCE reaction in thin holiday liquidity; Trump decision on chip export bill and China rare-earth response; any fresh Hormuz headlines; early close Thu at 1 PM ET.",
+    "trump": "Told WSJ he has no immediate plans for Iran military action and opposes Congress's broad AI chip export-control bill, arguing the US should restrict only Nvidia Blackwell and future top-tier chips to avoid crashing chip stocks and sparking a trade war.",
+    "watch": "9:30 AM ET cash open reaction to 3.4% Core PCE in thin holiday volume; NVDA/SMH tape on chip-export bill & China rare-earth response; Strait of Hormuz mine/tanker headlines; Thu Dec 24 1:00 PM ET early close (markets closed Fri Dec 25).",
     "forSite": [],
     "reports": [
       {
@@ -43,6 +44,36 @@
         ],
         "trump": "Told WSJ he opposes broad China AI chip export curbs (\"The chip market is crashing!\"), saying U.S. should restrict only NVDA Blackwell and future top-tier chips; also signaled no immediate U.S. military action against Iran, knocking crude down ~3%.",
         "watch": "8:30 AM ET Nov Core PCE (exp +0.2% m/m, 3.3% y/y), final Q3 GDP (4.3%), Durable Goods & Jobless Claims; White House decision on Congress's AI chip export bill and Beijing rare-earth response; Hormuz tanker/oil headlines; thin holiday liquidity into Thu Dec 24 1:00 PM ET early close (closed Fri).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-23T14:22:00Z",
+        "pulse": "NQ and ES futures hold steady-to-firmer premarket into post-PCE trade as oil slides ~3% after Trump rules out immediate Iran action, while AI chip export bill uncertainty and China's rare-earth threat keep tech capped in thin holiday volume.",
+        "bias": "mixed — Oil dip and Trump Iran de-escalation plus selective chip curb stance support risk, offset by high yields near 5%, sticky inflation path, and AI export limbo ahead of holiday close.",
+        "items": [
+          "@UncommonMkts (~7:43 AM ET): NQ coiled dead flat at 27,814 into Core PCE, ES holds firmer at 7,392; 27,577 key support line.",
+          "@DideM__Kurt (~9:21 AM ET): NVDA smashed -4.6% yesterday, dip-buyers lining up but not a clean bounce amid unanimous chip export bill and rating cut.",
+          "WSJ/Reuters (~early AM ET): Stock futures muted/slightly higher; oil drops after Trump no immediate Iran strikes; PCE in focus.",
+          "@snnfinalnd (~9:21 AM ET): Trump hints at vetoing Congress chip-export restrictions, warning of large-scale trade war and chip stocks down substantially.",
+          "Market prints (~8:30 AM ET): Core PCE y/y 3.4% in line, final Q3 GDP 4.3% in line; 10Y yield ~5.03%."
+        ],
+        "trump": "Told WSJ no immediate plans for Iran military action and that US should only curb sales of Nvidia Blackwell and future elite chips to China, fearing broad bill would crash chip market and spark trade war.",
+        "watch": "Post-PCE reaction in thin holiday liquidity; Trump decision on chip export bill and China rare-earth response; any fresh Hormuz headlines; early close Thu at 1 PM ET.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-23T14:30:44Z",
+        "pulse": "QQQ (-0.19%) and semis (SMH -1.21%, NVDA -0.51%) fade premarket after Nov Core PCE YoY printed hot at 3.4% (vs 3.3% est) and Supercore accelerated to 0.362% MoM, offsetting oil's dip below $82 on Trump's Iran de-escalation stance and NYT's $250B SpaceX-Nvidia chip report.",
+        "bias": "risk-off — Hotter 3.4% YoY Core PCE and 0.362% Supercore reinforce sticky-inflation/yield pressure while China's rare-earth threat and fresh Hormuz mine headlines weigh on semis and NQ into thin holiday liquidity.",
+        "items": [
+          "@DeItaone (~8:54 AM ET): Nov Core PCE YoY rose to 3.4% (vs 3.3% est, highest since Nov 2023) and Headline YoY hit 3.8% (vs 3.7% est), while @FirstSquawk (~8:45 AM ET) flagged Supercore MoM jumping to 0.362% (vs 0.270% prior); QQQ flipped to -0.19% and SMH to -1.21% premarket — Bearish NQ",
+          "@zerohedge (~9:21 AM ET): Final Q3 GDP held at 4.3% ann. with AI/info-processing equipment surging 41.9% ann. (AI + inventories = 85% of growth), but Core Durable Goods biz spending plunged most since Feb 2023 (~9:19 AM ET) — Mixed NQ",
+          "@FirstSquawk (~9:18 AM ET): Iran's army claims a gas-carrying vessel hit a mine in the Strait of Hormuz (Tasnim), rekindling supply risk after WTI had slipped below $82 (-2%+) on Trump ruling out immediate Iran strikes — Bearish NQ",
+          "@DeItaone (~5:40 AM ET): Trump told WSJ he opposes Congress's broad AI chip export bill and wants curbs limited to NVDA Blackwell and future elite chips, while Reuters (~5:42 AM ET) reports China threatens sweeping rare-earth export curbs if signed — Mixed NQ",
+          "@WatcherGuru (~5:55 AM ET): NYT reports Elon Musk's SpaceX ($SPCX) is on track to account for ~35% ($250B) of Nvidia's projected $700B 2027 sales, underscoring massive AI chip demand despite NVDA -0.51% premarket — Bullish NQ"
+        ],
+        "trump": "Told WSJ he has no immediate plans for Iran military action and opposes Congress's broad AI chip export-control bill, arguing the US should restrict only Nvidia Blackwell and future top-tier chips to avoid crashing chip stocks and sparking a trade war.",
+        "watch": "9:30 AM ET cash open reaction to 3.4% Core PCE in thin holiday volume; NVDA/SMH tape on chip-export bill & China rare-earth response; Strait of Hormuz mine/tanker headlines; Thu Dec 24 1:00 PM ET early close (markets closed Fri Dec 25).",
         "forSite": []
       }
     ]
