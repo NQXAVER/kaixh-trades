@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:59:15Z",
+  "updatedAt": "2026-12-23T06:15:53Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f0fa692036103",
+      "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T03:54:52Z",
+      "time": "Tue 10:54 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "mixed",
+      "auto": true
+    },
+    {
+      "id": "f984cee6e62bd",
+      "headline": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "publishedAt": "2026-12-23T02:50:06Z",
+      "time": "Tue 9:50 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "mixed",
+      "auto": true
+    },
+    {
       "id": "f3e9f3bbb1035",
       "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
       "source": "Al Jazeera",
@@ -294,30 +318,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
       "publishedAt": "2026-12-22T12:12:33Z",
       "time": "Tue 7:12 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f42fb9f5f52e9",
-      "headline": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-      "publishedAt": "2026-12-22T09:45:00Z",
-      "time": "Tue 4:45 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fab668ba2b881",
-      "headline": "Drone Strike in Iraq Kills Several Iranians",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-      "publishedAt": "2026-12-22T03:32:58Z",
-      "time": "Mon 10:32 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
