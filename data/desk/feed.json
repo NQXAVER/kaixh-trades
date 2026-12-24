@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:45:40Z",
+  "updatedAt": "2026-12-24T06:22:55Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,8 +204,56 @@
   ],
   "items": [
     {
+      "id": "f6b11200acef4",
+      "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "publishedAt": "2026-12-24T05:45:04Z",
+      "time": "Thu 12:45 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "fe65168ded19a",
+      "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T05:21:40Z",
+      "time": "Thu 12:21 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "mixed",
+      "auto": true
+    },
+    {
+      "id": "f2b0bbf115881",
+      "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "publishedAt": "2026-12-24T04:36:40Z",
+      "time": "Wed 11:36 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fed340988ffb7",
       "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "time": "Wed 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f9c438de56233",
+      "headline": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
       "publishedAt": "2026-12-24T00:00:00Z",
@@ -276,54 +324,6 @@
       "auto": true
     },
     {
-      "id": "f794cdfa5f955",
-      "headline": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "publishedAt": "2026-12-23T19:00:00Z",
-      "time": "Wed 2:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fb6372ff05168",
-      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T18:43:15Z",
-      "time": "Wed 1:43 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "fca165dce3616",
-      "headline": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T15:03:08Z",
-      "time": "Wed 10:03 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f458e84490e01",
-      "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T14:08:12Z",
-      "time": "Wed 9:08 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -333,6 +333,18 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f4a58df1ff95c",
+      "headline": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "publishedAt": "2026-12-24T05:21:14Z",
+      "time": "Thu 12:21 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -429,18 +441,6 @@
       "section": "fed",
       "impact": "Medium",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f6551a65444c2",
-      "headline": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-      "publishedAt": "2026-12-21T06:02:24Z",
-      "time": "Mon 1:02 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     },
     {
@@ -576,6 +576,18 @@
       "auto": true
     },
     {
+      "id": "f064bae1e1865",
+      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "publishedAt": "2026-12-24T06:07:43Z",
+      "time": "Thu 1:07 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f963bb58ce0ff",
       "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
       "source": "OilPrice",
@@ -618,18 +630,6 @@
       "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
       "publishedAt": "2026-12-23T14:04:00Z",
       "time": "Wed 9:04 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f57d2fc5858b4",
-      "headline": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
-      "publishedAt": "2026-12-23T07:35:00Z",
-      "time": "Wed 2:35 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
