@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "grok": {
+    "at": "2026-12-24T12:01:00Z",
+    "pulse": "NQ and ES futures are ticking higher on Christmas Eve as the Santa Claus rally window opens, boosted by the extended US-China trade truce and tech strength while oil eases amid lingering Hormuz risks in thin holiday trade.",
+    "bias": "mixed — Futures bid and US-China trade truce support risk-on tone into Santa rally, offset by high yields ~5%, residual Middle East oil shipping risks, and thin holiday liquidity.",
+    "items": [
+      "MoneyMatters (~7:00 AM ET): U.S. stock futures ticking higher Christmas Eve morning as Santa Claus rally window kicks off: ES ~7,455 (+0.20%), NQ ~28,178 (+0.25%); oil easing, 10y ~5.01%, early close 1pm ET",
+      "Tickeron (~7:00 AM ET): Futures higher for Christmas Eve: S&P +0.12% ~7451, NQ +0.15% ~28184, WTI $81.15 (-0.2%), 10y 5.02%; thin trading expected with early close",
+      "Geo_News Alert (~7:00 AM ET): US-China extend trade truce 6 months lifting Asia stocks and tech futures; Hormuz/Saudi shipping risk flares keeping oil-risk premium in focus; BOJ’s Ueda flags AI as policy factor",
+      "QuantAlgo (~7:05 PM ET prior): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns and rising inventories",
+      "hi2morrow (~7:00 AM ET): Santa Claus rally window starts today (last five trading days of Dec + first two of Jan); S&P has gained ~1% avg historically but thin holiday sessions and not a guarantee"
+    ],
+    "trump": "Signed US agriculture bill alongside comments on China trade, chips and the Fed; previously downplayed immediate Iran action and opposed broad AI chip export curbs favoring only top-tier limits.",
+    "watch": "Christmas Eve early close 1:00 PM ET (thin volume, possible gaps on Monday reopen); residual Hormuz/Saudi shipping risks and oil reaction; 10Y yields near 5%; Trump AI chip bill decision; FOMC minutes Dec 30; markets closed Friday.",
+    "forSite": []
+  }
+}
