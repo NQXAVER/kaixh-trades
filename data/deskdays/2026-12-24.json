@@ -2,18 +2,18 @@
   "date": "2026-12-24",
   "grok": {
     "date": "2026-12-24",
-    "at": "2026-12-24T14:35:09Z",
-    "pulse": "Nasdaq opens up +0.33% (25,112) in thin Christmas Eve half-day trade as the US-China 6-month trade truce, sliding oil, and AI/NVDA-SpaceX headlines extend the Santa rally, offset by renewed Iran/Hormuz rhetoric, a Dutch court ban on Meta smart glasses, and stretched capex-cycle warnings.",
-    "bias": "risk-on — Nasdaq +0.33% and S&P +0.24% at the 9:30 AM ET open on US-China trade truce tailwinds, softer crude, and NVDA/TSLA/AI momentum, though thin pre-1:00 PM ET holiday liquidity and fresh Iran Hormuz warnings cap follow-through.",
+    "at": "2026-12-24T21:31:20Z",
+    "pulse": "NQ and ES finished green in the thin 1:00 PM ET Christmas Eve half-day (Nasdaq +0.63% to 25,187, NDX +0.50% to 28,004, S&P +0.71% to 7,431, VIX -5.48% to 14.82) as softer crude (WTI $80.93, Brent $88.22 -2.68%) and US-China trade-truce tailwinds lifted megacaps, offset by SOXX (-0.96% to $141.76) after Trump said he will sign the China AI chip export controls bill and sticky 5.03% 10Y yields.",
+    "bias": "risk-on — Thin Christmas Eve half-day closed higher across major indices with VIX down 5.5% and crude softer, though SOXX underperformance (-0.96%) on China AI chip export-bill retaliation risk and 5.03% 10Y yields cap follow-through into Monday's reopen.",
     "items": [
-      "@FirstSquawk (~9:33 AM ET): US cash opens green into the Christmas Eve half-day — Nasdaq +0.33% (25,112), S&P +0.24% (7,396), Dow +0.33% (50,271) — Bullish NQ",
-      "@zerohedge (~8:25 AM ET): Futures stay bid on US-China 6-mo trade truce extension keeping the Santa rally alive while oil slides (WTI $81.29, Brent easing into the $80s) — Bullish NQ",
-      "@FirstSquawk (~9:08 AM ET): NVDA and SpaceX join the Frontier Model Forum for shared AI standards (following SpaceX's reported $250B 2027 NVDA chip plan); separately TSLA self-delivers first Cybercab (~8:45 AM ET) — Bullish NQ",
-      "@FirstSquawk (~9:26 AM ET): Iran's Pezeshkian says diplomacy can't succeed under threats/sanctions after Tehran (~8:56 AM ET) tied Hormuz shipping normality to US talk conditions and IRGC claimed downing a US drone — Bearish NQ",
-      "@zerohedge (~9:00 AM ET): Dutch court bans Meta (META) smart-glasses sales on privacy grounds; JPM's David Kelly (~8:57 AM ET) warns business capex at 15% of GDP (highest since 1981-82) flags recession/drawdown risk — Bearish NQ"
+      "@FirstSquawk (~1:10 PM ET): Early 1:00 PM Christmas Eve close — Nasdaq Composite +0.63% (25,187.15), NDX +0.50% (28,003.51), S&P 500 +0.71% (7,430.93), VIX -5.48% (14.82), while SOXX lagged -0.96% ($141.76) and 10Y held 5.03% — Bullish NQ",
+      "@WatcherGuru (~12:50 PM ET): Trump told NBC he will \"soon\" sign the Export Controls Modernization Act restricting AI chip exports to China despite warning it could cause problems; China weighs a full rare-earth export ban — Bearish NQ",
+      "@FirstSquawk (~2:58 PM ET): Chinese Embassy in Washington urges the US to halt the chip-export legislative process and warns of \"resolute countermeasures\" — Bearish NQ",
+      "@FirstSquawk (~2:46 PM ET): Treasury Sec. Bessent says the world doesn't need Iranian oil and Hormuz is open to all except Iran (WTI $80.93 -0.44%, Brent $88.22 -2.68%), countering earlier Iran tanker-fire claims (~1:18 PM ET) and Netanyahu strike rhetoric (~2:18 PM ET) — Mixed NQ",
+      "@FirstSquawk (~1:36 PM ET): Lower crude eased inflation fears and SK Hynix's $10B AI commitment supported tech sentiment (BTC +4.8% to $49.2k, DXY -0.3%), offset by NY Gov. Hochul extending a data-center moratorium through 2027 (~1:31 PM ET) and 10Y at 5.03% — Mixed NQ"
     ],
-    "trump": "No new market-moving posts this morning; focus remains on the 6-month US-China tariff truce extension, his Wed evening Fed criticism (\"biggest problem we have isn't China, it's the Fed\"), and whether the White House signs Congress's China AI chip export-curb bill.",
-    "watch": "1:00 PM ET Christmas Eve early US equity close (thin liquidity); US markets closed Fri Dec 25; Hormuz/Iran maritime & crude headlines; 10Y yields near 5.00%; FOMC minutes Tue Dec 30; next Weekly Jobless Claims Thu Dec 31 (prior 181K).",
+    "trump": "Told NBC (~12:56 PM ET) he plans to sign the congressional China AI chip export controls bill \"soon\" despite warning it could cause problems; signed a memo (~12:39 PM ET) targeting white-collar job offshoring; attacked Fed rate hikes on Truth Social (~2:33 PM ET) after 3%+ Nov inflation; signed the 2026 Farm Bill (~4:07 PM ET).",
+    "watch": "US markets closed Fri Dec 25 (Christmas); next session Mon Dec 28 in thin year-end liquidity. Watch formal Trump signing of the Export Controls Modernization Act and any Beijing rare-earth retaliation, Hormuz/Iran oil headlines, 10Y yields above 5.03%, and FOMC minutes Wed Dec 31 (2:00 PM ET).",
     "forSite": [],
     "reports": [
       {
@@ -59,6 +59,51 @@
         ],
         "trump": "No new market-moving posts this morning; focus remains on the 6-month US-China tariff truce extension, his Wed evening Fed criticism (\"biggest problem we have isn't China, it's the Fed\"), and whether the White House signs Congress's China AI chip export-curb bill.",
         "watch": "1:00 PM ET Christmas Eve early US equity close (thin liquidity); US markets closed Fri Dec 25; Hormuz/Iran maritime & crude headlines; 10Y yields near 5.00%; FOMC minutes Tue Dec 30; next Weekly Jobless Claims Thu Dec 31 (prior 181K).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-24T14:40:00Z",
+        "pulse": "NQ and ES futures hold modest gains into the thin Christmas Eve half-day session on the extended US-China trade truce and sliding oil after Trump downplayed immediate Iran action, with AI/chip rebound supporting the Santa rally tone despite sticky PCE and high hike odds.",
+        "bias": "risk-on — Trade truce extension and softer crude boost risk appetite into the early close, outweighing residual Hormuz rhetoric, ~5% yields, and Jan Fed hike pricing in low-volume holiday trade.",
+        "items": [
+          "Reuters (~6:50 AM ET): US stock futures edge higher on US-China 6-month trade truce lift; Dow +0.26%, S&P +0.27%, Nasdaq +0.36% in thin Christmas Eve volumes — Bullish NQ",
+          "QuantAlgo (~7:05 PM ET prior): $NQ recovered from 27,578 low towards 28,200 while $ES breaks to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns and rising inventories — Bullish NQ",
+          "Bloomberg/Swissinfo (~7:24 AM ET): S&P 500 set for second weekly gain on AI recovery; Brent slips toward $90 as Hormuz flows stay robust and diesel falls — Bullish NQ",
+          "FXStreet (~4:00 AM ET): Dow futures advance as chipmakers rally (NVDA +4.4%, AVGO +2.8%) despite sticky PCE 3.8% and 85% odds of Jan Fed hike — Mixed NQ",
+          "InvestingLive (~5:55 AM ET): NQ futures climbing back toward key resistance after holding most of prior rebound; buyers eye 28,260+ in Christmas Eve trade — Bullish NQ"
+        ],
+        "trump": "Downplayed immediate military action against Iran (helping oil ease over 3% prior); administration extended US-China trade truce six months; previously criticized Fed and opposed broad AI chip export curbs while chip bill awaits decision.",
+        "watch": "1:00 PM ET Christmas Eve early equity close in thin liquidity (markets closed Fri Dec 25); residual Hormuz/Iran headlines and oil reaction; 10Y yields near 5%; FOMC minutes Dec 30; any Trump AI chip export bill decision into year-end.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-24T21:17:00Z",
+        "pulse": "NQ and ES closed higher in the thin Christmas Eve half-day session on the extended US-China trade truce and sliding oil after Trump downplayed immediate Iran action, with megacap AI strength supporting the Santa rally tone despite sticky PCE and high hike odds.",
+        "bias": "risk-on — Trade truce extension and softer crude boost risk appetite into the early close, outweighing residual Hormuz rhetoric, ~5% yields, and Jan Fed hike pricing in low-volume holiday trade.",
+        "items": [
+          "Bull Theory (~3:35 PM ET): $6 trillion added to US stocks over last 8 trading days; S&P closed early at 7,430 up 0.7% on Christmas Eve — Bullish NQ/ES",
+          "Iris (~4:16 PM ET): Major indices continue higher on shortened session; S&P +0.71% to 7,431, Nasdaq100 +0.50%, SOX -0.90% on chip export concerns — Mixed NQ",
+          "Upward Finance (~4:16 PM ET): S&P 500 rose 0.71% to 7,430.93 in thin Christmas Eve volume (10.4B shares), +1.78% on the week — Bullish ES",
+          "Thomas AI Alerts (~4:17 PM ET): Trump signals intent to sign AI semiconductor export control bill targeting China, potential downside for Nasdaq — Mixed NQ",
+          "Pohuant (~4:17 PM ET): Daily pulse shows S&P +0.13, Nasdaq roughly flat, WTI slightly firmer in thin holiday trade — Neutral"
+        ],
+        "trump": "Downplayed immediate military action against Iran (helping oil ease); administration extended US-China trade truce by six months; reportedly intends to sign legislation restricting advanced AI chip exports to China.",
+        "watch": "Post-Christmas equity open on Dec 28 in thin year-end liquidity (markets closed Dec 25); any formal Trump signing of AI chip export bill and China response; FOMC minutes due Dec 31; 10Y yields near 5%; residual Iran/Hormuz oil headlines.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-24T21:31:20Z",
+        "pulse": "NQ and ES finished green in the thin 1:00 PM ET Christmas Eve half-day (Nasdaq +0.63% to 25,187, NDX +0.50% to 28,004, S&P +0.71% to 7,431, VIX -5.48% to 14.82) as softer crude (WTI $80.93, Brent $88.22 -2.68%) and US-China trade-truce tailwinds lifted megacaps, offset by SOXX (-0.96% to $141.76) after Trump said he will sign the China AI chip export controls bill and sticky 5.03% 10Y yields.",
+        "bias": "risk-on — Thin Christmas Eve half-day closed higher across major indices with VIX down 5.5% and crude softer, though SOXX underperformance (-0.96%) on China AI chip export-bill retaliation risk and 5.03% 10Y yields cap follow-through into Monday's reopen.",
+        "items": [
+          "@FirstSquawk (~1:10 PM ET): Early 1:00 PM Christmas Eve close — Nasdaq Composite +0.63% (25,187.15), NDX +0.50% (28,003.51), S&P 500 +0.71% (7,430.93), VIX -5.48% (14.82), while SOXX lagged -0.96% ($141.76) and 10Y held 5.03% — Bullish NQ",
+          "@WatcherGuru (~12:50 PM ET): Trump told NBC he will \"soon\" sign the Export Controls Modernization Act restricting AI chip exports to China despite warning it could cause problems; China weighs a full rare-earth export ban — Bearish NQ",
+          "@FirstSquawk (~2:58 PM ET): Chinese Embassy in Washington urges the US to halt the chip-export legislative process and warns of \"resolute countermeasures\" — Bearish NQ",
+          "@FirstSquawk (~2:46 PM ET): Treasury Sec. Bessent says the world doesn't need Iranian oil and Hormuz is open to all except Iran (WTI $80.93 -0.44%, Brent $88.22 -2.68%), countering earlier Iran tanker-fire claims (~1:18 PM ET) and Netanyahu strike rhetoric (~2:18 PM ET) — Mixed NQ",
+          "@FirstSquawk (~1:36 PM ET): Lower crude eased inflation fears and SK Hynix's $10B AI commitment supported tech sentiment (BTC +4.8% to $49.2k, DXY -0.3%), offset by NY Gov. Hochul extending a data-center moratorium through 2027 (~1:31 PM ET) and 10Y at 5.03% — Mixed NQ"
+        ],
+        "trump": "Told NBC (~12:56 PM ET) he plans to sign the congressional China AI chip export controls bill \"soon\" despite warning it could cause problems; signed a memo (~12:39 PM ET) targeting white-collar job offshoring; attacked Fed rate hikes on Truth Social (~2:33 PM ET) after 3%+ Nov inflation; signed the 2026 Farm Bill (~4:07 PM ET).",
+        "watch": "US markets closed Fri Dec 25 (Christmas); next session Mon Dec 28 in thin year-end liquidity. Watch formal Trump signing of the Export Controls Modernization Act and any Beijing rare-earth retaliation, Hormuz/Iran oil headlines, 10Y yields above 5.03%, and FOMC minutes Wed Dec 31 (2:00 PM ET).",
         "forSite": []
       }
     ]
