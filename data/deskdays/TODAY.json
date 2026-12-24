@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "grok": {
-    "at": "2026-12-24T03:05:00Z",
-    "pulse": "Nasdaq and S&P closed higher in thin holiday trade (Nasdaq +1.14% to 25,029, S&P +0.82% to 7,378) as oil plunged over 3% after Trump downplayed immediate Iran action and a US-China trade truce extension, with Nvidia rebounding +4.4% despite hot 3.4% core PCE.",
-    "bias": "risk-on — Equities rallied into the close on oil de-escalation, chip bounce, and trade truce relief outweighing sticky inflation and elevated yields near 5%.",
+    "at": "2026-12-24T14:40:00Z",
+    "pulse": "NQ and ES futures hold modest gains into the thin Christmas Eve half-day session on the extended US-China trade truce and sliding oil after Trump downplayed immediate Iran action, with AI/chip rebound supporting the Santa rally tone despite sticky PCE and high hike odds.",
+    "bias": "risk-on — Trade truce extension and softer crude boost risk appetite into the early close, outweighing residual Hormuz rhetoric, ~5% yields, and Jan Fed hike pricing in low-volume holiday trade.",
     "items": [
-      "@KobeissiLetter (~4:04 PM ET): Nasdaq 100 rises +1.1% and S&P posts highest close since Dec 3 as AI stocks rally; US stocks added +$700B market cap — Bullish NQ",
-      "@Kalshi_Finance (~8:09 PM ET): Dow closed back above 50k on 6-month US-China trade truce; NVDA +4.3%, AVGO +2.8%; core PCE 3.4% yoy; WTI -3% to ~$81 after Trump no immediate Iran plan; Trump leaning toward veto of chip export bill — Bullish NQ",
-      "@FirstSquawk / Reuters (~2:30-4:00 PM ET): WTI settled down ~3.6% to $81.29 and Brent ~$90.65 after Trump said nothing urgent on Iran strike following meeting with Israeli PM — Bullish NQ",
-      "Market data (~close): Nasdaq Composite +1.14% to 25,028.96, S&P 500 +0.82% to 7,378.44, Dow +0.65% to 50,106; VIX -9.6% to 15.68; all 11 sectors green led by tech — Bullish NQ",
-      "@WatcherGuru / WSJ (~early-late ET): Trump told WSJ 'we'll see' on signing AI chip export bill and that broad curbs could crash chip market; China trade truce extended to July 2027 — Mixed NQ"
+      "Reuters (~6:50 AM ET): US stock futures edge higher on US-China 6-month trade truce lift; Dow +0.26%, S&P +0.27%, Nasdaq +0.36% in thin Christmas Eve volumes — Bullish NQ",
+      "QuantAlgo (~7:05 PM ET prior): $NQ recovered from 27,578 low towards 28,200 while $ES breaks to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns and rising inventories — Bullish NQ",
+      "Bloomberg/Swissinfo (~7:24 AM ET): S&P 500 set for second weekly gain on AI recovery; Brent slips toward $90 as Hormuz flows stay robust and diesel falls — Bullish NQ",
+      "FXStreet (~4:00 AM ET): Dow futures advance as chipmakers rally (NVDA +4.4%, AVGO +2.8%) despite sticky PCE 3.8% and 85% odds of Jan Fed hike — Mixed NQ",
+      "InvestingLive (~5:55 AM ET): NQ futures climbing back toward key resistance after holding most of prior rebound; buyers eye 28,260+ in Christmas Eve trade — Bullish NQ"
     ],
-    "trump": "Said no immediate plan for new military action against Iran (sending oil down over 3%); 'we'll see' on signing the Congressional AI chip export controls bill (opposes broad curbs); US-China trade truce extended six months; has criticized Fed rate hikes as ridiculous.",
-    "watch": "Thu Dec 24 Christmas Eve half-day session (NYSE/Nasdaq early close 1:00 PM ET, thin holiday liquidity; markets closed Fri Dec 25); 8:30 AM ET weekly jobless claims; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields near 5.03% and residual Hormuz/oil headlines into year-end.",
+    "trump": "Downplayed immediate military action against Iran (helping oil ease over 3% prior); administration extended US-China trade truce six months; previously criticized Fed and opposed broad AI chip export curbs while chip bill awaits decision.",
+    "watch": "1:00 PM ET Christmas Eve early equity close in thin liquidity (markets closed Fri Dec 25); residual Hormuz/Iran headlines and oil reaction; 10Y yields near 5%; FOMC minutes Dec 30; any Trump AI chip export bill decision into year-end.",
     "forSite": []
   }
 }
