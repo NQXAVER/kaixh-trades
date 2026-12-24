@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:22:55Z",
+  "updatedAt": "2026-12-24T15:46:09Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,54 @@
   ],
   "items": [
     {
+      "id": "f125ed695fe3c",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "publishedAt": "2026-12-24T14:40:34Z",
+      "time": "Thu 9:40 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "fa90c7a6377a2",
+      "headline": "Turkiye begins transfer of Russian S-400 missile systems",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "publishedAt": "2026-12-24T11:43:44Z",
+      "time": "Thu 6:43 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fc6d513aec4cb",
+      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "publishedAt": "2026-12-24T11:30:18Z",
+      "time": "Thu 6:30 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "fdd7cbd250758",
+      "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "publishedAt": "2026-12-24T10:34:32Z",
+      "time": "Thu 5:34 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "f6b11200acef4",
       "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
       "source": "Al Jazeera",
@@ -273,54 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f9a671e662715",
-      "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:23:27Z",
-      "time": "Wed 6:23 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "ff7a907d83ba9",
-      "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:45:07Z",
-      "time": "Wed 3:45 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f6af1e21041d0",
-      "headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:42:49Z",
-      "time": "Wed 3:42 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f86abd22c1028",
-      "headline": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-23T20:42:49Z",
-      "time": "Wed 3:42 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
       "auto": true
     },
     {
@@ -432,18 +432,6 @@
       "auto": true
     },
     {
-      "id": "f84b4c93b3209",
-      "headline": "Treasury yields rise as holiday-shortened week begins",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "publishedAt": "2026-12-21T14:05:11Z",
-      "time": "Mon 9:05 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f4d3ba0f79852",
       "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "source": "CNBC",
@@ -492,18 +480,6 @@
       "auto": true
     },
     {
-      "id": "fe504d80ea56c",
-      "headline": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "publishedAt": "2026-12-21T15:07:24Z",
-      "time": "Mon 10:07 AM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f294abe418eac",
       "headline": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
       "source": "MarketWatch",
@@ -513,6 +489,18 @@
       "section": "tech",
       "impact": "High",
       "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f7a3ac4c85ba2",
+      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "publishedAt": "2026-12-24T15:08:00Z",
+      "time": "Thu 10:08 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "mixed",
       "auto": true
     },
     {
@@ -576,6 +564,18 @@
       "auto": true
     },
     {
+      "id": "faf7577b8e4fc",
+      "headline": "Diesel falls below $5 a gallon for the first time in months",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+      "publishedAt": "2026-12-24T08:43:50Z",
+      "time": "Thu 3:43 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f064bae1e1865",
       "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
       "source": "CNBC",
@@ -606,30 +606,6 @@
       "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
       "publishedAt": "2026-12-23T21:00:00Z",
       "time": "Wed 4:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe72a542343c3",
-      "headline": "U.S. Oil Rig Count Continues to Creep Up",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
-      "publishedAt": "2026-12-23T18:53:10Z",
-      "time": "Wed 1:53 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f81f014c8f419",
-      "headline": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-23T14:04:00Z",
-      "time": "Wed 9:04 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
