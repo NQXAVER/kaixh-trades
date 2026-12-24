@@ -1,18 +1,18 @@
 {
   "date": "2026-12-23",
   "grok": {
-    "at": "2026-12-23T21:21:00Z",
-    "pulse": "Equities absorbed hot 3.4% core PCE and rallied into the close as oil dropped 3% on Trump ruling out immediate Iran action and the US-China trade truce was extended six months.",
-    "bias": "mixed — Hot PCE and 10Y near 5% keep yield pressure alive, offset by oil de-escalation, trade truce relief, and chip bounce in thin holiday liquidity.",
+    "at": "2026-12-24T03:05:00Z",
+    "pulse": "Nasdaq and S&P closed higher in thin holiday trade (Nasdaq +1.14% to 25,029, S&P +0.82% to 7,378) as oil plunged over 3% after Trump downplayed immediate Iran action and a US-China trade truce extension, with Nvidia rebounding +4.4% despite hot 3.4% core PCE.",
+    "bias": "risk-on — Equities rallied into the close on oil de-escalation, chip bounce, and trade truce relief outweighing sticky inflation and elevated yields near 5%.",
     "items": [
-      "@stockswithaaron (~4:18 PM ET): Stocks shook off 3.4% core inflation and ripped back; oil fell 3.59% after Trump no immediate Iran action, chips bounced with NVDA +4.36%.",
-      "@PopescuCo (~4:19 PM ET): Oil prices settle 3% lower after Trump rules out immediate military action against Iran.",
-      "@Hamad331Fahad (~4:20 PM ET): Core PCE hit 3.4% 3-year high yet Dow broke 50k, SPX +0.82%, Nasdaq reclaimed higher on institutional absorption.",
-      "@BlueCrewViking (~4:20 PM ET): U.S., China extend trade truce by six months as Trump weighs AI chip export bill.",
-      "MarketTrendES (~4:17 PM ET): MNQ NY session gate paid T1 after 28,077 broke to 28,129 on data day."
+      "@KobeissiLetter (~4:04 PM ET): Nasdaq 100 rises +1.1% and S&P posts highest close since Dec 3 as AI stocks rally; US stocks added +$700B market cap — Bullish NQ",
+      "@Kalshi_Finance (~8:09 PM ET): Dow closed back above 50k on 6-month US-China trade truce; NVDA +4.3%, AVGO +2.8%; core PCE 3.4% yoy; WTI -3% to ~$81 after Trump no immediate Iran plan; Trump leaning toward veto of chip export bill — Bullish NQ",
+      "@FirstSquawk / Reuters (~2:30-4:00 PM ET): WTI settled down ~3.6% to $81.29 and Brent ~$90.65 after Trump said nothing urgent on Iran strike following meeting with Israeli PM — Bullish NQ",
+      "Market data (~close): Nasdaq Composite +1.14% to 25,028.96, S&P 500 +0.82% to 7,378.44, Dow +0.65% to 50,106; VIX -9.6% to 15.68; all 11 sectors green led by tech — Bullish NQ",
+      "@WatcherGuru / WSJ (~early-late ET): Trump told WSJ 'we'll see' on signing AI chip export bill and that broad curbs could crash chip market; China trade truce extended to July 2027 — Mixed NQ"
     ],
-    "trump": "Ruled out immediate military action against Iran (oil -3%), extended US-China trade truce six months while weighing AI chip export bill that could spark trade war; previously opposed broad curbs favoring only Blackwell limits.",
-    "watch": "Christmas Eve half-day session (1 PM ET early close) with thin liquidity; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields holding above 5%; residual Hormuz/oil headlines into holiday close.",
+    "trump": "Said no immediate plan for new military action against Iran (sending oil down over 3%); 'we'll see' on signing the Congressional AI chip export controls bill (opposes broad curbs); US-China trade truce extended six months; has criticized Fed rate hikes as ridiculous.",
+    "watch": "Thu Dec 24 Christmas Eve half-day session (NYSE/Nasdaq early close 1:00 PM ET, thin holiday liquidity; markets closed Fri Dec 25); 8:30 AM ET weekly jobless claims; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields near 5.03% and residual Hormuz/oil headlines into year-end.",
     "forSite": []
   }
 }

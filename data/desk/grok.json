@@ -1,138 +1,15 @@
 {
-  "date": "2026-12-23",
-  "at": "2026-12-24T01:34:17Z",
-  "pulse": "Post-close tape and early Asia futures stay firm (Nikkei futures +1.4%, Korea/Taiwan bid) after NQ cash tech led a pre-Christmas bounce (NDX +1.22%, Nasdaq +1.14% to 25,029, SPX +0.82%, VIX -9.6% to 15.68, WTI -3.65% to $81.26) on the 6-month U.S.–China trade truce extension, though 10Y yields at 5.03% and Trump's latest Fed jab keep rate risk alive.",
-  "bias": "risk-on — Asia equity futures and semis carry momentum from today's NVDA (+4.4%) rebound, oil drop, and 6-month U.S.–China truce extension, with quiet AH earnings and a brief Gulf alert quickly cleared.",
+  "at": "2026-12-24T03:05:00Z",
+  "pulse": "Nasdaq and S&P closed higher in thin holiday trade (Nasdaq +1.14% to 25,029, S&P +0.82% to 7,378) as oil plunged over 3% after Trump downplayed immediate Iran action and a US-China trade truce extension, with Nvidia rebounding +4.4% despite hot 3.4% core PCE.",
+  "bias": "risk-on — Equities rallied into the close on oil de-escalation, chip bounce, and trade truce relief outweighing sticky inflation and elevated yields near 5%.",
   "items": [
-    "@FirstSquawk (~7:32 PM ET): Asia opened risk-on (Nikkei futures +1.4% at 6:54 PM ET, Korea/Taiwan futures higher) tracking U.S. tech gains and the 6-month U.S.–China trade truce extension; Japan Services PPI cooled to 3.7% vs 4.0% est and 30Y JGB yield eased to 3.97% — Bullish NQ",
-    "@WatcherGuru (~6:45 PM ET): Trump called Fed rate hikes 'ridiculous' and said 'The biggest problem we have isn't China, it's the Fed,' while confirming the Russia–Ukraine Christmas ceasefire holds through Dec 26 — Mixed NQ",
-    "@FirstSquawk (~6:56 PM ET): White House official told NBC the Congressional AI chip export curb bill was not a factor in extending the China trade truce, leaving chip-curb veto/signing uncertainty unresolved — Mixed NQ",
-    "@FirstSquawk (~7:26–7:44 PM ET): Brief Gulf scare as Bahrain and Saudi Eastern Province issued threat alerts before Saudi Civil Defence gave the all-clear ('danger has passed'), keeping Middle East oil tail risk on the radar — Mixed NQ",
-    "@unusual_whales (~5:26 PM & 8:10 PM ET): Michael Burry warned ORCL 'could fail' if OpenAI collapses (citing ~half of Oracle's $638B backlog tied to OpenAI), while Sam Altman reiterated his call for a federal AI agency to cap frontier model capability — Bearish NQ"
+    "@KobeissiLetter (~4:04 PM ET): Nasdaq 100 rises +1.1% and S&P posts highest close since Dec 3 as AI stocks rally; US stocks added +$700B market cap — Bullish NQ",
+    "@Kalshi_Finance (~8:09 PM ET): Dow closed back above 50k on 6-month US-China trade truce; NVDA +4.3%, AVGO +2.8%; core PCE 3.4% yoy; WTI -3% to ~$81 after Trump no immediate Iran plan; Trump leaning toward veto of chip export bill — Bullish NQ",
+    "@FirstSquawk / Reuters (~2:30-4:00 PM ET): WTI settled down ~3.6% to $81.29 and Brent ~$90.65 after Trump said nothing urgent on Iran strike following meeting with Israeli PM — Bullish NQ",
+    "Market data (~close): Nasdaq Composite +1.14% to 25,028.96, S&P 500 +0.82% to 7,378.44, Dow +0.65% to 50,106; VIX -9.6% to 15.68; all 11 sectors green led by tech — Bullish NQ",
+    "@WatcherGuru / WSJ (~early-late ET): Trump told WSJ 'we'll see' on signing AI chip export bill and that broad curbs could crash chip market; China trade truce extended to July 2027 — Mixed NQ"
   ],
-  "trump": "Called Fed rate hikes 'ridiculous' and said 'The biggest problem we have isn't China, it's the Fed' (~6:45 PM ET); confirmed the Russia–Ukraine Christmas ceasefire is in effect through Dec 26; White House official told NBC the AI chip export bill was not part of the 6-month China trade truce extension.",
-  "watch": "Thu Dec 24 Christmas Eve half-day (NYSE/Nasdaq early close 1:00 PM ET, thin holiday liquidity; Fri Dec 25 closed); 8:30 AM ET Weekly Jobless Claims; Trump decision on the Congressional AI chip export bill and any Beijing rare-earth response; 10Y yield holding above 5.0% (5.03% close) and Gulf/Strait of Hormuz oil headlines. No major Mag7/semis/NQ-moving earnings AH tonight or during the holiday week.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-23T12:00:23Z",
-      "pulse": "NQ holds near 27,832 premarket into 8:30 AM ET Core PCE and final Q3 GDP as Hormuz tanker mine incidents keep oil bid near $91 despite a $3 Brent drop on Trump de-escalation comments, while AI chip export curbs continue to weigh on tech.",
-      "bias": "mixed — Trump Iran de-escalation hopes ease oil and risk tone, offset by ongoing Hormuz supply risks, elevated yields, and caution ahead of PCE/GDP in thin holiday liquidity",
-      "items": [
-        "@FirstSquawk (~6:16 AM ET): IRAN ARMY CLAIMS 3 MORE TANKERS HIT MINES IN HORMUZ WEDS: FARS",
-        "@FirstSquawk (~5:05 AM ET): NOVAK SAYS GLOBAL OIL MARKET FACES SHORTAGES BECAUSE OF PROBLEMS IN THE STRAIT OF HORMUZ",
-        "@FirstSquawk (~4:32 AM ET): BRENT CRUDE FUTURES EXTEND LOSSES, DOWN $3 TO $90.90 A BARREL, ON DE-ESCALATION HOPES AFTER TRUMP'S IRAN COMMENTS",
-        "@AlphaWolf_Tradr (~6:59 AM ET): NQ 27,832 at 6:40 AM, −51 vs Tue 5 PM; 8:30 AM Core PCE (Nov) + GDP (Q3)",
-        "@funding4trdrs (~7:00 AM ET): Pre-market alerts: massive 8:30 AM EST stack with Nov Core PCE (exp +0.2% MoM), final Q3 GDP (4.3%), Durable Goods ahead of early close Thu"
-      ],
-      "trump": "Says Iran needs to behave itself following strikes on Kuwait; de-escalation comments triggered Brent drop of $3 to $90.90 on hopes of reduced Hormuz risk.",
-      "watch": "8:30 AM ET Nov Core PCE (exp +0.2% m/m), final Q3 GDP (4.3%), Durable Goods and claims in thin holiday liquidity; Hormuz tanker headlines and any further Trump Iran signals; AI chip bill status; early close Thu Dec 24 at 1 PM ET, closed Fri.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-23T12:36:10Z",
-      "pulse": "NQ sits flat near 27,820 premarket (lagging ES +0.1%, YM +0.3%, SOXX -0.3%) after Tuesday's -1.08% Nasdaq drop, with a 3% crude pullback on Trump's Iran de-escalation remarks and his pushback against broad AI chip curbs offset by Beijing's rare-earth ban threat, fresh tanker-strike headlines, and caution into 8:30 AM ET Core PCE and Q3 GDP.",
-      "bias": "mixed — Oil down ~3% and Trump opposing broad China chip curbs offer relief for tech, but China's rare-earth retaliation threat, fresh Hormuz/LNG tanker strikes, and thin pre-holiday liquidity ahead of 8:30 AM ET Core PCE keep NQ capped.",
-      "items": [
-        "@DeItaone (~5:40 AM ET): Trump tells WSJ U.S. should restrict only NVDA Blackwell and future top-tier AI chips, opposing broad China chip export bill (\"The chip market is crashing!\") — Bullish NQ",
-        "@DeItaone (~5:42 AM ET): Reuters reports China weighing sweeping rare earth export curbs or total ban if Trump signs U.S. AI chip export-control legislation (trade truce expires Jan 10) — Bearish NQ",
-        "@WatcherGuru (~5:55 AM ET): NYT reports Elon Musk's SpaceX ($SPCX) to account for 35% of Nvidia's $700B projected 2027 sales — Bullish NQ",
-        "@FirstSquawk (~7:19 AM ET): UKMTO reports LNG tanker struck by unknown projectile (crew safe), following Iran army claim (~6:16 AM ET) of 3 tankers hitting Hormuz mines — Bearish NQ",
-        "@LiveSquawk (~7:00 AM ET): US MBA Mortgage Applications -6.0% w/w (prev -0.9%) with 30Y mortgage rate stuck at 7.30% ahead of 8:30 AM ET Nov Core PCE (exp +0.2% m/m) & final Q3 GDP (4.3%) — Mixed NQ"
-      ],
-      "trump": "Told WSJ he opposes broad China AI chip export curbs (\"The chip market is crashing!\"), saying U.S. should restrict only NVDA Blackwell and future top-tier chips; also signaled no immediate U.S. military action against Iran, knocking crude down ~3%.",
-      "watch": "8:30 AM ET Nov Core PCE (exp +0.2% m/m, 3.3% y/y), final Q3 GDP (4.3%), Durable Goods & Jobless Claims; White House decision on Congress's AI chip export bill and Beijing rare-earth response; Hormuz tanker/oil headlines; thin holiday liquidity into Thu Dec 24 1:00 PM ET early close (closed Fri).",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-23T14:22:00Z",
-      "pulse": "NQ and ES futures hold steady-to-firmer premarket into post-PCE trade as oil slides ~3% after Trump rules out immediate Iran action, while AI chip export bill uncertainty and China's rare-earth threat keep tech capped in thin holiday volume.",
-      "bias": "mixed — Oil dip and Trump Iran de-escalation plus selective chip curb stance support risk, offset by high yields near 5%, sticky inflation path, and AI export limbo ahead of holiday close.",
-      "items": [
-        "@UncommonMkts (~7:43 AM ET): NQ coiled dead flat at 27,814 into Core PCE, ES holds firmer at 7,392; 27,577 key support line.",
-        "@DideM__Kurt (~9:21 AM ET): NVDA smashed -4.6% yesterday, dip-buyers lining up but not a clean bounce amid unanimous chip export bill and rating cut.",
-        "WSJ/Reuters (~early AM ET): Stock futures muted/slightly higher; oil drops after Trump no immediate Iran strikes; PCE in focus.",
-        "@snnfinalnd (~9:21 AM ET): Trump hints at vetoing Congress chip-export restrictions, warning of large-scale trade war and chip stocks down substantially.",
-        "Market prints (~8:30 AM ET): Core PCE y/y 3.4% in line, final Q3 GDP 4.3% in line; 10Y yield ~5.03%."
-      ],
-      "trump": "Told WSJ no immediate plans for Iran military action and that US should only curb sales of Nvidia Blackwell and future elite chips to China, fearing broad bill would crash chip market and spark trade war.",
-      "watch": "Post-PCE reaction in thin holiday liquidity; Trump decision on chip export bill and China rare-earth response; any fresh Hormuz headlines; early close Thu at 1 PM ET.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-23T14:30:44Z",
-      "pulse": "QQQ (-0.19%) and semis (SMH -1.21%, NVDA -0.51%) fade premarket after Nov Core PCE YoY printed hot at 3.4% (vs 3.3% est) and Supercore accelerated to 0.362% MoM, offsetting oil's dip below $82 on Trump's Iran de-escalation stance and NYT's $250B SpaceX-Nvidia chip report.",
-      "bias": "risk-off — Hotter 3.4% YoY Core PCE and 0.362% Supercore reinforce sticky-inflation/yield pressure while China's rare-earth threat and fresh Hormuz mine headlines weigh on semis and NQ into thin holiday liquidity.",
-      "items": [
-        "@DeItaone (~8:54 AM ET): Nov Core PCE YoY rose to 3.4% (vs 3.3% est, highest since Nov 2023) and Headline YoY hit 3.8% (vs 3.7% est), while @FirstSquawk (~8:45 AM ET) flagged Supercore MoM jumping to 0.362% (vs 0.270% prior); QQQ flipped to -0.19% and SMH to -1.21% premarket — Bearish NQ",
-        "@zerohedge (~9:21 AM ET): Final Q3 GDP held at 4.3% ann. with AI/info-processing equipment surging 41.9% ann. (AI + inventories = 85% of growth), but Core Durable Goods biz spending plunged most since Feb 2023 (~9:19 AM ET) — Mixed NQ",
-        "@FirstSquawk (~9:18 AM ET): Iran's army claims a gas-carrying vessel hit a mine in the Strait of Hormuz (Tasnim), rekindling supply risk after WTI had slipped below $82 (-2%+) on Trump ruling out immediate Iran strikes — Bearish NQ",
-        "@DeItaone (~5:40 AM ET): Trump told WSJ he opposes Congress's broad AI chip export bill and wants curbs limited to NVDA Blackwell and future elite chips, while Reuters (~5:42 AM ET) reports China threatens sweeping rare-earth export curbs if signed — Mixed NQ",
-        "@WatcherGuru (~5:55 AM ET): NYT reports Elon Musk's SpaceX ($SPCX) is on track to account for ~35% ($250B) of Nvidia's projected $700B 2027 sales, underscoring massive AI chip demand despite NVDA -0.51% premarket — Bullish NQ"
-      ],
-      "trump": "Told WSJ he has no immediate plans for Iran military action and opposes Congress's broad AI chip export-control bill, arguing the US should restrict only Nvidia Blackwell and future top-tier chips to avoid crashing chip stocks and sparking a trade war.",
-      "watch": "9:30 AM ET cash open reaction to 3.4% Core PCE in thin holiday volume; NVDA/SMH tape on chip-export bill & China rare-earth response; Strait of Hormuz mine/tanker headlines; Thu Dec 24 1:00 PM ET early close (markets closed Fri Dec 25).",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-23T21:21:00Z",
-      "pulse": "Equities absorbed hot 3.4% core PCE and rallied into the close as oil dropped 3% on Trump ruling out immediate Iran action and the US-China trade truce was extended six months.",
-      "bias": "mixed — Hot PCE and 10Y near 5% keep yield pressure alive, offset by oil de-escalation, trade truce relief, and chip bounce in thin holiday liquidity.",
-      "items": [
-        "@stockswithaaron (~4:18 PM ET): Stocks shook off 3.4% core inflation and ripped back; oil fell 3.59% after Trump no immediate Iran action, chips bounced with NVDA +4.36%.",
-        "@PopescuCo (~4:19 PM ET): Oil prices settle 3% lower after Trump rules out immediate military action against Iran.",
-        "@Hamad331Fahad (~4:20 PM ET): Core PCE hit 3.4% 3-year high yet Dow broke 50k, SPX +0.82%, Nasdaq reclaimed higher on institutional absorption.",
-        "@BlueCrewViking (~4:20 PM ET): U.S., China extend trade truce by six months as Trump weighs AI chip export bill.",
-        "MarketTrendES (~4:17 PM ET): MNQ NY session gate paid T1 after 28,077 broke to 28,129 on data day."
-      ],
-      "trump": "Ruled out immediate military action against Iran (oil -3%), extended US-China trade truce six months while weighing AI chip export bill that could spark trade war; previously opposed broad curbs favoring only Blackwell limits.",
-      "watch": "Christmas Eve half-day session (1 PM ET early close) with thin liquidity; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields holding above 5%; residual Hormuz/oil headlines into holiday close.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-23T21:36:20Z",
-      "pulse": "NQ and cash tech ripped into the bell (Nasdaq +1.14% to 25,029, SPX +0.82% to 7,378, SOX +1.75%, VIX -9.6% to 15.68) as a 6-month U.S.–China trade truce extension and a 3.6% crude drop outweighed hot 3.4% Core PCE and 10Y yields near 5.03%.",
-      "bias": "risk-on — Late-day U.S.–China Busan truce extension to July 2027, Iran de-escalation knocking WTI to $81.29, and strong chip leadership (SOX +1.75%, NVDA +4.4%) overpowered 3.4% Core PCE and 5% 10Y yields.",
-      "items": [
-        "@FirstSquawk (~4:06 PM ET): Cash close — Nasdaq +1.14% (25,028.96), SPX +0.82% (7,378.44), Dow +0.65% (50,106.46), SOX +1.75%, VIX -9.6% to 15.68 as tech and semis led all 11 sectors green — Bullish NQ",
-        "@FirstSquawk (~3:52 PM ET): Treasury Sec. Bessent announced a 6-month extension of the U.S.–China Busan Agreement trade truce through July 10, 2027, keeping higher tariffs paused — Bullish NQ",
-        "@FirstSquawk (~2:32 PM ET): WTI settled -3.62% at $81.29/bbl and Brent -3.46% at $90.65/bbl after Trump told Israel's N12 News (~1:52 PM ET) there is 'nothing urgent' on an Iran strike — Bullish NQ",
-        "@WatcherGuru (~2:29 PM ET): China considering a complete ban on rare-earth exports to the U.S. after Congress passed an AI chip export bill; ASML also plans to lobby against the bill — Bearish NQ",
-        "@WatcherGuru (~4:02 PM ET): OpenAI CEO Sam Altman called for a federal AI regulator with common capability limits on frontier models, preferring national rules over state-by-state regulation — Mixed NQ"
-      ],
-      "trump": "Told Israel's N12 News there is 'nothing urgent' on an Iran strike (sending WTI -3.62% to $81.29); said 'we'll see' on Congress's AI chip export bill after earlier texting WSJ 'The chip market is crashing!'; urged Russia to avoid pre-Christmas escalation in Ukraine; signed the 5-year 2026 Farm Bill.",
-      "watch": "Thu Dec 24 Christmas Eve half-day (1:00 PM ET early close, thin liquidity); Trump decision on the AI chip export bill and any China rare-earth retaliation; 10Y yield holding above 5.0% post-3.4% Core PCE; Strait of Hormuz tanker/oil headlines.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-24T01:15:00Z",
-      "pulse": "Nasdaq and S&P closed higher in thin holiday trade (Nasdaq +1.14% to 25,029, S&P +0.82% to 7,378) as oil plunged over 3% after Trump downplayed immediate Iran action and a US-China trade truce extension, with Nvidia rebounding +4.4% despite hot PCE inflation.",
-      "bias": "risk-on — Equities rallied into the close on oil de-escalation, chip bounce, and trade truce relief outweighing sticky 3.4% core PCE and elevated yields near 5%.",
-      "items": [
-        "@moneycontrolcom / NDTV Profit (~8:10 PM ET): S&P 500 +0.8% and Nasdaq 100 +1.2% as Nvidia rebounds and China trade truce extended — Bullish NQ",
-        "@TickersDotWatch (~8:09 PM ET): Dow 50,106.46 (+0.65%), Nasdaq 25,028.96 (+1.14%), S&P 7,378.44 (+0.82%); chip stocks steadied and cheaper oil lifted airlines — Bullish NQ",
-        "@quantalg0 (~7:05 PM ET): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed from $85 to ~$81 on easing Iran concerns and inventory build — Mixed NQ",
-        "Xinhua / Reuters (~4:00 PM ET): Oil fell >3% after Trump said no immediate plan for further military action against Iran; WTI ~$81.29, Brent ~$90.65 — Bullish NQ",
-        "Market data (~8:30 AM ET): Nov PCE 3.8% yoy (hot), core 3.4%; Q3 GDP confirmed 4.3%; markets shrugged off for the close — Mixed NQ"
-      ],
-      "trump": "Said no immediate plan for new military action against Iran following meeting with Israeli PM (oil -3%+); 'we'll see' on signing the AI chip export controls bill passed by House; trade truce with China extended via Bessent.",
-      "watch": "Thu Dec 24 Christmas Eve half-day session (1:00 PM ET early close, thin liquidity, markets closed Fri); any Trump decision or comments on the AI chip export bill and China rare-earth response; residual Hormuz/oil headlines; 10Y yields near 5% into year-end.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-24T01:34:17Z",
-      "pulse": "Post-close tape and early Asia futures stay firm (Nikkei futures +1.4%, Korea/Taiwan bid) after NQ cash tech led a pre-Christmas bounce (NDX +1.22%, Nasdaq +1.14% to 25,029, SPX +0.82%, VIX -9.6% to 15.68, WTI -3.65% to $81.26) on the 6-month U.S.–China trade truce extension, though 10Y yields at 5.03% and Trump's latest Fed jab keep rate risk alive.",
-      "bias": "risk-on — Asia equity futures and semis carry momentum from today's NVDA (+4.4%) rebound, oil drop, and 6-month U.S.–China truce extension, with quiet AH earnings and a brief Gulf alert quickly cleared.",
-      "items": [
-        "@FirstSquawk (~7:32 PM ET): Asia opened risk-on (Nikkei futures +1.4% at 6:54 PM ET, Korea/Taiwan futures higher) tracking U.S. tech gains and the 6-month U.S.–China trade truce extension; Japan Services PPI cooled to 3.7% vs 4.0% est and 30Y JGB yield eased to 3.97% — Bullish NQ",
-        "@WatcherGuru (~6:45 PM ET): Trump called Fed rate hikes 'ridiculous' and said 'The biggest problem we have isn't China, it's the Fed,' while confirming the Russia–Ukraine Christmas ceasefire holds through Dec 26 — Mixed NQ",
-        "@FirstSquawk (~6:56 PM ET): White House official told NBC the Congressional AI chip export curb bill was not a factor in extending the China trade truce, leaving chip-curb veto/signing uncertainty unresolved — Mixed NQ",
-        "@FirstSquawk (~7:26–7:44 PM ET): Brief Gulf scare as Bahrain and Saudi Eastern Province issued threat alerts before Saudi Civil Defence gave the all-clear ('danger has passed'), keeping Middle East oil tail risk on the radar — Mixed NQ",
-        "@unusual_whales (~5:26 PM & 8:10 PM ET): Michael Burry warned ORCL 'could fail' if OpenAI collapses (citing ~half of Oracle's $638B backlog tied to OpenAI), while Sam Altman reiterated his call for a federal AI agency to cap frontier model capability — Bearish NQ"
-      ],
-      "trump": "Called Fed rate hikes 'ridiculous' and said 'The biggest problem we have isn't China, it's the Fed' (~6:45 PM ET); confirmed the Russia–Ukraine Christmas ceasefire is in effect through Dec 26; White House official told NBC the AI chip export bill was not part of the 6-month China trade truce extension.",
-      "watch": "Thu Dec 24 Christmas Eve half-day (NYSE/Nasdaq early close 1:00 PM ET, thin holiday liquidity; Fri Dec 25 closed); 8:30 AM ET Weekly Jobless Claims; Trump decision on the Congressional AI chip export bill and any Beijing rare-earth response; 10Y yield holding above 5.0% (5.03% close) and Gulf/Strait of Hormuz oil headlines. No major Mag7/semis/NQ-moving earnings AH tonight or during the holiday week.",
-      "forSite": []
-    }
-  ]
+  "trump": "Said no immediate plan for new military action against Iran (sending oil down over 3%); 'we'll see' on signing the Congressional AI chip export controls bill (opposes broad curbs); US-China trade truce extended six months; has criticized Fed rate hikes as ridiculous.",
+  "watch": "Thu Dec 24 Christmas Eve half-day session (NYSE/Nasdaq early close 1:00 PM ET, thin holiday liquidity; markets closed Fri Dec 25); 8:30 AM ET weekly jobless claims; Trump decision on AI chip export bill and any China rare-earth response; 10Y yields near 5.03% and residual Hormuz/oil headlines into year-end.",
+  "forSite": []
 }
