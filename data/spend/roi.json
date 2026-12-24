@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:30:00Z",
+  "updatedAt": "2026-12-24T19:30:00Z",
   "about": "Manual ROI ledger for the Spending tab (Payouts vs spending, Spend by month profit/net, ROI by firm). Kept separate from history.json and purchases.json, which the automatic spending watch rewrites, so these entries are never dropped. Edit this file to add payouts or monthly profit.",
   "manualPurchases": [
     {
@@ -17,14 +17,14 @@
     {
       "date": "2026-11-18",
       "firm": "Lucid Trading",
-      "amount": 1000,
-      "note": "First Lucid payout (journal Nov 18, 2026: '1k payout')."
+      "amount": 1008,
+      "note": "First Lucid payout approved Nov 18, 2026 (LTF050-32FK4VI8-PRO002, Lucid Payout Approved email)."
     },
     {
       "date": "2026-12-09",
       "firm": "Lucid Trading",
-      "amount": null,
-      "note": "Lucid Trading Pro payout secured Dec 9, 2026. Amount not recorded."
+      "amount": 2500,
+      "note": "Second Lucid payout approved Dec 9, 2026 (LTF050-32FK4VI8-PRO002, Lucid Payout Approved email; $2,300 net after fees)."
     }
   ],
   "monthlyProfit": [
