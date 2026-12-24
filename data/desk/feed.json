@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:46:09Z",
+  "updatedAt": "2026-12-24T21:23:36Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -216,6 +216,18 @@
       "auto": true
     },
     {
+      "id": "f3bf9332a541b",
+      "headline": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T12:22:55Z",
+      "time": "Thu 7:22 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "fa90c7a6377a2",
       "headline": "Turkiye begins transfer of Russian S-400 missile systems",
       "source": "Al Jazeera",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f9a20fccba897",
-      "headline": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "publishedAt": "2026-12-23T23:37:15Z",
-      "time": "Wed 6:37 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -402,30 +402,6 @@
       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
       "publishedAt": "2026-12-22T02:48:32Z",
       "time": "Mon 9:48 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4c2e244b6318",
-      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "publishedAt": "2026-12-21T21:07:17Z",
-      "time": "Mon 4:07 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f5af14d82ee9e",
-      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "publishedAt": "2026-12-21T21:00:00Z",
-      "time": "Mon 4:00 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -564,6 +540,18 @@
       "auto": true
     },
     {
+      "id": "f05f038fad329",
+      "headline": "Diesel Prices Dip Below $5 for First Time in Months",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "publishedAt": "2026-12-24T19:15:20Z",
+      "time": "Thu 2:15 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "faf7577b8e4fc",
       "headline": "Diesel falls below $5 a gallon for the first time in months",
       "source": "NPR",
@@ -595,30 +583,6 @@
       "publishedAt": "2026-12-23T23:00:00Z",
       "time": "Wed 6:00 PM",
       "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2408a105ef78",
-      "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-      "publishedAt": "2026-12-23T21:00:00Z",
-      "time": "Wed 4:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff8f12d539d61",
-      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "publishedAt": "2026-12-22T18:18:48Z",
-      "time": "Tue 1:18 PM",
-      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
