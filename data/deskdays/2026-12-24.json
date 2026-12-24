@@ -1,18 +1,51 @@
 {
   "date": "2026-12-24",
   "grok": {
-    "at": "2026-12-24T12:01:00Z",
-    "pulse": "NQ and ES futures are ticking higher on Christmas Eve as the Santa Claus rally window opens, boosted by the extended US-China trade truce and tech strength while oil eases amid lingering Hormuz risks in thin holiday trade.",
-    "bias": "mixed — Futures bid and US-China trade truce support risk-on tone into Santa rally, offset by high yields ~5%, residual Middle East oil shipping risks, and thin holiday liquidity.",
+    "date": "2026-12-24",
+    "at": "2026-12-24T12:27:42Z",
+    "pulse": "NQ futures are extending premarket gains (+0.5% session high) into the thin Christmas Eve half-day on the 6-month US-China trade truce extension, PBOC liquidity pledges, and NVDA/AI chip momentum, offset by 10Y yields near 5.02% and overnight Hormuz shipping headlines.",
+    "bias": "risk-on — NQ bid to +0.5% premarket on US-China truce extension to Jul 10, SMH +1.76% rebound, and China market-support pledges, though 5.02% 10Y yields and thin 1:00 PM ET holiday liquidity cap upside.",
     "items": [
-      "MoneyMatters (~7:00 AM ET): U.S. stock futures ticking higher Christmas Eve morning as Santa Claus rally window kicks off: ES ~7,455 (+0.20%), NQ ~28,178 (+0.25%); oil easing, 10y ~5.01%, early close 1pm ET",
-      "Tickeron (~7:00 AM ET): Futures higher for Christmas Eve: S&P +0.12% ~7451, NQ +0.15% ~28184, WTI $81.15 (-0.2%), 10y 5.02%; thin trading expected with early close",
-      "Geo_News Alert (~7:00 AM ET): US-China extend trade truce 6 months lifting Asia stocks and tech futures; Hormuz/Saudi shipping risk flares keeping oil-risk premium in focus; BOJ’s Ueda flags AI as policy factor",
-      "QuantAlgo (~7:05 PM ET prior): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns and rising inventories",
-      "hi2morrow (~7:00 AM ET): Santa Claus rally window starts today (last five trading days of Dec + first two of Jan); S&P has gained ~1% avg historically but thin holiday sessions and not a guarantee"
+      "@FirstSquawk (~6:53 AM ET): NQ futures extend premarket gains to session high +0.5% as Santa rally window opens after SMH +1.76% Wed and US-China 6-mo trade truce extension to Jul 10 — Bullish NQ",
+      "@FirstSquawk (~5:09 AM ET): PBOC's Pan & CSRC's Wu pledge liquidity and stronger China stock-stabilization fund (Huijin) after Beijing (~2:08 AM ET) urged meeting halfway on truce & US chips bill — Bullish NQ",
+      "@LiveSquawk (~3:26 AM ET): IRGC claims 3 tankers hit mines in Hormuz, but UKMTO (~5:10 AM ET) says tug—not tanker—was hit off Oman & Saudi Jazan alert cleared (~6:41 AM ET); EU natgas -5.1% — Mixed NQ",
+      "@unusual_whales (~7:17 AM ET): BofA FMS flags AI bubble (35%) & hyperscaler credit event (34%) as top tail risks with Hartnett risk-off; 10Y ~5.02% as Jan Fed hike odds sit near 85% — Bearish NQ",
+      "@WatcherGuru (~6:45 PM ET Wed): Trump blasts Fed (\"biggest problem we have isn't China, it's the Fed\"); separately SpaceX (SPCX) +1.3% pre on report of ~$250B NVDA AI chip buys in 2027 — Mixed NQ"
     ],
-    "trump": "Signed US agriculture bill alongside comments on China trade, chips and the Fed; previously downplayed immediate Iran action and opposed broad AI chip export curbs favoring only top-tier limits.",
-    "watch": "Christmas Eve early close 1:00 PM ET (thin volume, possible gaps on Monday reopen); residual Hormuz/Saudi shipping risks and oil reaction; 10Y yields near 5%; Trump AI chip bill decision; FOMC minutes Dec 30; markets closed Friday.",
-    "forSite": []
+    "trump": "Blasted the Fed Wed evening (\"The biggest problem we have isn't China, it's the Fed\"), signed the 2026 Farm Bill into law, and backed the Russia-Ukraine Christmas ceasefire through Dec 26; administration extended US-China tariff truce 6 months to Jul 10 while Congress's China AI chip export-curb bill awaits White House action.",
+    "watch": "8:30 AM ET Weekly Jobless Claims; 1:00 PM ET Christmas Eve early cash close (thin liquidity); US markets closed Fri Dec 25; Hormuz/Iran maritime headlines & oil reaction; 10Y yields around 5.00%; FOMC minutes Dec 30.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-24T12:01:00Z",
+        "pulse": "NQ and ES futures are ticking higher on Christmas Eve as the Santa Claus rally window opens, boosted by the extended US-China trade truce and tech strength while oil eases amid lingering Hormuz risks in thin holiday trade.",
+        "bias": "mixed — Futures bid and US-China trade truce support risk-on tone into Santa rally, offset by high yields ~5%, residual Middle East oil shipping risks, and thin holiday liquidity.",
+        "items": [
+          "MoneyMatters (~7:00 AM ET): U.S. stock futures ticking higher Christmas Eve morning as Santa Claus rally window kicks off: ES ~7,455 (+0.20%), NQ ~28,178 (+0.25%); oil easing, 10y ~5.01%, early close 1pm ET",
+          "Tickeron (~7:00 AM ET): Futures higher for Christmas Eve: S&P +0.12% ~7451, NQ +0.15% ~28184, WTI $81.15 (-0.2%), 10y 5.02%; thin trading expected with early close",
+          "Geo_News Alert (~7:00 AM ET): US-China extend trade truce 6 months lifting Asia stocks and tech futures; Hormuz/Saudi shipping risk flares keeping oil-risk premium in focus; BOJ’s Ueda flags AI as policy factor",
+          "QuantAlgo (~7:05 PM ET prior): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns and rising inventories",
+          "hi2morrow (~7:00 AM ET): Santa Claus rally window starts today (last five trading days of Dec + first two of Jan); S&P has gained ~1% avg historically but thin holiday sessions and not a guarantee"
+        ],
+        "trump": "Signed US agriculture bill alongside comments on China trade, chips and the Fed; previously downplayed immediate Iran action and opposed broad AI chip export curbs favoring only top-tier limits.",
+        "watch": "Christmas Eve early close 1:00 PM ET (thin volume, possible gaps on Monday reopen); residual Hormuz/Saudi shipping risks and oil reaction; 10Y yields near 5%; Trump AI chip bill decision; FOMC minutes Dec 30; markets closed Friday.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-24T12:27:42Z",
+        "pulse": "NQ futures are extending premarket gains (+0.5% session high) into the thin Christmas Eve half-day on the 6-month US-China trade truce extension, PBOC liquidity pledges, and NVDA/AI chip momentum, offset by 10Y yields near 5.02% and overnight Hormuz shipping headlines.",
+        "bias": "risk-on — NQ bid to +0.5% premarket on US-China truce extension to Jul 10, SMH +1.76% rebound, and China market-support pledges, though 5.02% 10Y yields and thin 1:00 PM ET holiday liquidity cap upside.",
+        "items": [
+          "@FirstSquawk (~6:53 AM ET): NQ futures extend premarket gains to session high +0.5% as Santa rally window opens after SMH +1.76% Wed and US-China 6-mo trade truce extension to Jul 10 — Bullish NQ",
+          "@FirstSquawk (~5:09 AM ET): PBOC's Pan & CSRC's Wu pledge liquidity and stronger China stock-stabilization fund (Huijin) after Beijing (~2:08 AM ET) urged meeting halfway on truce & US chips bill — Bullish NQ",
+          "@LiveSquawk (~3:26 AM ET): IRGC claims 3 tankers hit mines in Hormuz, but UKMTO (~5:10 AM ET) says tug—not tanker—was hit off Oman & Saudi Jazan alert cleared (~6:41 AM ET); EU natgas -5.1% — Mixed NQ",
+          "@unusual_whales (~7:17 AM ET): BofA FMS flags AI bubble (35%) & hyperscaler credit event (34%) as top tail risks with Hartnett risk-off; 10Y ~5.02% as Jan Fed hike odds sit near 85% — Bearish NQ",
+          "@WatcherGuru (~6:45 PM ET Wed): Trump blasts Fed (\"biggest problem we have isn't China, it's the Fed\"); separately SpaceX (SPCX) +1.3% pre on report of ~$250B NVDA AI chip buys in 2027 — Mixed NQ"
+        ],
+        "trump": "Blasted the Fed Wed evening (\"The biggest problem we have isn't China, it's the Fed\"), signed the 2026 Farm Bill into law, and backed the Russia-Ukraine Christmas ceasefire through Dec 26; administration extended US-China tariff truce 6 months to Jul 10 while Congress's China AI chip export-curb bill awaits White House action.",
+        "watch": "8:30 AM ET Weekly Jobless Claims; 1:00 PM ET Christmas Eve early cash close (thin liquidity); US markets closed Fri Dec 25; Hormuz/Iran maritime headlines & oil reaction; 10Y yields around 5.00%; FOMC minutes Dec 30.",
+        "forSite": []
+      }
+    ]
   }
 }
