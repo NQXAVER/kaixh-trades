@@ -1,15 +1,48 @@
 {
-  "at": "2026-12-25T12:00:34Z",
-  "pulse": "US markets closed for Christmas after a higher thin-volume Christmas Eve close (S&P +0.71% to 7,431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's downplay of immediate Iran action, with AI/megacap support for the Santa rally offset by sticky PCE inflation and high January Fed hike odds.",
-  "bias": "mixed — Santa rally bid and trade truce/oil easing support risk-on into Monday reopen, but ~5% yields, 85% priced Jan hike, and pending China AI chip export bill with retaliation risk keep it mixed.",
+  "date": "2026-12-25",
+  "at": "2026-12-25T12:31:06Z",
+  "pulse": "US equity and futures markets are closed for Christmas after a thin-volume Christmas Eve gain (S&P +0.71%, Nasdaq +0.63%), with holiday risk appetite from BTC reclaiming 0K and Trump questioning Congress's broad China chip bill offset by Beijing's 6:55 AM ET retaliation warning and a Goldman 2027 growth cut.",
+  "bias": "mixed — Holiday BTC strength and hints Trump may narrow China chip curbs support risk appetite into Sunday's reopen, but Beijing's explicit supply-chain retaliation threat on the 2026 Export Control Modernization Act and 10Y yields near 5% cap NQ upside.",
   "items": [
-    "@quantalg0 (~7:05 PM ET Dec 24): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns — Bullish NQ/ES",
-    "@FirstSquawk (~1:36 PM ET Dec 24): Global equities advanced with US stocks extending AI-led recovery; S&P rose 0.7% to near six-week high on resilient data, easing oil, and US-China trade truce — Bullish ES",
-    "@RossGivens_ (~4:18 PM ET Dec 24): More than twice as many Nasdaq stocks rose as fell, yet new lows outnumbered new highs; 10y near 5.03% — Mixed NQ",
-    "@dauwabarkat (~2:13 AM ET Dec 25): NQ recovered strongly, Fear & Greed to 54 from low 20s, put/call to 0.69; still watch strong dollar and 10y >5% — Bullish NQ",
-    "@aiStockSelect (~6:58 AM ET Dec 25): Thursday close NASDAQ +0.63%, S&P +0.71%; market gauge 57/100 — Neutral"
+    "@FirstSquawk (~6:55 AM ET): China Commerce Ministry firmly opposes US 2026 Export Control Modernization Act, warns of \"huge shocks and chaos in global supply chains\" and vows \"resolute countermeasures\" — Bearish NQ",
+    "@unusual_whales (~9:31 PM ET Dec 24): Trump told WSJ Congress's unanimous AI chip export bill \"could start a trade war\" and said only Blackwell and future elite chips should be shielded — Mixed NQ",
+    "@WatcherGuru (~2:55 AM ET): Bitcoin reclaimed 0,000 overnight in holiday trade (up from ~9.3K at midnight ET), signaling constructive crypto-equity risk appetite — Bullish NQ",
+    "@unusual_whales (~12:40 AM ET): Goldman Sachs put 12-month US recession odds at 20% and cut its 2027 US growth forecast to 2.0% — Bearish NQ",
+    "X News (~7:28 AM ET): Treasury Sec. Bessent dismissed IRGC claims of Strait of Hormuz sea mines hitting tankers as false while @FirstSquawk (~7:29 AM ET) reported IRGC aims to end crude-export dependence — Mixed NQ"
   ],
-  "trump": "Plans to sign the AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
-  "watch": "Markets closed Fri Dec 25 for Christmas; futures reopen Sun Dec 27 ~6pm ET, cash Mon Dec 28 9:30am ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31.",
-  "forSite": []
+  "trump": "Warned WSJ (per @unusual_whales ~9:31 PM ET Dec 24) that Congress's unanimous AI chip export bill \"could start a trade war\" and only Blackwell/future elite chips should be shielded; at Mar-a-Lago on Christmas Eve warned Iran it \"won't be around very long\" if it fails to behave and brushed off a NYT report on Nvidia Jetson Thor chips in Iranian drones; signed a Section 232 100% tariff on most anthracite coal imports starting Jan 11, 2027.",
+  "watch": "Markets closed Fri Dec 25 (Christmas); NQ/ES/CL futures reopen Sun Dec 27 at 6:00 PM ET, cash Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch whether Trump signs or narrows the 2026 Export Control Modernization Act, any concrete Beijing chip/supply-chain countermeasures, Hormuz/Iran CL headlines, and 10Y yields near 5.0%.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-25T12:00:34Z",
+      "pulse": "US markets closed for Christmas after a higher thin-volume Christmas Eve close (S&P +0.71% to 7,431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's downplay of immediate Iran action, with AI/megacap support for the Santa rally offset by sticky PCE inflation and high January Fed hike odds.",
+      "bias": "mixed — Santa rally bid and trade truce/oil easing support risk-on into Monday reopen, but ~5% yields, 85% priced Jan hike, and pending China AI chip export bill with retaliation risk keep it mixed.",
+      "items": [
+        "@quantalg0 (~7:05 PM ET Dec 24): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns — Bullish NQ/ES",
+        "@FirstSquawk (~1:36 PM ET Dec 24): Global equities advanced with US stocks extending AI-led recovery; S&P rose 0.7% to near six-week high on resilient data, easing oil, and US-China trade truce — Bullish ES",
+        "@RossGivens_ (~4:18 PM ET Dec 24): More than twice as many Nasdaq stocks rose as fell, yet new lows outnumbered new highs; 10y near 5.03% — Mixed NQ",
+        "@dauwabarkat (~2:13 AM ET Dec 25): NQ recovered strongly, Fear & Greed to 54 from low 20s, put/call to 0.69; still watch strong dollar and 10y >5% — Bullish NQ",
+        "@aiStockSelect (~6:58 AM ET Dec 25): Thursday close NASDAQ +0.63%, S&P +0.71%; market gauge 57/100 — Neutral"
+      ],
+      "trump": "Plans to sign the AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
+      "watch": "Markets closed Fri Dec 25 for Christmas; futures reopen Sun Dec 27 ~6pm ET, cash Mon Dec 28 9:30am ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-25T12:31:06Z",
+      "pulse": "US equity and futures markets are closed for Christmas after a thin-volume Christmas Eve gain (S&P +0.71%, Nasdaq +0.63%), with holiday risk appetite from BTC reclaiming 0K and Trump questioning Congress's broad China chip bill offset by Beijing's 6:55 AM ET retaliation warning and a Goldman 2027 growth cut.",
+      "bias": "mixed — Holiday BTC strength and hints Trump may narrow China chip curbs support risk appetite into Sunday's reopen, but Beijing's explicit supply-chain retaliation threat on the 2026 Export Control Modernization Act and 10Y yields near 5% cap NQ upside.",
+      "items": [
+        "@FirstSquawk (~6:55 AM ET): China Commerce Ministry firmly opposes US 2026 Export Control Modernization Act, warns of \"huge shocks and chaos in global supply chains\" and vows \"resolute countermeasures\" — Bearish NQ",
+        "@unusual_whales (~9:31 PM ET Dec 24): Trump told WSJ Congress's unanimous AI chip export bill \"could start a trade war\" and said only Blackwell and future elite chips should be shielded — Mixed NQ",
+        "@WatcherGuru (~2:55 AM ET): Bitcoin reclaimed 0,000 overnight in holiday trade (up from ~9.3K at midnight ET), signaling constructive crypto-equity risk appetite — Bullish NQ",
+        "@unusual_whales (~12:40 AM ET): Goldman Sachs put 12-month US recession odds at 20% and cut its 2027 US growth forecast to 2.0% — Bearish NQ",
+        "X News (~7:28 AM ET): Treasury Sec. Bessent dismissed IRGC claims of Strait of Hormuz sea mines hitting tankers as false while @FirstSquawk (~7:29 AM ET) reported IRGC aims to end crude-export dependence — Mixed NQ"
+      ],
+      "trump": "Warned WSJ (per @unusual_whales ~9:31 PM ET Dec 24) that Congress's unanimous AI chip export bill \"could start a trade war\" and only Blackwell/future elite chips should be shielded; at Mar-a-Lago on Christmas Eve warned Iran it \"won't be around very long\" if it fails to behave and brushed off a NYT report on Nvidia Jetson Thor chips in Iranian drones; signed a Section 232 100% tariff on most anthracite coal imports starting Jan 11, 2027.",
+      "watch": "Markets closed Fri Dec 25 (Christmas); NQ/ES/CL futures reopen Sun Dec 27 at 6:00 PM ET, cash Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch whether Trump signs or narrows the 2026 Export Control Modernization Act, any concrete Beijing chip/supply-chain countermeasures, Hormuz/Iran CL headlines, and 10Y yields near 5.0%.",
+      "forSite": []
+    }
+  ]
 }
