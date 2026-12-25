@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:26:35Z",
+  "updatedAt": "2026-12-25T15:49:22Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "f5b9fe390573a",
+      "headline": "Finland says it likely shot down an armed Russian cruise missile",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "publishedAt": "2026-12-25T15:10:00Z",
+      "time": "Fri 10:10 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f91e86cdd8345",
+      "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "publishedAt": "2026-12-25T13:23:27Z",
+      "time": "Fri 8:23 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "f300deebe6ee9",
       "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "fdd7cbd250758",
-      "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-      "publishedAt": "2026-12-24T10:34:32Z",
-      "time": "Thu 5:34 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f6b11200acef4",
-      "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "publishedAt": "2026-12-24T05:45:04Z",
-      "time": "Thu 12:45 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -378,18 +378,6 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
       "publishedAt": "2026-12-23T14:00:38Z",
       "time": "Wed 9:00 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f206f42701c9f",
-      "headline": "UK borrows less than expected in November as debt interest rates fall",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-      "publishedAt": "2026-12-22T11:53:39Z",
-      "time": "Tue 6:53 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -456,18 +444,6 @@
       "auto": true
     },
     {
-      "id": "f294abe418eac",
-      "headline": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-21T15:33:00Z",
-      "time": "Mon 10:33 AM",
-      "section": "tech",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f7a3ac4c85ba2",
       "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "source": "OilPrice",
@@ -516,30 +492,6 @@
       "auto": true
     },
     {
-      "id": "f122855a712fa",
-      "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
-      "publishedAt": "2026-12-21T10:45:00Z",
-      "time": "Mon 5:45 AM",
-      "section": "energy",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3829ce4bb46b",
-      "headline": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
-      "publishedAt": "2026-12-21T07:30:00Z",
-      "time": "Mon 2:30 AM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f05f038fad329",
       "headline": "Diesel Prices Dip Below $5 for First Time in Months",
       "source": "New York Times",
@@ -582,6 +534,30 @@
       "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
       "publishedAt": "2026-12-23T23:00:00Z",
       "time": "Wed 6:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f2408a105ef78",
+      "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "publishedAt": "2026-12-23T21:00:00Z",
+      "time": "Wed 4:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fe72a542343c3",
+      "headline": "U.S. Oil Rig Count Continues to Creep Up",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+      "publishedAt": "2026-12-23T18:53:10Z",
+      "time": "Wed 1:53 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
