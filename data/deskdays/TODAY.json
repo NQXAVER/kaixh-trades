@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "grok": {
-    "at": "2026-12-24T21:17:00Z",
-    "pulse": "NQ and ES closed higher in the thin Christmas Eve half-day session on the extended US-China trade truce and sliding oil after Trump downplayed immediate Iran action, with megacap AI strength supporting the Santa rally tone despite sticky PCE and high hike odds.",
-    "bias": "risk-on — Trade truce extension and softer crude boost risk appetite into the early close, outweighing residual Hormuz rhetoric, ~5% yields, and Jan Fed hike pricing in low-volume holiday trade.",
+    "at": "2026-12-25T03:05:19Z",
+    "pulse": "NQ and ES closed higher in the thin Christmas Eve half-day on the extended US-China trade truce and softer oil after Trump downplayed immediate Iran action, with AI/megacap support for the Santa rally despite sticky PCE inflation, high Jan Fed hike odds, and pending AI chip export controls bill.",
+    "bias": "mixed — Trade truce extension and falling crude support risk-on tone in low-volume holiday trade, but ~5% yields, 85% priced Jan hike, and Trump's intent to sign China AI chip curbs with Beijing retaliation threats keep it mixed.",
     "items": [
-      "Bull Theory (~3:35 PM ET): $6 trillion added to US stocks over last 8 trading days; S&P closed early at 7,430 up 0.7% on Christmas Eve — Bullish NQ/ES",
-      "Iris (~4:16 PM ET): Major indices continue higher on shortened session; S&P +0.71% to 7,431, Nasdaq100 +0.50%, SOX -0.90% on chip export concerns — Mixed NQ",
-      "Upward Finance (~4:16 PM ET): S&P 500 rose 0.71% to 7,430.93 in thin Christmas Eve volume (10.4B shares), +1.78% on the week — Bullish ES",
-      "Thomas AI Alerts (~4:17 PM ET): Trump signals intent to sign AI semiconductor export control bill targeting China, potential downside for Nasdaq — Mixed NQ",
-      "Pohuant (~4:17 PM ET): Daily pulse shows S&P +0.13, Nasdaq roughly flat, WTI slightly firmer in thin holiday trade — Neutral"
+      "@baalhadid (~10:02 PM ET): Overnight watch shows ES futures 7,494.25 (+0.7%), NQ 28,272 (+0.5%), VIX 14.8, 10y 5.03%; Asia opens into a bid — Bullish NQ/ES",
+      "@ReutersChina (~10:00 PM ET): Wall Street ended higher Thursday with main indexes posting weekly gains after shortened Christmas Eve session on megacaps and US-China trade truce extension — Bullish ES",
+      "@MarketWatch (~10:04 PM ET): Goldman Sachs notes S&P 500 would be 55% lower at 3,290 without returns from Fed decision days and the day before — Neutral",
+      "@Lemontrades (~10:03 PM ET): China reportedly vows resolute countermeasures against US chip export control bill; Trump says he'll sign it and guard elite chips — Bearish NQ",
+      "@calcul8teddegen (~8:07 PM ET prior close): Christmas Eve closed calm and higher (S&P +0.71% to 7,431, Nasdaq +0.63%); Trump confirmed he will sign chip export bill, chips faded into close — Mixed NQ"
     ],
-    "trump": "Downplayed immediate military action against Iran (helping oil ease); administration extended US-China trade truce by six months; reportedly intends to sign legislation restricting advanced AI chip exports to China.",
-    "watch": "Post-Christmas equity open on Dec 28 in thin year-end liquidity (markets closed Dec 25); any formal Trump signing of AI chip export bill and China response; FOMC minutes due Dec 31; 10Y yields near 5%; residual Iran/Hormuz oil headlines.",
+    "trump": "Plans to sign the congressional AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
+    "watch": "Markets closed Fri Dec 25 for Christmas; next session Mon Dec 28 reopen in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing rare-earth or other retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31, and advance goods trade data Mon.",
     "forSite": []
   }
 }
