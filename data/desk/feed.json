@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:35:58Z",
+  "updatedAt": "2026-12-25T06:26:35Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "f300deebe6ee9",
+      "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "publishedAt": "2026-12-25T03:58:01Z",
+      "time": "Thu 10:58 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "fe049f233014b",
       "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "fe65168ded19a",
-      "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T05:21:40Z",
-      "time": "Thu 12:21 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "mixed",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -390,18 +390,6 @@
       "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
       "publishedAt": "2026-12-22T11:53:39Z",
       "time": "Tue 6:53 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fed6e0868ba75",
-      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "publishedAt": "2026-12-22T02:48:32Z",
-      "time": "Mon 9:48 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
