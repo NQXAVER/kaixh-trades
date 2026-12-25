@@ -1,18 +1,18 @@
 {
   "date": "2026-12-25",
   "grok": {
-    "at": "2026-12-25T03:05:19Z",
-    "pulse": "NQ and ES closed higher in the thin Christmas Eve half-day on the extended US-China trade truce and softer oil after Trump downplayed immediate Iran action, with AI/megacap support for the Santa rally despite sticky PCE inflation, high Jan Fed hike odds, and pending AI chip export controls bill.",
-    "bias": "mixed — Trade truce extension and falling crude support risk-on tone in low-volume holiday trade, but ~5% yields, 85% priced Jan hike, and Trump's intent to sign China AI chip curbs with Beijing retaliation threats keep it mixed.",
+    "at": "2026-12-25T12:00:34Z",
+    "pulse": "US markets closed for Christmas after a higher thin-volume Christmas Eve close (S&P +0.71% to 7,431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's downplay of immediate Iran action, with AI/megacap support for the Santa rally offset by sticky PCE inflation and high January Fed hike odds.",
+    "bias": "mixed — Santa rally bid and trade truce/oil easing support risk-on into Monday reopen, but ~5% yields, 85% priced Jan hike, and pending China AI chip export bill with retaliation risk keep it mixed.",
     "items": [
-      "@baalhadid (~10:02 PM ET): Overnight watch shows ES futures 7,494.25 (+0.7%), NQ 28,272 (+0.5%), VIX 14.8, 10y 5.03%; Asia opens into a bid — Bullish NQ/ES",
-      "@ReutersChina (~10:00 PM ET): Wall Street ended higher Thursday with main indexes posting weekly gains after shortened Christmas Eve session on megacaps and US-China trade truce extension — Bullish ES",
-      "@MarketWatch (~10:04 PM ET): Goldman Sachs notes S&P 500 would be 55% lower at 3,290 without returns from Fed decision days and the day before — Neutral",
-      "@Lemontrades (~10:03 PM ET): China reportedly vows resolute countermeasures against US chip export control bill; Trump says he'll sign it and guard elite chips — Bearish NQ",
-      "@calcul8teddegen (~8:07 PM ET prior close): Christmas Eve closed calm and higher (S&P +0.71% to 7,431, Nasdaq +0.63%); Trump confirmed he will sign chip export bill, chips faded into close — Mixed NQ"
+      "@quantalg0 (~7:05 PM ET Dec 24): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns — Bullish NQ/ES",
+      "@FirstSquawk (~1:36 PM ET Dec 24): Global equities advanced with US stocks extending AI-led recovery; S&P rose 0.7% to near six-week high on resilient data, easing oil, and US-China trade truce — Bullish ES",
+      "@RossGivens_ (~4:18 PM ET Dec 24): More than twice as many Nasdaq stocks rose as fell, yet new lows outnumbered new highs; 10y near 5.03% — Mixed NQ",
+      "@dauwabarkat (~2:13 AM ET Dec 25): NQ recovered strongly, Fear & Greed to 54 from low 20s, put/call to 0.69; still watch strong dollar and 10y >5% — Bullish NQ",
+      "@aiStockSelect (~6:58 AM ET Dec 25): Thursday close NASDAQ +0.63%, S&P +0.71%; market gauge 57/100 — Neutral"
     ],
-    "trump": "Plans to sign the congressional AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
-    "watch": "Markets closed Fri Dec 25 for Christmas; next session Mon Dec 28 reopen in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing rare-earth or other retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31, and advance goods trade data Mon.",
+    "trump": "Plans to sign the AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
+    "watch": "Markets closed Fri Dec 25 for Christmas; futures reopen Sun Dec 27 ~6pm ET, cash Mon Dec 28 9:30am ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31.",
     "forSite": []
   }
 }
