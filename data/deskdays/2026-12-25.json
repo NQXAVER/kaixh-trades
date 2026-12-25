@@ -1,18 +1,18 @@
 {
   "date": "2026-12-25",
   "grok": {
-    "at": "2026-12-25T14:32:39Z",
-    "pulse": "US markets closed for Christmas after a positive thin-volume Christmas Eve close (S&P +0.71% to ~7431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's no-immediate-Iran stance, while Beijing warns the AI chip export crackdown will backfire and UBS calls for more early-2027 Fed hikes.",
-    "bias": "mixed — Santa rally bid, China trade truce extension, and oil easing support risk-on into Sunday's futures reopen, but sticky core PCE (~3.4%), ~5% yields, high January hike odds, pending China AI chip controls with retaliation risk, and residual Hormuz/IRGC tensions keep it mixed.",
+    "at": "2026-12-25T21:18:33Z",
+    "pulse": "Holiday-closed US markets hold Christmas Eve gains (S&P +0.71% to 7,431, Nasdaq +0.63% to 25,187) on US-China trade truce extension and softer oil after Trump ruled out near-term Iran action, while Trump's plan to sign AI chip export controls and sticky yields keep AI and risk sentiment mixed.",
+    "bias": "mixed — Santa rally and oil easing support risk-on into Sunday futures reopen, but pending China AI chip restrictions with retaliation risk, ~5% 10Y yields, high Jan hike odds, and residual Hormuz tensions keep it mixed.",
     "items": [
-      "@zerohedge (~9:00 AM ET): Beijing state media warns Trump's Nvidia/AI chip crackdown (Export Controls Modernization Act) will backfire on global semi supply chains — Bearish NQ",
-      "@unusual_whales (~8:01 AM ET): UBS expects near-term gold consolidation (~$3,500 support) as it forecasts two more Fed rate hikes in early 2027 — Bearish NQ",
-      "@calcul8teddegen (~9:30 AM ET): Chips fell inside a rising market on Trump committing to sign the China AI chip export bill; NVDA still +0.7% while AMD/INTC lagged — Mixed NQ",
-      "@learning_fellow (~9:32 AM ET): Wall Street climbed in shortened Christmas Eve session (Dow 50,539, S&P 7,431, Nasdaq 25,187); Brent $90.80 after Trump ruled out immediate Iran strikes; core PCE 3.4% keeps Jan hike odds high — Mixed",
-      "@FirstSquawk (~6:26 AM ET): IRGC says US war against Iran has reached a deadlock amid ongoing Hormuz tanker tensions — Neutral/oil"
+      "@Portfolio_Times (~4:17 PM ET): Markets closed for Christmas; prior S&P 7,430.93, oil $80.93, watch staggered reopen Sun/Mon in thin liquidity — Neutral",
+      "@ThomasAIAlerts (~4:17 PM ET): Trump announces signing law restricting China access to US AI chips; impact assessed neutral on FX — Mixed NQ",
+      "@3rdeye_rav3n (~4:17 PM ET): Brent Johnson warns liquidity crunch could halve AI valuations short-term despite long-term thesis — Bearish NQ/AI",
+      "@SimonsWealth (~4:17 PM ET): Highlights Anthropic $2.1T mcap vs Meta $1.88T on far lower revenue, questioning AI valuation stretch — Mixed AI",
+      "@pleasegeaux (earlier): Nasdaq dips on chip export vote while oil retreats on Trump Iran remarks; S&P/Nasdaq closed lower midweek — Mixed"
     ],
-    "trump": "Plans to sign the unanimous Export Controls Modernization Act restricting advanced AI chips (Blackwell-class) to China; previously ruled out immediate military action against Iran (easing oil to ~$81 WTI); issued Christmas greeting with no new market-moving remarks; highlighted on white-collar offshoring naming Kroger.",
-    "watch": "Markets closed Fri Dec 25 for Christmas; CME NQ/ES/CL Globex reopens Sun Dec 27 at 6:00 PM ET, cash equities Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing countermeasures, residual Iran/Hormuz oil headlines, 10Y yields near 5%, and FOMC minutes around Dec 31.",
+    "trump": "Will sign the AI chip export control bill restricting advanced chips to China (despite concerns); ruled out immediate military action against Iran (easing oil); no new market-moving Christmas remarks.",
+    "watch": "Markets closed Fri Dec 25; CME NQ/ES/CL reopens Sun Dec 27 ~6 PM ET, cash Mon Dec 28 9:30 AM ET. Watch Trump formal signing of chip bill and any Beijing response, Iran/Hormuz oil headlines, yields near 5%, and thin year-end flows into FOMC-related signals.",
     "forSite": []
   }
 }
