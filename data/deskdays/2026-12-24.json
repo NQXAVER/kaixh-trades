@@ -2,18 +2,18 @@
   "date": "2026-12-24",
   "grok": {
     "date": "2026-12-24",
-    "at": "2026-12-25T01:31:58Z",
-    "pulse": "NQ/ES closed green in the thin Christmas Eve half-day (S&P +0.71% to 7,430.93, Nasdaq +0.63%, QQQ +0.53% to $680.84, NVDA +0.72% to $141.83) on lower crude and AI demand headlines, offset after hours by Tokyo CPI heating to 3.1% and US-China chip/rare-earth export friction.",
-    "bias": "mixed — Holiday Santa-rally bid, SpaceX/NVDA AI demand, and easing oil (~$81 WTI) support NQ, but hot Tokyo CPI (BoJ hike risk), Trump's pending China AI chip export-curb bill, and Beijing's rare-earth retaliation threat cap upside.",
+    "at": "2026-12-25T03:29:26Z",
+    "pulse": "US cash and futures head into the Christmas Day closure off a higher half-day close (SPX +0.7% to 7,430.93) backed by the 6-month US-China trade truce and SpaceX's reported $250B NVDA chip demand, offset by Trump's impending AI chip export curb signing, Beijing rare-earth retaliation threats, and SoftBank halting SB Energy's $50B AI data center IPO.",
+    "bias": "mixed — Santa rally momentum, the US-China trade truce, and massive SpaceX/NVDA AI chip demand keep dips bid, but Trump's China chip-curb bill (with rare-earth retaliation risk), SoftBank pausing SB Energy's IPO, and 3.4% y/y Core PCE / ~7.2% mortgage rates cap upside ahead of Monday's reopen.",
     "items": [
-      "@ClosingPrints (~1:00 PM ET close): Christmas Eve half-day finished green — S&P +0.71% (7,430.93, highest since Nov 13), Nasdaq +0.63%, QQQ +0.53% ($680.84), NVDA +0.72% ($141.83) on SpaceX $250B 2027 Nvidia chip report; US jobless claims steady at 181k (vs 190k est) while Nov new home sales fell 11.1% — Bullish NQ",
-      "@WatcherGuru (~12:50 PM ET): Trump says he will 'soon' sign congressional bill restricting AI chip exports to China; Beijing weighing a complete rare-earth export ban in response (Singapore also charging Megaspeed Mon Dec 28 in Nvidia chip case) — Bearish NQ",
-      "@FirstSquawk (~6:44 PM ET): Trump says oil prices are falling and expects further declines, while Treasury Sec. Bessent (~8:02 PM ET) disputed IRGC Hormuz tanker-mine claims and insisted the strait stays open — Bullish NQ",
-      "@FirstSquawk (~7:15 PM ET): Tokyo Dec headline & core CPI jumped to 3.1% y/y (fastest since Jun 2025, electricity +11.6%; core 3.1% vs 3.2% est), reinforcing BoJ rate-hike bets and yen carry-trade risk — Bearish NQ",
-      "@FirstSquawk (~7:08 PM ET): Trump signed a 100% Section 232 tariff on anthracite coal imports and said (~6:22 PM ET) the US is achieving a 'tremendous victory' in Iran but won't declare victory until the campaign is complete — Mixed NQ"
+      "@unusual_whales (~9:31 PM ET): Trump texted WSJ that Congress's unanimous AI chip export bill could spark a trade war and argued only Blackwell and future elite chips should be shielded, even as he plans to sign it — Bearish NQ",
+      "@zerohedge (~9:06 PM ET): SoftBank's data-center arm SB Energy indefinitely halted its planned $50B Nasdaq IPO, clouding financing for its 8GW Ohio AI campus — Bearish NQ",
+      "@unusual_whales (~8:31 PM ET): NYT reports SpaceX is on track to buy ~$250B of NVDA chips next year (~36% of Nvidia's projected sales) — Bullish NQ",
+      "@FirstSquawk (~9:55 PM ET): Japan PM Takaichi says FY27 extra budget needs no new bond issuance and BOJ offered spot JGB lending, easing global sovereign yield pressure — Bullish NQ",
+      "@WatcherGuru (~12:50 PM ET): Trump says he will soon sign the China AI chip export restriction bill; Beijing is weighing a full rare-earth export ban and 'resolute countermeasures' — Bearish NQ"
     ],
-    "trump": "Signed 100% Sec. 232 tariff on anthracite coal imports (~7:08 PM ET); said oil prices are falling and expects further declines (~6:44 PM ET); said US is achieving a 'tremendous victory' in Iran but won't declare victory until the campaign is complete (~6:22 PM ET); plans to 'soon' sign the congressional China AI chip export controls bill and said authorities will determine US charges against Megaspeed (~6:48 PM ET).",
-    "watch": "US markets closed Fri Dec 25 (Christmas); no major AMC/BMO earnings until after New Year's. Next session Mon Dec 28 (9:30 AM ET) in thin year-end liquidity: watch formal Trump signing of China AI chip bill & Beijing rare-earth response, Singapore Megaspeed Nvidia-chip charges (Mon Dec 28), Iran/Hormuz oil headlines, BoJ/yen reaction to 3.1% Tokyo CPI, and FOMC minutes next week.",
+    "trump": "Texted WSJ after 2 a.m. warning Congress's AI chip export bill could trigger a trade war and saying only NVDA Blackwell and future elite chips should be shielded, while still signaling he will sign it 'soon'; during Christmas Eve NORAD calls he warned Iran to 'behave' as Treasury Sec. Bessent dismissed Iranian Hormuz mine claims as propaganda.",
+    "watch": "US markets closed Fri Dec 25 (Christmas); futures reopen Sun Dec 27 at 6:00 PM ET and cash Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch formal Trump signing of the AI chip export bill, any Beijing rare-earth retaliation, Hormuz/Iran oil headlines, and Dec 31 FOMC minutes.",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Signed 100% Sec. 232 tariff on anthracite coal imports (~7:08 PM ET); said oil prices are falling and expects further declines (~6:44 PM ET); said US is achieving a 'tremendous victory' in Iran but won't declare victory until the campaign is complete (~6:22 PM ET); plans to 'soon' sign the congressional China AI chip export controls bill and said authorities will determine US charges against Megaspeed (~6:48 PM ET).",
         "watch": "US markets closed Fri Dec 25 (Christmas); no major AMC/BMO earnings until after New Year's. Next session Mon Dec 28 (9:30 AM ET) in thin year-end liquidity: watch formal Trump signing of China AI chip bill & Beijing rare-earth response, Singapore Megaspeed Nvidia-chip charges (Mon Dec 28), Iran/Hormuz oil headlines, BoJ/yen reaction to 3.1% Tokyo CPI, and FOMC minutes next week.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-25T03:05:19Z",
+        "pulse": "NQ and ES closed higher in the thin Christmas Eve half-day on the extended US-China trade truce and softer oil after Trump downplayed immediate Iran action, with AI/megacap support for the Santa rally despite sticky PCE inflation, high Jan Fed hike odds, and pending AI chip export controls bill.",
+        "bias": "mixed — Trade truce extension and falling crude support risk-on tone in low-volume holiday trade, but ~5% yields, 85% priced Jan hike, and Trump's intent to sign China AI chip curbs with Beijing retaliation threats keep it mixed.",
+        "items": [
+          "@baalhadid (~10:02 PM ET): Overnight watch shows ES futures 7,494.25 (+0.7%), NQ 28,272 (+0.5%), VIX 14.8, 10y 5.03%; Asia opens into a bid — Bullish NQ/ES",
+          "@ReutersChina (~10:00 PM ET): Wall Street ended higher Thursday with main indexes posting weekly gains after shortened Christmas Eve session on megacaps and US-China trade truce extension — Bullish ES",
+          "@MarketWatch (~10:04 PM ET): Goldman Sachs notes S&P 500 would be 55% lower at 3,290 without returns from Fed decision days and the day before — Neutral",
+          "@Lemontrades (~10:03 PM ET): China reportedly vows resolute countermeasures against US chip export control bill; Trump says he'll sign it and guard elite chips — Bearish NQ",
+          "@calcul8teddegen (~8:07 PM ET prior close): Christmas Eve closed calm and higher (S&P +0.71% to 7,431, Nasdaq +0.63%); Trump confirmed he will sign chip export bill, chips faded into close — Mixed NQ"
+        ],
+        "trump": "Plans to sign the congressional AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
+        "watch": "Markets closed Fri Dec 25 for Christmas; next session Mon Dec 28 reopen in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing rare-earth or other retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31, and advance goods trade data Mon.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-25T03:29:26Z",
+        "pulse": "US cash and futures head into the Christmas Day closure off a higher half-day close (SPX +0.7% to 7,430.93) backed by the 6-month US-China trade truce and SpaceX's reported $250B NVDA chip demand, offset by Trump's impending AI chip export curb signing, Beijing rare-earth retaliation threats, and SoftBank halting SB Energy's $50B AI data center IPO.",
+        "bias": "mixed — Santa rally momentum, the US-China trade truce, and massive SpaceX/NVDA AI chip demand keep dips bid, but Trump's China chip-curb bill (with rare-earth retaliation risk), SoftBank pausing SB Energy's IPO, and 3.4% y/y Core PCE / ~7.2% mortgage rates cap upside ahead of Monday's reopen.",
+        "items": [
+          "@unusual_whales (~9:31 PM ET): Trump texted WSJ that Congress's unanimous AI chip export bill could spark a trade war and argued only Blackwell and future elite chips should be shielded, even as he plans to sign it — Bearish NQ",
+          "@zerohedge (~9:06 PM ET): SoftBank's data-center arm SB Energy indefinitely halted its planned $50B Nasdaq IPO, clouding financing for its 8GW Ohio AI campus — Bearish NQ",
+          "@unusual_whales (~8:31 PM ET): NYT reports SpaceX is on track to buy ~$250B of NVDA chips next year (~36% of Nvidia's projected sales) — Bullish NQ",
+          "@FirstSquawk (~9:55 PM ET): Japan PM Takaichi says FY27 extra budget needs no new bond issuance and BOJ offered spot JGB lending, easing global sovereign yield pressure — Bullish NQ",
+          "@WatcherGuru (~12:50 PM ET): Trump says he will soon sign the China AI chip export restriction bill; Beijing is weighing a full rare-earth export ban and 'resolute countermeasures' — Bearish NQ"
+        ],
+        "trump": "Texted WSJ after 2 a.m. warning Congress's AI chip export bill could trigger a trade war and saying only NVDA Blackwell and future elite chips should be shielded, while still signaling he will sign it 'soon'; during Christmas Eve NORAD calls he warned Iran to 'behave' as Treasury Sec. Bessent dismissed Iranian Hormuz mine claims as propaganda.",
+        "watch": "US markets closed Fri Dec 25 (Christmas); futures reopen Sun Dec 27 at 6:00 PM ET and cash Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch formal Trump signing of the AI chip export bill, any Beijing rare-earth retaliation, Hormuz/Iran oil headlines, and Dec 31 FOMC minutes.",
         "forSite": []
       }
     ]
