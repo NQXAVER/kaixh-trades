@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:23:36Z",
+  "updatedAt": "2026-12-25T01:35:58Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,42 @@
     }
   ],
   "items": [
+    {
+      "id": "fe049f233014b",
+      "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "time": "Thu 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1ef857cbf750",
+      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T20:56:02Z",
+      "time": "Thu 3:56 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f7cca34fe30df",
+      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T19:53:56Z",
+      "time": "Thu 2:53 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "f125ed695fe3c",
       "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -288,42 +324,6 @@
       "auto": true
     },
     {
-      "id": "f2b0bbf115881",
-      "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-      "publishedAt": "2026-12-24T04:36:40Z",
-      "time": "Wed 11:36 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fed340988ffb7",
-      "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "time": "Wed 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f9c438de56233",
-      "headline": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "time": "Wed 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -403,6 +403,18 @@
       "publishedAt": "2026-12-22T02:48:32Z",
       "time": "Mon 9:48 PM",
       "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa664ab13238c",
+      "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "publishedAt": "2026-12-24T18:05:01Z",
+      "time": "Thu 1:05 PM",
+      "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
@@ -544,7 +556,7 @@
       "headline": "Diesel Prices Dip Below $5 for First Time in Months",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-      "publishedAt": "2026-12-24T19:15:20Z",
+      "publishedAt": "2026-12-24T19:15:21Z",
       "time": "Thu 2:15 PM",
       "section": "energy",
       "impact": "Medium",
