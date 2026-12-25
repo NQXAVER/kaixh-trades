@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:49:22Z",
+  "updatedAt": "2026-12-25T21:27:32Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,42 @@
   ],
   "items": [
     {
+      "id": "faa143475b3a2",
+      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "publishedAt": "2026-12-25T20:18:38Z",
+      "time": "Fri 3:18 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "mixed",
+      "auto": true
+    },
+    {
+      "id": "f4bc743dd97ee",
+      "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "publishedAt": "2026-12-25T17:51:58Z",
+      "time": "Fri 12:51 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f170ab87c293b",
+      "headline": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "publishedAt": "2026-12-25T17:47:16Z",
+      "time": "Fri 12:47 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f5b9fe390573a",
       "headline": "Finland says it likely shot down an armed Russian cruise missile",
       "source": "Al Jazeera",
@@ -282,42 +318,6 @@
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
       "publishedAt": "2026-12-24T14:40:34Z",
       "time": "Thu 9:40 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f3bf9332a541b",
-      "headline": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T12:22:55Z",
-      "time": "Thu 7:22 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "fa90c7a6377a2",
-      "headline": "Turkiye begins transfer of Russian S-400 missile systems",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "publishedAt": "2026-12-24T11:43:44Z",
-      "time": "Thu 6:43 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fc6d513aec4cb",
-      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "publishedAt": "2026-12-24T11:30:18Z",
-      "time": "Thu 6:30 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-on",
@@ -432,18 +432,6 @@
       "auto": true
     },
     {
-      "id": "f2d2b186c61d5",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "publishedAt": "2026-12-22T21:02:42Z",
-      "time": "Tue 4:02 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f7a3ac4c85ba2",
       "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "source": "OilPrice",
@@ -492,6 +480,18 @@
       "auto": true
     },
     {
+      "id": "fd8b2ec2b8054",
+      "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "publishedAt": "2026-12-25T20:00:00Z",
+      "time": "Fri 3:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f05f038fad329",
       "headline": "Diesel Prices Dip Below $5 for First Time in Months",
       "source": "New York Times",
@@ -534,30 +534,6 @@
       "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
       "publishedAt": "2026-12-23T23:00:00Z",
       "time": "Wed 6:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2408a105ef78",
-      "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-      "publishedAt": "2026-12-23T21:00:00Z",
-      "time": "Wed 4:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fe72a542343c3",
-      "headline": "U.S. Oil Rig Count Continues to Creep Up",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
-      "publishedAt": "2026-12-23T18:53:10Z",
-      "time": "Wed 1:53 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
