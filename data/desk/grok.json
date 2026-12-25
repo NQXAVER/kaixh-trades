@@ -1,63 +1,15 @@
 {
-  "date": "2026-12-25",
-  "at": "2026-12-25T14:32:29Z",
-  "pulse": "US cash equities and CME NQ futures are closed for Christmas (Globex reopens Sun 6:00 PM ET), with holiday macro tone tilted cautious as Coinbase's $80M corporate cash hack, UBS's call for two early-2027 Fed hikes, Beijing's chip-curb pushback, and IRGC Hormuz oil/AI-infra threats offset EUCOM confirming the Russia-Ukraine Christmas ceasefire is holding.",
-  "bias": "mixed — Russia-Ukraine Christmas ceasefire holding and Nvidia's open-model/chip-rental push offer support into Sunday's reopen, but COIN's $80M hack, hawkish 2027 Fed hike calls, China's Nvidia export-curb warning, and IRGC Hormuz threats keep NQ headline risk skewed cautious.",
+  "at": "2026-12-25T14:32:39Z",
+  "pulse": "US markets closed for Christmas after a positive thin-volume Christmas Eve close (S&P +0.71% to ~7431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's no-immediate-Iran stance, while Beijing warns the AI chip export crackdown will backfire and UBS calls for more early-2027 Fed hikes.",
+  "bias": "mixed — Santa rally bid, China trade truce extension, and oil easing support risk-on into Sunday's futures reopen, but sticky core PCE (~3.4%), ~5% yields, high January hike odds, pending China AI chip controls with retaliation risk, and residual Hormuz/IRGC tensions keep it mixed.",
   "items": [
-    "@DeItaone (~9:25 AM ET): US European Command confirms Russia-Ukraine Christmas ceasefire is holding with no major long-range strikes reported by either side — Bullish NQ",
-    "@WatcherGuru (~8:06 AM ET): Coinbase confirms $80M in corporate cash was hacked via a now-patched bug, weighing on COIN and crypto-equity sentiment — Bearish NQ",
+    "@zerohedge (~9:00 AM ET): Beijing state media warns Trump's Nvidia/AI chip crackdown (Export Controls Modernization Act) will backfire on global semi supply chains — Bearish NQ",
     "@unusual_whales (~8:01 AM ET): UBS expects near-term gold consolidation (~$3,500 support) as it forecasts two more Fed rate hikes in early 2027 — Bearish NQ",
-    "@zerohedge (~8:22 AM ET): Beijing state media warns US Nvidia/AI chip export crackdown (2026 Export Controls Modernization Act) will backfire on global semi supply chains — Bearish NQ",
-    "X News (~9:00 AM ET): IRGC Brig. Gen. Mohebbi warns renewed US airstrikes could halt 25M bpd of regional oil and destroy US Middle East AI investments amid Strait of Hormuz tanker tensions — Bearish NQ"
+    "@calcul8teddegen (~9:30 AM ET): Chips fell inside a rising market on Trump committing to sign the China AI chip export bill; NVDA still +0.7% while AMD/INTC lagged — Mixed NQ",
+    "@learning_fellow (~9:32 AM ET): Wall Street climbed in shortened Christmas Eve session (Dow 50,539, S&P 7,431, Nasdaq 25,187); Brent $90.80 after Trump ruled out immediate Iran strikes; core PCE 3.4% keeps Jan hike odds high — Mixed",
+    "@FirstSquawk (~6:26 AM ET): IRGC says US war against Iran has reached a deadlock amid ongoing Hormuz tanker tensions — Neutral/oil"
   ],
-  "trump": "Issued a Christmas Day greeting via @WhiteHouse (~9:05 AM ET: \"It will be an incredible year for America!\") with no new market-moving remarks since Christmas Eve's Iran warning (\"won't be around very long\") and dismissal of NYT reporting on Nvidia Jetson chips in Iranian drones; @zerohedge (~9:00 AM ET) also highlighted his white-collar offshoring push naming Kroger.",
-  "watch": "US markets closed today for Christmas; CME NQ/ES/CL Globex reopens Sun Dec 27 at 6:00 PM ET and cash equities reopen Mon Dec 28 at 9:30 AM ET. Watch weekend Strait of Hormuz tanker/oil headlines, Russia-Ukraine ceasefire durability, Beijing follow-through on US AI chip export curbs, and COIN reaction at Monday's open; no major S&P/NQ earnings scheduled Dec 28–Jan 1.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-25T12:00:34Z",
-      "pulse": "US markets closed for Christmas after a higher thin-volume Christmas Eve close (S&P +0.71% to 7,431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's downplay of immediate Iran action, with AI/megacap support for the Santa rally offset by sticky PCE inflation and high January Fed hike odds.",
-      "bias": "mixed — Santa rally bid and trade truce/oil easing support risk-on into Monday reopen, but ~5% yields, 85% priced Jan hike, and pending China AI chip export bill with retaliation risk keep it mixed.",
-      "items": [
-        "@quantalg0 (~7:05 PM ET Dec 24): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns — Bullish NQ/ES",
-        "@FirstSquawk (~1:36 PM ET Dec 24): Global equities advanced with US stocks extending AI-led recovery; S&P rose 0.7% to near six-week high on resilient data, easing oil, and US-China trade truce — Bullish ES",
-        "@RossGivens_ (~4:18 PM ET Dec 24): More than twice as many Nasdaq stocks rose as fell, yet new lows outnumbered new highs; 10y near 5.03% — Mixed NQ",
-        "@dauwabarkat (~2:13 AM ET Dec 25): NQ recovered strongly, Fear & Greed to 54 from low 20s, put/call to 0.69; still watch strong dollar and 10y >5% — Bullish NQ",
-        "@aiStockSelect (~6:58 AM ET Dec 25): Thursday close NASDAQ +0.63%, S&P +0.71%; market gauge 57/100 — Neutral"
-      ],
-      "trump": "Plans to sign the AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
-      "watch": "Markets closed Fri Dec 25 for Christmas; futures reopen Sun Dec 27 ~6pm ET, cash Mon Dec 28 9:30am ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-25T12:31:06Z",
-      "pulse": "US equity and futures markets are closed for Christmas after a thin-volume Christmas Eve gain (S&P +0.71%, Nasdaq +0.63%), with holiday risk appetite from BTC reclaiming 0K and Trump questioning Congress's broad China chip bill offset by Beijing's 6:55 AM ET retaliation warning and a Goldman 2027 growth cut.",
-      "bias": "mixed — Holiday BTC strength and hints Trump may narrow China chip curbs support risk appetite into Sunday's reopen, but Beijing's explicit supply-chain retaliation threat on the 2026 Export Control Modernization Act and 10Y yields near 5% cap NQ upside.",
-      "items": [
-        "@FirstSquawk (~6:55 AM ET): China Commerce Ministry firmly opposes US 2026 Export Control Modernization Act, warns of \"huge shocks and chaos in global supply chains\" and vows \"resolute countermeasures\" — Bearish NQ",
-        "@unusual_whales (~9:31 PM ET Dec 24): Trump told WSJ Congress's unanimous AI chip export bill \"could start a trade war\" and said only Blackwell and future elite chips should be shielded — Mixed NQ",
-        "@WatcherGuru (~2:55 AM ET): Bitcoin reclaimed 0,000 overnight in holiday trade (up from ~9.3K at midnight ET), signaling constructive crypto-equity risk appetite — Bullish NQ",
-        "@unusual_whales (~12:40 AM ET): Goldman Sachs put 12-month US recession odds at 20% and cut its 2027 US growth forecast to 2.0% — Bearish NQ",
-        "X News (~7:28 AM ET): Treasury Sec. Bessent dismissed IRGC claims of Strait of Hormuz sea mines hitting tankers as false while @FirstSquawk (~7:29 AM ET) reported IRGC aims to end crude-export dependence — Mixed NQ"
-      ],
-      "trump": "Warned WSJ (per @unusual_whales ~9:31 PM ET Dec 24) that Congress's unanimous AI chip export bill \"could start a trade war\" and only Blackwell/future elite chips should be shielded; at Mar-a-Lago on Christmas Eve warned Iran it \"won't be around very long\" if it fails to behave and brushed off a NYT report on Nvidia Jetson Thor chips in Iranian drones; signed a Section 232 100% tariff on most anthracite coal imports starting Jan 11, 2027.",
-      "watch": "Markets closed Fri Dec 25 (Christmas); NQ/ES/CL futures reopen Sun Dec 27 at 6:00 PM ET, cash Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch whether Trump signs or narrows the 2026 Export Control Modernization Act, any concrete Beijing chip/supply-chain countermeasures, Hormuz/Iran CL headlines, and 10Y yields near 5.0%.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-25T14:32:29Z",
-      "pulse": "US cash equities and CME NQ futures are closed for Christmas (Globex reopens Sun 6:00 PM ET), with holiday macro tone tilted cautious as Coinbase's $80M corporate cash hack, UBS's call for two early-2027 Fed hikes, Beijing's chip-curb pushback, and IRGC Hormuz oil/AI-infra threats offset EUCOM confirming the Russia-Ukraine Christmas ceasefire is holding.",
-      "bias": "mixed — Russia-Ukraine Christmas ceasefire holding and Nvidia's open-model/chip-rental push offer support into Sunday's reopen, but COIN's $80M hack, hawkish 2027 Fed hike calls, China's Nvidia export-curb warning, and IRGC Hormuz threats keep NQ headline risk skewed cautious.",
-      "items": [
-        "@DeItaone (~9:25 AM ET): US European Command confirms Russia-Ukraine Christmas ceasefire is holding with no major long-range strikes reported by either side — Bullish NQ",
-        "@WatcherGuru (~8:06 AM ET): Coinbase confirms $80M in corporate cash was hacked via a now-patched bug, weighing on COIN and crypto-equity sentiment — Bearish NQ",
-        "@unusual_whales (~8:01 AM ET): UBS expects near-term gold consolidation (~$3,500 support) as it forecasts two more Fed rate hikes in early 2027 — Bearish NQ",
-        "@zerohedge (~8:22 AM ET): Beijing state media warns US Nvidia/AI chip export crackdown (2026 Export Controls Modernization Act) will backfire on global semi supply chains — Bearish NQ",
-        "X News (~9:00 AM ET): IRGC Brig. Gen. Mohebbi warns renewed US airstrikes could halt 25M bpd of regional oil and destroy US Middle East AI investments amid Strait of Hormuz tanker tensions — Bearish NQ"
-      ],
-      "trump": "Issued a Christmas Day greeting via @WhiteHouse (~9:05 AM ET: \"It will be an incredible year for America!\") with no new market-moving remarks since Christmas Eve's Iran warning (\"won't be around very long\") and dismissal of NYT reporting on Nvidia Jetson chips in Iranian drones; @zerohedge (~9:00 AM ET) also highlighted his white-collar offshoring push naming Kroger.",
-      "watch": "US markets closed today for Christmas; CME NQ/ES/CL Globex reopens Sun Dec 27 at 6:00 PM ET and cash equities reopen Mon Dec 28 at 9:30 AM ET. Watch weekend Strait of Hormuz tanker/oil headlines, Russia-Ukraine ceasefire durability, Beijing follow-through on US AI chip export curbs, and COIN reaction at Monday's open; no major S&P/NQ earnings scheduled Dec 28–Jan 1.",
-      "forSite": []
-    }
-  ]
+  "trump": "Plans to sign the unanimous Export Controls Modernization Act restricting advanced AI chips (Blackwell-class) to China; previously ruled out immediate military action against Iran (easing oil to ~$81 WTI); issued Christmas greeting with no new market-moving remarks; highlighted on white-collar offshoring naming Kroger.",
+  "watch": "Markets closed Fri Dec 25 for Christmas; CME NQ/ES/CL Globex reopens Sun Dec 27 at 6:00 PM ET, cash equities Mon Dec 28 at 9:30 AM ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing countermeasures, residual Iran/Hormuz oil headlines, 10Y yields near 5%, and FOMC minutes around Dec 31.",
+  "forSite": []
 }
