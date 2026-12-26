@@ -1,17 +1,17 @@
 {
   "date": "2026-12-26",
-  "at": "2026-12-26T12:31:55Z",
-  "pulse": "US markets are closed for the weekend after Thu's Santa-rally close (S&P +0.71% to 7,430.93, +1.8% wk; Nasdaq +0.63% to 25,187), with fresh Saturday Hormuz tanker-mine reports, a Houthi missile intercepted over Riyadh, and US-Cuba/Iraq military headlines adding risk-off pressure into Sun 6 PM ET NQ/CL reopen, partially offset by the six-month US-China trade truce extension.",
-  "bias": "risk-off — escalating Saturday Middle East headlines (Iran claims 4 tankers hit mines near Hormuz, Houthi missile intercepted over Riyadh, Baghdad US Embassy warning), a US Navy warship heading toward Cuba, and Trump's pending China AI-chip export bill (semis -4.4% wk) tilt NQ lower into Sun 6 PM ET futures despite Thu's Santa-rally close and US-China trade truce.",
+  "at": "2026-12-26T14:31:44Z",
+  "pulse": "US markets remain closed Saturday after Thu's Santa-rally close (S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187), with fresh hawkish inflation commentary from WSJ's Nick Timiraos, SoftBank pausing its SB Energy AI data-center IPO, and escalating Iraq/Cuba/Hormuz military alerts keeping risk-off pressure on NQ into Sun 6 PM ET futures despite the 6-month US-China trade truce.",
+  "bias": "risk-off — product-market inflation risk after 3.4% Core PCE (~85% Jan Fed hike odds), Beijing's retaliation warning on the pending US AI-chip export bill, SoftBank's paused SB Energy IPO, and heightened Iraq/Cuba/Hormuz military tensions weigh on NQ ahead of Sun 6 PM ET reopen despite Thu's holiday rally.",
   "items": [
-    "@DeItaone (~6:06 AM ET): Iranian state media claims 4 oil tankers caught fire after hitting mines near the Strait of Hormuz on Saturday (IRGC Navy separately cited 2 explosions west of Hormuz via @FirstSquawk ~6:27 AM ET; US disputes Iran's claims), keeping CL gap-up risk elevated — Bearish NQ",
-    "@FirstSquawk (~6:48 AM ET): Saudi-led coalition intercepted a Houthi cruise missile targeting Riyadh, while Kataib Hezbollah warned residents near the US Embassy in Baghdad to relocate (~6:33 AM ET) and Iraq deployed security forces across Baghdad (~7:08 AM ET) — Bearish NQ",
-    "@unusual_whales (~11:15 PM ET Dec 25): US Navy warship sailing toward Cuba (ABC), following 19 USAF refueling tankers tracked toward MacDill AFB (FL) and extended FAA offshore rerouting (~9:41 PM ET Dec 25) — Bearish NQ",
-    "@WatcherGuru (~5:25 PM ET Dec 25): China warns of global supply-chain 'chaos' if Trump signs the unanimously passed Export Controls Modernization Act of 2026 tightening AI-chip and chipmaking-equipment exports to China (semis -4.4% on the week) — Bearish NQ",
-    "X News (~4:43 AM ET): S&P 500 rose ~1.8% in the shortened Christmas week (Thu close S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187) on the 6-month US-China trade truce extension to July 2027 — Bullish NQ"
+    "@NickTimiraos (~9:05 AM ET): Flags that the Fed's 2027 inflation risk is coming from the product market rather than wages, underscoring hawkish rate pressure after Nov Core PCE hit a 3-yr high of 3.4% y/y (headline 3.8%; X News ~9:14 AM ET cites ~85% Jan hike odds) — Bearish NQ",
+    "@zerohedge (~9:30 AM ET): Cuba digging in near Guantanamo Bay with rocket launchers as US military buildup intensifies conflict fears, adding weekend geopolitical risk premium ahead of Sun 6 PM ET futures — Bearish NQ",
+    "@FirstSquawk (~8:38 AM–9:09 AM ET): Iraq Security Media Cell raised combat readiness to the highest level (~8:38 AM ET) as Iraqi security agencies vowed 'no leniency' (~9:08 AM ET), while Iranian FM Araghchi urged Iraqi parties to show restraint (~9:07 AM ET) amid Saturday's Hormuz tanker-mine reports — Mixed NQ",
+    "X News (~9:13 AM ET): US-China tech tensions build over the Export Controls Modernization Act of 2026 tightening AI-chip/equipment exports to China as Beijing vows retaliation, while SoftBank paused its SB Energy data-center IPO (~8:36 AM ET), pressuring financing for the $500B Ohio AI campus — Bearish NQ",
+    "X News (~7:48 AM ET): IRGC Brig. Gen. Mohebbi reiterated warnings that any renewed US strikes would target American AI data centers across the Gulf (UAE, Bahrain, Saudi Arabia, Qatar, Israel) and disrupt regional oil flows — Bearish NQ"
   ],
-  "trump": "No new overnight remarks (@WhiteHouse posted holiday and Rx drug-price messaging); key market overhang remains Trump's pending signature on the unanimously passed Export Controls Modernization Act of 2026 tightening China AI-chip and equipment exports, which Beijing warned would cause supply-chain 'chaos'.",
-  "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch CL open on Saturday's Hormuz tanker-mine claims & Riyadh missile intercept, Trump signing/Beijing retaliation on the AI-chip bill, US-Cuba/Baghdad military updates, and FOMC minutes (~Wed Dec 30 2:00 PM ET). No major Mag7/semi earnings next week.",
+  "trump": "No new Saturday morning remarks (@WhiteHouse last posted a Christmas Eve call with service members at ~9:33 PM ET Dec 25); markets remain focused on Trump's pending signature on the Export Controls Modernization Act of 2026 (China AI-chip export restrictions) and his Dec 24 memo targeting white-collar offshoring.",
+  "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap risk on Hormuz tanker-mine/Iraq headlines, US-Cuba military developments, Trump signing/Beijing response on the AI-chip bill, and FOMC minutes (Wed Dec 30 2:00 PM ET). No major Mag7/semi/bank earnings next week.",
   "forSite": [],
   "reports": [
     {
@@ -27,6 +27,21 @@
       ],
       "trump": "No new overnight remarks (@WhiteHouse posted holiday and Rx drug-price messaging); key market overhang remains Trump's pending signature on the unanimously passed Export Controls Modernization Act of 2026 tightening China AI-chip and equipment exports, which Beijing warned would cause supply-chain 'chaos'.",
       "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch CL open on Saturday's Hormuz tanker-mine claims & Riyadh missile intercept, Trump signing/Beijing retaliation on the AI-chip bill, US-Cuba/Baghdad military updates, and FOMC minutes (~Wed Dec 30 2:00 PM ET). No major Mag7/semi earnings next week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-26T14:31:44Z",
+      "pulse": "US markets remain closed Saturday after Thu's Santa-rally close (S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187), with fresh hawkish inflation commentary from WSJ's Nick Timiraos, SoftBank pausing its SB Energy AI data-center IPO, and escalating Iraq/Cuba/Hormuz military alerts keeping risk-off pressure on NQ into Sun 6 PM ET futures despite the 6-month US-China trade truce.",
+      "bias": "risk-off — product-market inflation risk after 3.4% Core PCE (~85% Jan Fed hike odds), Beijing's retaliation warning on the pending US AI-chip export bill, SoftBank's paused SB Energy IPO, and heightened Iraq/Cuba/Hormuz military tensions weigh on NQ ahead of Sun 6 PM ET reopen despite Thu's holiday rally.",
+      "items": [
+        "@NickTimiraos (~9:05 AM ET): Flags that the Fed's 2027 inflation risk is coming from the product market rather than wages, underscoring hawkish rate pressure after Nov Core PCE hit a 3-yr high of 3.4% y/y (headline 3.8%; X News ~9:14 AM ET cites ~85% Jan hike odds) — Bearish NQ",
+        "@zerohedge (~9:30 AM ET): Cuba digging in near Guantanamo Bay with rocket launchers as US military buildup intensifies conflict fears, adding weekend geopolitical risk premium ahead of Sun 6 PM ET futures — Bearish NQ",
+        "@FirstSquawk (~8:38 AM–9:09 AM ET): Iraq Security Media Cell raised combat readiness to the highest level (~8:38 AM ET) as Iraqi security agencies vowed 'no leniency' (~9:08 AM ET), while Iranian FM Araghchi urged Iraqi parties to show restraint (~9:07 AM ET) amid Saturday's Hormuz tanker-mine reports — Mixed NQ",
+        "X News (~9:13 AM ET): US-China tech tensions build over the Export Controls Modernization Act of 2026 tightening AI-chip/equipment exports to China as Beijing vows retaliation, while SoftBank paused its SB Energy data-center IPO (~8:36 AM ET), pressuring financing for the $500B Ohio AI campus — Bearish NQ",
+        "X News (~7:48 AM ET): IRGC Brig. Gen. Mohebbi reiterated warnings that any renewed US strikes would target American AI data centers across the Gulf (UAE, Bahrain, Saudi Arabia, Qatar, Israel) and disrupt regional oil flows — Bearish NQ"
+      ],
+      "trump": "No new Saturday morning remarks (@WhiteHouse last posted a Christmas Eve call with service members at ~9:33 PM ET Dec 25); markets remain focused on Trump's pending signature on the Export Controls Modernization Act of 2026 (China AI-chip export restrictions) and his Dec 24 memo targeting white-collar offshoring.",
+      "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap risk on Hormuz tanker-mine/Iraq headlines, US-Cuba military developments, Trump signing/Beijing response on the AI-chip bill, and FOMC minutes (Wed Dec 30 2:00 PM ET). No major Mag7/semi/bank earnings next week.",
       "forSite": []
     }
   ]
