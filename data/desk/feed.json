@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:53:21Z",
+  "updatedAt": "2026-12-26T13:03:05Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f19fb9a11a56a",
+      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T09:35:19Z",
+      "time": "Sat 4:35 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f371c9ac3be68",
+      "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "publishedAt": "2026-12-26T09:09:57Z",
+      "time": "Sat 4:09 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
       "id": "f8c7a92fd2d9f",
       "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "source": "BBC",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "f170ab87c293b",
-      "headline": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "publishedAt": "2026-12-25T17:47:16Z",
-      "time": "Fri 12:47 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f5b9fe390573a",
-      "headline": "Finland says it likely shot down an armed Russian cruise missile",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "publishedAt": "2026-12-25T15:10:00Z",
-      "time": "Fri 10:10 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -333,6 +333,18 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f583b4bfcfe22",
+      "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "publishedAt": "2026-12-26T06:00:01Z",
+      "time": "Sat 1:00 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -384,6 +396,18 @@
       "auto": true
     },
     {
+      "id": "fe6ffffe1efae",
+      "headline": "War and inflation define uncertain future prospects for Iranians",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "publishedAt": "2026-12-26T06:26:45Z",
+      "time": "Sat 1:26 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fa664ab13238c",
       "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
       "source": "CNBC",
@@ -416,6 +440,18 @@
       "time": "Wed 9:25 AM",
       "section": "econ",
       "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f67b47b5df4a6",
+      "headline": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-26T13:01:00Z",
+      "time": "Sat 8:01 AM",
+      "section": "tech",
+      "impact": "High",
       "lean": null,
       "auto": true
     },
@@ -486,30 +522,6 @@
       "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
       "publishedAt": "2026-12-24T19:15:21Z",
       "time": "Thu 2:15 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "faf7577b8e4fc",
-      "headline": "Diesel falls below $5 a gallon for the first time in months",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "publishedAt": "2026-12-24T08:43:50Z",
-      "time": "Thu 3:43 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f064bae1e1865",
-      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "publishedAt": "2026-12-24T06:07:43Z",
-      "time": "Thu 1:07 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
