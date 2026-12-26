@@ -1,18 +1,18 @@
 {
   "date": "2026-12-25",
   "grok": {
-    "at": "2026-12-25T12:00:34Z",
-    "pulse": "US markets closed for Christmas after a higher thin-volume Christmas Eve close (S&P +0.71% to 7,431, Nasdaq +0.63%) on the extended US-China trade truce and softer oil following Trump's downplay of immediate Iran action, with AI/megacap support for the Santa rally offset by sticky PCE inflation and high January Fed hike odds.",
-    "bias": "mixed — Santa rally bid and trade truce/oil easing support risk-on into Monday reopen, but ~5% yields, 85% priced Jan hike, and pending China AI chip export bill with retaliation risk keep it mixed.",
+    "at": "2026-12-26T01:13:50Z",
+    "pulse": "Holiday-closed US markets hold Christmas Eve gains (S&P +0.71% to ~7,431, Nasdaq +0.63% to 25,187) on the US-China trade-truce extension and softer oil after Trump downplayed immediate Iran action, while the pending AI-chip export bill, sticky inflation, and residual Hormuz tanker incidents keep risk sentiment mixed into Sunday’s reopen.",
+    "bias": "mixed — Santa-rally bid, trade truce, and oil easing support risk-on into Sunday futures, but pending China AI-chip controls with retaliation risk, ~5% yields, high January hike odds, and Iran shipping headlines keep it mixed.",
     "items": [
-      "@quantalg0 (~7:05 PM ET Dec 24): $NQ recovered from 27,578 low towards 28,200, $ES to fresh highs ~7,465; $CL reversed to ~$81 on easing Iran concerns — Bullish NQ/ES",
-      "@FirstSquawk (~1:36 PM ET Dec 24): Global equities advanced with US stocks extending AI-led recovery; S&P rose 0.7% to near six-week high on resilient data, easing oil, and US-China trade truce — Bullish ES",
-      "@RossGivens_ (~4:18 PM ET Dec 24): More than twice as many Nasdaq stocks rose as fell, yet new lows outnumbered new highs; 10y near 5.03% — Mixed NQ",
-      "@dauwabarkat (~2:13 AM ET Dec 25): NQ recovered strongly, Fear & Greed to 54 from low 20s, put/call to 0.69; still watch strong dollar and 10y >5% — Bullish NQ",
-      "@aiStockSelect (~6:58 AM ET Dec 25): Thursday close NASDAQ +0.63%, S&P +0.71%; market gauge 57/100 — Neutral"
+      "@FirstSquawk (~6:44 PM ET Dec 24): Trump says oil prices are falling and expects further declines — Bullish risk / softer oil",
+      "@FirstSquawk (~6:29 PM ET Dec 24): Trump says the US wants a victory in Iran like the one achieved in Venezuela — Mixed geopolitics",
+      "@FirstSquawk (~8:06 AM ET Dec 25): Iran says two oil tankers hit mines and caught fire near Hormuz — Bearish oil risk",
+      "@FirstSquawk (~11:25 AM ET Dec 25): IRGC says US war against Iran has reached a deadlock — Neutral / residual tension",
+      "Market recaps (Dec 24 close): Broad Santa-rally close on AI recovery + 6-month trade truce; semis lagged after Trump committed to sign chip export bill — Mixed NQ"
     ],
-    "trump": "Plans to sign the AI chip export controls bill targeting China soon (per NBC); previously downplayed immediate military action against Iran (easing oil); criticized Fed rate hikes as bigger issue than China; administration extended US-China trade truce by six months.",
-    "watch": "Markets closed Fri Dec 25 for Christmas; futures reopen Sun Dec 27 ~6pm ET, cash Mon Dec 28 9:30am ET in thin year-end liquidity. Watch formal Trump signing of AI chip export bill and any Beijing retaliation, residual Iran/Hormuz oil headlines, 10Y yields near 5%, FOMC minutes around Dec 31.",
+    "trump": "Plans to sign the unanimous AI-chip export-control bill restricting advanced chips to China (despite concerns); ruled out immediate military action against Iran (easing oil); no major new market-moving Christmas Day remarks.",
+    "watch": "Markets closed Fri Dec 25. CME NQ/ES/CL Globex reopens Sun Dec 27 ~6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch oil reaction to Hormuz/tanker headlines, formal Trump signing of the China AI chip bill and any Beijing retaliation, 10Y yields near 5%, and FOMC minutes around Dec 30.",
     "forSite": []
   }
 }
