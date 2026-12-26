@@ -2,18 +2,18 @@
   "date": "2026-12-25",
   "grok": {
     "date": "2026-12-25",
-    "at": "2026-12-25T21:32:34Z",
-    "pulse": "US cash and CME NQ futures are closed for Christmas after Thu's Santa-rally close (SPX +0.71% to 7,431.10, IXIC +0.63% to 25,187.15, WTI ~$80.81, 10Y ~5.03%), while fresh Persian Gulf/Hormuz tanker strikes, SoftBank pausing SB Energy's AI data-center IPO, and heavy Big Tech equity issuance ($GOOGL/$SPCX/$ANT) offset reported $250B SpaceX-NVDA chip demand into Sun's 6 PM ET reopen.",
-    "bias": "mixed — Thu's broad Santa-rally close (+0.63% Nasdaq, VIX near 2-month low) and reported $250B 2027 SpaceX-NVDA chip demand support NQ, but escalating Hormuz/Al Jubail tanker attacks risking an oil spike, SoftBank's SB Energy IPO pause exposing AI capex financing strain, and Trump's pending China AI chip ban keep Sunday's futures reopen cautious.",
+    "at": "2026-12-26T01:27:45Z",
+    "pulse": "US markets remain closed for Christmas after Thu's Santa-rally close (SPX +0.71% to 7,431, IXIC +0.63% to 25,187, WTI ~$80.81, 10Y ~5.03%), with China warning of 'chaos' over the pending US AI-chip export bill, IRGC threats against US-linked Gulf AI data centers amid Hormuz tanker strikes, and SoftBank's SB Energy IPO halt weighing on risk sentiment while NYT-reported ~$250B 2027 SpaceX-$NVDA chip demand provides a bullish semis offset.",
+    "bias": "mixed — Thu's Santa-rally close above SPY's 50-DMA and reported ~$250B 2027 SpaceX-$NVDA chip demand support NQ, but Beijing's retaliation warning on the Export Controls Modernization Act, Hormuz tanker fires plus IRGC threats to $MSFT/$AMZN/$GOOGL Gulf data centers, SoftBank's SB Energy IPO pause, and sticky 3.8% PCE / ~5.03% 10Y yields keep Sunday's 6 PM ET futures reopen cautious.",
     "items": [
-      "Bloomberg (~10:14 AM ET): SoftBank paused the $5B-$7B IPO of SB Energy, clouding financing for its $500B Ohio AI data center campus for OpenAI where $NVDA holds up to $105B in conditional credit backstops — Bearish NQ",
-      "@unusual_whales (~11:01 AM ET): US stock sales are outpacing buybacks by a century-rare margin per Bloomberg, nearly half from $ANT, $SPCX, and $GOOGL ($80B sale) to fund AI data centers — Bearish NQ",
-      "@WatcherGuru (~11:32 AM ET): Global banks, payment systems, and government agencies hit by a wave of AI cyberattacks this week (Fio Bank, Woori Bank, Bank of India, Sweden's BankID, France's Interior Ministry), with FT warning of an 'onslaught' — Bearish NQ",
-      "Reuters/UKMTO (~12:10 PM ET): Oil tanker struck by unidentified projectile 66 NM NE of Al Jubail, Saudi Arabia (fire extinguished, crew safe), while IRGC claims up to four tankers hit mines in the Strait of Hormuz (~3:00 PM ET) — Bearish NQ",
-      "X News (~1:58 PM ET): SpaceX reportedly set to buy $250B in $NVDA chips in 2027 after training a 3.6T-parameter looped AI model in 20 days on 220K GB300 GPUs — Bullish NQ"
+      "@WatcherGuru (~5:25 PM ET): China warns of \"chaos\" if Trump signs the unanimously passed Export Controls Modernization Act of 2026 restricting advanced US AI chips to China — Bearish NQ",
+      "X News (~5:52 PM ET): Iran's IRGC Brig. Gen. Hossein Mohebbi warns renewed US strikes would target US-linked Gulf AI data centers ($MSFT, $AMZN, $GOOGL — $30B+ projects) and energy sites as up to four tankers burn near Hormuz — Bearish NQ",
+      "@zerohedge (~5:15 PM ET): World's largest AI data center in limbo as SoftBank halts SB Energy's $5B-$7B IPO indefinitely, clouding financing for its Ohio AI campus — Bearish NQ",
+      "@unusual_whales (~6:01 PM ET): Johns Hopkins economist warns Americans face the most expensive December in 20+ years due to the Iran war and tariffs, reinforcing sticky Nov PCE (3.8% y/y, core 3.4%) and ~5.03% 10Y yields — Bearish NQ",
+      "NYT / X News (~4:44 PM ET): SpaceX reportedly on track to buy ~$250B in $NVDA chips in 2027 (~36% of Nvidia's projected $700B sales) after training a looped AI model in 20 days on 220K GB300 GPUs — Bullish NQ"
     ],
-    "trump": "No new market-moving Christmas Day remarks (posted holiday greeting via @WhiteHouse at ~9:05 AM ET); still set to sign the unanimously passed Export Controls Modernization Act of 2026 banning Blackwell-class AI chips to China, while @zerohedge (~12:30 PM ET) noted Cuba warning of 'true hell' as Trump weighs strike options.",
-    "watch": "US markets closed Fri Dec 25; CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET and cash Mon Dec 28 9:30 AM ET (Thu Dec 31 is a full session). Watch CL/Brent reaction to Christmas Day Hormuz mine and Al Jubail tanker strikes, Trump's formal signing of the China AI chip bill and any Beijing retaliation, 10Y yields near 5.03%, and thin year-end flows; no major S&P/NQ earnings Dec 28–Jan 1.",
+    "trump": "No new market-moving Christmas Day remarks beyond @WhiteHouse (~5:44 PM ET) touting lower prescription drug prices; still set to sign the Export Controls Modernization Act of 2026 (banning advanced AI chips to China), signed a 100% anthracite coal tariff (effective Jan 11, 2027) and an offshoring review memo, and reposted CNBC coverage of a White House hearing on Fed Gov. Lisa Cook's mortgage allegations (~6:30 PM ET).",
+    "watch": "US markets closed Fri Dec 25; CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET and cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch CL/Brent open after Christmas Day Hormuz tanker fires and IRGC Gulf data-center threats, Trump's formal signing of the China AI-chip bill and any Beijing countermeasures, 10Y yields near 5.03%, and FOMC minutes (~Dec 30); no major S&P/NQ earnings Dec 28–Jan 1.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "No new market-moving Christmas Day remarks (posted holiday greeting via @WhiteHouse at ~9:05 AM ET); still set to sign the unanimously passed Export Controls Modernization Act of 2026 banning Blackwell-class AI chips to China, while @zerohedge (~12:30 PM ET) noted Cuba warning of 'true hell' as Trump weighs strike options.",
         "watch": "US markets closed Fri Dec 25; CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET and cash Mon Dec 28 9:30 AM ET (Thu Dec 31 is a full session). Watch CL/Brent reaction to Christmas Day Hormuz mine and Al Jubail tanker strikes, Trump's formal signing of the China AI chip bill and any Beijing retaliation, 10Y yields near 5.03%, and thin year-end flows; no major S&P/NQ earnings Dec 28–Jan 1.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-26T01:13:50Z",
+        "pulse": "Holiday-closed US markets hold Christmas Eve gains (S&P +0.71% to ~7,431, Nasdaq +0.63% to 25,187) on the US-China trade-truce extension and softer oil after Trump downplayed immediate Iran action, while the pending AI-chip export bill, sticky inflation, and residual Hormuz tanker incidents keep risk sentiment mixed into Sunday’s reopen.",
+        "bias": "mixed — Santa-rally bid, trade truce, and oil easing support risk-on into Sunday futures, but pending China AI-chip controls with retaliation risk, ~5% yields, high January hike odds, and Iran shipping headlines keep it mixed.",
+        "items": [
+          "@FirstSquawk (~6:44 PM ET Dec 24): Trump says oil prices are falling and expects further declines — Bullish risk / softer oil",
+          "@FirstSquawk (~6:29 PM ET Dec 24): Trump says the US wants a victory in Iran like the one achieved in Venezuela — Mixed geopolitics",
+          "@FirstSquawk (~8:06 AM ET Dec 25): Iran says two oil tankers hit mines and caught fire near Hormuz — Bearish oil risk",
+          "@FirstSquawk (~11:25 AM ET Dec 25): IRGC says US war against Iran has reached a deadlock — Neutral / residual tension",
+          "Market recaps (Dec 24 close): Broad Santa-rally close on AI recovery + 6-month trade truce; semis lagged after Trump committed to sign chip export bill — Mixed NQ"
+        ],
+        "trump": "Plans to sign the unanimous AI-chip export-control bill restricting advanced chips to China (despite concerns); ruled out immediate military action against Iran (easing oil); no major new market-moving Christmas Day remarks.",
+        "watch": "Markets closed Fri Dec 25. CME NQ/ES/CL Globex reopens Sun Dec 27 ~6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch oil reaction to Hormuz/tanker headlines, formal Trump signing of the China AI chip bill and any Beijing retaliation, 10Y yields near 5%, and FOMC minutes around Dec 30.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-26T01:27:45Z",
+        "pulse": "US markets remain closed for Christmas after Thu's Santa-rally close (SPX +0.71% to 7,431, IXIC +0.63% to 25,187, WTI ~$80.81, 10Y ~5.03%), with China warning of 'chaos' over the pending US AI-chip export bill, IRGC threats against US-linked Gulf AI data centers amid Hormuz tanker strikes, and SoftBank's SB Energy IPO halt weighing on risk sentiment while NYT-reported ~$250B 2027 SpaceX-$NVDA chip demand provides a bullish semis offset.",
+        "bias": "mixed — Thu's Santa-rally close above SPY's 50-DMA and reported ~$250B 2027 SpaceX-$NVDA chip demand support NQ, but Beijing's retaliation warning on the Export Controls Modernization Act, Hormuz tanker fires plus IRGC threats to $MSFT/$AMZN/$GOOGL Gulf data centers, SoftBank's SB Energy IPO pause, and sticky 3.8% PCE / ~5.03% 10Y yields keep Sunday's 6 PM ET futures reopen cautious.",
+        "items": [
+          "@WatcherGuru (~5:25 PM ET): China warns of \"chaos\" if Trump signs the unanimously passed Export Controls Modernization Act of 2026 restricting advanced US AI chips to China — Bearish NQ",
+          "X News (~5:52 PM ET): Iran's IRGC Brig. Gen. Hossein Mohebbi warns renewed US strikes would target US-linked Gulf AI data centers ($MSFT, $AMZN, $GOOGL — $30B+ projects) and energy sites as up to four tankers burn near Hormuz — Bearish NQ",
+          "@zerohedge (~5:15 PM ET): World's largest AI data center in limbo as SoftBank halts SB Energy's $5B-$7B IPO indefinitely, clouding financing for its Ohio AI campus — Bearish NQ",
+          "@unusual_whales (~6:01 PM ET): Johns Hopkins economist warns Americans face the most expensive December in 20+ years due to the Iran war and tariffs, reinforcing sticky Nov PCE (3.8% y/y, core 3.4%) and ~5.03% 10Y yields — Bearish NQ",
+          "NYT / X News (~4:44 PM ET): SpaceX reportedly on track to buy ~$250B in $NVDA chips in 2027 (~36% of Nvidia's projected $700B sales) after training a looped AI model in 20 days on 220K GB300 GPUs — Bullish NQ"
+        ],
+        "trump": "No new market-moving Christmas Day remarks beyond @WhiteHouse (~5:44 PM ET) touting lower prescription drug prices; still set to sign the Export Controls Modernization Act of 2026 (banning advanced AI chips to China), signed a 100% anthracite coal tariff (effective Jan 11, 2027) and an offshoring review memo, and reposted CNBC coverage of a White House hearing on Fed Gov. Lisa Cook's mortgage allegations (~6:30 PM ET).",
+        "watch": "US markets closed Fri Dec 25; CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET and cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch CL/Brent open after Christmas Day Hormuz tanker fires and IRGC Gulf data-center threats, Trump's formal signing of the China AI-chip bill and any Beijing countermeasures, 10Y yields near 5.03%, and FOMC minutes (~Dec 30); no major S&P/NQ earnings Dec 28–Jan 1.",
         "forSite": []
       }
     ]
