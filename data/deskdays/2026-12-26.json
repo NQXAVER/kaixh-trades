@@ -2,18 +2,18 @@
   "date": "2026-12-26",
   "grok": {
     "date": "2026-12-26",
-    "at": "2026-12-26T14:31:44Z",
-    "pulse": "US markets remain closed Saturday after Thu's Santa-rally close (S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187), with fresh hawkish inflation commentary from WSJ's Nick Timiraos, SoftBank pausing its SB Energy AI data-center IPO, and escalating Iraq/Cuba/Hormuz military alerts keeping risk-off pressure on NQ into Sun 6 PM ET futures despite the 6-month US-China trade truce.",
-    "bias": "risk-off — product-market inflation risk after 3.4% Core PCE (~85% Jan Fed hike odds), Beijing's retaliation warning on the pending US AI-chip export bill, SoftBank's paused SB Energy IPO, and heightened Iraq/Cuba/Hormuz military tensions weigh on NQ ahead of Sun 6 PM ET reopen despite Thu's holiday rally.",
+    "at": "2026-12-26T21:34:06Z",
+    "pulse": "Cash markets stay shut for the holiday weekend (last close Thu Dec 24: S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187); NQ heads into the Sun 6 PM ET reopen with geopolitical risk building (US tankers/warship near Cuba, Israel's Beirut strike, Hormuz tanker mines) and hawkish 2027 price-hike data, partly offset by Wells Fargo's AI-chip shortage call supporting semis demand.",
+    "bias": "risk-off — escalating Cuba/Lebanon/Hormuz headlines lift CL gap risk and CFOs' 4.4% 2027 price-hike plans add to Jan Fed hike pressure after 3.4% Core PCE, outweighing the bullish AI-chip demand read into a thin year-end Globex reopen.",
     "items": [
-      "@NickTimiraos (~9:05 AM ET): Flags that the Fed's 2027 inflation risk is coming from the product market rather than wages, underscoring hawkish rate pressure after Nov Core PCE hit a 3-yr high of 3.4% y/y (headline 3.8%; X News ~9:14 AM ET cites ~85% Jan hike odds) — Bearish NQ",
-      "@zerohedge (~9:30 AM ET): Cuba digging in near Guantanamo Bay with rocket launchers as US military buildup intensifies conflict fears, adding weekend geopolitical risk premium ahead of Sun 6 PM ET futures — Bearish NQ",
-      "@FirstSquawk (~8:38 AM–9:09 AM ET): Iraq Security Media Cell raised combat readiness to the highest level (~8:38 AM ET) as Iraqi security agencies vowed 'no leniency' (~9:08 AM ET), while Iranian FM Araghchi urged Iraqi parties to show restraint (~9:07 AM ET) amid Saturday's Hormuz tanker-mine reports — Mixed NQ",
-      "X News (~9:13 AM ET): US-China tech tensions build over the Export Controls Modernization Act of 2026 tightening AI-chip/equipment exports to China as Beijing vows retaliation, while SoftBank paused its SB Energy data-center IPO (~8:36 AM ET), pressuring financing for the $500B Ohio AI campus — Bearish NQ",
-      "X News (~7:48 AM ET): IRGC Brig. Gen. Mohebbi reiterated warnings that any renewed US strikes would target American AI data centers across the Gulf (UAE, Bahrain, Saudi Arabia, Qatar, Israel) and disrupt regional oil flows — Bearish NQ"
+      "@DeItaone (~1:08–1:10 PM ET): US warship spotted ~12 km off Cuba and 12+ USAF refueling tankers flown to Florida Fri/Sat as strike fears grow — weekend gap risk — Bearish NQ",
+      "@zerohedge (~4:30 PM ET): Israel targets a top Hezbollah commander in a massive Beirut airstrike, first escalation under Eisenkot — Bearish NQ",
+      "X News (~3:51 PM ET): Iran's Army/IRGC Navy report 20+ tankers struck naval mines in the Strait of Hormuz Dec 23–25 (8 on Fri) — CL upside risk at reopen — Bearish NQ",
+      "@unusual_whales (~1:01 PM ET): US CFOs expect to raise prices 4.4% in 2027 vs 3.6% at start of year (FT); WSJ's Timiraos (X News ~4:07 PM ET) flags firms passing on costs — hawkish Fed read — Bearish NQ",
+      "X News (~4:08 PM ET): Wells Fargo sees Q4 AI-chip shortage at 55% (32M H100-equiv demand vs 21M installed), gap peaking ~86% mid-2027 — supports NVDA/semis demand — Bullish NQ"
     ],
-    "trump": "No new Saturday morning remarks (@WhiteHouse last posted a Christmas Eve call with service members at ~9:33 PM ET Dec 25); markets remain focused on Trump's pending signature on the Export Controls Modernization Act of 2026 (China AI-chip export restrictions) and his Dec 24 memo targeting white-collar offshoring.",
-    "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap risk on Hormuz tanker-mine/Iraq headlines, US-Cuba military developments, Trump signing/Beijing response on the AI-chip bill, and FOMC minutes (Wed Dec 30 2:00 PM ET). No major Mag7/semi/bank earnings next week.",
+    "trump": "No new market-moving Trump remarks Saturday afternoon (@WhiteHouse posts ~12:42 PM and ~1:09 PM ET were Trump Accounts promo / 'We're staying locked in'). Still pending: his signature on the Export Controls Modernization Act of 2026 (tighter AI-chip/equipment exports to China; Beijing warned of retaliation), plus his Dec 24 memo targeting white-collar offshoring.",
+    "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap on Hormuz mines/Iraq, US-Cuba military moves, Israel-Hezbollah escalation, Trump signing the AI-chip export bill and China's response, FOMC minutes Wed Dec 30 2:00 PM ET. No major Mag7/semi/bank earnings next week.",
     "forSite": [],
     "reports": [
       {
@@ -44,6 +44,21 @@
         ],
         "trump": "No new Saturday morning remarks (@WhiteHouse last posted a Christmas Eve call with service members at ~9:33 PM ET Dec 25); markets remain focused on Trump's pending signature on the Export Controls Modernization Act of 2026 (China AI-chip export restrictions) and his Dec 24 memo targeting white-collar offshoring.",
         "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap risk on Hormuz tanker-mine/Iraq headlines, US-Cuba military developments, Trump signing/Beijing response on the AI-chip bill, and FOMC minutes (Wed Dec 30 2:00 PM ET). No major Mag7/semi/bank earnings next week.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-26T21:34:06Z",
+        "pulse": "Cash markets stay shut for the holiday weekend (last close Thu Dec 24: S&P +0.71% to 7,430.93, Nasdaq +0.63% to 25,187); NQ heads into the Sun 6 PM ET reopen with geopolitical risk building (US tankers/warship near Cuba, Israel's Beirut strike, Hormuz tanker mines) and hawkish 2027 price-hike data, partly offset by Wells Fargo's AI-chip shortage call supporting semis demand.",
+        "bias": "risk-off — escalating Cuba/Lebanon/Hormuz headlines lift CL gap risk and CFOs' 4.4% 2027 price-hike plans add to Jan Fed hike pressure after 3.4% Core PCE, outweighing the bullish AI-chip demand read into a thin year-end Globex reopen.",
+        "items": [
+          "@DeItaone (~1:08–1:10 PM ET): US warship spotted ~12 km off Cuba and 12+ USAF refueling tankers flown to Florida Fri/Sat as strike fears grow — weekend gap risk — Bearish NQ",
+          "@zerohedge (~4:30 PM ET): Israel targets a top Hezbollah commander in a massive Beirut airstrike, first escalation under Eisenkot — Bearish NQ",
+          "X News (~3:51 PM ET): Iran's Army/IRGC Navy report 20+ tankers struck naval mines in the Strait of Hormuz Dec 23–25 (8 on Fri) — CL upside risk at reopen — Bearish NQ",
+          "@unusual_whales (~1:01 PM ET): US CFOs expect to raise prices 4.4% in 2027 vs 3.6% at start of year (FT); WSJ's Timiraos (X News ~4:07 PM ET) flags firms passing on costs — hawkish Fed read — Bearish NQ",
+          "X News (~4:08 PM ET): Wells Fargo sees Q4 AI-chip shortage at 55% (32M H100-equiv demand vs 21M installed), gap peaking ~86% mid-2027 — supports NVDA/semis demand — Bullish NQ"
+        ],
+        "trump": "No new market-moving Trump remarks Saturday afternoon (@WhiteHouse posts ~12:42 PM and ~1:09 PM ET were Trump Accounts promo / 'We're staying locked in'). Still pending: his signature on the Export Controls Modernization Act of 2026 (tighter AI-chip/equipment exports to China; Beijing warned of retaliation), plus his Dec 24 memo targeting white-collar offshoring.",
+        "watch": "CME NQ/ES/CL Globex reopens Sun Dec 27 6:00 PM ET; cash Mon Dec 28 9:30 AM ET in thin year-end volume. Watch CL gap on Hormuz mines/Iraq, US-Cuba military moves, Israel-Hezbollah escalation, Trump signing the AI-chip export bill and China's response, FOMC minutes Wed Dec 30 2:00 PM ET. No major Mag7/semi/bank earnings next week.",
         "forSite": []
       }
     ]
