@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:27:32Z",
+  "updatedAt": "2026-12-26T01:34:32Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f1463cf298f80",
+      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T01:15:47Z",
+      "time": "Fri 8:15 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "mixed",
+      "auto": true
+    },
+    {
+      "id": "f041f9d75b009",
+      "headline": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "time": "Fri 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "faa143475b3a2",
       "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
       "source": "Al Jazeera",
@@ -294,30 +318,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T20:56:02Z",
       "time": "Thu 3:56 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f7cca34fe30df",
-      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T19:53:56Z",
-      "time": "Thu 2:53 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f125ed695fe3c",
-      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "publishedAt": "2026-12-24T14:40:34Z",
-      "time": "Thu 9:40 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-on",
@@ -420,18 +420,6 @@
       "auto": true
     },
     {
-      "id": "f074f350069e4",
-      "headline": "Why TV prices are beating inflation",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:01:37Z",
-      "time": "Tue 7:01 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f7a3ac4c85ba2",
       "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "source": "OilPrice",
@@ -522,18 +510,6 @@
       "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
       "publishedAt": "2026-12-24T06:07:43Z",
       "time": "Thu 1:07 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f963bb58ce0ff",
-      "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
-      "publishedAt": "2026-12-23T23:00:00Z",
-      "time": "Wed 6:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
