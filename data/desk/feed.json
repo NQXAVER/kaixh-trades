@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:04:22Z",
+  "updatedAt": "2026-12-27T22:16:39Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "f39deb04f9307",
+      "headline": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "publishedAt": "2026-12-27T20:37:26Z",
+      "time": "Sun 3:37 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f771f8baf0fad",
+      "headline": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "publishedAt": "2026-12-27T18:07:13Z",
+      "time": "Sun 1:07 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
     {
       "id": "f2509a6663a4d",
       "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
@@ -300,42 +324,6 @@
       "auto": true
     },
     {
-      "id": "fe88c6814d794",
-      "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-26T16:55:29Z",
-      "time": "Sat 11:55 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "ff602125aaec8",
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:48:08Z",
-      "time": "Sat 11:48 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fe85b5b9f22b0",
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "publishedAt": "2026-12-23T21:02:02Z",
-      "time": "Wed 4:02 PM",
-      "section": "fed",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f583b4bfcfe22",
       "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "source": "CNBC",
@@ -348,24 +336,24 @@
       "auto": true
     },
     {
-      "id": "fe6ffffe1efae",
-      "headline": "War and inflation define uncertain future prospects for Iranians",
+      "id": "f31b0fcbcd95e",
+      "headline": "Wartime budget leaves Iranian workers facing runaway inflation",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "publishedAt": "2026-12-26T06:26:45Z",
-      "time": "Sat 1:26 AM",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "publishedAt": "2026-12-27T17:54:48Z",
+      "time": "Sun 12:54 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
     },
     {
-      "id": "fa664ab13238c",
-      "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-      "publishedAt": "2026-12-24T18:05:01Z",
-      "time": "Thu 1:05 PM",
+      "id": "fe6ffffe1efae",
+      "headline": "War and inflation define uncertain future prospects for Iranians",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "publishedAt": "2026-12-26T06:26:45Z",
+      "time": "Sat 1:26 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
@@ -396,18 +384,6 @@
       "auto": true
     },
     {
-      "id": "f2b5dd3c79617",
-      "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "publishedAt": "2026-12-23T19:50:40Z",
-      "time": "Wed 2:50 PM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "ff0c4e504ade2",
       "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
       "source": "Al Jazeera",
@@ -426,18 +402,6 @@
       "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
       "publishedAt": "2026-12-27T00:00:00Z",
       "time": "Sat 7:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd8b2ec2b8054",
-      "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-      "publishedAt": "2026-12-25T20:00:00Z",
-      "time": "Fri 3:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
