@@ -1,15 +1,48 @@
 {
-  "at": "2026-12-27T12:00:51Z",
-  "pulse": "Weekend markets closed ahead of Sun 6 PM ET NQ/ES/CL Globex reopen: Santa-rally week (S&P +1.8%, Nasdaq +1.2%) and AI concentration support risk appetite, tempered by ongoing Hormuz/Iran escalation and sticky inflation keeping Jan hike odds elevated near 85-88%.",
-  "bias": "mixed — AI-driven earnings growth (NVDA/MU ~42% of S&P 2027) and US-China truce extension favor dip buyers, but Middle East headlines (Hezbollah strike, Iran 24/7 production, Hormuz mines) and hawkish Fed expectations on hot PCE add risk-off pressure into the reopen.",
+  "date": "2026-12-27",
+  "at": "2026-12-27T12:28:50Z",
+  "pulse": "Weekend tape, NQ shut until Sun 6 PM ET Globex reopen: AI-semis tailwind (SK Hynix pulls HBM4E mass production into 2026) and calm close (VIX <15) support dip buyers, offset by fresh Gulf tanker strikes, Iran nuclear defiance and Israel-Lebanon escalation as CL gap-up risk.",
+  "bias": "mixed — AI memory/semis news and broadening breadth favor risk-on into the reopen, but Persian Gulf tanker hits and Iran vowing a faster nuclear program keep oil/geopolitical gap risk alive in a thin holiday week.",
   "items": [
-    "@FirstSquawk (~8:29 AM ET): Israeli PM Eisenkot and Defense Minister Liberman pledge decisive action after IDF kills Hezbollah military chief in Beirut airstrike — Bearish NQ/CL gap risk",
-    "@FirstSquawk (~7:36 AM ET): Iran President Pezeshkian announces plans to sustain 24/7 weapons/missile/drone production as budget presented to parliament — Bearish NQ",
-    "@Kapyro11 (~7:00 AM ET): FactSet projects NVDA and MU alone drive ~42% of S&P 500's expected 16.4% 2027 earnings growth — Bullish NQ",
-    "X News (~Dec 24): Weekly closes S&P 7,430.93 (+1.78%), Nasdaq 25,187 (+1.2%) on AI recovery and 6-mo US-China trade truce; oil eased, 10Y ~5.03% — Bullish NQ",
-    "X News (~Dec 24): Kalshi traders price ~88% chance of 25bp Fed hike in January after hot Nov PCE (headline 3.8% YoY, core 3.4% 3-yr high) — Bearish NQ"
+    "@DeItaone (~7:21 AM ET): SK Hynix begins mass production of 8-layer 32GB HBM4E ahead of its 2027 schedule as AI memory race heats up ($MU, $NVDA supply chain) — Bullish NQ",
+    "X News (~7:00 AM ET): Two tankers hit by projectiles in the Persian Gulf — Liberia-flagged Aframax in Strait of Hormuz (Dec 25) and S. Korea-flagged VLCC near Jubail (Dec 26), per UK maritime authorities — Bearish NQ (CL bid risk)",
+    "@DeItaone (~6:32 AM ET): Putin says he trusts Trump, cites 'a certain chemistry', calls for swift peace in Ukraine — Mixed NQ (mild risk-on, CL-negative)",
+    "@FirstSquawk (~5:37 AM ET): Iran atomic chief: Tehran will continue nuclear activities at a faster pace than before despite strikes; Israeli strikes in Bekaa called 'dangerous escalation' by Lebanon's president — Bearish NQ",
+    "X News (~6:50 AM ET): Week ended with S&P ~7,430, VIX below 15 and gains broadening beyond mega-cap tech — Bullish NQ"
   ],
-  "trump": "none — no fresh market-moving posts; overhang remains pending signature on AI-chip export controls bill and prior comments on Fed rate hikes being the 'biggest problem'.",
-  "watch": "CME Globex NQ/ES/CL reopen Sun Dec 27 6:00 PM ET (watch CL gap on Iran/Hormuz/Hezbollah headlines); cash equities Mon Dec 28 9:30 AM ET in thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET for hike appetite; Trump decision on chip export bill.",
-  "forSite": []
+  "trump": "No new market-moving Trump/White House posts overnight. Putin (via @DeItaone ~6:32 AM ET) said he trusts Trump, citing 'a certain chemistry', and called for swift Ukraine peace.",
+  "watch": "Sun 6:00 PM ET NQ/ES/CL Globex reopen (gap check vs Gulf tanker/Iran headlines); overnight Hormuz/Iran/Lebanon headlines; Wed Dec 30 2:00 PM ET FOMC minutes; Thu Dec 31 thin year-end tape; Fri Jan 1 US markets closed. No major Mag7/semis earnings this week.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-27T12:00:51Z",
+      "pulse": "Weekend markets closed ahead of Sun 6 PM ET NQ/ES/CL Globex reopen: Santa-rally week (S&P +1.8%, Nasdaq +1.2%) and AI concentration support risk appetite, tempered by ongoing Hormuz/Iran escalation and sticky inflation keeping Jan hike odds elevated near 85-88%.",
+      "bias": "mixed — AI-driven earnings growth (NVDA/MU ~42% of S&P 2027) and US-China truce extension favor dip buyers, but Middle East headlines (Hezbollah strike, Iran 24/7 production, Hormuz mines) and hawkish Fed expectations on hot PCE add risk-off pressure into the reopen.",
+      "items": [
+        "@FirstSquawk (~8:29 AM ET): Israeli PM Eisenkot and Defense Minister Liberman pledge decisive action after IDF kills Hezbollah military chief in Beirut airstrike — Bearish NQ/CL gap risk",
+        "@FirstSquawk (~7:36 AM ET): Iran President Pezeshkian announces plans to sustain 24/7 weapons/missile/drone production as budget presented to parliament — Bearish NQ",
+        "@Kapyro11 (~7:00 AM ET): FactSet projects NVDA and MU alone drive ~42% of S&P 500's expected 16.4% 2027 earnings growth — Bullish NQ",
+        "X News (~Dec 24): Weekly closes S&P 7,430.93 (+1.78%), Nasdaq 25,187 (+1.2%) on AI recovery and 6-mo US-China trade truce; oil eased, 10Y ~5.03% — Bullish NQ",
+        "X News (~Dec 24): Kalshi traders price ~88% chance of 25bp Fed hike in January after hot Nov PCE (headline 3.8% YoY, core 3.4% 3-yr high) — Bearish NQ"
+      ],
+      "trump": "none — no fresh market-moving posts; overhang remains pending signature on AI-chip export controls bill and prior comments on Fed rate hikes being the 'biggest problem'.",
+      "watch": "CME Globex NQ/ES/CL reopen Sun Dec 27 6:00 PM ET (watch CL gap on Iran/Hormuz/Hezbollah headlines); cash equities Mon Dec 28 9:30 AM ET in thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET for hike appetite; Trump decision on chip export bill.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T12:28:50Z",
+      "pulse": "Weekend tape, NQ shut until Sun 6 PM ET Globex reopen: AI-semis tailwind (SK Hynix pulls HBM4E mass production into 2026) and calm close (VIX <15) support dip buyers, offset by fresh Gulf tanker strikes, Iran nuclear defiance and Israel-Lebanon escalation as CL gap-up risk.",
+      "bias": "mixed — AI memory/semis news and broadening breadth favor risk-on into the reopen, but Persian Gulf tanker hits and Iran vowing a faster nuclear program keep oil/geopolitical gap risk alive in a thin holiday week.",
+      "items": [
+        "@DeItaone (~7:21 AM ET): SK Hynix begins mass production of 8-layer 32GB HBM4E ahead of its 2027 schedule as AI memory race heats up ($MU, $NVDA supply chain) — Bullish NQ",
+        "X News (~7:00 AM ET): Two tankers hit by projectiles in the Persian Gulf — Liberia-flagged Aframax in Strait of Hormuz (Dec 25) and S. Korea-flagged VLCC near Jubail (Dec 26), per UK maritime authorities — Bearish NQ (CL bid risk)",
+        "@DeItaone (~6:32 AM ET): Putin says he trusts Trump, cites 'a certain chemistry', calls for swift peace in Ukraine — Mixed NQ (mild risk-on, CL-negative)",
+        "@FirstSquawk (~5:37 AM ET): Iran atomic chief: Tehran will continue nuclear activities at a faster pace than before despite strikes; Israeli strikes in Bekaa called 'dangerous escalation' by Lebanon's president — Bearish NQ",
+        "X News (~6:50 AM ET): Week ended with S&P ~7,430, VIX below 15 and gains broadening beyond mega-cap tech — Bullish NQ"
+      ],
+      "trump": "No new market-moving Trump/White House posts overnight. Putin (via @DeItaone ~6:32 AM ET) said he trusts Trump, citing 'a certain chemistry', and called for swift Ukraine peace.",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL Globex reopen (gap check vs Gulf tanker/Iran headlines); overnight Hormuz/Iran/Lebanon headlines; Wed Dec 30 2:00 PM ET FOMC minutes; Thu Dec 31 thin year-end tape; Fri Jan 1 US markets closed. No major Mag7/semis earnings this week.",
+      "forSite": []
+    }
+  ]
 }
