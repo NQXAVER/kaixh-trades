@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "grok": {
+    "at": "2026-12-27T12:00:51Z",
+    "pulse": "Weekend markets closed ahead of Sun 6 PM ET NQ/ES/CL Globex reopen: Santa-rally week (S&P +1.8%, Nasdaq +1.2%) and AI concentration support risk appetite, tempered by ongoing Hormuz/Iran escalation and sticky inflation keeping Jan hike odds elevated near 85-88%.",
+    "bias": "mixed — AI-driven earnings growth (NVDA/MU ~42% of S&P 2027) and US-China truce extension favor dip buyers, but Middle East headlines (Hezbollah strike, Iran 24/7 production, Hormuz mines) and hawkish Fed expectations on hot PCE add risk-off pressure into the reopen.",
+    "items": [
+      "@FirstSquawk (~8:29 AM ET): Israeli PM Eisenkot and Defense Minister Liberman pledge decisive action after IDF kills Hezbollah military chief in Beirut airstrike — Bearish NQ/CL gap risk",
+      "@FirstSquawk (~7:36 AM ET): Iran President Pezeshkian announces plans to sustain 24/7 weapons/missile/drone production as budget presented to parliament — Bearish NQ",
+      "@Kapyro11 (~7:00 AM ET): FactSet projects NVDA and MU alone drive ~42% of S&P 500's expected 16.4% 2027 earnings growth — Bullish NQ",
+      "X News (~Dec 24): Weekly closes S&P 7,430.93 (+1.78%), Nasdaq 25,187 (+1.2%) on AI recovery and 6-mo US-China trade truce; oil eased, 10Y ~5.03% — Bullish NQ",
+      "X News (~Dec 24): Kalshi traders price ~88% chance of 25bp Fed hike in January after hot Nov PCE (headline 3.8% YoY, core 3.4% 3-yr high) — Bearish NQ"
+    ],
+    "trump": "none — no fresh market-moving posts; overhang remains pending signature on AI-chip export controls bill and prior comments on Fed rate hikes being the 'biggest problem'.",
+    "watch": "CME Globex NQ/ES/CL reopen Sun Dec 27 6:00 PM ET (watch CL gap on Iran/Hormuz/Hezbollah headlines); cash equities Mon Dec 28 9:30 AM ET in thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET for hike appetite; Trump decision on chip export bill.",
+    "forSite": []
+  }
+}
