@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:49:27Z",
+  "updatedAt": "2026-12-27T10:17:32Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,30 @@
     }
   ],
   "items": [
+    {
+      "id": "f5b1d390218c4",
+      "headline": "Hezbollah's top military commander killed in Israeli air strike",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T06:48:17Z",
+      "time": "Sun 1:48 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "faf9bbf36ccbe",
+      "headline": "Israel releases footage of deadly airstrike in southern Syria",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "publishedAt": "2026-12-27T04:11:01Z",
+      "time": "Sat 11:11 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "f6dc2468cd5dd",
       "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "f8c7a92fd2d9f",
-      "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T04:59:12Z",
-      "time": "Fri 11:59 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f27705d45dd11",
-      "headline": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-      "publishedAt": "2026-12-26T03:26:31Z",
-      "time": "Fri 10:26 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -342,18 +342,6 @@
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "publishedAt": "2026-12-26T06:00:01Z",
       "time": "Sat 1:00 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f4a58df1ff95c",
-      "headline": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-      "publishedAt": "2026-12-24T05:21:14Z",
-      "time": "Thu 12:21 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
