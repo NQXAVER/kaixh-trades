@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:25:19Z",
+  "updatedAt": "2026-12-27T00:49:27Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f6dc2468cd5dd",
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T00:38:41Z",
+      "time": "Sat 7:38 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f659ecc2e61fe",
       "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
       "source": "Al Jazeera",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f36ed5b317253",
-      "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-      "publishedAt": "2026-12-26T01:27:27Z",
-      "time": "Fri 8:27 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "mixed",
-      "auto": true
-    },
-    {
       "id": "fe85b5b9f22b0",
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
@@ -354,30 +354,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
       "publishedAt": "2026-12-24T05:21:14Z",
       "time": "Thu 12:21 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f5320a1deecb7",
-      "headline": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "publishedAt": "2026-12-23T21:10:57Z",
-      "time": "Wed 4:10 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f2ed6711f4427",
-      "headline": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T19:55:03Z",
-      "time": "Wed 2:55 PM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
@@ -441,6 +417,30 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "ff0c4e504ade2",
+      "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "publishedAt": "2026-12-27T00:00:02Z",
+      "time": "Sat 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f484664286d1c",
+      "headline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "time": "Sat 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
