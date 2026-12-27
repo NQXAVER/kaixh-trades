@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:17:32Z",
+  "updatedAt": "2026-12-27T18:04:22Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,42 @@
   ],
   "items": [
     {
+      "id": "f2509a6663a4d",
+      "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-27T15:06:02Z",
+      "time": "Sun 10:06 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f5c2de424b59a",
+      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "publishedAt": "2026-12-27T13:42:06Z",
+      "time": "Sun 8:42 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fcba6bf3e3101",
+      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T12:01:12Z",
+      "time": "Sun 7:01 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f5b1d390218c4",
       "headline": "Hezbollah's top military commander killed in Israeli air strike",
       "source": "BBC",
@@ -285,42 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f0e3b98227588",
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T13:05:14Z",
-      "time": "Sat 8:05 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f19fb9a11a56a",
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T09:35:19Z",
-      "time": "Sat 4:35 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f371c9ac3be68",
-      "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "publishedAt": "2026-12-26T09:09:57Z",
-      "time": "Sat 4:09 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
       "auto": true
     },
     {
