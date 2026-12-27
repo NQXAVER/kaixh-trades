@@ -1,17 +1,17 @@
 {
   "date": "2026-12-26",
-  "at": "2026-12-27T01:26:57Z",
-  "pulse": "Weekend, futures closed: NQ heads into Sunday's 6 PM ET reopen with geopolitical risk building (Israel strike on Hezbollah's chief of staff, Iran Hormuz mine claims, US warship near Cuba), partly offset by AI/semis tailwinds like SK hynix HBM4E mass production.",
-  "bias": "mixed — Middle East escalation and CL gap risk lean risk-off for the Sunday open, while the AI/semis story (HBM4E, chip shortage) and the Santa-rally tape keep dip buyers around.",
+  "at": "2026-12-27T03:33:58Z",
+  "pulse": "Futures still closed into Sun 6 PM ET reopen: NQ setup leans on the chart break (Nasdaq-100 out of its downtrend, S&P reclaiming 50/200DMA after +1.8% Xmas week), offset by fresh Gulf escalation (Houthi missile deaths in Riyadh, Hormuz mine claims) and sticky-inflation chatter.",
+  "bias": "mixed — technical breakout and AI-demand tailwinds favor dip buyers into the Monday open, but Middle East/Hormuz headlines carry CL gap risk at the reopen and hot price-breadth data keeps yields a headwind.",
   "items": [
-    "@FirstSquawk (~5:54 PM ET): Israel strikes Mount Lebanon targeting Hezbollah chief of staff Bilal Abu Issa, reported killed; IDF on alert for Lebanon, Iran and Yemen — Bearish NQ",
-    "X News (~4:38 PM ET): Iran says tankers keep hitting mines in the Strait of Hormuz (~20 from Dec 23-25); CL gap risk at the reopen — Bearish NQ",
-    "@zerohedge (~7:55 PM ET): US warship sails close to Cuba amid questions on Russian/Iranian drone stockpiles — Bearish NQ",
-    "X News (~7:26 PM ET): SK hynix starts early mass production of 8-High 32GB HBM4E AI memory (>16Gbps/pin) — Bullish NQ",
-    "@unusual_whales (~8:01 PM ET): MSFT's Brad Smith warns an AI-related accident could hit US water, food and power within 60 days — Mixed NQ"
+    "@zerohedge (~8:30 PM ET): Houthi cruise missile attack on Riyadh kills two, injures 24; Gulf escalation adds CL gap risk at Sun reopen — Bearish NQ",
+    "X News (~9:52 PM ET): Nasdaq-100 breaks its downtrend, QQQ 680.84 off Nov lows; S&P 7,430.93 (+1.78% wk) back above 50/200DMA, eyeing double-bottom confirm — Bullish NQ",
+    "X News (~9:53 PM ET): Dallas Fed data: 56% of goods/services saw ≥3% price hikes in Nov, most since mid-2023; PCE 3.8% / core 3.4% — Bearish NQ",
+    "@unusual_whales (~9:01 PM ET): Singapore preparing criminal charges vs Megaspeed in the NVDA chip-smuggling case — Mixed NQ",
+    "X News (~3:50 PM ET): IRGC threatens US-linked AI infrastructure (MSFT, GOOGL, OpenAI) in Gulf states/Israel — Bearish NQ"
   ],
-  "trump": "none new tonight from Trump himself; Donald Trump Jr. (~7:48 PM ET) criticized the prolonged US war with Iran, calling it a forever war.",
-  "watch": "CME NQ/ES/CL Globex reopen Sun Dec 27 6:00 PM ET (watch CL gap on Hormuz mines, Israel-Hezbollah); cash open Mon Dec 28 9:30 AM ET in thin year-end volume; Trump AI-chip export bill and China response; FOMC minutes Wed Dec 30 2:00 PM ET; no major Mag7/semi/bank earnings next week.",
+  "trump": "none — no new market-moving Trump posts tonight; pending AI-chip export bill / China response still the overhang for semis.",
+  "watch": "CME NQ/ES/CL Globex reopen Sun Dec 27 6:00 PM ET (CL gap on Hormuz mines, Houthi/Riyadh, Israel-Hezbollah); cash open Mon Dec 28 9:30 AM ET, thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET; no major Mag7/semi/bank earnings next week.",
   "forSite": [],
   "reports": [
     {
@@ -72,6 +72,21 @@
       ],
       "trump": "none new tonight from Trump himself; Donald Trump Jr. (~7:48 PM ET) criticized the prolonged US war with Iran, calling it a forever war.",
       "watch": "CME NQ/ES/CL Globex reopen Sun Dec 27 6:00 PM ET (watch CL gap on Hormuz mines, Israel-Hezbollah); cash open Mon Dec 28 9:30 AM ET in thin year-end volume; Trump AI-chip export bill and China response; FOMC minutes Wed Dec 30 2:00 PM ET; no major Mag7/semi/bank earnings next week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T03:33:58Z",
+      "pulse": "Futures still closed into Sun 6 PM ET reopen: NQ setup leans on the chart break (Nasdaq-100 out of its downtrend, S&P reclaiming 50/200DMA after +1.8% Xmas week), offset by fresh Gulf escalation (Houthi missile deaths in Riyadh, Hormuz mine claims) and sticky-inflation chatter.",
+      "bias": "mixed — technical breakout and AI-demand tailwinds favor dip buyers into the Monday open, but Middle East/Hormuz headlines carry CL gap risk at the reopen and hot price-breadth data keeps yields a headwind.",
+      "items": [
+        "@zerohedge (~8:30 PM ET): Houthi cruise missile attack on Riyadh kills two, injures 24; Gulf escalation adds CL gap risk at Sun reopen — Bearish NQ",
+        "X News (~9:52 PM ET): Nasdaq-100 breaks its downtrend, QQQ 680.84 off Nov lows; S&P 7,430.93 (+1.78% wk) back above 50/200DMA, eyeing double-bottom confirm — Bullish NQ",
+        "X News (~9:53 PM ET): Dallas Fed data: 56% of goods/services saw ≥3% price hikes in Nov, most since mid-2023; PCE 3.8% / core 3.4% — Bearish NQ",
+        "@unusual_whales (~9:01 PM ET): Singapore preparing criminal charges vs Megaspeed in the NVDA chip-smuggling case — Mixed NQ",
+        "X News (~3:50 PM ET): IRGC threatens US-linked AI infrastructure (MSFT, GOOGL, OpenAI) in Gulf states/Israel — Bearish NQ"
+      ],
+      "trump": "none — no new market-moving Trump posts tonight; pending AI-chip export bill / China response still the overhang for semis.",
+      "watch": "CME NQ/ES/CL Globex reopen Sun Dec 27 6:00 PM ET (CL gap on Hormuz mines, Houthi/Riyadh, Israel-Hezbollah); cash open Mon Dec 28 9:30 AM ET, thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET; no major Mag7/semi/bank earnings next week.",
       "forSite": []
     }
   ]
