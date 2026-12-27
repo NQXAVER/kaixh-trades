@@ -62,6 +62,21 @@
         "forSite": []
       },
       {
+        "at": "2026-12-27T14:34:44Z",
+        "pulse": "Sunday pre-Globex: NQ heads into the final 4 sessions of 2026 after a quiet, low-VIX (~14.8) Christmas week with S&P 7,430 and Dow >50K, AI-memory strength (SK Hynix HBM4E pull-forward) supporting semis, offset by fresh Middle East/Iran energy-infrastructure risk (Houthi hit on a Jeddah power station, IRGC threats to US AI sites).",
+        "bias": "mixed — year-end seasonality, low vol and AI memory demand lean NQ higher into the 6 PM ET reopen, but Gulf/Iran infrastructure headlines, oil sensitivity and Wed FOMC minutes can gap it in thin holiday liquidity.",
+        "items": [
+          "@DeItaone (~7:21 AM ET): SK Hynix begins mass production of 32GB HBM4E ahead of its 2027 schedule, >20% better efficiency vs HBM4 — AI memory race supports MU/semis — Bullish NQ",
+          "@FirstSquawk (~8:44 AM ET): Saudi says Houthis attacked a transformer at a Jeddah electricity transmission station — Gulf infrastructure risk, oil bid on reopen — Bearish NQ",
+          "@DeItaone (~6:32 AM ET): Putin says he trusts Trump, calls for swift peace in Ukraine — geopolitical de-risking, softer energy — Bullish NQ",
+          "@zerohedge (~8:50 AM ET): mystery trader bets millions on a bond-market shock by Jan 22 — yield-spike tail risk chatter — Mixed NQ",
+          "X News (~Sat 3:50 PM ET): IRGC general threatens US-linked AI infrastructure (MSFT, GOOGL, OpenAI) in Gulf/Israel and US energy supplies — Bearish NQ"
+        ],
+        "trump": "No new Trump posts since Friday; Putin's 'I trust Trump' / swift Ukraine peace remarks keep the peace-deal narrative alive, and Trump's earlier no-immediate-Iran-action stance still caps oil.",
+        "watch": "CME Globex reopen Sun 6 PM ET (gap check vs Gulf/Houthi and Iran headlines, CL); Mon-Tue thin year-end sessions; FOMC minutes Wed 12/30 2:00 PM ET; Thu 12/31 last trading day (bond market early close); Jan 1 markets closed. No major Mag7/semis earnings this week.",
+        "forSite": []
+      },
+      {
         "at": "2026-12-27T21:18:22Z",
         "pulse": "Sunday pre-reopen: NQ/ES head into the final four 2026 sessions after a low-VIX Christmas week (S&P +1.78% to ~7,431, Nasdaq +1.20%) with AI-memory tailwinds supporting semis, but AI-chip export bill, residual Iran/Hormuz oil sensitivity and ~85-89% January hike odds keep the tape mixed in thin holiday liquidity.",
         "bias": "mixed — year-end seasonality, light positioning and AI demand lean risk-on into the 6 PM ET Globex reopen, but the chip-export bill (Trump expected to sign), sticky inflation/FOMC minutes risk and Gulf/Iran headlines can gap it in thin volume.",
