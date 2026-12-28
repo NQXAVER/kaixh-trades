@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:13:28Z",
+  "updatedAt": "2026-12-28T06:56:21Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": true,
-      "items": 20,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "fff2272e8d41a",
+      "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52Z",
+      "time": "Sun 6:05 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
     {
       "id": "f39deb04f9307",
       "headline": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
@@ -312,15 +324,27 @@
       "auto": true
     },
     {
-      "id": "f6569b7d429ec",
-      "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "id": "f185810dfb426",
+      "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "publishedAt": "2026-12-26T17:54:47Z",
-      "time": "Sat 12:54 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "publishedAt": "2026-12-28T03:55:21Z",
+      "time": "Sun 10:55 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa47e4ee4f8b8",
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "publishedAt": "2026-12-28T02:29:02Z",
+      "time": "Sun 9:29 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
