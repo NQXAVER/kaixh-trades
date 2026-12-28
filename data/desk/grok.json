@@ -1,15 +1,138 @@
 {
-  "at": "2026-12-28T01:12:03Z",
-  "pulse": "Sunday night futures soft into Monday's open after the holiday weekend: NQ down ~0.4% and ES ~0.3% on AI-chip export bill pressure, with oil steady near $80.5 amid unverified Hormuz claims and thin liquidity ahead of FOMC minutes.",
-  "bias": "mixed — chip-export bill and mild futures dip lean risk-off for NQ/semis, but thin holiday volume, seasonality and no confirmed Iran escalation prevent outright risk-off.",
+  "date": "2026-12-27",
+  "at": "2026-12-28T01:29:04Z",
+  "pulse": "Sunday-night NQ futures ~-0.5% (ES ~-0.3%) as the AI-chip export bill heads to law without Trump's signature and Kospi -1.2% drags semis, partly offset by oil easing ~1% and 10Y yields slipping to ~5.02%.",
+  "bias": "risk-off — chip-export curbs on NVDA/ASML plus BoC warning on AI circular financing weigh on semis; lower oil/yields and thin year-end flows cap the downside.",
   "items": [
-    "@stockbella (~8:10 PM ET): Pre-markets now Dow Futures -45 to 50,835, S&P 500 Futures -20.50 to 7,473.75, NASDAQ Futures -143 to 28,129.50",
-    "@OpenInteresting (~8:11 PM ET): Nasdaq 100 futures -0.4% at 28,194 on the chip export bill, Santa rally window (Dec 24-Jan 5) at risk of a 4th straight miss",
-    "@BreakingPocket (~8:10 PM ET): Sunday futures barely blinked — Dow -0.1%, S&P 500 -0.11%, Nasdaq-100 -0.26% after Trump reversed on signing the chip bill; chips lead the dip",
-    "@SimonsWealth (~7:15 PM ET): Oil futures reopen into Strait of Hormuz headline clash; Iran claimed multiple tankers hit naval mines (unverified by CENTCOM), Brent $90.80 WTI $80.93",
-    "@okane101 (~7:28 PM ET): $ES_F down 0.35% overnight; Cuba gets the blame but look at the chip war — bill becomes law Jan 1, Beijing warned of countermeasures"
+    "@DeItaone (~5:25 PM ET): Trump lets the Export Controls Modernization Act become law without signing it, calls it 'not necessary'; tighter AI-chip/SME curbs hit $NVDA $ASML — Bearish NQ",
+    "@FirstSquawk (~7:34 PM ET): US futures lower on chip-export curbs — NQ -0.5%, ES -0.3%, Kospi -1.2%; gold $3,624, BTC ~$49.2K, 10Y 5.02% ahead of Wed Fed minutes — Bearish NQ",
+    "@FirstSquawk (~7:04 PM ET): Brent -1% to $89.89, WTI -0.9% to $80.24 despite tanker attacks/Hormuz tensions — Mixed NQ",
+    "@unusual_whales (~8:01 PM ET): BoC's Macklem warns circular AI financing (labs/chipmakers/tech) could amplify a correction beyond tech — Bearish NQ",
+    "@FirstSquawk (~6:57 PM ET): Japan Nov industrial output +0.2% m/m vs 1.4% est, retail sales +2.2% y/y vs 2.5% est — Mixed NQ"
   ],
-  "trump": "Warned Iran is treading on very dangerous territory and said US has a chance to free Cuba; earlier indicated he would sign the unanimous AI-chip export controls bill (one report of reversal).",
-  "watch": "Monday cash open in thin year-end volume for any gap follow-through on NQ/ES from chip-bill pressure; oil reaction to unverified Hormuz claims; FOMC minutes Wed Dec 30 2 PM ET; chip-bill signature status by Jan 1.",
-  "forSite": []
+  "trump": "Said he won't sign the Export Controls Modernization Act of 2026 but will let it become law without veto, warning it would 'damage US-China relations', hurt farmers and accelerate China's chipmaking (Truth Social, ~5:31 PM ET); per @WatcherGuru (~4:52 PM ET) warned restricting AI-chip exports to China 'could lead to World War 3'.",
+  "watch": "Asia/Europe overnight semis follow-through (Kospi, TSMC, ASML); Mon Dec 28 9:30 AM ET cash open in thin year-end volume; oil/Hormuz tanker headlines; Fed minutes Wed Dec 30 2:00 PM ET; chip bill becomes law ~Jan 1; no major NQ earnings this week (only small caps AMC Mon/BMO Tue).",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-27T12:00:51Z",
+      "pulse": "Weekend markets closed ahead of Sun 6 PM ET NQ/ES/CL Globex reopen: Santa-rally week (S&P +1.8%, Nasdaq +1.2%) and AI concentration support risk appetite, tempered by ongoing Hormuz/Iran escalation and sticky inflation keeping Jan hike odds elevated near 85-88%.",
+      "bias": "mixed — AI-driven earnings growth (NVDA/MU ~42% of S&P 2027) and US-China truce extension favor dip buyers, but Middle East headlines (Hezbollah strike, Iran 24/7 production, Hormuz mines) and hawkish Fed expectations on hot PCE add risk-off pressure into the reopen.",
+      "items": [
+        "@FirstSquawk (~8:29 AM ET): Israeli PM Eisenkot and Defense Minister Liberman pledge decisive action after IDF kills Hezbollah military chief in Beirut airstrike — Bearish NQ/CL gap risk",
+        "@FirstSquawk (~7:36 AM ET): Iran President Pezeshkian announces plans to sustain 24/7 weapons/missile/drone production as budget presented to parliament — Bearish NQ",
+        "@Kapyro11 (~7:00 AM ET): FactSet projects NVDA and MU alone drive ~42% of S&P 500's expected 16.4% 2027 earnings growth — Bullish NQ",
+        "X News (~Dec 24): Weekly closes S&P 7,430.93 (+1.78%), Nasdaq 25,187 (+1.2%) on AI recovery and 6-mo US-China trade truce; oil eased, 10Y ~5.03% — Bullish NQ",
+        "X News (~Dec 24): Kalshi traders price ~88% chance of 25bp Fed hike in January after hot Nov PCE (headline 3.8% YoY, core 3.4% 3-yr high) — Bearish NQ"
+      ],
+      "trump": "none — no fresh market-moving posts; overhang remains pending signature on AI-chip export controls bill and prior comments on Fed rate hikes being the 'biggest problem'.",
+      "watch": "CME Globex NQ/ES/CL reopen Sun Dec 27 6:00 PM ET (watch CL gap on Iran/Hormuz/Hezbollah headlines); cash equities Mon Dec 28 9:30 AM ET in thin year-end volume; FOMC minutes Wed Dec 30 2:00 PM ET for hike appetite; Trump decision on chip export bill.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T12:28:50Z",
+      "pulse": "Weekend tape, NQ shut until Sun 6 PM ET Globex reopen: AI-semis tailwind (SK Hynix pulls HBM4E mass production into 2026) and calm close (VIX <15) support dip buyers, offset by fresh Gulf tanker strikes, Iran nuclear defiance and Israel-Lebanon escalation as CL gap-up risk.",
+      "bias": "mixed — AI memory/semis news and broadening breadth favor risk-on into the reopen, but Persian Gulf tanker hits and Iran vowing a faster nuclear program keep oil/geopolitical gap risk alive in a thin holiday week.",
+      "items": [
+        "@DeItaone (~7:21 AM ET): SK Hynix begins mass production of 8-layer 32GB HBM4E ahead of its 2027 schedule as AI memory race heats up ($MU, $NVDA supply chain) — Bullish NQ",
+        "X News (~7:00 AM ET): Two tankers hit by projectiles in the Persian Gulf — Liberia-flagged Aframax in Strait of Hormuz (Dec 25) and S. Korea-flagged VLCC near Jubail (Dec 26), per UK maritime authorities — Bearish NQ (CL bid risk)",
+        "@DeItaone (~6:32 AM ET): Putin says he trusts Trump, cites 'a certain chemistry', calls for swift peace in Ukraine — Mixed NQ (mild risk-on, CL-negative)",
+        "@FirstSquawk (~5:37 AM ET): Iran atomic chief: Tehran will continue nuclear activities at a faster pace than before despite strikes; Israeli strikes in Bekaa called 'dangerous escalation' by Lebanon's president — Bearish NQ",
+        "X News (~6:50 AM ET): Week ended with S&P ~7,430, VIX below 15 and gains broadening beyond mega-cap tech — Bullish NQ"
+      ],
+      "trump": "No new market-moving Trump/White House posts overnight. Putin (via @DeItaone ~6:32 AM ET) said he trusts Trump, citing 'a certain chemistry', and called for swift Ukraine peace.",
+      "watch": "Sun 6:00 PM ET NQ/ES/CL Globex reopen (gap check vs Gulf tanker/Iran headlines); overnight Hormuz/Iran/Lebanon headlines; Wed Dec 30 2:00 PM ET FOMC minutes; Thu Dec 31 thin year-end tape; Fri Jan 1 US markets closed. No major Mag7/semis earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T14:30:00Z",
+      "pulse": "Thin holiday tape with second weekly gains for S&P (+1.8%) and Nasdaq (+1.2%) as markets await FOMC minutes Wednesday amid stable oil after Trump's no-immediate-Iran-action comments and AI chip export bill risks.",
+      "bias": "mixed — Santa-rally seasonality and light positioning support drift higher into year-end, but hawkish Fed minutes risk, AI chip curbs, and residual Iran/Hormuz oil sensitivity keep it cautious in thin volume.",
+      "items": [
+        "@MacroAlpha (~9:24 AM ET): Dow +1.95%, S&P +1.78%, Nasdaq +1.20% for the week; thin desks mean Fed minutes and trade headlines can move more than usual",
+        "@BlackwellEdge (~9:22 AM ET): Trump not planning to veto AI chip export restrictions bill; NVDA closed week green despite volatility; watching Fed minutes",
+        "@OvernightRadar (~9:21 AM ET): S&P +1.78% last week but semis -4.4%; key this week China trade, AI chip tensions, Fed minutes; 7400 line for SPY",
+        "@Serafina1101 (~9:15 AM ET): Markets enter final four sessions; Fed minutes Wed 2 PM ET key for year-end positioning",
+        "@DanielTNiles (~5:03 PM ET Sat): Expect drift higher on light positioning and seasonality despite SOX -4.4% and AI regs; Congress passed export controls unanimously"
+      ],
+      "trump": "Indications he will sign the AI chip export controls bill without veto, despite reservations; prior comments on no immediate military action vs Iran helped oil ease.",
+      "watch": "CME Globex futures reopen tonight 6 PM ET for gap vs oil/Iran/AI headlines; thin volume Mon-Thu year-end sessions; Wed Dec 30 2 PM ET FOMC minutes for hike path; chip bill implementation risk for NQ semis.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T14:34:44Z",
+      "pulse": "Sunday pre-Globex: NQ heads into the final 4 sessions of 2026 after a quiet, low-VIX (~14.8) Christmas week with S&P 7,430 and Dow >50K, AI-memory strength (SK Hynix HBM4E pull-forward) supporting semis, offset by fresh Middle East/Iran energy-infrastructure risk (Houthi hit on a Jeddah power station, IRGC threats to US AI sites).",
+      "bias": "mixed — year-end seasonality, low vol and AI memory demand lean NQ higher into the 6 PM ET reopen, but Gulf/Iran infrastructure headlines, oil sensitivity and Wed FOMC minutes can gap it in thin holiday liquidity.",
+      "items": [
+        "@DeItaone (~7:21 AM ET): SK Hynix begins mass production of 32GB HBM4E ahead of its 2027 schedule, >20% better efficiency vs HBM4 — AI memory race supports MU/semis — Bullish NQ",
+        "@FirstSquawk (~8:44 AM ET): Saudi says Houthis attacked a transformer at a Jeddah electricity transmission station — Gulf infrastructure risk, oil bid on reopen — Bearish NQ",
+        "@DeItaone (~6:32 AM ET): Putin says he trusts Trump, calls for swift peace in Ukraine — geopolitical de-risking, softer energy — Bullish NQ",
+        "@zerohedge (~8:50 AM ET): mystery trader bets millions on a bond-market shock by Jan 22 — yield-spike tail risk chatter — Mixed NQ",
+        "X News (~Sat 3:50 PM ET): IRGC general threatens US-linked AI infrastructure (MSFT, GOOGL, OpenAI) in Gulf/Israel and US energy supplies — Bearish NQ"
+      ],
+      "trump": "No new Trump posts since Friday; Putin's 'I trust Trump' / swift Ukraine peace remarks keep the peace-deal narrative alive, and Trump's earlier no-immediate-Iran-action stance still caps oil.",
+      "watch": "CME Globex reopen Sun 6 PM ET (gap check vs Gulf/Houthi and Iran headlines, CL); Mon-Tue thin year-end sessions; FOMC minutes Wed 12/30 2:00 PM ET; Thu 12/31 last trading day (bond market early close); Jan 1 markets closed. No major Mag7/semis earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T21:18:22Z",
+      "pulse": "Sunday pre-reopen: NQ/ES head into the final four 2026 sessions after a low-VIX Christmas week (S&P +1.78% to ~7,431, Nasdaq +1.20%) with AI-memory tailwinds supporting semis, but AI-chip export bill, residual Iran/Hormuz oil sensitivity and ~85-89% January hike odds keep the tape mixed in thin holiday liquidity.",
+      "bias": "mixed — year-end seasonality, light positioning and AI demand lean risk-on into the 6 PM ET Globex reopen, but the chip-export bill (Trump expected to sign), sticky inflation/FOMC minutes risk and Gulf/Iran headlines can gap it in thin volume.",
+      "items": [
+        "@danilisk (~4:17 PM ET): SPX closed Thursday at 7,430.93; four sessions left and Santa window needs a Jan 5 close above 7,378 — thin tape, mark levels and don't chase",
+        "@GammaSqueezer (~4:12 PM ET): Futures reopen 6 PM ET tonight; $183B Treasury supply Mon-Tue, Fed minutes Wed 2 PM ET, chip bill sign/veto deadline Jan 1, Jan hike odds 85-90%",
+        "@x_MrXvn (~4:10 PM ET): Kalshi odds of a +25 bp January Fed hike hit a record 89% on >$6M volume — tighter liquidity nearly locked in",
+        "Axios (~afternoon): Vance/Bessent sent Iran a letter urging direct talks within days to avoid escalation; Tehran confirmed receipt but has not replied — oil capped for now",
+        "Market wrap: Congress sent AI-chip export curbs to Trump (he is expected to sign); semis lagged the week while broader S&P/Nasdaq rose on holiday strength and oil eased after no-immediate-Iran-strike comments"
+      ],
+      "trump": "Expected to sign the unanimous AI-chip export controls bill; earlier comments that there is no immediate plan to resume strikes on Iran helped oil ease; Vance/Bessent letter keeps the talks channel open.",
+      "watch": "CME Globex NQ/ES/CL reopen Sun 6 PM ET (gap vs oil/Iran/AI-chip headlines); thin Mon-Thu year-end sessions with $183B Treasury supply Mon-Tue; FOMC minutes Wed Dec 30 2:00 PM ET; chip-bill signature risk; Thu 12/31 last trading day; Fri Jan 1 closed.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-27T21:34:03Z",
+      "pulse": "Sunday close of the weekend ahead of the 6 PM ET Globex reopen: NQ sits near 28,000 after a low-vol Christmas week (VIX <15, S&P 7,430) with AI-compute demand (NVDA/AVGO) the main support, offset by a fresh US-China chip-bill/Taiwan warning and escalating Gulf headlines (Houthi strikes on Riyadh/Jeddah power, Trump warning Iran).",
+      "bias": "mixed — year-end Santa-rally seasonality and US direct-talks outreach to Iran lean NQ higher, but the White House warning that the chip export bill makes a China move on Taiwan 'inevitable' hits semis sentiment and Gulf infrastructure strikes keep CL gap risk live into the thin reopen.",
+      "items": [
+        "@DeItaone (~1:47 PM ET): White House warns GOP lawmakers new chip export restrictions make a Chinese attack on Taiwan 'inevitable' (Axios) — semis/TSM/NVDA headline risk — Bearish NQ",
+        "@FirstSquawk (~3:58 PM ET): Houthis claim attacks on a Riyadh power station and other 'sensitive targets' plus a Jeddah transmission station — Gulf energy risk, CL bid on reopen — Bearish NQ",
+        "@DeItaone (~2:58 PM ET): Senior Iranian official to Reuters: US sent Iran a message this month asking for direct talks; Tehran has not responded — de-escalation path — Bullish NQ",
+        "@FirstSquawk (~4:02 PM ET): Trump warns Iran it is on 'risky territory', says US focus is economic pressure; okayed IDF targeting of Hezbollah chief of staff — Mixed NQ",
+        "@unusual_whales (~4:01 PM ET): every major bank's S&P target (DB 8,000, MS 7,800, UBS 7,700, GS 7,600) sits above the 7,430 close — year-end/2027 upside framing — Bullish NQ"
+      ],
+      "trump": "Told Fox Iran is treading on \"risky territory\" and is \"unreliable\", US focused on economic pressure; approved IDF targeting of Hezbollah's chief of staff and noted rising Iranian military activity in the Gulf; sees a chance to \"free Cuba\" but declined to discuss military action; EO coming to ban US remittances to Somalia (not NQ-relevant).",
+      "watch": "CME Globex reopen Sun 6 PM ET (gap check on chip-bill/Taiwan headline for SOXX/NVDA and Houthi/Gulf strikes for CL); any Iran reply to US direct-talks request; Mon-Tue thin year-end sessions; FOMC minutes Wed 12/30 2:00 PM ET; Thu 12/31 last trading day (bond early close); Jan 1 closed. No major Mag7/semis earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T01:12:03Z",
+      "pulse": "Sunday night futures soft into Monday's open after the holiday weekend: NQ down ~0.4% and ES ~0.3% on AI-chip export bill pressure, with oil steady near $80.5 amid unverified Hormuz claims and thin liquidity ahead of FOMC minutes.",
+      "bias": "mixed — chip-export bill and mild futures dip lean risk-off for NQ/semis, but thin holiday volume, seasonality and no confirmed Iran escalation prevent outright risk-off.",
+      "items": [
+        "@stockbella (~8:10 PM ET): Pre-markets now Dow Futures -45 to 50,835, S&P 500 Futures -20.50 to 7,473.75, NASDAQ Futures -143 to 28,129.50",
+        "@OpenInteresting (~8:11 PM ET): Nasdaq 100 futures -0.4% at 28,194 on the chip export bill, Santa rally window (Dec 24-Jan 5) at risk of a 4th straight miss",
+        "@BreakingPocket (~8:10 PM ET): Sunday futures barely blinked — Dow -0.1%, S&P 500 -0.11%, Nasdaq-100 -0.26% after Trump reversed on signing the chip bill; chips lead the dip",
+        "@SimonsWealth (~7:15 PM ET): Oil futures reopen into Strait of Hormuz headline clash; Iran claimed multiple tankers hit naval mines (unverified by CENTCOM), Brent $90.80 WTI $80.93",
+        "@okane101 (~7:28 PM ET): $ES_F down 0.35% overnight; Cuba gets the blame but look at the chip war — bill becomes law Jan 1, Beijing warned of countermeasures"
+      ],
+      "trump": "Warned Iran is treading on very dangerous territory and said US has a chance to free Cuba; earlier indicated he would sign the unanimous AI-chip export controls bill (one report of reversal).",
+      "watch": "Monday cash open in thin year-end volume for any gap follow-through on NQ/ES from chip-bill pressure; oil reaction to unverified Hormuz claims; FOMC minutes Wed Dec 30 2 PM ET; chip-bill signature status by Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T01:29:04Z",
+      "pulse": "Sunday-night NQ futures ~-0.5% (ES ~-0.3%) as the AI-chip export bill heads to law without Trump's signature and Kospi -1.2% drags semis, partly offset by oil easing ~1% and 10Y yields slipping to ~5.02%.",
+      "bias": "risk-off — chip-export curbs on NVDA/ASML plus BoC warning on AI circular financing weigh on semis; lower oil/yields and thin year-end flows cap the downside.",
+      "items": [
+        "@DeItaone (~5:25 PM ET): Trump lets the Export Controls Modernization Act become law without signing it, calls it 'not necessary'; tighter AI-chip/SME curbs hit $NVDA $ASML — Bearish NQ",
+        "@FirstSquawk (~7:34 PM ET): US futures lower on chip-export curbs — NQ -0.5%, ES -0.3%, Kospi -1.2%; gold $3,624, BTC ~$49.2K, 10Y 5.02% ahead of Wed Fed minutes — Bearish NQ",
+        "@FirstSquawk (~7:04 PM ET): Brent -1% to $89.89, WTI -0.9% to $80.24 despite tanker attacks/Hormuz tensions — Mixed NQ",
+        "@unusual_whales (~8:01 PM ET): BoC's Macklem warns circular AI financing (labs/chipmakers/tech) could amplify a correction beyond tech — Bearish NQ",
+        "@FirstSquawk (~6:57 PM ET): Japan Nov industrial output +0.2% m/m vs 1.4% est, retail sales +2.2% y/y vs 2.5% est — Mixed NQ"
+      ],
+      "trump": "Said he won't sign the Export Controls Modernization Act of 2026 but will let it become law without veto, warning it would 'damage US-China relations', hurt farmers and accelerate China's chipmaking (Truth Social, ~5:31 PM ET); per @WatcherGuru (~4:52 PM ET) warned restricting AI-chip exports to China 'could lead to World War 3'.",
+      "watch": "Asia/Europe overnight semis follow-through (Kospi, TSMC, ASML); Mon Dec 28 9:30 AM ET cash open in thin year-end volume; oil/Hormuz tanker headlines; Fed minutes Wed Dec 30 2:00 PM ET; chip bill becomes law ~Jan 1; no major NQ earnings this week (only small caps AMC Mon/BMO Tue).",
+      "forSite": []
+    }
+  ]
 }
