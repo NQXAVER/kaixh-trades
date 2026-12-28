@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:56:21Z",
+  "updatedAt": "2026-12-28T19:13:45Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -183,9 +183,9 @@
     {
       "id": "un-peace",
       "label": "UN News",
-      "ok": false,
-      "items": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 20,
+      "error": null
     },
     {
       "id": "wsj-biz",
@@ -203,6 +203,90 @@
     }
   ],
   "items": [
+    {
+      "id": "f3e497e264f70",
+      "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "publishedAt": "2026-12-28T18:15:48Z",
+      "time": "Mon 1:15 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f7c7b1d268262",
+      "headline": "Major airlines halt flights to Cuba after US air strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "publishedAt": "2026-12-28T17:12:17Z",
+      "time": "Mon 12:12 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1819ff5d5442",
+      "headline": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "publishedAt": "2026-12-28T16:52:09Z",
+      "time": "Mon 11:52 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f2659afb1abfe",
+      "headline": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-28T16:45:53Z",
+      "time": "Mon 11:45 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fde0bfabcb14a",
+      "headline": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "publishedAt": "2026-12-28T16:35:06Z",
+      "time": "Mon 11:35 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1a57c5f19084",
+      "headline": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+      "publishedAt": "2026-12-28T16:06:56Z",
+      "time": "Mon 11:06 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0a43c39585dd",
+      "headline": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+      "publishedAt": "2026-12-28T08:50:25Z",
+      "time": "Mon 3:50 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
     {
       "id": "fff2272e8d41a",
       "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -240,86 +324,14 @@
       "auto": true
     },
     {
-      "id": "f2509a6663a4d",
-      "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-27T15:06:02Z",
-      "time": "Sun 10:06 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f5c2de424b59a",
-      "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "id": "fa47e4ee4f8b8",
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "publishedAt": "2026-12-27T13:42:06Z",
-      "time": "Sun 8:42 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fcba6bf3e3101",
-      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T12:01:12Z",
-      "time": "Sun 7:01 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f5b1d390218c4",
-      "headline": "Hezbollah's top military commander killed in Israeli air strike",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T06:48:17Z",
-      "time": "Sun 1:48 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "faf9bbf36ccbe",
-      "headline": "Israel releases footage of deadly airstrike in southern Syria",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "publishedAt": "2026-12-27T04:11:01Z",
-      "time": "Sat 11:11 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f6dc2468cd5dd",
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T00:38:41Z",
-      "time": "Sat 7:38 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f659ecc2e61fe",
-      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "publishedAt": "2026-12-26T18:44:12Z",
-      "time": "Sat 1:44 PM",
-      "section": "war",
-      "impact": "High",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "publishedAt": "2026-12-28T14:33:25Z",
+      "time": "Mon 9:33 AM",
+      "section": "fed",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -336,18 +348,6 @@
       "auto": true
     },
     {
-      "id": "fa47e4ee4f8b8",
-      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "publishedAt": "2026-12-28T02:29:02Z",
-      "time": "Sun 9:29 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f583b4bfcfe22",
       "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "source": "CNBC",
@@ -355,6 +355,18 @@
       "publishedAt": "2026-12-26T06:00:01Z",
       "time": "Sat 1:00 AM",
       "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa83b549739a7",
+      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "publishedAt": "2026-12-28T13:00:41Z",
+      "time": "Mon 8:00 AM",
+      "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
@@ -396,15 +408,75 @@
       "auto": true
     },
     {
-      "id": "f7a3ac4c85ba2",
-      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "id": "f01695b4503f7",
+      "headline": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
       "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-      "publishedAt": "2026-12-24T15:08:00Z",
-      "time": "Thu 10:08 AM",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+      "publishedAt": "2026-12-28T10:31:00Z",
+      "time": "Mon 5:31 AM",
       "section": "energy",
       "impact": "High",
-      "lean": "mixed",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f76816e93ddbd",
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "publishedAt": "2026-12-28T17:31:11Z",
+      "time": "Mon 12:31 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "faf807cb831fb",
+      "headline": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+      "publishedAt": "2026-12-28T16:30:00Z",
+      "time": "Mon 11:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ffdf32f2d0749",
+      "headline": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+      "publishedAt": "2026-12-28T15:30:00Z",
+      "time": "Mon 10:30 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f16d62d85a935",
+      "headline": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+      "publishedAt": "2026-12-28T14:00:00Z",
+      "time": "Mon 9:00 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f8c95e460c67d",
+      "headline": "$80 Oil Could Be the New Normal in 2027",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+      "publishedAt": "2026-12-28T10:00:00Z",
+      "time": "Mon 5:00 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
