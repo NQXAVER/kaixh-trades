@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "entryUrl": "",
+  "summary": "No Notion Live Journal entry was logged for Monday, Dec 28, and nothing was posted in your xavier Journal thread on Discord, so this is now six trading days (Dec 18, 21, 22, 23, 24 and 28) with no Notion entry. Gmail does show real news: at 10:25 AM ET Lucid Trading emailed 'Funded Account Activation Complete', saying you passed a Lucid Evaluation (50K) and the funded account is now active. That pass came from trades that never made it into the journal, so the dashboard has no record of how you got there. Gmail also confirms zero new eval or prop-firm purchases today despite Alpha Futures (up to 50% off), Alpha Funded and Apex year-end sale emails. Your Discord accountability pairing is still closed since Dec 18 (strikes 4 of 3), so no SYNDICATOR check-ins ran.",
+  "trade": "No Notion entry and no trades logged. Lucid emailed at 10:25 AM ET that a Lucid 50K evaluation was passed and the funded account is now active. Zero new eval purchases in Gmail. Discord pairing still closed since Dec 18 (strikes 4/3).",
+  "rule": "Tuesday, Dec 29: before you take a single trade on the new Lucid funded account, log a Notion row for the trade(s) that passed the eval (entry, stop, result, screenshots), and trade the funded account only in the NY session with your fixed 1R plan; no new eval purchases from year-end sales.",
+  "screenshots": [],
+  "good": [
+    "You passed a Lucid evaluation: Lucid confirmed the funded account was activated at 10:25 AM ET today.",
+    "Zero new eval or prop-firm purchases today despite Alpha Futures (up to 50% off), Alpha Funded and Apex year-end sale emails."
+  ],
+  "fix": [
+    "Sixth trading day in a row with no Notion Live Journal entry (Dec 18, 21, 22, 23, 24, 28). The trades that passed the Lucid eval are not journaled, so there's no record of the entries, stops or execution that worked. You said you wanted to trade these evals to collect data and live reps, and those reps only count as data if they get logged.",
+    "Still no replacement morning check-in or risk-settings check since SYNDICATOR closed pair-dezukai-1bibz on Dec 18 (strikes 4/3). With a newly funded account live, that matters more now."
+  ],
+  "questions": [
+    {
+      "q": "Lucid says you passed an evaluation. Which trade(s) passed it, and when? Were they in the NY session and taken on your 1-minute entry model, or did the pass happen without a journal entry for a reason?"
+    },
+    {
+      "q": "You planned to save your funded XFA for 2027 and use the LucidFlex evals for data and reps. Now that one Lucid eval is funded, what is your exact plan for it: fixed 1R risking how much, and how many trades per day?"
+    },
+    {
+      "q": "What will you use as your morning check-in and risk-settings confirmation now that you have a live funded account and no SYNDICATOR pairing?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "None — no SYNDICATOR morning check-in today; pairing closed since Dec 18 at 12:00 AM ET (strikes 4 of 3)",
+    "plan": "None posted today (no SYNDICATOR morning check-in after Dec 18 removal)",
+    "risk": "No risk-settings screenshot posted today (pairing closed)",
+    "eod": "No End of Day card today (pairing closed Dec 18 at 12:00 AM ET after the skipped Dec 17 EOD check-in, strikes 4 of 3)",
+    "match": "No Notion entry and no Discord journal or SYNDICATOR activity today, but Gmail shows a Lucid evaluation was passed (funded account activated at 10:25 AM ET), so the trading that led to it is not recorded anywhere you share. Latest pair-dezukai-1bibz activity is still your Mon Dec 21 (7:07 AM – 7:15 PM ET) chat with Bibz about Alpha Funded and copy traders.",
+    "journalChannel": "No post in the xavier Journal thread today; the last post is still Wed Dec 9 at 3:28 PM ET ('Took TWO FOMC Trades')."
+  },
+  "reviewedAt": "2026-12-28T21:08:03.883Z"
+}
