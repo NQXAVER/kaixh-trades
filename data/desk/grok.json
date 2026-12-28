@@ -1,17 +1,17 @@
 {
   "date": "2026-12-28",
-  "at": "2026-12-28T12:29:33Z",
-  "pulse": "NQ indicated ~-1% premarket (ES ~-0.5%) as US strikes on Havana plus the China AI-chip curbs bill becoming law hit semis (NVDA/MU/INTC lower); offset only by Trump saying Cuba is 'ready to talk' and thin year-end liquidity that can snap back fast.",
-  "bias": "risk-off — Cuba escalation headlines still flowing (airspace closed, EU/France/China condemn) and chip-export curbs weigh on SOXX/NQ more than ES; Iran calls US talks offer a 'heavy negative precondition', keeping oil bid.",
+  "at": "2026-12-28T14:36:13Z",
+  "pulse": "NQ opened -0.7% (Nasdaq 25,015) as US strikes on Cuba plus the chip-export bill becoming law and the CXMT 1260H delisting hit memory/semis (MU -4.6%, SNDK -5.2%); offset only by thin year-end tape, VIX ~17 and US-Iran direct-talks hopes capping oil.",
+  "bias": "risk-off — geopolitical shock (Havana strikes, Trump says 'there could be more') plus semis/memory selling and a record goods deficit; watch whether the open dip holds or holiday-thin bids fade it.",
   "items": [
-    "@WhiteHouse (~2:22 AM ET): Trump statement — US military/SOUTHCOM launched precision strike on Cuba to eliminate its offensive drone and missile program — Bearish NQ",
-    "@OpeningRangeHQ (~6:37 AM ET): NQ futures -0.91% (-258 pts), ES -0.45%, YM -0.28% premarket on Cuba strikes and chip curbs; NVDA -2.7% pre — Bearish NQ",
-    "@ZhouYaYa (~7:26 AM ET): chips lead the drop per Reuters — MU -3.4%, INTC -2.8%, NVDA -2.7% premarket on China AI-chip export bill — Bearish NQ",
-    "@unusual_whales (~6:47 AM ET): Trump says Cuba is 'ready to talk' after strikes, per CNN — Mixed NQ",
-    "@FirstSquawk (~7:20 AM ET): Iran says US direct-talks offer keeping sanctions/blockade on table is 'an extremely heavy negative precondition'; US closes Cuba airspace (~7:28 AM) — Bearish NQ"
+    "@FirstSquawk (~9:32 AM ET): Open: S&P -0.43% 7,398.70, Nasdaq -0.68% 25,015.51, Dow -0.24% 50,418 — Bearish NQ",
+    "@zerohedge (~8:55 AM ET): US removes China's CXMT from 1260H list (Chinese memory flood risk); MU -4.6%, SNDK -5.2% at the open, SK Hynix ADRs -5% — Bearish NQ",
+    "@LiveSquawk (~7:34 AM ET): Trump won't sign chips export-control bill but it becomes law without him (AP); rare earths MP/USAR rip premarket — Bearish NQ",
+    "@DeItaone (~9:31 AM ET): Trump says 'there could be more' US strikes on Cuba (NBC); Cuba severs diplomatic ties (~9:05 AM) — Bearish NQ",
+    "@zerohedge (~9:03 AM ET): Nov advance goods trade deficit -$162.7B vs -$146.4B exp (record, AI imports) — Bearish NQ"
   ],
-  "trump": "Ordered precision strikes on a Havana military facility/naval shipyard: 'At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program' (WH, ~2:22 AM ET); later said Cuba is 'ready to talk' (CNN). Letting the China AI-chip export curbs bill become law without his signature (effective Jan 1). Reuters also flagged a Trump post calling Taiwan part of China (~6:30 AM ET).",
-  "watch": "9:30 AM ET cash open in thin year-end tape — does NQ hold the gap down (NVDA/MU/SOXX lead); Cuba protest in Havana 3 PM local and FAA Cuba airspace ban until at least 2 PM ET; Iran talks/oil headlines; FOMC minutes Wed Dec 30 2:00 PM ET; chip curbs effective Jan 1; markets closed Fri Jan 1.",
+  "trump": "Ordered 'precision strikes' on Havana military/naval sites (~4 AM ET); 9:30 AM Mar-a-Lago presser: nobody was shot, 'there could be more' strikes, 'we'll see'; earlier said Cuba 'ready to talk' and US 'not looking' to strike again. Will let chip export-control bill become law without his signature. Called the Fed America's 'biggest enemy', demanding lowest rates.",
+  "watch": "Cuba retaliation/more-strike headlines and Congress war-powers push (Jeffries/Schumer); Hormuz tanker attacks + US-Iran direct-talks reply (WTI ~$81, Brent ~$91); memory/semis follow-through (MU, SNDK, WDC, NVDA); Tue API crude 4:30 PM; Wed FOMC minutes 2:00 PM, Chicago PMI 9:45 AM, EIA crude; Thu jobless claims 8:30 AM; holiday-thin volume into NYE; no major earnings this week.",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "Ordered precision strikes on a Havana military facility/naval shipyard: 'At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program' (WH, ~2:22 AM ET); later said Cuba is 'ready to talk' (CNN). Letting the China AI-chip export curbs bill become law without his signature (effective Jan 1). Reuters also flagged a Trump post calling Taiwan part of China (~6:30 AM ET).",
       "watch": "9:30 AM ET cash open in thin year-end tape — does NQ hold the gap down (NVDA/MU/SOXX lead); Cuba protest in Havana 3 PM local and FAA Cuba airspace ban until at least 2 PM ET; Iran talks/oil headlines; FOMC minutes Wed Dec 30 2:00 PM ET; chip curbs effective Jan 1; markets closed Fri Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T14:36:13Z",
+      "pulse": "NQ opened -0.7% (Nasdaq 25,015) as US strikes on Cuba plus the chip-export bill becoming law and the CXMT 1260H delisting hit memory/semis (MU -4.6%, SNDK -5.2%); offset only by thin year-end tape, VIX ~17 and US-Iran direct-talks hopes capping oil.",
+      "bias": "risk-off — geopolitical shock (Havana strikes, Trump says 'there could be more') plus semis/memory selling and a record goods deficit; watch whether the open dip holds or holiday-thin bids fade it.",
+      "items": [
+        "@FirstSquawk (~9:32 AM ET): Open: S&P -0.43% 7,398.70, Nasdaq -0.68% 25,015.51, Dow -0.24% 50,418 — Bearish NQ",
+        "@zerohedge (~8:55 AM ET): US removes China's CXMT from 1260H list (Chinese memory flood risk); MU -4.6%, SNDK -5.2% at the open, SK Hynix ADRs -5% — Bearish NQ",
+        "@LiveSquawk (~7:34 AM ET): Trump won't sign chips export-control bill but it becomes law without him (AP); rare earths MP/USAR rip premarket — Bearish NQ",
+        "@DeItaone (~9:31 AM ET): Trump says 'there could be more' US strikes on Cuba (NBC); Cuba severs diplomatic ties (~9:05 AM) — Bearish NQ",
+        "@zerohedge (~9:03 AM ET): Nov advance goods trade deficit -$162.7B vs -$146.4B exp (record, AI imports) — Bearish NQ"
+      ],
+      "trump": "Ordered 'precision strikes' on Havana military/naval sites (~4 AM ET); 9:30 AM Mar-a-Lago presser: nobody was shot, 'there could be more' strikes, 'we'll see'; earlier said Cuba 'ready to talk' and US 'not looking' to strike again. Will let chip export-control bill become law without his signature. Called the Fed America's 'biggest enemy', demanding lowest rates.",
+      "watch": "Cuba retaliation/more-strike headlines and Congress war-powers push (Jeffries/Schumer); Hormuz tanker attacks + US-Iran direct-talks reply (WTI ~$81, Brent ~$91); memory/semis follow-through (MU, SNDK, WDC, NVDA); Tue API crude 4:30 PM; Wed FOMC minutes 2:00 PM, Chicago PMI 9:45 AM, EIA crude; Thu jobless claims 8:30 AM; holiday-thin volume into NYE; no major earnings this week.",
       "forSite": []
     }
   ]
