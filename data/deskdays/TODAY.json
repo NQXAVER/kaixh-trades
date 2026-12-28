@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "grok": {
-    "at": "2026-12-26T01:13:50Z",
-    "pulse": "Holiday-closed US markets hold Christmas Eve gains (S&P +0.71% to ~7,431, Nasdaq +0.63% to 25,187) on the US-China trade-truce extension and softer oil after Trump downplayed immediate Iran action, while the pending AI-chip export bill, sticky inflation, and residual Hormuz tanker incidents keep risk sentiment mixed into Sunday’s reopen.",
-    "bias": "mixed — Santa-rally bid, trade truce, and oil easing support risk-on into Sunday futures, but pending China AI-chip controls with retaliation risk, ~5% yields, high January hike odds, and Iran shipping headlines keep it mixed.",
+    "at": "2026-12-28T12:01:01Z",
+    "pulse": "Nasdaq 100 futures down over 1% and S&P 500 futures ~0.5% as US strikes on Cuba and Trump letting the China AI-chip export bill become law without signature weigh on tech/AI stocks in thin year-end liquidity.",
+    "bias": "risk-off — Cuba geopolitical shock and chip-export curbs (effective Jan 1) pressure NQ/semis harder than ES, with thin holiday volume amplifying moves ahead of FOMC minutes.",
     "items": [
-      "@FirstSquawk (~6:44 PM ET Dec 24): Trump says oil prices are falling and expects further declines — Bullish risk / softer oil",
-      "@FirstSquawk (~6:29 PM ET Dec 24): Trump says the US wants a victory in Iran like the one achieved in Venezuela — Mixed geopolitics",
-      "@FirstSquawk (~8:06 AM ET Dec 25): Iran says two oil tankers hit mines and caught fire near Hormuz — Bearish oil risk",
-      "@FirstSquawk (~11:25 AM ET Dec 25): IRGC says US war against Iran has reached a deadlock — Neutral / residual tension",
-      "Market recaps (Dec 24 close): Broad Santa-rally close on AI recovery + 6-month trade truce; semis lagged after Trump committed to sign chip export bill — Mixed NQ"
+      "@ANCrypto_ (~7:00 AM ET): S&P futures 7,451.50 (-0.57%), Nasdaq 100 futures 27,978.50 (-1.04%); chips slide (NVDA -2.8%, MU -3.8%) on Cuba response and chip bill — Bearish NQ",
+      "@SalomonAI_Trade (~6:58 AM ET): Nasdaq futures -1.0% before open, chips lead (Micron -3.8%, AMD -3.1%, Nvidia -2.8%); oil +0.4% after Cuba strike — Bearish NQ",
+      "@FSCWealthHQ (~6:57 AM ET): Futures slip after US strikes on Cuba and China AI-chip bill set to become law; S&P E-minis -0.45%, Nasdaq 100 -0.91%; premarket NVDA -2.7% — Bearish NQ",
+      "@quantalg0 (~6:55 AM ET): NQ pulled back to ~28,013 after failing 28,389 high; ES holding near 7,455; weakness on chip-export tensions and Cuba risk — Mixed NQ",
+      "@funding4trdrs (~7:00 AM ET): Pre-market alerts for final 2026 week; thin liquidity, FOMC minutes Wed key, no Tier-1 news today — Neutral"
     ],
-    "trump": "Plans to sign the unanimous AI-chip export-control bill restricting advanced chips to China (despite concerns); ruled out immediate military action against Iran (easing oil); no major new market-moving Christmas Day remarks.",
-    "watch": "Markets closed Fri Dec 25. CME NQ/ES/CL Globex reopens Sun Dec 27 ~6:00 PM ET; cash equities Mon Dec 28 9:30 AM ET in thin year-end liquidity. Watch oil reaction to Hormuz/tanker headlines, formal Trump signing of the China AI chip bill and any Beijing retaliation, 10Y yields near 5%, and FOMC minutes around Dec 30.",
+    "trump": "Announced US military strikes on facilities in Havana, Cuba targeting offensive drone/missile program (Truth Social); let the AI-chip export curbs bill become law without signing it, calling it hostile but allowing it to take effect.",
+    "watch": "Monday 9:30 AM ET cash open in thin year-end volume for follow-through on NQ/ES gap from Cuba/chip headlines (NVDA/SOXX key); oil for any Iran/Middle East spillover; FOMC minutes Wed Dec 30 2:00 PM ET; chip law effective Jan 1; markets closed Fri Jan 1.",
     "forSite": []
   }
 }
