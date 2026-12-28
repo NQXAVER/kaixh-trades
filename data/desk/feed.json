@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:13:45Z",
+  "updatedAt": "2026-12-28T19:51:43Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -416,6 +416,18 @@
       "time": "Mon 5:31 AM",
       "section": "energy",
       "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f77c1ed507133",
+      "headline": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+      "publishedAt": "2026-12-28T19:30:00Z",
+      "time": "Mon 2:30 PM",
+      "section": "energy",
+      "impact": "Medium",
       "lean": "risk-off",
       "auto": true
     },
