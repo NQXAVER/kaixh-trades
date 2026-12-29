@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:51:43Z",
+  "updatedAt": "2026-12-29T02:49:48Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f271f266ff91f",
+      "headline": "Cuba vows defiance after U.S. military strikes",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "publishedAt": "2026-12-28T21:59:07Z",
+      "time": "Mon 4:59 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1819ff5d5442",
+      "headline": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "publishedAt": "2026-12-28T19:50:09Z",
+      "time": "Mon 2:50 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f3e497e264f70",
       "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
       "source": "Al Jazeera",
@@ -222,18 +246,6 @@
       "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
       "publishedAt": "2026-12-28T17:12:17Z",
       "time": "Mon 12:12 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f1819ff5d5442",
-      "headline": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "publishedAt": "2026-12-28T16:52:09Z",
-      "time": "Mon 11:52 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -312,15 +324,15 @@
       "auto": true
     },
     {
-      "id": "f771f8baf0fad",
-      "headline": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-      "publishedAt": "2026-12-27T18:07:13Z",
-      "time": "Sun 1:07 PM",
-      "section": "war",
+      "id": "f26fe2913b3d7",
+      "headline": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-28T20:59:00Z",
+      "time": "Mon 3:59 PM",
+      "section": "fed",
       "impact": "High",
-      "lean": null,
+      "lean": "risk-off",
       "auto": true
     },
     {
@@ -420,6 +432,42 @@
       "auto": true
     },
     {
+      "id": "ff32a04ab73a1",
+      "headline": "Why Iraq Won't Leave OPEC in 2027",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+      "publishedAt": "2026-12-28T23:00:00Z",
+      "time": "Mon 6:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fcc135aa61a3b",
+      "headline": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+      "publishedAt": "2026-12-28T22:00:00Z",
+      "time": "Mon 5:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ff3ec3eaa7352",
+      "headline": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+      "publishedAt": "2026-12-28T20:00:00Z",
+      "time": "Mon 3:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f77c1ed507133",
       "headline": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
       "source": "OilPrice",
@@ -486,42 +534,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
       "publishedAt": "2026-12-28T10:00:00Z",
       "time": "Mon 5:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f37949574526f",
-      "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "publishedAt": "2026-12-28T00:17:14Z",
-      "time": "Sun 7:17 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff0c4e504ade2",
-      "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "publishedAt": "2026-12-27T00:00:02Z",
-      "time": "Sat 7:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f484664286d1c",
-      "headline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
-      "publishedAt": "2026-12-27T00:00:00Z",
-      "time": "Sat 7:00 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
