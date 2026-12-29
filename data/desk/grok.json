@@ -1,15 +1,48 @@
 {
-  "at": "2026-12-29T12:00:32Z",
-  "pulse": "NQ and ES futures are mixed to slightly lower premarket as 10-year yields top 5% and oil climbs on Iran/Hormuz tanker risks, partially offset by stronger Asia AI stocks and fading immediate Cuba strike concerns in thin year-end liquidity.",
-  "bias": "mixed — elevated yields, AI chip-export curbs effective Jan 1, and persistent Iran oil risks weigh on risk appetite, but Asia strength and contained geopolitics support dip-buying ahead of FOMC minutes.",
+  "date": "2026-12-29",
+  "at": "2026-12-29T12:27:04Z",
+  "pulse": "NQ is about -0.3% premarket on a firm-yield tape: the 10Y is back above 5% ahead of today's 7Y auction. Offsetting that, semis held up yesterday (SOX +0.84%, INTC +2.4%) and the market has largely looked past the Cuba strikes, while a tanker incident off Iraq gives oil a small lift.",
+  "bias": "risk-off — yields pushing 5%+ with more hike pricing into Wed's FOMC minutes and China chip curbs from Jan 1 weigh on NQ, though semi resilience and muted Cuba/oil reaction limit the downside in thin year-end trade.",
   "items": [
-    "@AlphaWolf_Tradr (~7:00 AM ET): NQ hit 28,262 overnight then fell ~182 pts to 28,102 as 10Y reached 5.10%; bear under 28,080 on 15m closes",
-    "@Mehmetjan5 (~7:00 AM ET): Futures down a bit (S&P -0.16%, Nasdaq 100 -0.3%), 10Y near 5.08%, oil up after Iran rejected direct talks, Asia higher on AI",
-    "Reuters (~5:45 AM ET): US futures slip (NQ -0.23%, ES -0.12%) on AI chip curbs, Cuba jitters, and yields jumping over 5%",
-    "@funding4trdrs (~7:00 AM ET): Light macro day with home prices 9AM and 7Y auction 1PM; thin year-end liquidity, FOMC minutes tomorrow key",
-    "WSJ (~4:17 AM ET): Nasdaq futures follow Asia/Europe higher early but later mixed as yields rise and oil fuels inflation concerns"
+    "@FirstSquawk (~6:55 AM ET): UKMTO says an unknown projectile exploded near a tanker 42nm south of Al Faw, Iraq, with no damage reported. Gulf shipping risk keeps CL bid (~+0.2%) — Bearish NQ",
+    "Premarket tape (~7:21-7:22 AM ET): NQ -0.3/-0.35%, ES -0.13%, TLT -0.9% as the 10Y yield climbs back above 5% ahead of the 1:00 PM 7Y auction — Bearish NQ",
+    "X News (~5:29 AM ET): Semis showed resilience Monday as QQQ slipped only 0.3% while SOX rose 0.84%. INTC +2.4% on early tests of its D270 datacenter GPU — Bullish NQ",
+    "@FirstSquawk (~5:34 AM ET): China will guide state-owned listed companies to boost share buybacks, and its state planner will use ultra-long special bonds to fund 2027 trade-in programmes. Supports Asia risk — Mixed NQ",
+    "X News (~7:20 AM ET): Musk denies an NYT report that SpaceX gets Nvidia price discounts, on top of NVDA export-curb uncertainty before the Jan 1 law. NVDA ~$142 — Mixed NQ"
   ],
-  "trump": "Ordered precision strikes on Cuba targeting drone/missile program (Cuba severed ties); allowed China AI-chip export curbs bill to become law without signature (effective Jan 1); claimed total control of Strait of Hormuz and warned Iran.",
-  "watch": "Tue 9:30 AM ET open for follow-through on NQ/ES and SOXX/NVDA amid chip curbs; 1:00 PM ET 7Y note auction for yield reaction; oil for Hormuz/Iran headlines (WTI ~$81); FOMC minutes Wed 2:00 PM ET; thin year-end volume into NYE (markets closed Fri).",
-  "forSite": []
+  "trump": "Says 'we're not finished' on Cuba after the Havana shipyard and military-site strikes, and the UN holds an emergency meeting today. His Truth Social remittance ban still has no executive order (unusual_whales, 9:31 PM Mon). The China AI-chip curb law takes effect Jan 1, and 50% tariffs on Canadian auto parts loom for Jan 1.",
+  "watch": "9:30 AM ET open: watch whether SOXX/NVDA hold Monday's rebound. 1:00 PM ET 7Y Treasury auction, since the 10Y is above 5%. UN emergency session on Cuba today. Hormuz/Iraq tanker and Iran headlines for CL. FOMC minutes Wed 2:00 PM ET. Markets closed Fri Jan 1. No major earnings BMO/AMC this week.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-29T12:00:32Z",
+      "pulse": "NQ and ES futures are mixed to slightly lower premarket as 10-year yields top 5% and oil climbs on Iran/Hormuz tanker risks, partially offset by stronger Asia AI stocks and fading immediate Cuba strike concerns in thin year-end liquidity.",
+      "bias": "mixed — elevated yields, AI chip-export curbs effective Jan 1, and persistent Iran oil risks weigh on risk appetite, but Asia strength and contained geopolitics support dip-buying ahead of FOMC minutes.",
+      "items": [
+        "@AlphaWolf_Tradr (~7:00 AM ET): NQ hit 28,262 overnight then fell ~182 pts to 28,102 as 10Y reached 5.10%; bear under 28,080 on 15m closes",
+        "@Mehmetjan5 (~7:00 AM ET): Futures down a bit (S&P -0.16%, Nasdaq 100 -0.3%), 10Y near 5.08%, oil up after Iran rejected direct talks, Asia higher on AI",
+        "Reuters (~5:45 AM ET): US futures slip (NQ -0.23%, ES -0.12%) on AI chip curbs, Cuba jitters, and yields jumping over 5%",
+        "@funding4trdrs (~7:00 AM ET): Light macro day with home prices 9AM and 7Y auction 1PM; thin year-end liquidity, FOMC minutes tomorrow key",
+        "WSJ (~4:17 AM ET): Nasdaq futures follow Asia/Europe higher early but later mixed as yields rise and oil fuels inflation concerns"
+      ],
+      "trump": "Ordered precision strikes on Cuba targeting drone/missile program (Cuba severed ties); allowed China AI-chip export curbs bill to become law without signature (effective Jan 1); claimed total control of Strait of Hormuz and warned Iran.",
+      "watch": "Tue 9:30 AM ET open for follow-through on NQ/ES and SOXX/NVDA amid chip curbs; 1:00 PM ET 7Y note auction for yield reaction; oil for Hormuz/Iran headlines (WTI ~$81); FOMC minutes Wed 2:00 PM ET; thin year-end volume into NYE (markets closed Fri).",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-29T12:27:04Z",
+      "pulse": "NQ is about -0.3% premarket on a firm-yield tape: the 10Y is back above 5% ahead of today's 7Y auction. Offsetting that, semis held up yesterday (SOX +0.84%, INTC +2.4%) and the market has largely looked past the Cuba strikes, while a tanker incident off Iraq gives oil a small lift.",
+      "bias": "risk-off — yields pushing 5%+ with more hike pricing into Wed's FOMC minutes and China chip curbs from Jan 1 weigh on NQ, though semi resilience and muted Cuba/oil reaction limit the downside in thin year-end trade.",
+      "items": [
+        "@FirstSquawk (~6:55 AM ET): UKMTO says an unknown projectile exploded near a tanker 42nm south of Al Faw, Iraq, with no damage reported. Gulf shipping risk keeps CL bid (~+0.2%) — Bearish NQ",
+        "Premarket tape (~7:21-7:22 AM ET): NQ -0.3/-0.35%, ES -0.13%, TLT -0.9% as the 10Y yield climbs back above 5% ahead of the 1:00 PM 7Y auction — Bearish NQ",
+        "X News (~5:29 AM ET): Semis showed resilience Monday as QQQ slipped only 0.3% while SOX rose 0.84%. INTC +2.4% on early tests of its D270 datacenter GPU — Bullish NQ",
+        "@FirstSquawk (~5:34 AM ET): China will guide state-owned listed companies to boost share buybacks, and its state planner will use ultra-long special bonds to fund 2027 trade-in programmes. Supports Asia risk — Mixed NQ",
+        "X News (~7:20 AM ET): Musk denies an NYT report that SpaceX gets Nvidia price discounts, on top of NVDA export-curb uncertainty before the Jan 1 law. NVDA ~$142 — Mixed NQ"
+      ],
+      "trump": "Says 'we're not finished' on Cuba after the Havana shipyard and military-site strikes, and the UN holds an emergency meeting today. His Truth Social remittance ban still has no executive order (unusual_whales, 9:31 PM Mon). The China AI-chip curb law takes effect Jan 1, and 50% tariffs on Canadian auto parts loom for Jan 1.",
+      "watch": "9:30 AM ET open: watch whether SOXX/NVDA hold Monday's rebound. 1:00 PM ET 7Y Treasury auction, since the 10Y is above 5%. UN emergency session on Cuba today. Hormuz/Iraq tanker and Iran headlines for CL. FOMC minutes Wed 2:00 PM ET. Markets closed Fri Jan 1. No major earnings BMO/AMC this week.",
+      "forSite": []
+    }
+  ]
 }
