@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29",
+  "entryUrl": "",
+  "summary": "No Notion Live Journal entry for Tuesday, Dec 29, and nothing posted in your xavier Journal thread on Discord, so no trades are on record today. A flat day is fine, especially if you are taking the rest of the week off after passing the Lucid eval. Gmail shows no new eval or prop-firm purchase today, but last night at 10:04 PM ET (after yesterday's review ran) you bought a Topstep 50K Trading Combine for $90.10 that renews monthly on Jan 27, 2027. That goes against your no-new-evals rule, and it came the same day Lucid funded you. That makes seven trading days in a row with no Notion entry (Dec 18, 21, 22, 23, 24, 28, 29).",
+  "trade": "No Notion entry and no trades logged. No new purchases in Gmail today. Late Dec 28 (10:04 PM ET): Topstep 50K Trading Combine bought, $90.10, renews monthly Jan 27, 2027. Discord pairing still closed since Dec 18 (strikes 4/3).",
+  "rule": "Wednesday, Dec 30: no new eval or Combine purchases (ignore the Alpha Futures and Alpha Funded sale emails), and if you do touch a chart, log a Notion row the same day, even if it's just 'No Trades'.",
+  "screenshots": [],
+  "good": [
+    "No trades taken and no purchases today. After passing the Lucid eval yesterday, sitting out the thin holiday week is a disciplined choice.",
+    "You ignored today's Alpha Futures ('up to 50% off', free second 25K Direct) and Alpha Funded promo emails."
+  ],
+  "fix": [
+    "The Topstep 50K Trading Combine ($90.10, 10:04 PM ET Dec 28) is a new eval purchase, which breaks your rule. It wasn't bought from a payout, and it's a monthly subscription that will charge again Jan 27, 2027 unless you pass, cancel or reset.",
+    "Seventh trading day in a row with no Notion Live Journal entry. The trades that passed the Lucid eval still aren't journaled.",
+    "Still no replacement morning check-in or risk-settings check since SYNDICATOR closed pair-dezukai-1bibz on Dec 18."
+  ],
+  "questions": [
+    {
+      "q": "You bought the Topstep Combine at 10:04 PM, hours after Lucid told you you'd been funded. Was that a planned move for 2027 or a reaction to the win, and how does it fit your rule of buying only from a payout?"
+    },
+    {
+      "q": "The Topstep Combine renews monthly on Jan 27. What has to happen before then: pass it, cancel it, or leave it untouched?"
+    },
+    {
+      "q": "You now have the saved XFA, a new Lucid funded account, LucidFlex evals and a Topstep Combine. Which one will you trade first in January, and at what fixed risk?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "None. No SYNDICATOR morning check-in today; pairing has been closed since Dec 18 at 12:00 AM ET (strikes 4 of 3)",
+    "plan": "None posted today",
+    "risk": "No risk-settings screenshot posted today (pairing closed)",
+    "eod": "No End of Day card today (pairing closed)",
+    "match": "No Notion entry and no Discord journal or SYNDICATOR activity today, which matches a flat day. Gmail shows no new purchase today, but there was a Topstep 50K Combine purchase late Dec 28 (10:04 PM ET). Latest pair-dezukai-1bibz activity is still the Mon Dec 21 (7:07 AM to 7:15 PM ET) chat with Bibz about Alpha Funded.",
+    "journalChannel": "No post in the xavier Journal thread today; the last post is still Wed Dec 9 at 3:28 PM ET ('Took TWO FOMC Trades')."
+  },
+  "reviewedAt": "2026-12-29T21:10:26.065Z"
+}
