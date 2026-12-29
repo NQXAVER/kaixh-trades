@@ -1,15 +1,168 @@
 {
-  "at": "2026-12-29T03:05:24Z",
-  "pulse": "Overnight NQ steadying after Nasdaq closed -0.38% and S&P -0.16% on Monday, as Asia trades higher with Cuba concerns easing while China AI-chip export curbs and Iran/Hormuz risks keep oil near $80-90 in thin year-end trade ahead of FOMC minutes.",
-  "bias": "mixed — Asia recovery and contained US closes offset by ongoing chip curbs, geopolitics (Cuba/Iran), and high yields in holiday liquidity.",
+  "date": "2026-12-28",
+  "at": "2026-12-29T03:27:48Z",
+  "pulse": "NQ heads into Tuesday flat to slightly firmer overnight after a -0.38% Nasdaq close, with Asia steady and Kpler saying the Cuba strike barely touches oil. Offsetting that: China AI-chip curbs start Jan 1, an OpenAI growth-miss report weighs on AI capex names, and yields are firm.",
+  "bias": "mixed — Cuba risk is fading (minimal oil impact, Asia calm) and semis were bought late, but chip-export curbs, AI-revenue doubts, firm yields with Jan hike bets, and Iran/Hormuz risk cap the upside in thin year-end tape.",
   "items": [
-    "@fubukiii0530 (~10:04 PM ET): Almost added to NVDA but closed as Trump lets chip export bill become law, Nasdaq futures red, thin holiday week, waiting for China's response",
-    "@RajLakshmi262 (~10:04 PM ET): US closed S&P -0.16% Nasdaq -0.38%, Brent $90.15; Asia higher as Cuba concerns ease, Brent rising on Hormuz supply concerns",
-    "@LngTrmInvestor (~10:03 PM ET): Asian markets green Nikkei +0.92% Kospi +1.64%, US prior close Dow -0.11% Nasdaq -0.38% S&P -0.16%, Brent $88.83",
-    "@Nilex_Trader199 (~10:03 PM ET): Nasdaq Futures +0.06% 28200.5, S&P 500 Futures -0.19% 7437.96, US10Y yield 5.03",
-    "@DailyCrowdss (~3:15 PM ET): Real market bleed from chip export controls becoming law, not Cuba strike; oil spike faded, cruise lines hit more on Cuba"
+    "@FirstSquawk (~9:21 PM ET): Kpler says the US strike on Cuba has minimal immediate impact on global crude and product markets — Bullish NQ",
+    "@FirstSquawk (~9:08 PM ET): China FM says Beijing opposes the US 'arbitrary use of force' against Cuba and vows to counter Taiwan independence provocations — Mixed NQ",
+    "X News (~7:11 PM ET): OpenAI Q4 missed internal targets, revenue growth recently down to ~3%, cash burn ~$13.5B ahead of the 2027 IPO — Bearish NQ",
+    "X News (~8:53 PM ET): Singapore charges Megaspeed over the illegal transfer of 576 Nvidia H800 servers (~$162M), keeping the NVDA export-control spotlight on — Bearish NQ",
+    "X News (~10:01 PM ET): Rare-earth stocks rally as China weighs broader export curbs in response to the US AI-chip law effective Jan 1 — Bearish NQ"
   ],
-  "trump": "Announced precision strikes on Havana military facilities targeting Cuba's drone and missile program; allowed China AI-chip export restrictions bill to become law without signature.",
-  "watch": "Tuesday cash open in thin year-end volume for semis follow-through (NVDA/SOXX) and residual Cuba/Iran headlines; oil near $80 WTI/$90 Brent for Hormuz moves; FOMC minutes Wednesday ~2 PM ET on Dec hike and 2027 path; markets closed Fri Jan 1.",
-  "forSite": []
+  "trump": "Defended the Havana strikes on Cuba's drone/missile sites and said there could be more. He let the China AI-chip curbs become law, and tonight's posts attacked the Fed over 4.25% rates. His Dec 27 Truth Social remittance-ban announcement still has no executive order (unusual_whales, 9:31 PM). 50% tariffs on Canadian auto parts loom for Jan 1.",
+  "watch": "Overnight: Asia/Europe open, Cuba retaliation, and Iran/Hormuz headlines (WTI ~$80, Brent ~$90). Tue 9:30 AM ET open for SOXX/NVDA after the chip-curb law and any China rare-earth response. Treasury yields after strong-yield 2y/5y auctions. FOMC minutes Wed ~2:00 PM ET. Markets closed Fri Jan 1. No major earnings BMO/AMC this week.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2026-12-28T12:01:01Z",
+      "pulse": "Nasdaq 100 futures down over 1% and S&P 500 futures ~0.5% as US strikes on Cuba and Trump letting the China AI-chip export bill become law without signature weigh on tech/AI stocks in thin year-end liquidity.",
+      "bias": "risk-off — Cuba geopolitical shock and chip-export curbs (effective Jan 1) pressure NQ/semis harder than ES, with thin holiday volume amplifying moves ahead of FOMC minutes.",
+      "items": [
+        "@ANCrypto_ (~7:00 AM ET): S&P futures 7,451.50 (-0.57%), Nasdaq 100 futures 27,978.50 (-1.04%); chips slide (NVDA -2.8%, MU -3.8%) on Cuba response and chip bill — Bearish NQ",
+        "@SalomonAI_Trade (~6:58 AM ET): Nasdaq futures -1.0% before open, chips lead (Micron -3.8%, AMD -3.1%, Nvidia -2.8%); oil +0.4% after Cuba strike — Bearish NQ",
+        "@FSCWealthHQ (~6:57 AM ET): Futures slip after US strikes on Cuba and China AI-chip bill set to become law; S&P E-minis -0.45%, Nasdaq 100 -0.91%; premarket NVDA -2.7% — Bearish NQ",
+        "@quantalg0 (~6:55 AM ET): NQ pulled back to ~28,013 after failing 28,389 high; ES holding near 7,455; weakness on chip-export tensions and Cuba risk — Mixed NQ",
+        "@funding4trdrs (~7:00 AM ET): Pre-market alerts for final 2026 week; thin liquidity, FOMC minutes Wed key, no Tier-1 news today — Neutral"
+      ],
+      "trump": "Announced US military strikes on facilities in Havana, Cuba targeting offensive drone/missile program (Truth Social); let the AI-chip export curbs bill become law without signing it, calling it hostile but allowing it to take effect.",
+      "watch": "Monday 9:30 AM ET cash open in thin year-end volume for follow-through on NQ/ES gap from Cuba/chip headlines (NVDA/SOXX key); oil for any Iran/Middle East spillover; FOMC minutes Wed Dec 30 2:00 PM ET; chip law effective Jan 1; markets closed Fri Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T12:29:33Z",
+      "pulse": "NQ indicated ~-1% premarket (ES ~-0.5%) as US strikes on Havana plus the China AI-chip curbs bill becoming law hit semis (NVDA/MU/INTC lower); offset only by Trump saying Cuba is 'ready to talk' and thin year-end liquidity that can snap back fast.",
+      "bias": "risk-off — Cuba escalation headlines still flowing (airspace closed, EU/France/China condemn) and chip-export curbs weigh on SOXX/NQ more than ES; Iran calls US talks offer a 'heavy negative precondition', keeping oil bid.",
+      "items": [
+        "@WhiteHouse (~2:22 AM ET): Trump statement — US military/SOUTHCOM launched precision strike on Cuba to eliminate its offensive drone and missile program — Bearish NQ",
+        "@OpeningRangeHQ (~6:37 AM ET): NQ futures -0.91% (-258 pts), ES -0.45%, YM -0.28% premarket on Cuba strikes and chip curbs; NVDA -2.7% pre — Bearish NQ",
+        "@ZhouYaYa (~7:26 AM ET): chips lead the drop per Reuters — MU -3.4%, INTC -2.8%, NVDA -2.7% premarket on China AI-chip export bill — Bearish NQ",
+        "@unusual_whales (~6:47 AM ET): Trump says Cuba is 'ready to talk' after strikes, per CNN — Mixed NQ",
+        "@FirstSquawk (~7:20 AM ET): Iran says US direct-talks offer keeping sanctions/blockade on table is 'an extremely heavy negative precondition'; US closes Cuba airspace (~7:28 AM) — Bearish NQ"
+      ],
+      "trump": "Ordered precision strikes on a Havana military facility/naval shipyard: 'At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program' (WH, ~2:22 AM ET); later said Cuba is 'ready to talk' (CNN). Letting the China AI-chip export curbs bill become law without his signature (effective Jan 1). Reuters also flagged a Trump post calling Taiwan part of China (~6:30 AM ET).",
+      "watch": "9:30 AM ET cash open in thin year-end tape — does NQ hold the gap down (NVDA/MU/SOXX lead); Cuba protest in Havana 3 PM local and FAA Cuba airspace ban until at least 2 PM ET; Iran talks/oil headlines; FOMC minutes Wed Dec 30 2:00 PM ET; chip curbs effective Jan 1; markets closed Fri Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T14:36:13Z",
+      "pulse": "NQ opened -0.7% (Nasdaq 25,015) as US strikes on Cuba plus the chip-export bill becoming law and the CXMT 1260H delisting hit memory/semis (MU -4.6%, SNDK -5.2%); offset only by thin year-end tape, VIX ~17 and US-Iran direct-talks hopes capping oil.",
+      "bias": "risk-off — geopolitical shock (Havana strikes, Trump says 'there could be more') plus semis/memory selling and a record goods deficit; watch whether the open dip holds or holiday-thin bids fade it.",
+      "items": [
+        "@FirstSquawk (~9:32 AM ET): Open: S&P -0.43% 7,398.70, Nasdaq -0.68% 25,015.51, Dow -0.24% 50,418 — Bearish NQ",
+        "@zerohedge (~8:55 AM ET): US removes China's CXMT from 1260H list (Chinese memory flood risk); MU -4.6%, SNDK -5.2% at the open, SK Hynix ADRs -5% — Bearish NQ",
+        "@LiveSquawk (~7:34 AM ET): Trump won't sign chips export-control bill but it becomes law without him (AP); rare earths MP/USAR rip premarket — Bearish NQ",
+        "@DeItaone (~9:31 AM ET): Trump says 'there could be more' US strikes on Cuba (NBC); Cuba severs diplomatic ties (~9:05 AM) — Bearish NQ",
+        "@zerohedge (~9:03 AM ET): Nov advance goods trade deficit -$162.7B vs -$146.4B exp (record, AI imports) — Bearish NQ"
+      ],
+      "trump": "Ordered 'precision strikes' on Havana military/naval sites (~4 AM ET); 9:30 AM Mar-a-Lago presser: nobody was shot, 'there could be more' strikes, 'we'll see'; earlier said Cuba 'ready to talk' and US 'not looking' to strike again. Will let chip export-control bill become law without his signature. Called the Fed America's 'biggest enemy', demanding lowest rates.",
+      "watch": "Cuba retaliation/more-strike headlines and Congress war-powers push (Jeffries/Schumer); Hormuz tanker attacks + US-Iran direct-talks reply (WTI ~$81, Brent ~$91); memory/semis follow-through (MU, SNDK, WDC, NVDA); Tue API crude 4:30 PM; Wed FOMC minutes 2:00 PM, Chicago PMI 9:45 AM, EIA crude; Thu jobless claims 8:30 AM; holiday-thin volume into NYE; no major earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T14:48:02Z",
+      "pulse": "NQ/Nasdaq soft ~0.6-1.1% (S&P ~0.5%) post-open as US Cuba strikes and Trump letting China AI-chip export curbs become law weigh on semis/tech in thin year-end volume, with oil stable near $81 WTI.",
+      "bias": "risk-off — geopolitical Cuba shock plus AI/chip export restrictions pressuring NQ harder than ES, amplified by holiday-thin liquidity ahead of Wednesday FOMC minutes.",
+      "items": [
+        "@coinbureau (~9:47 AM ET): Last Monday of year opens red, Nasdaq -0.62%, S&P -0.48%; chips extend losses on Trump letting AI chip export restrictions become law; BTC -3.4%, gold -1%",
+        "@investdurr (~9:45 AM ET): US struck Cuba overnight; Nasdaq 100 -1.1%, S&P -0.6%, Dow -0.4%, WTI oil -0.5%; Cuba net importer so crude shrugged, tech slipping on chip-export",
+        "@RatesAndCrypto (~9:45 AM ET): Seoul took chip bill hard (KOSPI -2%); oil shrugged Cuba strike; NQ futures -0.6% into open; MU off ~4% premarket",
+        "@quantalg0 (~6:55 AM ET): NQ pulled back to ~28,013 after failing 28,389 high; ES holding near 7,455; weakness on chip-export tensions and Cuba risk",
+        "@FirstSquawk (open ~9:32 AM ET): S&P -0.43% 7,398.70, Nasdaq -0.68% 25,015.51 on Cuba/chip headlines"
+      ],
+      "trump": "Announced US precision strikes on Havana military facility and naval shipyard targeting Cuba's drone/missile program; said there could be more; letting Export Controls Modernization Act (AI chip curbs to China) become law without signature, effective Jan 1; called Fed America's biggest enemy demanding lowest rates.",
+      "watch": "Cuba retaliation or further strike headlines and any Congress response; semis/memory follow-through (NVDA, MU, SOXX); oil for Iran/Hormuz developments (WTI ~$81); Wednesday FOMC minutes 2 PM ET; thin year-end volume into NYE (markets closed Friday); no major earnings.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T21:18:00Z",
+      "pulse": "Nasdaq closed ~0.38% lower and S&P ~0.16% after paring early losses from US Cuba strikes and Trump-allowed China AI-chip export curbs, with semis recovering (SOXX +0.6%) while oil faded near $80 in thin year-end trade.",
+      "bias": "mixed — early risk-off from geopolitics and chip restrictions eased by afternoon chip recovery and contained declines, but high yields and upcoming FOMC minutes keep caution elevated.",
+      "items": [
+        "@tradewithnori (~4:17 PM ET): Close: Dow -0.11%, S&P -0.16%, Nasdaq -0.38%; semis recovered SOXX +0.60% NVDA flat after morning chip-export pressure; WTI -0.88% ~$80.22, VIX +4%",
+        "@xrpmickle (~4:15 PM ET): S&P 7,418.97 (-0.16%), Nasdaq 25,090.63 (-0.38%); Philly Semi +0.84%, NVDA unchanged; oil ~$80.20 -0.9%; early chip selloff didn't stick",
+        "@quantalg0 (~6:55 AM ET): NQ pulled to ~28,013 after failing 28,389; ES near 7,455; tech weakness on chip-export + Cuba risk, FOMC minutes main event",
+        "@GFintechLab (~4:10 PM ET): Risk assets pullback on geopolitics and chip controls; stocks and crypto fell on same headlines, S&P/Nasdaq early down ~0.5-0.9%",
+        "@RealShreekaram (~4:14 PM ET): Wall Street lower on chip curbs and Cuba strikes; Nasdaq -0.55%, rare earths jumped, cruise lines slipped"
+      ],
+      "trump": "Ordered precision strikes on Havana military facility and naval shipyard targeting Cuba's drone/missile program; allowed AI-chip export curbs bill (to China) to become law without signature, effective Jan 1, while warning it harms relations.",
+      "watch": "Tuesday open in thin year-end volume for chip/semis follow-through (NVDA/SOXX) and any Cuba headline spillover; oil near $80 for Iran/Middle East moves; FOMC minutes Wed/Thu 2 PM ET on Dec hike path and 2027 dots; markets closed Fri Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-28T21:29:35Z",
+      "pulse": "NQ closed red but well off lows — Nasdaq -0.34% / NDX -0.3% on the US strike on Cuba and China chip curbs becoming law, offset by a semis reversal (SOXX -2.9% premarket to +0.6% close) and softer crude in thin year-end tape.",
+      "bias": "mixed — headline risk-off (Cuba strikes, chip export law effective Jan 1) faded as chips bought the dip and WTI slipped under $80; Iran/Hormuz tanker risk and FOMC minutes keep it two-sided.",
+      "items": [
+        "@FirstSquawk (~4:04 PM ET): Unofficial close — Nasdaq -0.34% 25,101, S&P -0.18% 7,418, Dow -0.13% 50,474 — Mixed NQ",
+        "@BlueFishCap (~4:27 PM ET): SOXX -2.9% before the open on China chip-curb law, closed +0.6%; INTC +1.8% after early low — Bullish NQ",
+        "@FirstSquawk (~2:32 PM ET): WTI settles $79.89 (-1.29%), Brent $90.15 (-0.72%) despite Hormuz tanker strikes — Bullish NQ",
+        "@FirstSquawk (~4:23 PM ET): Global risk-off on US Cuba strike + US-China chip tensions; gold -1.6% to $3,581 on firmer USD — Bearish NQ",
+        "@DeItaone (~2:35 PM ET): Jeffries — House Dems to advance War Powers resolution on Cuba; Schumer threatens action (3:29 PM) — Mixed NQ"
+      ],
+      "trump": "Ordered strikes on Havana military/drone sites and touted them as \"very popular\" on Truth Social; let the China AI-chip export curbs (Export Controls Modernization Act) become law without his signature, effective Jan 1; at Mar-a-Lago said the US has \"total control\" of the Strait of Hormuz and warned Iran.",
+      "watch": "Overnight: Cuba retaliation/Congress War Powers headlines, Iran/Hormuz tanker incidents (WTI ~$80, Brent ~$90); Tue open for SOXX/NVDA follow-through on chip curbs; FOMC minutes 2:00 PM ET later this week; thin year-end volume, markets closed Fri Jan 1; no major earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-29T01:09:58Z",
+      "pulse": "NQ and ES closed modestly lower (Nasdaq -0.38% to 25,091, S&P -0.16% to 7,419) after early pressure from US Cuba strikes and Trump-allowed China AI-chip export curbs, with semis recovering late while oil stabilized near $80 amid Iran tensions in thin year-end trade.",
+      "bias": "mixed — early risk-off from geopolitics and chip restrictions faded into contained losses with late chip dip-buying, but Iran/Hormuz risks, high yields and FOMC minutes keep it two-sided.",
+      "items": [
+        "@FirstSquawk (~4:15 PM ET): Close Nasdaq -0.38% 25,090.63, S&P -0.16% 7,418.97; semis recovered (Philly +0.84%) after morning pressure — Mixed NQ",
+        "@quantalg0 (~6:55 AM ET): NQ pulled to ~28,013 after failing 28,389 high; ES holding near 7,455; tech weakness on chip-export + Cuba risk, FOMC minutes main event — Mixed NQ",
+        "@tradewithnori (~4:17 PM ET): Semis recovered SOXX +0.60% NVDA flat after morning chip-export pressure; WTI -0.88% ~$80.22, VIX +4% — Mixed NQ",
+        "@zerohedge (~8:55 AM ET): US removes China's CXMT from 1260H list; MU/SNDK lower at open on memory flood risk — Bearish NQ",
+        "@DeItaone (~9:31 AM ET): Trump says 'there could be more' US strikes on Cuba; Cuba severs diplomatic ties — Bearish NQ"
+      ],
+      "trump": "Ordered precision strikes on Havana military/naval sites targeting Cuba's drone/missile program, said there could be more and Cuba ready to talk; allowed AI-chip export curbs bill (Export Controls Modernization Act) to become law without signature, effective Jan 1; warned on Iran and claimed total control of Strait of Hormuz.",
+      "watch": "Tue open in thin year-end volume for chip/semis follow-through (NVDA/SOXX) and any Cuba headline spillover; oil near $80 for Iran/Hormuz moves; FOMC minutes later this week (Wed/Thu ~2 PM ET) on Dec hike and 2027 path; markets closed Fri Jan 1; no major earnings.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-29T01:35:54Z",
+      "pulse": "NQ overnight steadying after a -0.38% Nasdaq close: Asia trades firmer as Cuba-strike fears ease and Nikkei futs +1.1%, offset by China AI-chip curbs becoming law, 2y/5y auction yields at multi-month highs (2y 4.864%) and WTI holding ~$80 on Iran/Hormuz risk.",
+      "bias": "mixed — Asia risk-on and late semis dip-buying support NQ, but chip-export curbs, firm yields/Jan hike bets, Trump-Fed attacks and Iran/Cuba headlines keep it two-sided in thin year-end tape.",
+      "items": [
+        "@FirstSquawk (~7:44 PM ET): Asian markets positive, MSCI APAC +0.3% as concerns over US strikes on Cuba ease; Nikkei futs +1.1% (6:50 PM) — Bullish NQ",
+        "@FirstSquawk (~7:27 PM ET): Trump to let bill tightening China's access to advanced AI chips become law Jan 2, some export restrictions effective immediately — Bearish NQ",
+        "@WhiteHouse (~7:45 PM ET): Confirms precision strike on Cuba's offensive drone/missile program, says US will \"NEVER allow hostile regimes\" such capabilities — Bearish NQ",
+        "@FirstSquawk (~7:05 PM ET): WTI +0.2% $80.05, Brent -0.7% $90.15 as stalled US-Iran talks and ME shipping attacks keep supply risk up — Mixed NQ",
+        "X News (~8:23 PM ET): Trump posts slam the Fed, cite 4.25% fed funds vs Switzerland 0% and say US deserves lowest rates in world — Mixed NQ"
+      ],
+      "trump": "Tonight's posts attacked the Fed over 4.25% rates vs Switzerland's 0%, saying the US deserves the world's lowest rates; White House doubled down on the Cuba drone/missile strike; China AI-chip curbs bill allowed to become law (FirstSquawk: Jan 2, some curbs immediate); 50% tariffs on Canadian auto parts loom for Jan 1.",
+      "watch": "Overnight: Asia/Europe follow-through, Cuba retaliation and Iran/Hormuz headlines (WTI ~$80, Brent ~$90); Tue 9:30 AM ET open for SOXX/NVDA on chip curbs; Treasury yields after strong-yield 2y/5y auctions; FOMC minutes later this week ~2:00 PM ET; markets closed Fri Jan 1; no major earnings this week.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-29T03:05:24Z",
+      "pulse": "Overnight NQ steadying after Nasdaq closed -0.38% and S&P -0.16% on Monday, as Asia trades higher with Cuba concerns easing while China AI-chip export curbs and Iran/Hormuz risks keep oil near $80-90 in thin year-end trade ahead of FOMC minutes.",
+      "bias": "mixed — Asia recovery and contained US closes offset by ongoing chip curbs, geopolitics (Cuba/Iran), and high yields in holiday liquidity.",
+      "items": [
+        "@fubukiii0530 (~10:04 PM ET): Almost added to NVDA but closed as Trump lets chip export bill become law, Nasdaq futures red, thin holiday week, waiting for China's response",
+        "@RajLakshmi262 (~10:04 PM ET): US closed S&P -0.16% Nasdaq -0.38%, Brent $90.15; Asia higher as Cuba concerns ease, Brent rising on Hormuz supply concerns",
+        "@LngTrmInvestor (~10:03 PM ET): Asian markets green Nikkei +0.92% Kospi +1.64%, US prior close Dow -0.11% Nasdaq -0.38% S&P -0.16%, Brent $88.83",
+        "@Nilex_Trader199 (~10:03 PM ET): Nasdaq Futures +0.06% 28200.5, S&P 500 Futures -0.19% 7437.96, US10Y yield 5.03",
+        "@DailyCrowdss (~3:15 PM ET): Real market bleed from chip export controls becoming law, not Cuba strike; oil spike faded, cruise lines hit more on Cuba"
+      ],
+      "trump": "Announced precision strikes on Havana military facilities targeting Cuba's drone and missile program; allowed China AI-chip export restrictions bill to become law without signature.",
+      "watch": "Tuesday cash open in thin year-end volume for semis follow-through (NVDA/SOXX) and residual Cuba/Iran headlines; oil near $80 WTI/$90 Brent for Hormuz moves; FOMC minutes Wednesday ~2 PM ET on Dec hike and 2027 path; markets closed Fri Jan 1.",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-29T03:27:48Z",
+      "pulse": "NQ heads into Tuesday flat to slightly firmer overnight after a -0.38% Nasdaq close, with Asia steady and Kpler saying the Cuba strike barely touches oil. Offsetting that: China AI-chip curbs start Jan 1, an OpenAI growth-miss report weighs on AI capex names, and yields are firm.",
+      "bias": "mixed — Cuba risk is fading (minimal oil impact, Asia calm) and semis were bought late, but chip-export curbs, AI-revenue doubts, firm yields with Jan hike bets, and Iran/Hormuz risk cap the upside in thin year-end tape.",
+      "items": [
+        "@FirstSquawk (~9:21 PM ET): Kpler says the US strike on Cuba has minimal immediate impact on global crude and product markets — Bullish NQ",
+        "@FirstSquawk (~9:08 PM ET): China FM says Beijing opposes the US 'arbitrary use of force' against Cuba and vows to counter Taiwan independence provocations — Mixed NQ",
+        "X News (~7:11 PM ET): OpenAI Q4 missed internal targets, revenue growth recently down to ~3%, cash burn ~$13.5B ahead of the 2027 IPO — Bearish NQ",
+        "X News (~8:53 PM ET): Singapore charges Megaspeed over the illegal transfer of 576 Nvidia H800 servers (~$162M), keeping the NVDA export-control spotlight on — Bearish NQ",
+        "X News (~10:01 PM ET): Rare-earth stocks rally as China weighs broader export curbs in response to the US AI-chip law effective Jan 1 — Bearish NQ"
+      ],
+      "trump": "Defended the Havana strikes on Cuba's drone/missile sites and said there could be more. He let the China AI-chip curbs become law, and tonight's posts attacked the Fed over 4.25% rates. His Dec 27 Truth Social remittance-ban announcement still has no executive order (unusual_whales, 9:31 PM). 50% tariffs on Canadian auto parts loom for Jan 1.",
+      "watch": "Overnight: Asia/Europe open, Cuba retaliation, and Iran/Hormuz headlines (WTI ~$80, Brent ~$90). Tue 9:30 AM ET open for SOXX/NVDA after the chip-curb law and any China rare-earth response. Treasury yields after strong-yield 2y/5y auctions. FOMC minutes Wed ~2:00 PM ET. Markets closed Fri Jan 1. No major earnings BMO/AMC this week.",
+      "forSite": []
+    }
+  ]
 }
