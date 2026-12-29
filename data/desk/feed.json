@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:59:36Z",
+  "updatedAt": "2026-12-29T22:40:31Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,54 @@
   ],
   "items": [
     {
+      "id": "fc4afa101b876",
+      "headline": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+      "publishedAt": "2026-12-29T20:39:00Z",
+      "time": "Tue 3:39 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fd492b58ea9f9",
+      "headline": "‘Hands off Cuba’: Protests continue over US air strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+      "publishedAt": "2026-12-29T20:01:36Z",
+      "time": "Tue 3:01 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f15170731a484",
+      "headline": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "publishedAt": "2026-12-29T19:39:46Z",
+      "time": "Tue 2:39 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f1b88fd04da47",
+      "headline": "How Long Could Cuba Hold Out Against a US Invasion?",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+      "publishedAt": "2026-12-29T17:00:00Z",
+      "time": "Tue 12:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fc3359b44d642",
       "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "source": "BBC",
@@ -276,54 +324,6 @@
       "auto": true
     },
     {
-      "id": "f5273bba1ed45",
-      "headline": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-      "publishedAt": "2026-12-29T08:19:45Z",
-      "time": "Tue 3:19 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f75cbe7800d60",
-      "headline": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
-      "publishedAt": "2026-12-29T07:30:00Z",
-      "time": "Tue 2:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f2ce6fad211e5",
-      "headline": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-29T06:37:58Z",
-      "time": "Tue 1:37 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f7a4fd663b2e4",
-      "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
-      "publishedAt": "2026-12-29T06:30:00Z",
-      "time": "Tue 1:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f26fe2913b3d7",
       "headline": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
       "source": "MarketWatch",
@@ -333,6 +333,18 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fec9eae788db5",
+      "headline": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "publishedAt": "2026-12-29T21:11:17Z",
+      "time": "Tue 4:11 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -368,6 +380,18 @@
       "time": "Sun 10:55 PM",
       "section": "fed",
       "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f49acfae0fe76",
+      "headline": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-29T18:43:00Z",
+      "time": "Tue 1:43 PM",
+      "section": "econ",
+      "impact": "High",
       "lean": null,
       "auto": true
     },
@@ -444,6 +468,78 @@
       "auto": true
     },
     {
+      "id": "f220056541c07",
+      "headline": "API Sees US Crude Inventories Surging",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "publishedAt": "2026-12-29T22:19:00Z",
+      "time": "Tue 5:19 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f1c8688fa80c9",
+      "headline": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+      "publishedAt": "2026-12-29T22:00:00Z",
+      "time": "Tue 5:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fdb573193c3c2",
+      "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+      "publishedAt": "2026-12-29T21:00:00Z",
+      "time": "Tue 4:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f04f2b306c02d",
+      "headline": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+      "publishedAt": "2026-12-29T20:30:00Z",
+      "time": "Tue 3:30 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f3362f29b51c7",
+      "headline": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "publishedAt": "2026-12-29T17:31:00Z",
+      "time": "Tue 12:31 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ff066e7221fe0",
+      "headline": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+      "publishedAt": "2026-12-29T17:30:00Z",
+      "time": "Tue 12:30 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f68afb0387ba9",
       "headline": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
       "source": "OilPrice",
@@ -465,78 +561,6 @@
       "section": "energy",
       "impact": "Medium",
       "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "fa2c3dc215ffe",
-      "headline": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "publishedAt": "2026-12-29T12:03:33Z",
-      "time": "Tue 7:03 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff3a6ba0dc920",
-      "headline": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
-      "publishedAt": "2026-12-29T09:45:00Z",
-      "time": "Tue 4:45 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f5cbb3131e46d",
-      "headline": "Argentina Set to Resume Oil Imports Despite Record Production",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
-      "publishedAt": "2026-12-29T08:30:00Z",
-      "time": "Tue 3:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff32a04ab73a1",
-      "headline": "Why Iraq Won't Leave OPEC in 2027",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-      "publishedAt": "2026-12-28T23:00:00Z",
-      "time": "Mon 6:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fcc135aa61a3b",
-      "headline": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
-      "publishedAt": "2026-12-28T22:00:00Z",
-      "time": "Mon 5:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff3ec3eaa7352",
-      "headline": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
-      "publishedAt": "2026-12-28T20:00:00Z",
-      "time": "Mon 3:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
       "auto": true
     }
   ]
