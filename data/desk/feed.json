@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:37:29Z",
+  "updatedAt": "2026-12-29T16:59:36Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "fc3359b44d642",
+      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:44:33Z",
+      "time": "Tue 11:44 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fbaa037c6e9b0",
       "headline": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
       "source": "OilPrice",
@@ -306,18 +318,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
       "publishedAt": "2026-12-29T06:30:00Z",
       "time": "Tue 1:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fd616135c6ffe",
-      "headline": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "publishedAt": "2026-12-29T06:29:50Z",
-      "time": "Tue 1:29 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
