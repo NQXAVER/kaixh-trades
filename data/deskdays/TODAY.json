@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "grok": {
-    "at": "2026-12-29T21:19:00Z",
-    "pulse": "Nasdaq closed -0.61% and S&P -0.34% in thin year-end trade as AI chip export curbs becoming law and 10-year yields above 5% pressured tech and semis, while energy held up and oil faded on Iran-talk hopes despite Cuba and Hormuz headlines ahead of FOMC minutes.",
-    "bias": "mixed — chip-curb and yield pressure on NQ/ES offset by Dow resilience, energy outperformance, and contained oil reaction in holiday liquidity.",
+    "at": "2026-12-30T01:09:40Z",
+    "pulse": "Nasdaq and S&P closed lower for a second day on AI chip-export concerns, rising 10-year yields above 5%, and a death cross signal, with oil softer despite Hormuz and Cuba headlines ahead of FOMC minutes.",
+    "bias": "risk-off — 10Y >5% and China chip curbs pressuring tech/semis into Wed FOMC minutes, partially offset by lower oil and thin holiday liquidity.",
     "items": [
-      "@SirMaximusIX (~4:18 PM ET): Tech/chips dragged stocks lower for second day; S&P 7,393 (-0.34%), Nasdaq 24,936 (-0.61%), 10Y 5.07% after weak 7Y auction, FOMC minutes tomorrow",
-      "@kenkouno1_315 (~4:19 PM ET): US majors lower Nasdaq -0.62% SOX -2.10%, 10Y 5.062%, WTI 79.31 (-1.72%) on AI chip curbs and higher yields",
-      "@wei_yinjun (~3:36 PM ET): Closing hour Nasdaq ~-0.72% SPY -0.39%, MU -4.5% INTC/AMD down on AI export angst, yields 5.06% post-auction",
-      "@mayaivanoff (~12:33 PM ET): 5% yields & AI export curbs drag year-end markets; SPX -0.37% NDX -0.36%, MU -3.4% NVDA -1.3% GOOGL on Gemini breach",
-      "@StreetbizInvest (~1:41 PM ET): Nasdaq -0.70% at 24,915, chips sliding MU -4.1% NVDA -1.7%, 10Y near 5.07% after weak 7Y sale"
+      "@ShaneOliverAMP (~5:22 PM ET): US shares -0.3%, Nas -0.6% with ongoing AI concerns; 10yr +4bp to 5.06%; oil -1.7% to $88.9",
+      "@FirstSquawk (~4:35 PM ET): AI selling pressure, S&P flashes death cross, yields 5.06%, WTI -1.4% to $78.75 despite geopolitics",
+      "@darkminer (~8:05 PM ET): Nasdaq closed below 25,000 for second day, Big Tech and chips lower, 10Y touched 5.10%",
+      "@FutsCompanion (~8:07 PM ET): EOD Nasdaq -0.61% to 24,936, S&P -0.34%, semis -1.94%, 10-yr 5.07%; Fed minutes tomorrow",
+      "@UpdatedQuick (~8:07 PM ET): Death cross is lagging; next test is Fed minutes Wednesday, with 10-year above 5%"
     ],
-    "trump": "Let China AI-chip export restrictions bill become law without signature (effective Jan 1); ordered precision strikes on Cuba targeting drone and missile program; referenced Iran deal progress earlier.",
-    "watch": "Wednesday 2:00 PM ET FOMC minutes for further hike signals after Dec increase; residual thin liquidity and any Iran/Hormuz or Cuba follow-through into Thursday close; oil near $80 WTI for geopolitical bid; markets closed Friday Jan 1.",
+    "trump": "Allowed China AI-chip export controls bill to become law without signature (effective Jan 1); Cuba strikes aftermath; earlier Iran deal progress comments and Fed rate criticism.",
+    "watch": "Wednesday 2:00 PM ET FOMC minutes for hike signals with 10Y above 5%; any overnight Iran/Hormuz or Cuba headlines; thin liquidity into New Year's (markets closed Fri); Jan 1 chip curbs impact on semis.",
     "forSite": []
   }
 }
