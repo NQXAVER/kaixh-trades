@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "grok": {
-    "at": "2026-12-30T03:05:12Z",
-    "pulse": "NQ and ES futures softer overnight after Tuesday close (Nasdaq -0.61% to 24,936, S&P -0.35%) on semi weakness (Micron lead), 10Y at 5.06%, AI chip-export curbs, and Cuba/Hormuz risks ahead of FOMC minutes.",
-    "bias": "risk-off — 10Y >5% plus Jan 1 China chip curbs and Cuba/Hormuz geopolitics keep tech/semis heavy into Wed 2PM FOMC minutes; softer oil and thin year-end liquidity only partially offset.",
+    "at": "2026-12-30T12:01:11Z",
+    "pulse": "NQ futures edge about +0.3% while ES stays near flat ahead of 2PM FOMC minutes, with oil sliding on large US inventory builds despite residual Iran/Hormuz risks and lingering AI security concerns.",
+    "bias": "mixed — NQ leading modestly higher on tech steadiness but 10Y above 5% and ~85% January hike odds keep a risk-off tilt into the minutes; lower oil provides a partial offset.",
     "items": [
-      "@ivyasaa (~10:04 PM ET): Wall Street tech & yield drag — Nasdaq -0.61% to 24,936, S&P -0.35% to 7,393, Dow nearly flat; Micron -4.54% leads semis, 10Y ~5.06%",
-      "@baalhadid (~10:03 PM ET): Overnight — ES futs 7,456.50 (-0.3%), NQ 28,047 (-0.5%), 10-yr yield 5.06% (+3bps)",
-      "@ivyasaa (~10:04 PM ET): Asia rebound despite Havana strikes (Kospi +1.37%, Nikkei +0.92%, Hang Seng +0.90%); Brent held >$90 on Hormuz tanker attacks",
-      "News (~close): Energy sector +1%+ while WTI/Brent faded ~1% despite geopolitics; VIX ~15.5, thin holiday volume",
-      "@quantalg0 (Mon): NQ failed to hold highs near 28,389, ES holding better near 7,455; FOMC minutes the main event this week"
+      "@BullTheoryio (~6:15 AM ET): Oil falls below $77 as US crude inventories rise; now crashed -35% from the Iran War peak.",
+      "@TradePhantomX (~6:05 AM ET): NQ +0.3%, ES flat, crude -2.4% on 8.5M inventory build, 10Y near 5.08%; FOMC minutes at 2PM ET the next test.",
+      "@SirMaximusIX (~5:52 AM ET): Futures mixed (NQ +0.28%, ES +0.02%), S&P prints death cross, 10Y 5.08%, 85% chance of January hike.",
+      "@PenneyInvests (~6:28 AM ET): Futures mostly flat, WTI -2.46% to $76.99 on inventory jump; Fed minutes this afternoon in focus.",
+      "@RedDogT3 (~4:59 AM ET): Futures basically flat into minutes, 10Y 5.08%, markets price ~85% January hike; thin year-end liquidity."
     ],
-    "trump": "Allowed China AI-chip export restrictions bill to become law without signature (effective Jan 1); ordered precision strikes on Cuba targeting drone and missile program, stating US will never seek permission to defend itself; earlier Iran deal progress talk and Fed rate criticism.",
-    "watch": "Wed 2:00 PM ET FOMC minutes for further hike signals with 10Y above 5%; overnight Asia open and any Iran/Hormuz or Cuba headline follow-through; thin liquidity into New Year's (markets closed Fri Jan 1); Jan 1 chip curbs reaction in NVDA/semis.",
+    "trump": "US has total control of Hormuz and Iran in final period per earlier comments; Cuba strikes aftermath and Taiwan/chip policy remain in focus; no major fresh X posts.",
+    "watch": "2:00 PM ET FOMC minutes for further hike signals amid 10Y ~5.08% and 85% January odds; oil inventory reaction and any Hormuz/Iran headlines; thin year-end liquidity (markets closed Friday).",
     "forSite": []
   }
 }
