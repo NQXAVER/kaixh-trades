@@ -2,18 +2,18 @@
   "date": "2026-12-30",
   "grok": {
     "date": "2026-12-30",
-    "at": "2026-12-30T14:32:41Z",
-    "pulse": "NQ opens +0.2% (Nasdaq Comp ~24,989 at 9:31 AM) after futures held ~+0.5% premarket on a chip bounce and Google-Gemini-hack cyber bid, offset by a 10Y near 5.09%, a 21-month-high dollar and 2 PM FOMC minutes into thin year-end trade.",
-    "bias": "mixed — semis/cyber and sliding crude support NQ, but 10Y ~5.09%, DXY >106.7, ~85% January hike pricing and the S&P death cross keep it two-sided into the 2 PM minutes",
+    "at": "2026-12-30T21:34:17Z",
+    "pulse": "NQ closed red for a 3rd straight day (Nasdaq Comp -0.88% to 24,717.95, NDX -0.7%) as hawkish Dec FOMC minutes, a 107 DXY and NVDA -2.7% drove de-risking into year-end, only partly offset by crude sliding under $77 and pockets like PLTR/TSLA/NET green.",
+    "bias": "risk-off — minutes say almost all officials see more hikes (Jan 25bp hike ~89% odds), dollar at 22-month high and AI/semi angst outweigh cheaper oil in thin holiday tape",
     "items": [
-      "@FirstSquawk (~9:31 AM ET): Open — Nasdaq +0.21% at 24,989, S&P +0.08% at 7,399, Dow -0.04% — Mixed NQ",
-      "@zerohedge (~8:30 AM ET): Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides — Bullish NQ",
-      "X News (~8:10 AM ET): Google 2027 TPU output at TSMC could reach 8.8–10M units, rivaling NVDA GPU volumes; Micron ~-5% after Pentagon drops CXMT from military list — Mixed NQ",
-      "X News (~9:00 AM ET): NYT says Jensen Huang helped Singapore's Megaspeed become a channel for US AI chips to China — Bearish NQ",
-      "@FirstSquawk / @DeItaone (~8:50 AM ET): Trump says he spoke to Putin, 'strong feeling' Putin wants to end the war; Russia/Ukraine to swap 1,404 more prisoners — Bullish NQ"
+      "@FirstSquawk (~4:04 PM ET): Nasdaq unofficially closes -218.39 pts (-0.88%) at 24,717.95; S&P -0.84% at 7,331.64, Dow -0.98% at 49,960.96 — Bearish NQ",
+      "@unusual_whales (~3:09 PM ET): Fed minutes — almost all officials think more hikes likely needed, most say progress to 2% has stalled — Bearish NQ",
+      "@zerohedge (~3:14 PM ET): little change post-minutes — Jan 25bp hike still ~89% odds, hold just 12% — Bearish NQ",
+      "@unusual_whales (~3:42 PM ET): NVDA -2.7% on the day, options flow bearish (net put premium +$8.4M) — Bearish NQ",
+      "X News (~4:13 PM ET): US crude below $77, ~-10% in 5 days and -36% from Iran-conflict peak; VIX 16.82 (+8%) per @XBotsTrading at close — Mixed NQ"
     ],
-    "trump": "Said he 'just spoke to President Vladimir Putin' and gets a 'strong feeling' Putin would like to end the war; Russia/Ukraine prisoner swap of 1,404 to be done 'prior to the New Year' (Truth Social); White House touting the Shield of the Americas alliance after Cuba strikes; says US investigating where Cuba got new weaponry, suggesting Iran.",
-    "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.09%; Jan 1 AI chip export rules (NVDA/AMD); Russia-Ukraine peace/Cuba/Iran headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+    "trump": "Signed bills extending FISA Section 702 (to June 17, 2027) and the terrorism insurance backstop (~3:46 PM ET); posted a 'The Cuba Rally?' chart a day after striking Cuba: \"History suggests geopolitical shocks can create buying opportunities.\" A federal judge said paid early access to his Truth Social posts is likely unconstitutional.",
+    "watch": "Thu 12/31 final session of 2026 (markets closed Fri 1/1) — follow-through on hawkish minutes and DXY ~107; Jan FOMC hike odds ~89%; crude under $77 and any Iran/Hormuz, Cuba or Yemen/Saudi headlines; NVDA/semis after AI angst; thin liquidity.",
     "forSite": [],
     "reports": [
       {
@@ -59,6 +59,36 @@
         ],
         "trump": "Said he 'just spoke to President Vladimir Putin' and gets a 'strong feeling' Putin would like to end the war; Russia/Ukraine prisoner swap of 1,404 to be done 'prior to the New Year' (Truth Social); White House touting the Shield of the Americas alliance after Cuba strikes; says US investigating where Cuba got new weaponry, suggesting Iran.",
         "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.09%; Jan 1 AI chip export rules (NVDA/AMD); Russia-Ukraine peace/Cuba/Iran headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-30T21:16:00Z",
+        "pulse": "Hawkish December FOMC minutes (majority sees further 2027 hikes, stalled disinflation) sent S&P and Nasdaq down ~1% as AI doubts persisted and cybersecurity stocks rallied on Gemini code theft, while oil fell 2-3% on large US inventory builds despite ongoing Iran tensions.",
+        "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil drop and selective cyber/chip resilience in thin year-end trade",
+        "items": [
+          "@tradingcollect (~2:51 PM ET): FOMC minutes hawkish — almost all officials saw upside inflation risks, stalled progress, more rate hikes expected; stocks contend with worried Fed",
+          "@wei_yinjun (~1:36 PM ET): Mega-cap tech sellers dragged Nasdaq >1% into minutes countdown; NVDA/META -2%, 10Y >5.06%, AI capex and SpaceX-Anthropic friction weighed",
+          "Reuters (~post-minutes): Wall St indexes fell ~0.6-1.2% as AI recovery fizzled; Fed minutes parsed for 2027 hike path with ~85% January odds",
+          "XTB/energy notes (~afternoon): Oil dropped on API/EIA inventory builds (+8.5M crude); Brent ~$87, WTI ~$76, cybersecurity (Okta +8%, CRWD +5%) leading on Gemini breach",
+          "Geopolitical wires (~afternoon): Israel on alert for possible Trump decision on Iran strikes; oil still soft on supply data despite Hormuz/Iran risks"
+        ],
+        "trump": "Trump allowed China chip-export restriction bill to become law without signature; earlier called Fed America's biggest enemy over hikes; claims US control of Hormuz with Iran desperate for deal remain in focus alongside possible strike plans.",
+        "watch": "Thursday follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI trade and cybersecurity residual bid; thin holiday liquidity into year-end (markets closed Friday).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-30T21:34:17Z",
+        "pulse": "NQ closed red for a 3rd straight day (Nasdaq Comp -0.88% to 24,717.95, NDX -0.7%) as hawkish Dec FOMC minutes, a 107 DXY and NVDA -2.7% drove de-risking into year-end, only partly offset by crude sliding under $77 and pockets like PLTR/TSLA/NET green.",
+        "bias": "risk-off — minutes say almost all officials see more hikes (Jan 25bp hike ~89% odds), dollar at 22-month high and AI/semi angst outweigh cheaper oil in thin holiday tape",
+        "items": [
+          "@FirstSquawk (~4:04 PM ET): Nasdaq unofficially closes -218.39 pts (-0.88%) at 24,717.95; S&P -0.84% at 7,331.64, Dow -0.98% at 49,960.96 — Bearish NQ",
+          "@unusual_whales (~3:09 PM ET): Fed minutes — almost all officials think more hikes likely needed, most say progress to 2% has stalled — Bearish NQ",
+          "@zerohedge (~3:14 PM ET): little change post-minutes — Jan 25bp hike still ~89% odds, hold just 12% — Bearish NQ",
+          "@unusual_whales (~3:42 PM ET): NVDA -2.7% on the day, options flow bearish (net put premium +$8.4M) — Bearish NQ",
+          "X News (~4:13 PM ET): US crude below $77, ~-10% in 5 days and -36% from Iran-conflict peak; VIX 16.82 (+8%) per @XBotsTrading at close — Mixed NQ"
+        ],
+        "trump": "Signed bills extending FISA Section 702 (to June 17, 2027) and the terrorism insurance backstop (~3:46 PM ET); posted a 'The Cuba Rally?' chart a day after striking Cuba: \"History suggests geopolitical shocks can create buying opportunities.\" A federal judge said paid early access to his Truth Social posts is likely unconstitutional.",
+        "watch": "Thu 12/31 final session of 2026 (markets closed Fri 1/1) — follow-through on hawkish minutes and DXY ~107; Jan FOMC hike odds ~89%; crude under $77 and any Iran/Hormuz, Cuba or Yemen/Saudi headlines; NVDA/semis after AI angst; thin liquidity.",
         "forSite": []
       }
     ]
