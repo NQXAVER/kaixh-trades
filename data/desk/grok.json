@@ -1,17 +1,17 @@
 {
   "date": "2026-12-30",
-  "at": "2026-12-30T12:35:26Z",
-  "pulse": "NQ futures firm to a +0.5% session high (FirstSquawk 7:12 AM) on AI/cyber strength while ES sits flat, with oil's slide under $77 helping and a 10Y near 5.06% plus 2 PM FOMC minutes capping risk in thin year-end trade.",
-  "bias": "mixed — NQ leading on tech/cyber bid and falling crude, but 10Y ~5.06% and hike-leaning Fed into the 2 PM minutes plus Cuba/China headlines keep it two-sided",
+  "at": "2026-12-30T14:32:41Z",
+  "pulse": "NQ opens +0.2% (Nasdaq Comp ~24,989 at 9:31 AM) after futures held ~+0.5% premarket on a chip bounce and Google-Gemini-hack cyber bid, offset by a 10Y near 5.09%, a 21-month-high dollar and 2 PM FOMC minutes into thin year-end trade.",
+  "bias": "mixed — semis/cyber and sliding crude support NQ, but 10Y ~5.09%, DXY >106.7, ~85% January hike pricing and the S&P death cross keep it two-sided into the 2 PM minutes",
   "items": [
-    "@FirstSquawk (~7:12 AM ET): NASDAQ 100 futures gain to session high of +0.5% — Bullish NQ",
-    "@DeItaone (~7:02 AM ET): $PANW $CRWD $FTNT — AI cryptography threat triggers surge in cybersecurity spending; CRWD/PANW ~+3.7% premarket — Bullish NQ",
-    "X News (~5:38 AM ET): NVDA steady near $142 (closed $140.11) as traders eye new AI chip export curbs effective Jan 1; Micron pressured after Pentagon drops CXMT from China military list — Mixed NQ",
-    "X News / @TheValueist (~7:33 AM ET): WTI sliced below $77 on US inventory build, -35% from Iran-war peak — Bullish NQ",
-    "@unusual_whales / @WhiteHouse (~11:58 PM–12:14 AM ET): US strikes in Havana, China condemns; Trump signs Shield of the Americas Cuba declaration, says US 'not finished in Cuba' — Bearish NQ"
+    "@FirstSquawk (~9:31 AM ET): Open — Nasdaq +0.21% at 24,989, S&P +0.08% at 7,399, Dow -0.04% — Mixed NQ",
+    "@zerohedge (~8:30 AM ET): Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides — Bullish NQ",
+    "X News (~8:10 AM ET): Google 2027 TPU output at TSMC could reach 8.8–10M units, rivaling NVDA GPU volumes; Micron ~-5% after Pentagon drops CXMT from military list — Mixed NQ",
+    "X News (~9:00 AM ET): NYT says Jensen Huang helped Singapore's Megaspeed become a channel for US AI chips to China — Bearish NQ",
+    "@FirstSquawk / @DeItaone (~8:50 AM ET): Trump says he spoke to Putin, 'strong feeling' Putin wants to end the war; Russia/Ukraine to swap 1,404 more prisoners — Bullish NQ"
   ],
-  "trump": "Truth Social: Iran is 'broken' and desperate for a 'legendary deal'; says US 'not finished in Cuba' after Havana strikes and signed a Shield of the Americas joint declaration on Cuba; touts billions/month from Venezuelan oil; earlier called the Fed America's 'biggest enemy' over 4.25% rates; proposed 50% Canada tariffs weigh on autos.",
-  "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.06%; Jan 1 AI chip export rules (NVDA/AMD); Cuba/Iran/Hormuz headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+  "trump": "Said he 'just spoke to President Vladimir Putin' and gets a 'strong feeling' Putin would like to end the war; Russia/Ukraine prisoner swap of 1,404 to be done 'prior to the New Year' (Truth Social); White House touting the Shield of the Americas alliance after Cuba strikes; says US investigating where Cuba got new weaponry, suggesting Iran.",
+  "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.09%; Jan 1 AI chip export rules (NVDA/AMD); Russia-Ukraine peace/Cuba/Iran headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
   "forSite": [],
   "reports": [
     {
@@ -42,6 +42,21 @@
       ],
       "trump": "Truth Social: Iran is 'broken' and desperate for a 'legendary deal'; says US 'not finished in Cuba' after Havana strikes and signed a Shield of the Americas joint declaration on Cuba; touts billions/month from Venezuelan oil; earlier called the Fed America's 'biggest enemy' over 4.25% rates; proposed 50% Canada tariffs weigh on autos.",
       "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.06%; Jan 1 AI chip export rules (NVDA/AMD); Cuba/Iran/Hormuz headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+      "forSite": []
+    },
+    {
+      "at": "2026-12-30T14:32:41Z",
+      "pulse": "NQ opens +0.2% (Nasdaq Comp ~24,989 at 9:31 AM) after futures held ~+0.5% premarket on a chip bounce and Google-Gemini-hack cyber bid, offset by a 10Y near 5.09%, a 21-month-high dollar and 2 PM FOMC minutes into thin year-end trade.",
+      "bias": "mixed — semis/cyber and sliding crude support NQ, but 10Y ~5.09%, DXY >106.7, ~85% January hike pricing and the S&P death cross keep it two-sided into the 2 PM minutes",
+      "items": [
+        "@FirstSquawk (~9:31 AM ET): Open — Nasdaq +0.21% at 24,989, S&P +0.08% at 7,399, Dow -0.04% — Mixed NQ",
+        "@zerohedge (~8:30 AM ET): Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides — Bullish NQ",
+        "X News (~8:10 AM ET): Google 2027 TPU output at TSMC could reach 8.8–10M units, rivaling NVDA GPU volumes; Micron ~-5% after Pentagon drops CXMT from military list — Mixed NQ",
+        "X News (~9:00 AM ET): NYT says Jensen Huang helped Singapore's Megaspeed become a channel for US AI chips to China — Bearish NQ",
+        "@FirstSquawk / @DeItaone (~8:50 AM ET): Trump says he spoke to Putin, 'strong feeling' Putin wants to end the war; Russia/Ukraine to swap 1,404 more prisoners — Bullish NQ"
+      ],
+      "trump": "Said he 'just spoke to President Vladimir Putin' and gets a 'strong feeling' Putin would like to end the war; Russia/Ukraine prisoner swap of 1,404 to be done 'prior to the New Year' (Truth Social); White House touting the Shield of the Americas alliance after Cuba strikes; says US investigating where Cuba got new weaponry, suggesting Iran.",
+      "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.09%; Jan 1 AI chip export rules (NVDA/AMD); Russia-Ukraine peace/Cuba/Iran headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
       "forSite": []
     }
   ]
