@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "entryUrl": "",
+  "summary": "There is no Notion Live Journal entry for Wednesday, Dec 30, so that's eight trading days in a row with no daily row (Dec 18, 21, 22, 23, 24, 28, 29, 30). Gmail does show a big result: at 10:45 AM ET Topstep emailed that you passed the 50K Trading Combine you bought late on Dec 28, and the Express Funded account (EXPRESS-V2-DLL-247690-77768271) was activated at 10:51 AM ET. You passed in two sessions, but neither the passing trades nor today's trading is journaled with entry, stop or screenshots. Gmail shows no new eval or prop-firm purchase today, even with Apex's extended New Year flash sale in your inbox. Gmail does show a Google sign-in to MyFundedPerps at 10:47 AM ET, a few minutes after the pass email. No purchase from them showed up.",
+  "trade": "No Notion entry and no screenshots for today. Topstep emailed at 10:45 AM ET that the 50K Trading Combine (50KTC-SKU-V2-DLL-247690-83933268) was passed, and the Express Funded account was activated at 10:51 AM ET. Entry, stop and target are unknown because nothing was logged. No new purchases in Gmail. Sign-in with Google to MyFundedPerps at 10:47 AM ET. Discord pairing still closed since Dec 18 (strikes 4/3).",
+  "rule": "Thursday, Dec 31: before any trade on the new Topstep Express Funded or Lucid funded account, log the trades that passed both evals in Notion (entry, stop, result, screenshot). Then trade only the NY session at one fixed 1R risk, with no new eval or prop-firm sign-ups from the year-end sales (Apex ends Dec 31 at 11:59 PM ET). Flatten before the early holiday close.",
+  "screenshots": [],
+  "good": [
+    "You passed the Topstep 50K Trading Combine (10:45 AM ET email) only two days after buying it, and the Express Funded account is now active. Your execution is clearly working.",
+    "No new eval or prop-firm purchases today, even with Apex's extended New Year flash sale email."
+  ],
+  "fix": [
+    "Eighth trading day in a row with no daily Notion Live Journal entry (Dec 18, 21, 22, 23, 24, 28, 29, 30). Both eval passes (Lucid on Dec 28 and Topstep today) have no record of entry, stop or screenshots. Those are the reps you said you were trading the evals to collect.",
+    "You signed in to MyFundedPerps at 10:47 AM ET, two minutes after the Topstep pass email. Looking at another prop firm right after a win is exactly the impulse that led to the Dec 28 Topstep purchase.",
+    "Still no morning check-in or risk-settings confirmation since SYNDICATOR closed pair-dezukai-1bibz on Dec 18. You now have funded accounts at both Lucid and Topstep with no check-in in place."
+  ],
+  "questions": [
+    {
+      "q": "You passed the Topstep Combine in about two sessions. What were the entry, stop and target on the passing trade(s), and were they your 1-minute entry model in the NY session?"
+    },
+    {
+      "q": "Two minutes after the pass email you signed in to MyFundedPerps. What were you looking for there, and how does it fit your rule of not buying more evals?"
+    },
+    {
+      "q": "You now hold a saved XFA, a Lucid funded account and a Topstep Express Funded account. Which one do you trade first, at what fixed risk, and which ones stay untouched?"
+    }
+  ],
+  "discord": {
+    "chartsOpened": "None. No SYNDICATOR morning check-in today; pairing has been closed since Dec 18 at 12:00 AM ET (strikes 4 of 3)",
+    "plan": "None posted today",
+    "risk": "No risk-settings screenshot posted today (pairing closed)",
+    "eod": "No End of Day card today (pairing closed)",
+    "match": "No Notion entry and no Discord journal or SYNDICATOR activity today, but Gmail shows the Topstep 50K Combine was passed (10:45 AM ET) and the Express Funded account activated (10:51 AM ET), so the passing trades are not recorded anywhere you share. Latest pair-dezukai-1bibz message is still Mon Dec 21 at 7:15 PM ET (chat with Bibz about Alpha Funded).",
+    "journalChannel": "No post in the xavier Journal thread today; the last post is still Wed Dec 9 at 3:28 PM ET ('Took TWO FOMC Trades')."
+  },
+  "reviewedAt": "2026-12-30T21:16:30Z"
+}
