@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:40:31Z",
+  "updatedAt": "2026-12-30T03:17:42Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f1310d7f76c28",
+      "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-29T23:42:03Z",
+      "time": "Tue 6:42 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fcc51584e6b36",
+      "headline": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "publishedAt": "2026-12-29T23:24:49Z",
+      "time": "Tue 6:24 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fc4afa101b876",
       "headline": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
       "source": "OilPrice",
@@ -294,30 +318,6 @@
       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
       "publishedAt": "2026-12-29T13:00:11Z",
       "time": "Tue 8:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f6c0cece77207",
-      "headline": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
-      "publishedAt": "2026-12-29T12:30:00Z",
-      "time": "Tue 7:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f44ee8cacddc7",
-      "headline": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
-      "publishedAt": "2026-12-29T11:00:00Z",
-      "time": "Tue 6:00 AM",
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
@@ -468,6 +468,30 @@
       "auto": true
     },
     {
+      "id": "f28b92075c759",
+      "headline": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "publishedAt": "2026-12-30T02:19:40Z",
+      "time": "Tue 9:19 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fe5a27700a68f",
+      "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+      "publishedAt": "2026-12-29T23:00:00Z",
+      "time": "Tue 6:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f220056541c07",
       "headline": "API Sees US Crude Inventories Surging",
       "source": "OilPrice",
@@ -537,30 +561,6 @@
       "section": "energy",
       "impact": "Medium",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f68afb0387ba9",
-      "headline": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
-      "publishedAt": "2026-12-29T16:30:00Z",
-      "time": "Tue 11:30 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f17c9161e0373",
-      "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
-      "source": "EIA",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
-      "publishedAt": "2026-12-29T14:00:00Z",
-      "time": "Tue 9:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": "risk-on",
       "auto": true
     }
   ]
