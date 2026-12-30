@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-30T14:32:25Z",
-  "pulse": "Nasdaq futures lead modestly higher (~+0.5%) on a sharp oil slide below $77 from inventory builds and chip/cyber rebound, while ES stays flatter ahead of 2 PM FOMC minutes amid 10Y yields near 5.08% and lingering Hormuz/Iran tensions.",
-  "bias": "mixed — NQ outperforming on falling crude and tech steadiness, but hawkish Fed hike odds (~85% January) and sticky yields plus geopolitical noise keep risk two-sided in thin year-end trade",
+  "at": "2026-12-30T21:16:00Z",
+  "pulse": "Hawkish December FOMC minutes (majority sees further 2027 hikes, stalled disinflation) sent S&P and Nasdaq down ~1% as AI doubts persisted and cybersecurity stocks rallied on Gemini code theft, while oil fell 2-3% on large US inventory builds despite ongoing Iran tensions.",
+  "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil drop and selective cyber/chip resilience in thin year-end trade",
   "items": [
-    "@JonosTake (~9:31 AM ET): Nasdaq futures +0.5% on cheaper oil to ~$77; 10Y pinned at 5.08%, expects thin holiday chop into 2 PM FOMC minutes not a trend",
-    "@LinaReed01 (~9:31 AM ET): Nasdaq futures rise nearly 0.5% awaiting Fed minutes; Google Gemini code theft lifts cybersecurity stocks, memory/optical rebound",
-    "@sgt_monir_hasan (~9:31 AM ET): WTI -2.45% to $77 on 8.5M barrel inventory build; Nasdaq 100 futures +0.48%, gold down, all eyes on 2 PM minutes",
-    "@fonss87 (~9:31 AM ET): Micron down 7 sessions (-17%) despite 333% revenue growth; market pricing slower DRAM prices and new China supplier leverage",
-    "@stockplusapp (~9:31 AM ET): US market opened higher pre-minutes; oil lower >2% on inventories, cybersecurity leading, Bitcoin up >1%"
+    "@tradingcollect (~2:51 PM ET): FOMC minutes hawkish — almost all officials saw upside inflation risks, stalled progress, more rate hikes expected; stocks contend with worried Fed",
+    "@wei_yinjun (~1:36 PM ET): Mega-cap tech sellers dragged Nasdaq >1% into minutes countdown; NVDA/META -2%, 10Y >5.06%, AI capex and SpaceX-Anthropic friction weighed",
+    "Reuters (~post-minutes): Wall St indexes fell ~0.6-1.2% as AI recovery fizzled; Fed minutes parsed for 2027 hike path with ~85% January odds",
+    "XTB/energy notes (~afternoon): Oil dropped on API/EIA inventory builds (+8.5M crude); Brent ~$87, WTI ~$76, cybersecurity (Okta +8%, CRWD +5%) leading on Gemini breach",
+    "Geopolitical wires (~afternoon): Israel on alert for possible Trump decision on Iran strikes; oil still soft on supply data despite Hormuz/Iran risks"
   ],
-  "trump": "Trump claims US has total control of Hormuz and Iran is in its final period desperate for a deal; earlier called Fed America's biggest enemy over rate hikes; Cuba strikes and chip export policies remain in focus.",
-  "watch": "2:00 PM ET FOMC minutes (Dec meeting) for signals on further 2027 hikes with ~85% January odds and 10Y ~5.08%; EIA crude data; any fresh Hormuz/Iran tanker attacks; Jan 1 AI chip export curbs to China; thin holiday liquidity (markets closed Friday).",
+  "trump": "Trump allowed China chip-export restriction bill to become law without signature; earlier called Fed America's biggest enemy over hikes; claims US control of Hormuz with Iran desperate for deal remain in focus alongside possible strike plans.",
+  "watch": "Thursday follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI trade and cybersecurity residual bid; thin holiday liquidity into year-end (markets closed Friday).",
   "forSite": []
 }
