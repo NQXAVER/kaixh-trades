@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:51:52Z",
+  "updatedAt": "2026-12-30T22:41:26Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "error": null
     },
     {
@@ -204,15 +204,63 @@
   ],
   "items": [
     {
+      "id": "f3e6a16c31778",
+      "headline": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "publishedAt": "2026-12-30T21:25:28Z",
+      "time": "Wed 4:25 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f631a485a501e",
       "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "publishedAt": "2026-12-30T16:27:15Z",
-      "time": "Wed 11:27 AM",
+      "publishedAt": "2026-12-30T21:07:09Z",
+      "time": "Wed 4:07 PM",
       "section": "war",
       "impact": "High",
       "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "fd36e6704d4d4",
+      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T21:03:27Z",
+      "time": "Wed 4:03 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f3bc13b6260aa",
+      "headline": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "publishedAt": "2026-12-30T19:59:42Z",
+      "time": "Wed 2:59 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "ff361d1acedac",
+      "headline": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "publishedAt": "2026-12-30T19:22:49Z",
+      "time": "Wed 2:22 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
       "auto": true
     },
     {
@@ -264,18 +312,6 @@
       "auto": true
     },
     {
-      "id": "f3e6a16c31778",
-      "headline": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-      "publishedAt": "2026-12-30T03:59:06Z",
-      "time": "Tue 10:59 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "fe338e4adc048",
       "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
       "source": "Al Jazeera",
@@ -288,37 +324,37 @@
       "auto": true
     },
     {
-      "id": "f1310d7f76c28",
-      "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-29T23:42:03Z",
-      "time": "Tue 6:42 PM",
-      "section": "war",
+      "id": "ffd82da072fc7",
+      "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "publishedAt": "2026-12-30T21:20:02Z",
+      "time": "Wed 4:20 PM",
+      "section": "fed",
       "impact": "High",
       "lean": "risk-off",
       "auto": true
     },
     {
-      "id": "fcc51584e6b36",
-      "headline": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-      "publishedAt": "2026-12-29T23:24:49Z",
-      "time": "Tue 6:24 PM",
-      "section": "war",
+      "id": "f0b9bf63f7a1c",
+      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "publishedAt": "2026-12-30T19:43:41Z",
+      "time": "Wed 2:43 PM",
+      "section": "fed",
       "impact": "High",
       "lean": "risk-off",
       "auto": true
     },
     {
-      "id": "fc4afa101b876",
-      "headline": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
-      "publishedAt": "2026-12-29T20:39:00Z",
-      "time": "Tue 3:39 PM",
-      "section": "war",
+      "id": "fec878d126dc4",
+      "headline": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T19:42:00Z",
+      "time": "Wed 2:42 PM",
+      "section": "fed",
       "impact": "High",
       "lean": "risk-off",
       "auto": true
@@ -345,6 +381,30 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f7af4700e620f",
+      "headline": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "publishedAt": "2026-12-30T21:17:47Z",
+      "time": "Wed 4:17 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f0dca66ad82da",
+      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T19:41:00Z",
+      "time": "Wed 2:41 PM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -384,54 +444,6 @@
       "auto": true
     },
     {
-      "id": "fec9eae788db5",
-      "headline": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "publishedAt": "2026-12-29T21:11:17Z",
-      "time": "Tue 4:11 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8f52ffd66d10",
-      "headline": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "publishedAt": "2026-12-29T14:52:04Z",
-      "time": "Tue 9:52 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fa47e4ee4f8b8",
-      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "publishedAt": "2026-12-28T14:33:25Z",
-      "time": "Mon 9:33 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f185810dfb426",
-      "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "publishedAt": "2026-12-28T03:55:21Z",
-      "time": "Sun 10:55 PM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f49acfae0fe76",
       "headline": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
       "source": "MarketWatch",
@@ -440,6 +452,18 @@
       "time": "Tue 1:43 PM",
       "section": "econ",
       "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fa41ea65d4935",
+      "headline": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "publishedAt": "2026-12-30T19:49:34Z",
+      "time": "Wed 2:49 PM",
+      "section": "econ",
+      "impact": "Medium",
       "lean": null,
       "auto": true
     },
@@ -492,13 +516,13 @@
       "auto": true
     },
     {
-      "id": "f31b0fcbcd95e",
-      "headline": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "publishedAt": "2026-12-27T17:54:48Z",
-      "time": "Sun 12:54 PM",
-      "section": "econ",
+      "id": "f8f139a592b07",
+      "headline": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "publishedAt": "2026-12-30T12:18:25Z",
+      "time": "Wed 7:18 AM",
+      "section": "tech",
       "impact": "Medium",
       "lean": null,
       "auto": true
@@ -537,6 +561,30 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f494c3e8289c0",
+      "headline": "China’s Diesel Exports Set for 40% Jump in January",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+      "publishedAt": "2026-12-30T20:00:00Z",
+      "time": "Wed 3:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "f204967a4609e",
+      "headline": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+      "publishedAt": "2026-12-30T17:30:00Z",
+      "time": "Wed 12:30 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -600,25 +648,13 @@
       "auto": true
     },
     {
-      "id": "f4ffbc6cd072d",
-      "headline": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-      "publishedAt": "2026-12-30T07:15:00Z",
-      "time": "Wed 2:15 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f28b92075c759",
-      "headline": "Nigerian presidential candidate pledges to restore fuel subsidies",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-      "publishedAt": "2026-12-30T02:19:40Z",
-      "time": "Tue 9:19 PM",
-      "section": "energy",
+      "id": "f8a5ef2afef52",
+      "headline": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T19:01:00Z",
+      "time": "Wed 2:01 PM",
+      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
