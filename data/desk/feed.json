@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:17:42Z",
+  "updatedAt": "2026-12-30T06:49:27Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,30 @@
   ],
   "items": [
     {
+      "id": "f3e6a16c31778",
+      "headline": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "publishedAt": "2026-12-30T03:59:05Z",
+      "time": "Tue 10:59 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
+      "id": "fe338e4adc048",
+      "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "time": "Tue 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f1310d7f76c28",
       "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
       "source": "Al Jazeera",
@@ -300,30 +324,6 @@
       "auto": true
     },
     {
-      "id": "fb3fe6c2ffb01",
-      "headline": "Finland boosts air defences after shooting down Russian missile",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "publishedAt": "2026-12-29T15:53:32Z",
-      "time": "Tue 10:53 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f214c3a1246cf",
-      "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "publishedAt": "2026-12-29T13:00:11Z",
-      "time": "Tue 8:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "f26fe2913b3d7",
       "headline": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
       "source": "MarketWatch",
@@ -333,6 +333,18 @@
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fbd053d14872e",
+      "headline": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "publishedAt": "2026-12-30T06:00:13Z",
+      "time": "Wed 1:00 AM",
+      "section": "fed",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -444,6 +456,18 @@
       "auto": true
     },
     {
+      "id": "f1442e28c0ef7",
+      "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "time": "Wed 1:00 AM",
+      "section": "energy",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fa20809e4d53c",
       "headline": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
       "source": "OilPrice",
@@ -465,6 +489,18 @@
       "section": "energy",
       "impact": "High",
       "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f4b7d5486bb9e",
+      "headline": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "publishedAt": "2026-12-30T05:01:05Z",
+      "time": "Wed 12:01 AM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
       "auto": true
     },
     {
@@ -534,30 +570,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
       "publishedAt": "2026-12-29T20:30:00Z",
       "time": "Tue 3:30 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3362f29b51c7",
-      "headline": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-      "publishedAt": "2026-12-29T17:31:00Z",
-      "time": "Tue 12:31 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "ff066e7221fe0",
-      "headline": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
-      "publishedAt": "2026-12-29T17:30:00Z",
-      "time": "Tue 12:30 PM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
