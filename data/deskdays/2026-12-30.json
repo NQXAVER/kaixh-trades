@@ -1,18 +1,51 @@
 {
   "date": "2026-12-30",
   "grok": {
-    "at": "2026-12-30T01:09:40Z",
-    "pulse": "Nasdaq and S&P closed lower for a second day on AI chip-export concerns, rising 10-year yields above 5%, and a death cross signal, with oil softer despite Hormuz and Cuba headlines ahead of FOMC minutes.",
-    "bias": "risk-off — 10Y >5% and China chip curbs pressuring tech/semis into Wed FOMC minutes, partially offset by lower oil and thin holiday liquidity.",
+    "date": "2026-12-30",
+    "at": "2026-12-30T12:35:26Z",
+    "pulse": "NQ futures firm to a +0.5% session high (FirstSquawk 7:12 AM) on AI/cyber strength while ES sits flat, with oil's slide under $77 helping and a 10Y near 5.06% plus 2 PM FOMC minutes capping risk in thin year-end trade.",
+    "bias": "mixed — NQ leading on tech/cyber bid and falling crude, but 10Y ~5.06% and hike-leaning Fed into the 2 PM minutes plus Cuba/China headlines keep it two-sided",
     "items": [
-      "@ShaneOliverAMP (~5:22 PM ET): US shares -0.3%, Nas -0.6% with ongoing AI concerns; 10yr +4bp to 5.06%; oil -1.7% to $88.9",
-      "@FirstSquawk (~4:35 PM ET): AI selling pressure, S&P flashes death cross, yields 5.06%, WTI -1.4% to $78.75 despite geopolitics",
-      "@darkminer (~8:05 PM ET): Nasdaq closed below 25,000 for second day, Big Tech and chips lower, 10Y touched 5.10%",
-      "@FutsCompanion (~8:07 PM ET): EOD Nasdaq -0.61% to 24,936, S&P -0.34%, semis -1.94%, 10-yr 5.07%; Fed minutes tomorrow",
-      "@UpdatedQuick (~8:07 PM ET): Death cross is lagging; next test is Fed minutes Wednesday, with 10-year above 5%"
+      "@FirstSquawk (~7:12 AM ET): NASDAQ 100 futures gain to session high of +0.5% — Bullish NQ",
+      "@DeItaone (~7:02 AM ET): $PANW $CRWD $FTNT — AI cryptography threat triggers surge in cybersecurity spending; CRWD/PANW ~+3.7% premarket — Bullish NQ",
+      "X News (~5:38 AM ET): NVDA steady near $142 (closed $140.11) as traders eye new AI chip export curbs effective Jan 1; Micron pressured after Pentagon drops CXMT from China military list — Mixed NQ",
+      "X News / @TheValueist (~7:33 AM ET): WTI sliced below $77 on US inventory build, -35% from Iran-war peak — Bullish NQ",
+      "@unusual_whales / @WhiteHouse (~11:58 PM–12:14 AM ET): US strikes in Havana, China condemns; Trump signs Shield of the Americas Cuba declaration, says US 'not finished in Cuba' — Bearish NQ"
     ],
-    "trump": "Allowed China AI-chip export controls bill to become law without signature (effective Jan 1); Cuba strikes aftermath; earlier Iran deal progress comments and Fed rate criticism.",
-    "watch": "Wednesday 2:00 PM ET FOMC minutes for hike signals with 10Y above 5%; any overnight Iran/Hormuz or Cuba headlines; thin liquidity into New Year's (markets closed Fri); Jan 1 chip curbs impact on semis.",
-    "forSite": []
+    "trump": "Truth Social: Iran is 'broken' and desperate for a 'legendary deal'; says US 'not finished in Cuba' after Havana strikes and signed a Shield of the Americas joint declaration on Cuba; touts billions/month from Venezuelan oil; earlier called the Fed America's 'biggest enemy' over 4.25% rates; proposed 50% Canada tariffs weigh on autos.",
+    "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.06%; Jan 1 AI chip export rules (NVDA/AMD); Cuba/Iran/Hormuz headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-30T12:01:11Z",
+        "pulse": "NQ futures edge about +0.3% while ES stays near flat ahead of 2PM FOMC minutes, with oil sliding on large US inventory builds despite residual Iran/Hormuz risks and lingering AI security concerns.",
+        "bias": "mixed — NQ leading modestly higher on tech steadiness but 10Y above 5% and ~85% January hike odds keep a risk-off tilt into the minutes; lower oil provides a partial offset.",
+        "items": [
+          "@BullTheoryio (~6:15 AM ET): Oil falls below $77 as US crude inventories rise; now crashed -35% from the Iran War peak.",
+          "@TradePhantomX (~6:05 AM ET): NQ +0.3%, ES flat, crude -2.4% on 8.5M inventory build, 10Y near 5.08%; FOMC minutes at 2PM ET the next test.",
+          "@SirMaximusIX (~5:52 AM ET): Futures mixed (NQ +0.28%, ES +0.02%), S&P prints death cross, 10Y 5.08%, 85% chance of January hike.",
+          "@PenneyInvests (~6:28 AM ET): Futures mostly flat, WTI -2.46% to $76.99 on inventory jump; Fed minutes this afternoon in focus.",
+          "@RedDogT3 (~4:59 AM ET): Futures basically flat into minutes, 10Y 5.08%, markets price ~85% January hike; thin year-end liquidity."
+        ],
+        "trump": "US has total control of Hormuz and Iran in final period per earlier comments; Cuba strikes aftermath and Taiwan/chip policy remain in focus; no major fresh X posts.",
+        "watch": "2:00 PM ET FOMC minutes for further hike signals amid 10Y ~5.08% and 85% January odds; oil inventory reaction and any Hormuz/Iran headlines; thin year-end liquidity (markets closed Friday).",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-30T12:35:26Z",
+        "pulse": "NQ futures firm to a +0.5% session high (FirstSquawk 7:12 AM) on AI/cyber strength while ES sits flat, with oil's slide under $77 helping and a 10Y near 5.06% plus 2 PM FOMC minutes capping risk in thin year-end trade.",
+        "bias": "mixed — NQ leading on tech/cyber bid and falling crude, but 10Y ~5.06% and hike-leaning Fed into the 2 PM minutes plus Cuba/China headlines keep it two-sided",
+        "items": [
+          "@FirstSquawk (~7:12 AM ET): NASDAQ 100 futures gain to session high of +0.5% — Bullish NQ",
+          "@DeItaone (~7:02 AM ET): $PANW $CRWD $FTNT — AI cryptography threat triggers surge in cybersecurity spending; CRWD/PANW ~+3.7% premarket — Bullish NQ",
+          "X News (~5:38 AM ET): NVDA steady near $142 (closed $140.11) as traders eye new AI chip export curbs effective Jan 1; Micron pressured after Pentagon drops CXMT from China military list — Mixed NQ",
+          "X News / @TheValueist (~7:33 AM ET): WTI sliced below $77 on US inventory build, -35% from Iran-war peak — Bullish NQ",
+          "@unusual_whales / @WhiteHouse (~11:58 PM–12:14 AM ET): US strikes in Havana, China condemns; Trump signs Shield of the Americas Cuba declaration, says US 'not finished in Cuba' — Bearish NQ"
+        ],
+        "trump": "Truth Social: Iran is 'broken' and desperate for a 'legendary deal'; says US 'not finished in Cuba' after Havana strikes and signed a Shield of the Americas joint declaration on Cuba; touts billions/month from Venezuelan oil; earlier called the Fed America's 'biggest enemy' over 4.25% rates; proposed 50% Canada tariffs weigh on autos.",
+        "watch": "9:45 AM ET Chicago PMI; 10:30 AM ET EIA crude inventories; 2:00 PM ET FOMC minutes (Dec 8–9) for January hike signals with 10Y ~5.06%; Jan 1 AI chip export rules (NVDA/AMD); Cuba/Iran/Hormuz headlines; thin year-end liquidity (NYSE closed Fri Jan 1).",
+        "forSite": []
+      }
+    ]
   }
 }
