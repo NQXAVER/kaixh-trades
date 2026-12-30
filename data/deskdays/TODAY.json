@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-29",
   "grok": {
-    "at": "2026-12-30T01:09:40Z",
-    "pulse": "Nasdaq and S&P closed lower for a second day on AI chip-export concerns, rising 10-year yields above 5%, and a death cross signal, with oil softer despite Hormuz and Cuba headlines ahead of FOMC minutes.",
-    "bias": "risk-off — 10Y >5% and China chip curbs pressuring tech/semis into Wed FOMC minutes, partially offset by lower oil and thin holiday liquidity.",
+    "at": "2026-12-30T03:05:12Z",
+    "pulse": "NQ and ES futures softer overnight after Tuesday close (Nasdaq -0.61% to 24,936, S&P -0.35%) on semi weakness (Micron lead), 10Y at 5.06%, AI chip-export curbs, and Cuba/Hormuz risks ahead of FOMC minutes.",
+    "bias": "risk-off — 10Y >5% plus Jan 1 China chip curbs and Cuba/Hormuz geopolitics keep tech/semis heavy into Wed 2PM FOMC minutes; softer oil and thin year-end liquidity only partially offset.",
     "items": [
-      "@ShaneOliverAMP (~5:22 PM ET): US shares -0.3%, Nas -0.6% with ongoing AI concerns; 10yr +4bp to 5.06%; oil -1.7% to $88.9",
-      "@FirstSquawk (~4:35 PM ET): AI selling pressure, S&P flashes death cross, yields 5.06%, WTI -1.4% to $78.75 despite geopolitics",
-      "@darkminer (~8:05 PM ET): Nasdaq closed below 25,000 for second day, Big Tech and chips lower, 10Y touched 5.10%",
-      "@FutsCompanion (~8:07 PM ET): EOD Nasdaq -0.61% to 24,936, S&P -0.34%, semis -1.94%, 10-yr 5.07%; Fed minutes tomorrow",
-      "@UpdatedQuick (~8:07 PM ET): Death cross is lagging; next test is Fed minutes Wednesday, with 10-year above 5%"
+      "@ivyasaa (~10:04 PM ET): Wall Street tech & yield drag — Nasdaq -0.61% to 24,936, S&P -0.35% to 7,393, Dow nearly flat; Micron -4.54% leads semis, 10Y ~5.06%",
+      "@baalhadid (~10:03 PM ET): Overnight — ES futs 7,456.50 (-0.3%), NQ 28,047 (-0.5%), 10-yr yield 5.06% (+3bps)",
+      "@ivyasaa (~10:04 PM ET): Asia rebound despite Havana strikes (Kospi +1.37%, Nikkei +0.92%, Hang Seng +0.90%); Brent held >$90 on Hormuz tanker attacks",
+      "News (~close): Energy sector +1%+ while WTI/Brent faded ~1% despite geopolitics; VIX ~15.5, thin holiday volume",
+      "@quantalg0 (Mon): NQ failed to hold highs near 28,389, ES holding better near 7,455; FOMC minutes the main event this week"
     ],
-    "trump": "Allowed China AI-chip export controls bill to become law without signature (effective Jan 1); Cuba strikes aftermath; earlier Iran deal progress comments and Fed rate criticism.",
-    "watch": "Wednesday 2:00 PM ET FOMC minutes for hike signals with 10Y above 5%; any overnight Iran/Hormuz or Cuba headlines; thin liquidity into New Year's (markets closed Fri); Jan 1 chip curbs impact on semis.",
+    "trump": "Allowed China AI-chip export restrictions bill to become law without signature (effective Jan 1); ordered precision strikes on Cuba targeting drone and missile program, stating US will never seek permission to defend itself; earlier Iran deal progress talk and Fed rate criticism.",
+    "watch": "Wed 2:00 PM ET FOMC minutes for further hike signals with 10Y above 5%; overnight Asia open and any Iran/Hormuz or Cuba headline follow-through; thin liquidity into New Year's (markets closed Fri Jan 1); Jan 1 chip curbs reaction in NVDA/semis.",
     "forSite": []
   }
 }
