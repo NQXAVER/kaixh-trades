@@ -2,18 +2,18 @@
   "date": "2026-12-29",
   "grok": {
     "date": "2026-12-29",
-    "at": "2026-12-29T21:27:29Z",
-    "pulse": "NQ closed red for a 2nd day (Nasdaq Comp -0.62%, S&P -0.34%) as semis bled (SOXX ~-1.9%, MU ~-4.7%) on China chip-curb angst and 10Y ~5.06% after a weak 7Y auction, partly offset by softer crude (WTI -1.2%) and a late bounce off lows.",
-    "bias": "risk-off — yields >5%, chip export curbs and the Google AI-weights theft probe weigh on tech into FOMC minutes; cheaper oil and VIX ~15.5 keep it a grind, not a flush.",
+    "at": "2026-12-30T01:27:43Z",
+    "pulse": "NQ futures drift ~-0.1% to -0.25% overnight after a second down day (Nasdaq -0.6% to 24,936, SOX ~-1.9%) on AI chip-export curbs and 10Y >5%; new Iran-strike chatter and NVDA/Huang NYT headlines weigh on tech, with only lower oil and thin holiday tape as offsets.",
+    "bias": "risk-off — 10Y at 5.06% plus Jan 1 China chip curbs and NVDA headline risk keep semis heavy into Wed 2 PM FOMC minutes; Trump weighing renewed Iran combat ops adds oil/geopolitical risk, partly offset by softer crude and thin year-end liquidity.",
     "items": [
-      "@tradewithnori (~4:16 PM ET): Close — S&P 7,393.40 (-0.34%), Nasdaq Comp 24,936 (-0.62%), Dow -0.05%; 2nd straight down day, Santa rally stalling — Bearish NQ",
-      "@mrcooler6868 (~3:49 PM ET): QQQ -0.6%, SOXX -1.9%, MU -4.7%; 7Y auction tailed, 10Y ~5.06%, VIX 15.54 — Bearish NQ",
-      "@unusual_whales (~3:14 PM ET): NVDA -1.4% at $139.84 after tagging $143+ at the open; dealer gamma (GEX) down to $281M from ~$440M — Bearish NQ",
-      "@zerohedge (~3:28 PM ET): *FBI PROBES THEFT OF GOOGLE'S STATE-OF-THE-ART AI MODEL (FT); GOOGL closed ~-1.6% — Bearish NQ",
-      "@FirstSquawk (~2:32 PM ET): WTI settles $78.93 (-1.20%), Brent $89.37 (-0.87%) despite Cuba/Hormuz headlines — Bullish NQ"
+      "@1Captainjackson (~7:09 PM ET): Tue closes S&P -0.3% 7,393, Dow -0.1%, Nasdaq -0.6% 24,936; 10Y 5.06% — Bearish NQ",
+      "@TheHawkFinance (~7:19 PM ET): Overnight futures ES -0.11%, NQ -0.26%, tech weakest again ahead of Fed minutes — Bearish NQ",
+      "@FirstSquawk (~7:26 PM ET): VP Vance meets Israeli NSA on Iran war; Trump weighs resuming major combat ops vs Iran in coming weeks — Bearish NQ (oil risk)",
+      "@unusual_whales (~8:14 PM ET): NYT says NVDA CEO Huang helped alleged spy partner's firm become a pipeline for US AI chips to China — Bearish NQ (NVDA/semis headline risk)",
+      "@FirstSquawk (~7:00 PM ET): Nikkei futures -0.6% in early trade; JGB 30Y ~4.08-4.10% — Bearish NQ"
     ],
-    "trump": "Declined to sign the China AI-chip Export Controls Modernization Act (rules take effect Jan 1, first trading reaction Jan 4); posts calling the Fed America's 'biggest enemy' over rates; Cuba strikes aftermath and reports he eyes renewed Iran strikes (@zerohedge ~2:55 PM ET).",
-    "watch": "Wed 12/30 2:00 PM ET FOMC minutes (hike-risk tone vs 10Y 5%+); overnight Hormuz/Iran headlines (CENTCOM struck an Iranian drone suspected of mining the strait, ~4:17 PM ET); Jan 1 chip export curbs — NVDA/semis reaction; markets closed Fri 1/1; no major earnings until mid-Jan.",
+    "trump": "Trump on Cuba strikes: 'The United States will never seek permission to defend itself' (WH ~7:27 PM ET), says no one killed and US patience 'not unlimited'; Truth Social (~8:22 PM ET) says Iran is 'desperate' for a 'legendary' deal and blames Democrats for stalled talks, while officials say he weighs joint strikes with Israel on Iran.",
+    "watch": "Overnight: Asia open (Nikkei futs -0.6%), Iran/Israel strike and Cuba headlines, NVDA reaction to NYT report; Wed 2:00 PM ET FOMC minutes with 10Y >5%; Thu early close/New Year's Eve, markets closed Fri Jan 1; China AI-chip export law effective Jan 1. No major AMC/BMO earnings this holiday week.",
     "forSite": [],
     "reports": [
       {
@@ -104,6 +104,36 @@
         ],
         "trump": "Declined to sign the China AI-chip Export Controls Modernization Act (rules take effect Jan 1, first trading reaction Jan 4); posts calling the Fed America's 'biggest enemy' over rates; Cuba strikes aftermath and reports he eyes renewed Iran strikes (@zerohedge ~2:55 PM ET).",
         "watch": "Wed 12/30 2:00 PM ET FOMC minutes (hike-risk tone vs 10Y 5%+); overnight Hormuz/Iran headlines (CENTCOM struck an Iranian drone suspected of mining the strait, ~4:17 PM ET); Jan 1 chip export curbs — NVDA/semis reaction; markets closed Fri 1/1; no major earnings until mid-Jan.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-30T01:09:40Z",
+        "pulse": "Nasdaq and S&P closed lower for a second day on AI chip-export concerns, rising 10-year yields above 5%, and a death cross signal, with oil softer despite Hormuz and Cuba headlines ahead of FOMC minutes.",
+        "bias": "risk-off — 10Y >5% and China chip curbs pressuring tech/semis into Wed FOMC minutes, partially offset by lower oil and thin holiday liquidity.",
+        "items": [
+          "@ShaneOliverAMP (~5:22 PM ET): US shares -0.3%, Nas -0.6% with ongoing AI concerns; 10yr +4bp to 5.06%; oil -1.7% to $88.9",
+          "@FirstSquawk (~4:35 PM ET): AI selling pressure, S&P flashes death cross, yields 5.06%, WTI -1.4% to $78.75 despite geopolitics",
+          "@darkminer (~8:05 PM ET): Nasdaq closed below 25,000 for second day, Big Tech and chips lower, 10Y touched 5.10%",
+          "@FutsCompanion (~8:07 PM ET): EOD Nasdaq -0.61% to 24,936, S&P -0.34%, semis -1.94%, 10-yr 5.07%; Fed minutes tomorrow",
+          "@UpdatedQuick (~8:07 PM ET): Death cross is lagging; next test is Fed minutes Wednesday, with 10-year above 5%"
+        ],
+        "trump": "Allowed China AI-chip export controls bill to become law without signature (effective Jan 1); Cuba strikes aftermath; earlier Iran deal progress comments and Fed rate criticism.",
+        "watch": "Wednesday 2:00 PM ET FOMC minutes for hike signals with 10Y above 5%; any overnight Iran/Hormuz or Cuba headlines; thin liquidity into New Year's (markets closed Fri); Jan 1 chip curbs impact on semis.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-30T01:27:43Z",
+        "pulse": "NQ futures drift ~-0.1% to -0.25% overnight after a second down day (Nasdaq -0.6% to 24,936, SOX ~-1.9%) on AI chip-export curbs and 10Y >5%; new Iran-strike chatter and NVDA/Huang NYT headlines weigh on tech, with only lower oil and thin holiday tape as offsets.",
+        "bias": "risk-off — 10Y at 5.06% plus Jan 1 China chip curbs and NVDA headline risk keep semis heavy into Wed 2 PM FOMC minutes; Trump weighing renewed Iran combat ops adds oil/geopolitical risk, partly offset by softer crude and thin year-end liquidity.",
+        "items": [
+          "@1Captainjackson (~7:09 PM ET): Tue closes S&P -0.3% 7,393, Dow -0.1%, Nasdaq -0.6% 24,936; 10Y 5.06% — Bearish NQ",
+          "@TheHawkFinance (~7:19 PM ET): Overnight futures ES -0.11%, NQ -0.26%, tech weakest again ahead of Fed minutes — Bearish NQ",
+          "@FirstSquawk (~7:26 PM ET): VP Vance meets Israeli NSA on Iran war; Trump weighs resuming major combat ops vs Iran in coming weeks — Bearish NQ (oil risk)",
+          "@unusual_whales (~8:14 PM ET): NYT says NVDA CEO Huang helped alleged spy partner's firm become a pipeline for US AI chips to China — Bearish NQ (NVDA/semis headline risk)",
+          "@FirstSquawk (~7:00 PM ET): Nikkei futures -0.6% in early trade; JGB 30Y ~4.08-4.10% — Bearish NQ"
+        ],
+        "trump": "Trump on Cuba strikes: 'The United States will never seek permission to defend itself' (WH ~7:27 PM ET), says no one killed and US patience 'not unlimited'; Truth Social (~8:22 PM ET) says Iran is 'desperate' for a 'legendary' deal and blames Democrats for stalled talks, while officials say he weighs joint strikes with Israel on Iran.",
+        "watch": "Overnight: Asia open (Nikkei futs -0.6%), Iran/Israel strike and Cuba headlines, NVDA reaction to NYT report; Wed 2:00 PM ET FOMC minutes with 10Y >5%; Thu early close/New Year's Eve, markets closed Fri Jan 1; China AI-chip export law effective Jan 1. No major AMC/BMO earnings this holiday week.",
         "forSite": []
       }
     ]
