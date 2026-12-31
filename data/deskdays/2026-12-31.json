@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "grok": {
+    "date": "2026-12-31",
+    "at": "2026-12-31T12:34:29Z",
+    "pulse": "NQ futures ~-0.4% premarket into the last session of 2026 (4th straight down day setup) as WTI +5% to ~$80 on US-Iran strike fears and 10Y ~5.14% press tech; offsets are thin holiday liquidity and NVDA's $6.75B Samsung AI substrate deal.",
+    "bias": "risk-off \u2014 oil spike on Iran strike risk, 10Y >5.1% with hawkish Fed minutes/Jan hike odds, and surprise Trump copper tariffs outweigh year-end thin-tape drift",
+    "items": [
+      "@WatcherGuru (~4:19 AM ET): Oil surges 5% to $80 on fears US may resume strikes on Iran \u2014 Bearish NQ",
+      "@zerohedge (~7:20 AM ET): Copper surges as Trump unleashes 'surprise' tariffs (15% on refined copper from Jan 1); FCX ~+11% \u2014 Bearish NQ",
+      "@thetickerbrief (~7:30 AM ET): Futures at 6:03 AM ET: ES -0.37%, NQ -0.38%, YM -0.46%; final trading day of 2026 \u2014 Bearish NQ",
+      "@FirstSquawk (~6:10 AM ET): Traders boost ECB hike bets, favor two more 25bp hikes in 2027 \u2014 Bearish NQ",
+      "X News (~6:18 AM ET): NVDA to invest $6.75B in Samsung's AI substrate expansion \u2014 Mixed NQ"
+    ],
+    "trump": "Imposed surprise tariffs on refined copper (effective Jan 1) sending copper to records; reports he is weighing renewed Iran strikes lifted oil; signed ban on China-linked connected cars until 2042 (~10:17 PM ET Dec 30) and an aviation safety bill this morning.",
+    "watch": "Today: cash open 9:30 AM ET, US bond market early close 2 PM ET (stocks trade to 4 PM), year-end rebalancing/thin liquidity, CL reaction to any Iran strike headlines, 10Y vs 5.15%. Fri Jan 1: markets closed; copper tariff takes effect; possible 50% US auto tariffs on Canada. Fri Jan 2: first 2027 session.",
+    "forSite": [],
+    "reports": [
+      {
+        "at": "2026-12-31T12:00:00Z",
+        "pulse": "NQ and ES futures open lower on the final trading day of 2026 after three straight declines, with oil surging over 5% on reports Trump is weighing fresh Iran strikes and hawkish FOMC minutes still weighing on risk.",
+        "bias": "risk-off \u2014 Iran strike risk bid in oil plus sticky hawkish Fed expectations after minutes outweigh thin holiday liquidity into year-end close",
+        "items": [
+          "@TU_Crypto_News (~6:00 AM ET): US stock futures eased while oil and Treasury yields jumped after report White House weighing renewed Iran strikes",
+          "@sports_lamb (~7:00 AM ET): Premarket Nasdaq futures -0.4% as chips slip again; NVDA -0.6%, AMD -1.1% ahead of Jan 1 China export controls + hawkish Fed",
+          "@dividendbuff (~7:00 AM ET): Last trading day of 2026 futures red (S&P -1.22%, Nasdaq -1.11%); oil the bright spot up 2.70%",
+          "@NightOwlTrade (~7:00 AM ET): Copper futures jump over 15% after Trump imposes 15% tariff on refined copper imports rising to 30% later",
+          "Reuters (~5:00 AM ET): Wall St set for weakest year since 2022; futures down as AI jitters, rate hikes, and Iran strike reports dent appetite"
+        ],
+        "trump": "Weighing a fresh round of attacks on Iran per reports, sending Brent over $89; allowed China chip-export restriction bill to become law without signature.",
+        "watch": "Thu Dec 31 final 2026 session: thin year-end liquidity and rebalancing, oil reaction to Iran strike headlines (CL), follow-through on hawkish minutes and ~85% Jan hike odds, copper tariff impact; Fri Jan 1 markets closed.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-31T12:34:29Z",
+        "pulse": "NQ futures ~-0.4% premarket into the last session of 2026 (4th straight down day setup) as WTI +5% to ~$80 on US-Iran strike fears and 10Y ~5.14% press tech; offsets are thin holiday liquidity and NVDA's $6.75B Samsung AI substrate deal.",
+        "bias": "risk-off \u2014 oil spike on Iran strike risk, 10Y >5.1% with hawkish Fed minutes/Jan hike odds, and surprise Trump copper tariffs outweigh year-end thin-tape drift",
+        "items": [
+          "@WatcherGuru (~4:19 AM ET): Oil surges 5% to $80 on fears US may resume strikes on Iran \u2014 Bearish NQ",
+          "@zerohedge (~7:20 AM ET): Copper surges as Trump unleashes 'surprise' tariffs (15% on refined copper from Jan 1); FCX ~+11% \u2014 Bearish NQ",
+          "@thetickerbrief (~7:30 AM ET): Futures at 6:03 AM ET: ES -0.37%, NQ -0.38%, YM -0.46%; final trading day of 2026 \u2014 Bearish NQ",
+          "@FirstSquawk (~6:10 AM ET): Traders boost ECB hike bets, favor two more 25bp hikes in 2027 \u2014 Bearish NQ",
+          "X News (~6:18 AM ET): NVDA to invest $6.75B in Samsung's AI substrate expansion \u2014 Mixed NQ"
+        ],
+        "trump": "Imposed surprise tariffs on refined copper (effective Jan 1) sending copper to records; reports he is weighing renewed Iran strikes lifted oil; signed ban on China-linked connected cars until 2042 (~10:17 PM ET Dec 30) and an aviation safety bill this morning.",
+        "watch": "Today: cash open 9:30 AM ET, US bond market early close 2 PM ET (stocks trade to 4 PM), year-end rebalancing/thin liquidity, CL reaction to any Iran strike headlines, 10Y vs 5.15%. Fri Jan 1: markets closed; copper tariff takes effect; possible 50% US auto tariffs on Canada. Fri Jan 2: first 2027 session.",
+        "forSite": []
+      }
+    ]
+  }
+}
