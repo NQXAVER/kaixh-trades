@@ -2,18 +2,18 @@
   "date": "2026-12-30",
   "grok": {
     "date": "2026-12-30",
-    "at": "2026-12-30T21:34:17Z",
-    "pulse": "NQ closed red for a 3rd straight day (Nasdaq Comp -0.88% to 24,717.95, NDX -0.7%) as hawkish Dec FOMC minutes, a 107 DXY and NVDA -2.7% drove de-risking into year-end, only partly offset by crude sliding under $77 and pockets like PLTR/TSLA/NET green.",
-    "bias": "risk-off — minutes say almost all officials see more hikes (Jan 25bp hike ~89% odds), dollar at 22-month high and AI/semi angst outweigh cheaper oil in thin holiday tape",
+    "at": "2026-12-31T01:33:11Z",
+    "pulse": "NQ closed a third straight red day (Nasdaq -0.83%, S&P -0.84% to 7,331) on hawkish FOMC minutes, a two-year-high dollar (DXY ~107) and chip weakness (NVDA ~-2.5%), partly offset by oil sliding below $77 WTI and a bitcoin bounce to ~$51K after hours.",
+    "bias": "risk-off — hawkish minutes (more 2027 hikes), strong dollar and Jan 2 China chip-export retaliation risk outweigh cheaper oil and crypto strength going into thin year-end trade",
     "items": [
-      "@FirstSquawk (~4:04 PM ET): Nasdaq unofficially closes -218.39 pts (-0.88%) at 24,717.95; S&P -0.84% at 7,331.64, Dow -0.98% at 49,960.96 — Bearish NQ",
-      "@unusual_whales (~3:09 PM ET): Fed minutes — almost all officials think more hikes likely needed, most say progress to 2% has stalled — Bearish NQ",
-      "@zerohedge (~3:14 PM ET): little change post-minutes — Jan 25bp hike still ~89% odds, hold just 12% — Bearish NQ",
-      "@unusual_whales (~3:42 PM ET): NVDA -2.7% on the day, options flow bearish (net put premium +$8.4M) — Bearish NQ",
-      "X News (~4:13 PM ET): US crude below $77, ~-10% in 5 days and -36% from Iran-conflict peak; VIX 16.82 (+8%) per @XBotsTrading at close — Mixed NQ"
+      "@FirstSquawk (~7:37 PM ET): Asian stocks -0.1% in thin year-end trade as hawkish Fed minutes reinforce more hikes and weigh on tech; dollar near 3-day high — Bearish NQ",
+      "@FirstSquawk (~7:13 PM ET): China likely to start with limited retaliation when new US chip-export curbs take effect Jan 2, stronger measures in reserve — Bearish NQ (semis)",
+      "X News (~8:20 PM ET): Trump weighing major new Iran strikes at Mar-a-Lago meeting with Vance, Rubio, Hegseth, Caine, Ratcliffe — Mixed NQ (oil spike risk vs WTI already -10% in 5 days, sub-$77)",
+      "@WatcherGuru (~7:39 PM ET): Bitcoin reclaims $51,000 (~+6.7% on day), crypto bid after hours — Mixed NQ (risk appetite, COIN/MSTR)",
+      "@unusual_whales (~7:30 PM ET): Manhattan judge stays CFTC approvals of single-stock perpetual futures on Kalshi, Bitnomial, Coinbase — Mixed NQ (COIN headline)"
     ],
-    "trump": "Signed bills extending FISA Section 702 (to June 17, 2027) and the terrorism insurance backstop (~3:46 PM ET); posted a 'The Cuba Rally?' chart a day after striking Cuba: \"History suggests geopolitical shocks can create buying opportunities.\" A federal judge said paid early access to his Truth Social posts is likely unconstitutional.",
-    "watch": "Thu 12/31 final session of 2026 (markets closed Fri 1/1) — follow-through on hawkish minutes and DXY ~107; Jan FOMC hike odds ~89%; crude under $77 and any Iran/Hormuz, Cuba or Yemen/Saudi headlines; NVDA/semis after AI angst; thin liquidity.",
+    "trump": "Trump met top security officials at Mar-a-Lago weighing resumed major strikes on Iran (no decision reported); White House (8:24 PM) touting 'GDP growth far exceeding expectations'; proposed 10% tariffs on Brazilian aircraft drawing airline pushback.",
+    "watch": "Thu Dec 31: last session of 2026 — 8:30 AM jobless claims, thin liquidity/tax-loss selling, any Iran strike headline (CL), dollar/10Y after hawkish minutes; Fri Jan 1 market holiday; Fri Jan 2: US chip-export curbs take effect + China response (semis/SOXX). No major Mag7/semis earnings this week.",
     "forSite": [],
     "reports": [
       {
@@ -89,6 +89,36 @@
         ],
         "trump": "Signed bills extending FISA Section 702 (to June 17, 2027) and the terrorism insurance backstop (~3:46 PM ET); posted a 'The Cuba Rally?' chart a day after striking Cuba: \"History suggests geopolitical shocks can create buying opportunities.\" A federal judge said paid early access to his Truth Social posts is likely unconstitutional.",
         "watch": "Thu 12/31 final session of 2026 (markets closed Fri 1/1) — follow-through on hawkish minutes and DXY ~107; Jan FOMC hike odds ~89%; crude under $77 and any Iran/Hormuz, Cuba or Yemen/Saudi headlines; NVDA/semis after AI angst; thin liquidity.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-31T01:10:00Z",
+        "pulse": "Stocks closed lower for a third straight day after hawkish FOMC minutes (almost all officials see further 2027 hikes) amplified AI uncertainty and chip weakness, while cybersecurity rallied on Gemini code theft and oil dropped 2-3% on large US inventory builds.",
+        "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil softness and selective cyber resilience in thin year-end trade",
+        "items": [
+          "@NextBigThing (~8:07 PM ET): Dow slips back below 50,000 as hawkish Fed minutes hit Wall Street; S&P -0.84%, Nasdaq -0.83%, VIX +8%, third straight down day",
+          "@Kalshi_Finance (~8:06 PM ET): Stocks fell third day after minutes showed almost all expect more hikes (two wanted 50bp); NVDA -2.5% biggest drag, oil -3% on surprise build, cyber (CRWD/PANW) green",
+          "@Whale_Theory0 (~8:08 PM ET): Chips dumped at close (NVDA $136.67, MU sub-$700) while PLTR hit ATH on cybersecurity bid after Google AI code theft; last session Dec 31 for tax-loss selling",
+          "@UncommonMkts (~3:12 PM ET): $NQ and $ES slid to fresh session lows after Fed minutes, both ~1% down; almost all officials see more hikes, January hike looks base case",
+          "@JustinTapeDash (~8:07 PM ET): Russell 2000 fell >1.5% vs S&P -0.84% — cleanest read on hawkish Fed hitting smaller companies' floating-rate debt harder"
+        ],
+        "trump": "Trump hosted Shield of the Americas meeting at Mar-a-Lago and is weighing new Iran strikes; advisers reportedly split on whether action would force a deal amid ongoing conflict.",
+        "watch": "Thursday (last session of 2026) follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI/chip vs cybersecurity rotation; thin year-end liquidity and tax-loss selling into Friday NY holiday close.",
+        "forSite": []
+      },
+      {
+        "at": "2026-12-31T01:33:11Z",
+        "pulse": "NQ closed a third straight red day (Nasdaq -0.83%, S&P -0.84% to 7,331) on hawkish FOMC minutes, a two-year-high dollar (DXY ~107) and chip weakness (NVDA ~-2.5%), partly offset by oil sliding below $77 WTI and a bitcoin bounce to ~$51K after hours.",
+        "bias": "risk-off — hawkish minutes (more 2027 hikes), strong dollar and Jan 2 China chip-export retaliation risk outweigh cheaper oil and crypto strength going into thin year-end trade",
+        "items": [
+          "@FirstSquawk (~7:37 PM ET): Asian stocks -0.1% in thin year-end trade as hawkish Fed minutes reinforce more hikes and weigh on tech; dollar near 3-day high — Bearish NQ",
+          "@FirstSquawk (~7:13 PM ET): China likely to start with limited retaliation when new US chip-export curbs take effect Jan 2, stronger measures in reserve — Bearish NQ (semis)",
+          "X News (~8:20 PM ET): Trump weighing major new Iran strikes at Mar-a-Lago meeting with Vance, Rubio, Hegseth, Caine, Ratcliffe — Mixed NQ (oil spike risk vs WTI already -10% in 5 days, sub-$77)",
+          "@WatcherGuru (~7:39 PM ET): Bitcoin reclaims $51,000 (~+6.7% on day), crypto bid after hours — Mixed NQ (risk appetite, COIN/MSTR)",
+          "@unusual_whales (~7:30 PM ET): Manhattan judge stays CFTC approvals of single-stock perpetual futures on Kalshi, Bitnomial, Coinbase — Mixed NQ (COIN headline)"
+        ],
+        "trump": "Trump met top security officials at Mar-a-Lago weighing resumed major strikes on Iran (no decision reported); White House (8:24 PM) touting 'GDP growth far exceeding expectations'; proposed 10% tariffs on Brazilian aircraft drawing airline pushback.",
+        "watch": "Thu Dec 31: last session of 2026 — 8:30 AM jobless claims, thin liquidity/tax-loss selling, any Iran strike headline (CL), dollar/10Y after hawkish minutes; Fri Jan 1 market holiday; Fri Jan 2: US chip-export curbs take effect + China response (semis/SOXX). No major Mag7/semis earnings this week.",
         "forSite": []
       }
     ]
