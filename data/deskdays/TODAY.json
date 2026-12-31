@@ -1,18 +1,18 @@
 {
   "date": "2026-12-30",
   "grok": {
-    "at": "2026-12-30T21:16:00Z",
-    "pulse": "Hawkish December FOMC minutes (majority sees further 2027 hikes, stalled disinflation) sent S&P and Nasdaq down ~1% as AI doubts persisted and cybersecurity stocks rallied on Gemini code theft, while oil fell 2-3% on large US inventory builds despite ongoing Iran tensions.",
-    "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil drop and selective cyber/chip resilience in thin year-end trade",
+    "at": "2026-12-31T01:10:00Z",
+    "pulse": "Stocks closed lower for a third straight day after hawkish FOMC minutes (almost all officials see further 2027 hikes) amplified AI uncertainty and chip weakness, while cybersecurity rallied on Gemini code theft and oil dropped 2-3% on large US inventory builds.",
+    "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil softness and selective cyber resilience in thin year-end trade",
     "items": [
-      "@tradingcollect (~2:51 PM ET): FOMC minutes hawkish — almost all officials saw upside inflation risks, stalled progress, more rate hikes expected; stocks contend with worried Fed",
-      "@wei_yinjun (~1:36 PM ET): Mega-cap tech sellers dragged Nasdaq >1% into minutes countdown; NVDA/META -2%, 10Y >5.06%, AI capex and SpaceX-Anthropic friction weighed",
-      "Reuters (~post-minutes): Wall St indexes fell ~0.6-1.2% as AI recovery fizzled; Fed minutes parsed for 2027 hike path with ~85% January odds",
-      "XTB/energy notes (~afternoon): Oil dropped on API/EIA inventory builds (+8.5M crude); Brent ~$87, WTI ~$76, cybersecurity (Okta +8%, CRWD +5%) leading on Gemini breach",
-      "Geopolitical wires (~afternoon): Israel on alert for possible Trump decision on Iran strikes; oil still soft on supply data despite Hormuz/Iran risks"
+      "@NextBigThing (~8:07 PM ET): Dow slips back below 50,000 as hawkish Fed minutes hit Wall Street; S&P -0.84%, Nasdaq -0.83%, VIX +8%, third straight down day",
+      "@Kalshi_Finance (~8:06 PM ET): Stocks fell third day after minutes showed almost all expect more hikes (two wanted 50bp); NVDA -2.5% biggest drag, oil -3% on surprise build, cyber (CRWD/PANW) green",
+      "@Whale_Theory0 (~8:08 PM ET): Chips dumped at close (NVDA $136.67, MU sub-$700) while PLTR hit ATH on cybersecurity bid after Google AI code theft; last session Dec 31 for tax-loss selling",
+      "@UncommonMkts (~3:12 PM ET): $NQ and $ES slid to fresh session lows after Fed minutes, both ~1% down; almost all officials see more hikes, January hike looks base case",
+      "@JustinTapeDash (~8:07 PM ET): Russell 2000 fell >1.5% vs S&P -0.84% — cleanest read on hawkish Fed hitting smaller companies' floating-rate debt harder"
     ],
-    "trump": "Trump allowed China chip-export restriction bill to become law without signature; earlier called Fed America's biggest enemy over hikes; claims US control of Hormuz with Iran desperate for deal remain in focus alongside possible strike plans.",
-    "watch": "Thursday follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI trade and cybersecurity residual bid; thin holiday liquidity into year-end (markets closed Friday).",
+    "trump": "Trump hosted Shield of the Americas meeting at Mar-a-Lago and is weighing new Iran strikes; advisers reportedly split on whether action would force a deal amid ongoing conflict.",
+    "watch": "Thursday (last session of 2026) follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI/chip vs cybersecurity rotation; thin year-end liquidity and tax-loss selling into Friday NY holiday close.",
     "forSite": []
   }
 }
