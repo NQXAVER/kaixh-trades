@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "grok": {
-    "at": "2026-12-31T01:10:00Z",
-    "pulse": "Stocks closed lower for a third straight day after hawkish FOMC minutes (almost all officials see further 2027 hikes) amplified AI uncertainty and chip weakness, while cybersecurity rallied on Gemini code theft and oil dropped 2-3% on large US inventory builds.",
-    "bias": "risk-off — hawkish Fed reinforcing higher-for-longer rates and equity declines outweigh oil softness and selective cyber resilience in thin year-end trade",
+    "at": "2026-12-31T12:00:00Z",
+    "pulse": "NQ and ES futures open lower on the final trading day of 2026 after three straight declines, with oil surging over 5% on reports Trump is weighing fresh Iran strikes and hawkish FOMC minutes still weighing on risk.",
+    "bias": "risk-off — Iran strike risk bid in oil plus sticky hawkish Fed expectations after minutes outweigh thin holiday liquidity into year-end close",
     "items": [
-      "@NextBigThing (~8:07 PM ET): Dow slips back below 50,000 as hawkish Fed minutes hit Wall Street; S&P -0.84%, Nasdaq -0.83%, VIX +8%, third straight down day",
-      "@Kalshi_Finance (~8:06 PM ET): Stocks fell third day after minutes showed almost all expect more hikes (two wanted 50bp); NVDA -2.5% biggest drag, oil -3% on surprise build, cyber (CRWD/PANW) green",
-      "@Whale_Theory0 (~8:08 PM ET): Chips dumped at close (NVDA $136.67, MU sub-$700) while PLTR hit ATH on cybersecurity bid after Google AI code theft; last session Dec 31 for tax-loss selling",
-      "@UncommonMkts (~3:12 PM ET): $NQ and $ES slid to fresh session lows after Fed minutes, both ~1% down; almost all officials see more hikes, January hike looks base case",
-      "@JustinTapeDash (~8:07 PM ET): Russell 2000 fell >1.5% vs S&P -0.84% — cleanest read on hawkish Fed hitting smaller companies' floating-rate debt harder"
+      "@TU_Crypto_News (~6:00 AM ET): US stock futures eased while oil and Treasury yields jumped after report White House weighing renewed Iran strikes",
+      "@sports_lamb (~7:00 AM ET): Premarket Nasdaq futures -0.4% as chips slip again; NVDA -0.6%, AMD -1.1% ahead of Jan 1 China export controls + hawkish Fed",
+      "@dividendbuff (~7:00 AM ET): Last trading day of 2026 futures red (S&P -1.22%, Nasdaq -1.11%); oil the bright spot up 2.70%",
+      "@NightOwlTrade (~7:00 AM ET): Copper futures jump over 15% after Trump imposes 15% tariff on refined copper imports rising to 30% later",
+      "Reuters (~5:00 AM ET): Wall St set for weakest year since 2022; futures down as AI jitters, rate hikes, and Iran strike reports dent appetite"
     ],
-    "trump": "Trump hosted Shield of the Americas meeting at Mar-a-Lago and is weighing new Iran strikes; advisers reportedly split on whether action would force a deal amid ongoing conflict.",
-    "watch": "Thursday (last session of 2026) follow-through on hawkish minutes and ~85% January hike odds with 10Y near 5%; oil reaction to inventory data and any Iran/Hormuz headlines; AI/chip vs cybersecurity rotation; thin year-end liquidity and tax-loss selling into Friday NY holiday close.",
+    "trump": "Weighing a fresh round of attacks on Iran per reports, sending Brent over $89; allowed China chip-export restriction bill to become law without signature.",
+    "watch": "Thu Dec 31 final 2026 session: thin year-end liquidity and rebalancing, oil reaction to Iran strike headlines (CL), follow-through on hawkish minutes and ~85% Jan hike odds, copper tariff impact; Fri Jan 1 markets closed.",
     "forSite": []
   }
 }
