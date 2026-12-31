@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:30:53Z",
+  "updatedAt": "2026-12-31T17:00:35Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "fa5446c2613f1",
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "publishedAt": "2026-12-31T16:52:54Z",
+      "time": "Thu 11:52 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "ff8b9fb9be37a",
       "headline": "Al Jazeera staff honour colleague killed in Sudan drone strike",
       "source": "Al Jazeera",
@@ -225,18 +237,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fa5446c2613f1",
-      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "publishedAt": "2026-12-31T15:12:39Z",
-      "time": "Thu 10:12 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
       "auto": true
     },
     {
@@ -456,24 +456,24 @@
       "auto": true
     },
     {
-      "id": "f37b1125ea60b",
-      "headline": "US unemployment claims rise slightly as states recover from system breaches",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "publishedAt": "2026-12-31T15:36:57Z",
-      "time": "Thu 10:36 AM",
+      "id": "f325b3e731ba6",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "publishedAt": "2026-12-31T16:59:16Z",
+      "time": "Thu 11:59 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
       "auto": true
     },
     {
-      "id": "f325b3e731ba6",
-      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "publishedAt": "2026-12-31T13:11:15Z",
-      "time": "Thu 8:11 AM",
+      "id": "f37b1125ea60b",
+      "headline": "US unemployment claims rise slightly as states recover from system breaches",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "publishedAt": "2026-12-31T15:36:57Z",
+      "time": "Thu 10:36 AM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
