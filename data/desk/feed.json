@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:41:26Z",
+  "updatedAt": "2026-12-31T03:29:07Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "error": null
     },
     {
@@ -204,6 +204,42 @@
   ],
   "items": [
     {
+      "id": "f87c6b49c20ce",
+      "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "publishedAt": "2026-12-31T02:25:41Z",
+      "time": "Wed 9:25 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
+    {
+      "id": "f85feb1e555ca",
+      "headline": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "publishedAt": "2026-12-31T00:45:45Z",
+      "time": "Wed 7:45 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "fcd833776078c",
+      "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "time": "Wed 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f3e6a16c31778",
       "headline": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
       "source": "New York Times",
@@ -220,7 +256,7 @@
       "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "publishedAt": "2026-12-30T21:07:09Z",
+      "publishedAt": "2026-12-30T21:07:10Z",
       "time": "Wed 4:07 PM",
       "section": "war",
       "impact": "High",
@@ -285,42 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f111d8319ca2a",
-      "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-      "source": "EIA",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
-      "publishedAt": "2026-12-30T14:00:00Z",
-      "time": "Wed 9:00 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fec433780c660",
-      "headline": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
-      "publishedAt": "2026-12-30T09:30:00Z",
-      "time": "Wed 4:30 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "fe338e4adc048",
-      "headline": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "time": "Tue 7:00 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
       "auto": true
     },
     {
@@ -564,6 +564,18 @@
       "auto": true
     },
     {
+      "id": "f5d8567d2006c",
+      "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "time": "Wed 7:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "f494c3e8289c0",
       "headline": "China’s Diesel Exports Set for 40% Jump in January",
       "source": "OilPrice",
@@ -630,18 +642,6 @@
       "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
       "publishedAt": "2026-12-30T10:00:00Z",
       "time": "Wed 5:00 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fd0c89139d59f",
-      "headline": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
-      "publishedAt": "2026-12-30T08:15:00Z",
-      "time": "Wed 3:15 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
