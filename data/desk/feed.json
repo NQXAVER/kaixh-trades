@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:29:07Z",
+  "updatedAt": "2026-12-31T06:49:38Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f3b572d16f052",
+      "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T06:32:41Z",
+      "time": "Thu 1:32 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f87c6b49c20ce",
       "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
       "source": "Al Jazeera",
@@ -230,6 +242,18 @@
     {
       "id": "fcd833776078c",
       "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "time": "Wed 7:00 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
+      "id": "f6bbfb497abdf",
+      "headline": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
       "publishedAt": "2026-12-31T00:00:00Z",
@@ -297,30 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f94c301169262",
-      "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T16:25:19Z",
-      "time": "Wed 11:25 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "f63b7f5ea69c8",
-      "headline": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "publishedAt": "2026-12-30T15:31:35Z",
-      "time": "Wed 10:31 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
       "auto": true
     },
     {
@@ -456,12 +456,24 @@
       "auto": true
     },
     {
+      "id": "fe3f63fa15f3c",
+      "headline": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "publishedAt": "2026-12-31T05:47:21Z",
+      "time": "Thu 12:47 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fa41ea65d4935",
       "headline": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-      "publishedAt": "2026-12-30T19:49:34Z",
-      "time": "Wed 2:49 PM",
+      "publishedAt": "2026-12-31T03:30:48Z",
+      "time": "Wed 10:30 PM",
       "section": "econ",
       "impact": "Medium",
       "lean": null,
