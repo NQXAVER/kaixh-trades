@@ -1,5 +1,30 @@
 {
   "date": "2026-12-31",
-  "at": "2026-12-31T14:42:15Z",
-  "items": []
+  "at": "2026-12-31T21:27:33Z",
+  "items": [
+    {
+      "ticker": "RPM",
+      "company": "RPM International (RPM)",
+      "date": "2027-01-05",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Q2 FY27; EPS est. $1.26 (ATLAS calendar)."
+    },
+    {
+      "ticker": "STZ",
+      "company": "Constellation Brands (STZ)",
+      "date": "2027-01-06",
+      "when": "AMC",
+      "status": "upcoming",
+      "why": "Q3 FY27; EPS est. $2.74 — biggest reporter of the week (ATLAS calendar)."
+    },
+    {
+      "ticker": "SNX",
+      "company": "TD SYNNEX (SNX)",
+      "date": "2027-01-07",
+      "when": "BMO",
+      "status": "upcoming",
+      "why": "Q4 FY26; EPS est. $5.64 — IT/AI hardware distribution read-through (ATLAS calendar)."
+    }
+  ]
 }
