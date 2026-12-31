@@ -1,18 +1,18 @@
 {
   "date": "2026-12-31",
   "grok": {
-    "at": "2026-12-31T12:00:00Z",
-    "pulse": "NQ and ES futures open lower on the final trading day of 2026 after three straight declines, with oil surging over 5% on reports Trump is weighing fresh Iran strikes and hawkish FOMC minutes still weighing on risk.",
-    "bias": "risk-off — Iran strike risk bid in oil plus sticky hawkish Fed expectations after minutes outweigh thin holiday liquidity into year-end close",
+    "at": "2026-12-31T14:34:00Z",
+    "pulse": "NQ and ES futures trading lower into the final session of 2026 as oil jumps over 5% to above $80 on reports Trump is weighing fresh strikes on Iran, pushing 10Y yields toward 5.18% amid lingering hawkish FOMC minutes and AI sector weakness.",
+    "bias": "risk-off — Iran strike risk elevating oil and yields, combined with sticky Fed hike expectations after minutes, outweigh thin year-end liquidity and any AI offsets",
     "items": [
-      "@TU_Crypto_News (~6:00 AM ET): US stock futures eased while oil and Treasury yields jumped after report White House weighing renewed Iran strikes",
-      "@sports_lamb (~7:00 AM ET): Premarket Nasdaq futures -0.4% as chips slip again; NVDA -0.6%, AMD -1.1% ahead of Jan 1 China export controls + hawkish Fed",
-      "@dividendbuff (~7:00 AM ET): Last trading day of 2026 futures red (S&P -1.22%, Nasdaq -1.11%); oil the bright spot up 2.70%",
-      "@NightOwlTrade (~7:00 AM ET): Copper futures jump over 15% after Trump imposes 15% tariff on refined copper imports rising to 30% later",
-      "Reuters (~5:00 AM ET): Wall St set for weakest year since 2022; futures down as AI jitters, rate hikes, and Iran strike reports dent appetite"
+      "@KobeissiLetter (~9:35 AM ET): US 10Y yield surges to 5.18% amid reports Trump preparing to bomb Iran; oil +5% above $80",
+      "@scottmacdtrades (~7:44 AM ET): Oil +5.7% on Iran strike report; NQ -0.49% at 27,662.50, ES -0.38% at 7,357.50",
+      "@StreetbizInvest (~8:46 AM ET): Futures fall with NQ -0.78% at 27,602, ES -0.57%; oil >5% on Trump Iran strikes lifts yields and hits chips",
+      "@OptionsPro101 (~7:27 AM ET): ES -37 / NQ -172 premarket; oil +6% to ~$81 on NYT report of major Iran strikes; 10Y at 5.15% after hawkish minutes",
+      "@TraderAlpha_ (~9:26 AM ET): Oil up >5% on Iran strike reports as stocks trade under 200-day into last 2026 session with thin rebalancing risk"
     ],
-    "trump": "Weighing a fresh round of attacks on Iran per reports, sending Brent over $89; allowed China chip-export restriction bill to become law without signature.",
-    "watch": "Thu Dec 31 final 2026 session: thin year-end liquidity and rebalancing, oil reaction to Iran strike headlines (CL), follow-through on hawkish minutes and ~85% Jan hike odds, copper tariff impact; Fri Jan 1 markets closed.",
+    "trump": "Reports indicate weighing a fresh round of military strikes on Iran after stalled talks and shipping attacks, driving oil surge; also imposed 15% tariff on refined copper imports effective Jan 1 (rising to 30% later) and related trade measures.",
+    "watch": "Today Dec 31 final session: thin liquidity/year-end rebalancing into close, oil (CL) reaction to any further Iran headlines, 10Y yield vs 5.15-5.18%, chip/AI follow-through; bonds early close, markets shut Fri Jan 1 for New Year's, first 2027 session Jan 2.",
     "forSite": []
   }
 }
