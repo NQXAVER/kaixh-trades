@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:47:49Z",
+  "updatedAt": "2027-01-01T22:50:42Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "f4a8b1ed938e1",
+      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "publishedAt": "2027-01-01T21:01:48Z",
+      "time": "Fri 4:01 PM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f6ec767374b77",
       "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "source": "The Guardian",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f87bb201d410e",
-      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T14:55:56Z",
-      "time": "Thu 9:55 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-on",
-      "auto": true
-    },
-    {
       "id": "ffd82da072fc7",
       "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "source": "The Guardian",
@@ -366,18 +366,6 @@
       "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
       "publishedAt": "2026-12-30T11:43:20Z",
       "time": "Wed 6:43 AM",
-      "section": "fed",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
-      "id": "f26fe2913b3d7",
-      "headline": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-28T20:59:00Z",
-      "time": "Mon 3:59 PM",
       "section": "fed",
       "impact": "High",
       "lean": "risk-off",
@@ -588,6 +576,18 @@
       "auto": true
     },
     {
+      "id": "f21d234d94f4d",
+      "headline": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+      "source": "OilPrice",
+      "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "time": "Fri 1:00 PM",
+      "section": "energy",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fbe8990b17e1c",
       "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
       "source": "OilPrice",
@@ -619,42 +619,6 @@
       "publishedAt": "2026-12-31T00:00:00Z",
       "time": "Wed 7:00 PM",
       "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f494c3e8289c0",
-      "headline": "China’s Diesel Exports Set for 40% Jump in January",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
-      "publishedAt": "2026-12-30T20:00:00Z",
-      "time": "Wed 3:00 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f204967a4609e",
-      "headline": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
-      "publishedAt": "2026-12-30T17:30:00Z",
-      "time": "Wed 12:30 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8a5ef2afef52",
-      "headline": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-30T19:01:00Z",
-      "time": "Wed 2:01 PM",
-      "section": "markets",
       "impact": "Medium",
       "lean": null,
       "auto": true
