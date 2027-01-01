@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:14:38Z",
+  "updatedAt": "2027-01-01T16:47:49Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -107,7 +107,7 @@
       "id": "guard-biz",
       "label": "The Guardian",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "error": null
     },
     {
@@ -203,6 +203,18 @@
     }
   ],
   "items": [
+    {
+      "id": "f6ec767374b77",
+      "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "publishedAt": "2027-01-01T15:49:49Z",
+      "time": "Fri 10:49 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-on",
+      "auto": true
+    },
     {
       "id": "f93fcf2d0a3ca",
       "headline": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
@@ -309,18 +321,6 @@
       "section": "war",
       "impact": "High",
       "lean": "risk-on",
-      "auto": true
-    },
-    {
-      "id": "fa3ba74ece050",
-      "headline": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "publishedAt": "2026-12-31T13:28:28Z",
-      "time": "Thu 8:28 AM",
-      "section": "war",
-      "impact": "High",
-      "lean": null,
       "auto": true
     },
     {
@@ -444,6 +444,18 @@
       "auto": true
     },
     {
+      "id": "f77ed398f166e",
+      "headline": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+      "publishedAt": "2027-01-01T14:16:47Z",
+      "time": "Fri 9:16 AM",
+      "section": "econ",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "fc2d02a819d88",
       "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC",
@@ -468,11 +480,23 @@
       "auto": true
     },
     {
+      "id": "f4e8909540382",
+      "headline": "The new year brings new wages, healthcare cuts and tariffs to the US",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+      "publishedAt": "2027-01-01T13:22:14Z",
+      "time": "Fri 8:22 AM",
+      "section": "econ",
+      "impact": "Medium",
+      "lean": null,
+      "auto": true
+    },
+    {
       "id": "fef0b1097e4d6",
       "headline": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "publishedAt": "2027-01-01T02:39:53Z",
+      "publishedAt": "2027-01-01T02:39:54Z",
       "time": "Thu 9:39 PM",
       "section": "econ",
       "impact": "Medium",
@@ -496,7 +520,7 @@
       "headline": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "publishedAt": "2027-01-01T00:21:33Z",
+      "publishedAt": "2027-01-01T00:21:34Z",
       "time": "Thu 7:21 PM",
       "section": "econ",
       "impact": "Medium",
@@ -540,42 +564,6 @@
       "auto": true
     },
     {
-      "id": "fe3d15cf53719",
-      "headline": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-      "publishedAt": "2026-12-31T22:50:49Z",
-      "time": "Thu 5:50 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f9279642e280a",
-      "headline": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
-      "publishedAt": "2026-12-31T22:00:00Z",
-      "time": "Thu 5:00 PM",
-      "section": "econ",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f8f139a592b07",
-      "headline": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-      "publishedAt": "2026-12-30T12:18:25Z",
-      "time": "Wed 7:18 AM",
-      "section": "tech",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
       "id": "f1442e28c0ef7",
       "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
       "source": "OilPrice",
@@ -597,18 +585,6 @@
       "section": "energy",
       "impact": "High",
       "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f01695b4503f7",
-      "headline": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-      "publishedAt": "2026-12-28T10:31:00Z",
-      "time": "Mon 5:31 AM",
-      "section": "energy",
-      "impact": "High",
-      "lean": "risk-off",
       "auto": true
     },
     {
@@ -666,30 +642,6 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
       "publishedAt": "2026-12-30T17:30:00Z",
       "time": "Wed 12:30 PM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f50fff512fa50",
-      "headline": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-      "publishedAt": "2026-12-30T16:35:48Z",
-      "time": "Wed 11:35 AM",
-      "section": "energy",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "f3272ffbfd7f6",
-      "headline": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
-      "source": "OilPrice",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
-      "publishedAt": "2026-12-30T15:30:00Z",
-      "time": "Wed 10:30 AM",
       "section": "energy",
       "impact": "Medium",
       "lean": null,
