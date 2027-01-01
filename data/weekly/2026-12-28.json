@@ -1,0 +1,8 @@
+{
+  "weekStart": "2026-12-28",
+  "weekEnd": "2027-01-01",
+  "updatedAt": "2027-01-01T21:41:03Z",
+  "note": "No journaled NY executions this week (Mon Dec 28 – Fri Jan 1). No Notion Live Journal trade rows were logged Mon–Thu; the only Dec 31 row is the \"DECEMBER PA\" month recap (no trade, no screenshots), and markets were closed Fri Jan 1 for New Year's Day. Unjournaled results noted in the daily reviews: Lucid 50K eval passed and funded account activated Mon Dec 28 (10:25 AM ET); a 7-contract MNQH27 short on the Topstep 50K Combine hit take-profit at 28,063.00 around 1:01 PM ET Tue Dec 29 (+$1,516.50, from a screen recording, no Notion entry); the Topstep 50K Combine passed and Express Funded activated Wed Dec 30 (10:45/10:51 AM ET). One purchase: a Topstep 50K Combine for $90.10 late Mon Dec 28 (10:04 PM ET). Left out of index.json so the tab doesn't default to empty cards.",
+  "best": null,
+  "worst": null
+}
