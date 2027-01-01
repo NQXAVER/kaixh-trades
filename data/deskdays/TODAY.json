@@ -1,18 +1,18 @@
 {
   "date": "2026-12-31",
   "grok": {
-    "at": "2026-12-31T21:18:03Z",
-    "pulse": "NQ/Nasdaq and ES/S&P closed the final 2026 session down about 1% as oil surged 5%+ on reports Trump is weighing fresh Iran strikes, pushing 10Y yields over 5.15-5.20% amid lingering hawkish FOMC minutes and AI sector weakness into thin year-end liquidity.",
+    "at": "2027-01-01T01:10:41Z",
+    "pulse": "NQ/Nasdaq and ES/S&P closed the final 2026 session down nearly 1% for a fourth straight loss as oil surged over 5% to ~$80 on reports Trump is weighing fresh Iran strikes, pushing 10Y yields above 5.2% amid hawkish FOMC minutes and ongoing AI sector weakness.",
     "bias": "risk-off — Iran strike risk elevating oil and yields, compounding sticky Fed hike expectations after minutes and AI spending doubts, outweigh thin holiday tape",
     "items": [
-      "@ETFInvestmentsX (~4:17 PM ET): Stocks closed lower; SPY -0.89%, QQQ -1.07%, USO +4.57% as oil jump on Iran tensions",
-      "@StreetbizInvest (~12:43 PM ET): Nasdaq -1.73% at 24,301 as oil up ~6% on Iran strike fears, higher yields, and options expiry hit tech",
-      "@Morpheu5Watcher (~4:17 PM ET): S&P 500 closed 7,265.61 (-0.90%), Nasdaq 24,493.17 (-0.96%); 10Y to 5.20% with energy only sector green",
-      "@MarketVerdictAI (~4:17 PM ET): US stocks slide as rising Iran tensions end year on dour note; Brent to $90.33, Mag7 annual loss",
-      "@ayanserwann (~4:16 PM ET): 2026 ended red with S&P -0.9%, Nasdaq -1%; oil jumped on Iran strike reports, yields surged, FCX +13% on copper tariff"
+      "@aiinvestor2 (~8:08 PM ET): Evening outlook SPY closed -0.85% QQQ -1.06% fourth straight lower on rising oil Iran risk higher yields strong dollar; mildly bearish into Monday",
+      "@ZhouYaYa (~8:06 PM ET): 59 up 442 down S&P 500 -0.90% to 7265.61 Nasdaq -0.96% to 24493.17 oil/yields drove it WTI +5.9% to $80.87 10Y 5.20% energy only green chips lagged",
+      "@ISITrading2717 (~8:10 PM ET): Market wrap S&P -0.90% Nasdaq -0.96% week S&P -2.22% Nasdaq -2.76% stocks fell on Trump Iran strike reports oil higher yields AI worries NVDA MU AMD down",
+      "@StreetbizInvest (~12:43 PM ET): Nasdaq -1.73% at 24301 as oil up about 6% on Iran strike fears higher bond yields options expiry tech weakest",
+      "@UncommonMkts (~12:10 PM ET): $NQ down to 27711 80 points above low as oil jumps 6% on Iranian state media claims 7 tankers hit mines in Hormuz"
     ],
-    "trump": "Reports (NYT and others) indicate weighing major new military strikes on Iran over shipping attacks and stalled talks, driving oil surge; no final decision yet. Also 15% tariff on refined copper imports effective Jan 1 (FCX rally).",
-    "watch": "Markets closed Fri Jan 1 for New Year's; reopen Monday Jan 4. Watch weekend Iran strike decision/headlines (oil, yields), AI sentiment follow-through, and next week's jobs/ISM data plus earnings into thin post-holiday tape.",
+    "trump": "Reports (NYT) indicate Trump seriously weighing new military strikes on Iran over shipping attacks and stalled talks, driving oil surge; no final decision yet. Later de-escalation discussion with Qatar emir. Also 15% tariff on refined copper imports effective Jan 1.",
+    "watch": "Markets closed Fri Jan 1 for New Year's; reopen Monday Jan 4 (Globex Sun 6 PM ET). Watch weekend Iran strike decision/headlines (oil, yields), AI sentiment follow-through, and next week's ISM/JOLTS Tue and jobs Fri into thin post-holiday tape.",
     "forSite": []
   }
 }

@@ -1,108 +1,15 @@
 {
-  "date": "2026-12-31",
-  "at": "2026-12-31T21:27:33Z",
-  "pulse": "NQ closed out 2026 red (Nasdaq Comp -0.98% at 24,486.72, QQQ -1.06%, SOXX -1.56%) as WTI +5.9% to $80.87 on Trump-Iran strike reports pushed the 10Y to ~5.18% and March hike odds to 70%; only offset was late Trump/Qatar de-escalation talk and VIX contained ~17.7.",
-  "bias": "risk-off — oil >$80 + 10Y >5.15% + 70% March hike odds weigh on long-duration tech/semis into a 3-day weekend with Iran strike decision pending",
+  "at": "2027-01-01T01:10:41Z",
+  "pulse": "NQ/Nasdaq and ES/S&P closed the final 2026 session down nearly 1% for a fourth straight loss as oil surged over 5% to ~$80 on reports Trump is weighing fresh Iran strikes, pushing 10Y yields above 5.2% amid hawkish FOMC minutes and ongoing AI sector weakness.",
+  "bias": "risk-off — Iran strike risk elevating oil and yields, compounding sticky Fed hike expectations after minutes and AI spending doubts, outweigh thin holiday tape",
   "items": [
-    "@FirstSquawk (~4:01 PM ET): Nasdaq unofficially closes -243.10 / -0.98% at 24,486.72; S&P -0.94% at 7,262.64; Dow -0.95% at 49,488.68 — 4th straight down day — Bearish NQ",
-    "@iambokensha (~4:23 PM ET): WTI settles $80.87 (+$4.51, +5.9%), Brent $90.33 (+7.1%) on reported Trump options for large-scale Iran strikes — Bearish NQ",
-    "@zerohedge (~4:09 PM ET): year-end yield surge (10Y ~5.18%, first year-end >5% since 2001) sends March rate-hike odds to 70% — Bearish NQ",
-    "@zerohedge (~4:02 PM ET): NVDA -28% for 2026; @gomarketbeater close: QQQ 662.52 -1.06%, SOXX 135.67 -1.56%, NVDA -1.33% — Bearish NQ",
-    "@FirstSquawk (~3:25 PM ET): Qatar emir and Trump discuss de-escalation by phone; Iran FM plans regional meeting in coming days (~3:34 PM) — Mixed NQ"
+    "@aiinvestor2 (~8:08 PM ET): Evening outlook SPY closed -0.85% QQQ -1.06% fourth straight lower on rising oil Iran risk higher yields strong dollar; mildly bearish into Monday",
+    "@ZhouYaYa (~8:06 PM ET): 59 up 442 down S&P 500 -0.90% to 7265.61 Nasdaq -0.96% to 24493.17 oil/yields drove it WTI +5.9% to $80.87 10Y 5.20% energy only green chips lagged",
+    "@ISITrading2717 (~8:10 PM ET): Market wrap S&P -0.90% Nasdaq -0.96% week S&P -2.22% Nasdaq -2.76% stocks fell on Trump Iran strike reports oil higher yields AI worries NVDA MU AMD down",
+    "@StreetbizInvest (~12:43 PM ET): Nasdaq -1.73% at 24301 as oil up about 6% on Iran strike fears higher bond yields options expiry tech weakest",
+    "@UncommonMkts (~12:10 PM ET): $NQ down to 27711 80 points above low as oil jumps 6% on Iranian state media claims 7 tankers hit mines in Hormuz"
   ],
-  "trump": "Weighing large-scale Iran strike options (NYT report on Dec 30 Mar-a-Lago meeting; no final decision) — the oil/yield driver; later spoke with Qatar's emir on de-escalation. 15% refined-copper tariff effective Jan 1 (FCX +12.5%).",
-  "watch": "Fri Jan 1 markets closed (Globex reopens Sun 6 PM ET). Weekend Iran strike/de-escalation headlines (CL, 10Y). Tue Jan 5 10:00 AM ISM Mfg + JOLTS; Wed Jan 6 STZ AMC; Thu Jan 7 8:30 AM trade bal, 10:00 AM ISM Services, SNX BMO; Fri Jan 8 8:30 AM Dec jobs report.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2026-12-31T12:00:00Z",
-      "pulse": "NQ and ES futures open lower on the final trading day of 2026 after three straight declines, with oil surging over 5% on reports Trump is weighing fresh Iran strikes and hawkish FOMC minutes still weighing on risk.",
-      "bias": "risk-off — Iran strike risk bid in oil plus sticky hawkish Fed expectations after minutes outweigh thin holiday liquidity into year-end close",
-      "items": [
-        "@TU_Crypto_News (~6:00 AM ET): US stock futures eased while oil and Treasury yields jumped after report White House weighing renewed Iran strikes",
-        "@sports_lamb (~7:00 AM ET): Premarket Nasdaq futures -0.4% as chips slip again; NVDA -0.6%, AMD -1.1% ahead of Jan 1 China export controls + hawkish Fed",
-        "@dividendbuff (~7:00 AM ET): Last trading day of 2026 futures red (S&P -1.22%, Nasdaq -1.11%); oil the bright spot up 2.70%",
-        "@NightOwlTrade (~7:00 AM ET): Copper futures jump over 15% after Trump imposes 15% tariff on refined copper imports rising to 30% later",
-        "Reuters (~5:00 AM ET): Wall St set for weakest year since 2022; futures down as AI jitters, rate hikes, and Iran strike reports dent appetite"
-      ],
-      "trump": "Weighing a fresh round of attacks on Iran per reports, sending Brent over $89; allowed China chip-export restriction bill to become law without signature.",
-      "watch": "Thu Dec 31 final 2026 session: thin year-end liquidity and rebalancing, oil reaction to Iran strike headlines (CL), follow-through on hawkish minutes and ~85% Jan hike odds, copper tariff impact; Fri Jan 1 markets closed.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-31T12:34:29Z",
-      "pulse": "NQ futures ~-0.4% premarket into the last session of 2026 (4th straight down day setup) as WTI +5% to ~$80 on US-Iran strike fears and 10Y ~5.14% press tech; offsets are thin holiday liquidity and NVDA's $6.75B Samsung AI substrate deal.",
-      "bias": "risk-off — oil spike on Iran strike risk, 10Y >5.1% with hawkish Fed minutes/Jan hike odds, and surprise Trump copper tariffs outweigh year-end thin-tape drift",
-      "items": [
-        "@WatcherGuru (~4:19 AM ET): Oil surges 5% to $80 on fears US may resume strikes on Iran — Bearish NQ",
-        "@zerohedge (~7:20 AM ET): Copper surges as Trump unleashes 'surprise' tariffs (15% on refined copper from Jan 1); FCX ~+11% — Bearish NQ",
-        "@thetickerbrief (~7:30 AM ET): Futures at 6:03 AM ET: ES -0.37%, NQ -0.38%, YM -0.46%; final trading day of 2026 — Bearish NQ",
-        "@FirstSquawk (~6:10 AM ET): Traders boost ECB hike bets, favor two more 25bp hikes in 2027 — Bearish NQ",
-        "X News (~6:18 AM ET): NVDA to invest $6.75B in Samsung's AI substrate expansion — Mixed NQ"
-      ],
-      "trump": "Imposed surprise tariffs on refined copper (effective Jan 1) sending copper to records; reports he is weighing renewed Iran strikes lifted oil; signed ban on China-linked connected cars until 2042 (~10:17 PM ET Dec 30) and an aviation safety bill this morning.",
-      "watch": "Today: cash open 9:30 AM ET, US bond market early close 2 PM ET (stocks trade to 4 PM), year-end rebalancing/thin liquidity, CL reaction to any Iran strike headlines, 10Y vs 5.15%. Fri Jan 1: markets closed; copper tariff takes effect; possible 50% US auto tariffs on Canada. Fri Jan 2: first 2027 session.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-31T14:34:00Z",
-      "pulse": "NQ and ES futures trading lower into the final session of 2026 as oil jumps over 5% to above $80 on reports Trump is weighing fresh strikes on Iran, pushing 10Y yields toward 5.18% amid lingering hawkish FOMC minutes and AI sector weakness.",
-      "bias": "risk-off — Iran strike risk elevating oil and yields, combined with sticky Fed hike expectations after minutes, outweigh thin year-end liquidity and any AI offsets",
-      "items": [
-        "@KobeissiLetter (~9:35 AM ET): US 10Y yield surges to 5.18% amid reports Trump preparing to bomb Iran; oil +5% above $80",
-        "@scottmacdtrades (~7:44 AM ET): Oil +5.7% on Iran strike report; NQ -0.49% at 27,662.50, ES -0.38% at 7,357.50",
-        "@StreetbizInvest (~8:46 AM ET): Futures fall with NQ -0.78% at 27,602, ES -0.57%; oil >5% on Trump Iran strikes lifts yields and hits chips",
-        "@OptionsPro101 (~7:27 AM ET): ES -37 / NQ -172 premarket; oil +6% to ~$81 on NYT report of major Iran strikes; 10Y at 5.15% after hawkish minutes",
-        "@TraderAlpha_ (~9:26 AM ET): Oil up >5% on Iran strike reports as stocks trade under 200-day into last 2026 session with thin rebalancing risk"
-      ],
-      "trump": "Reports indicate weighing a fresh round of military strikes on Iran after stalled talks and shipping attacks, driving oil surge; also imposed 15% tariff on refined copper imports effective Jan 1 (rising to 30% later) and related trade measures.",
-      "watch": "Today Dec 31 final session: thin liquidity/year-end rebalancing into close, oil (CL) reaction to any further Iran headlines, 10Y yield vs 5.15-5.18%, chip/AI follow-through; bonds early close, markets shut Fri Jan 1 for New Year's, first 2027 session Jan 2.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-31T14:42:15Z",
-      "pulse": "NQ opened red on the final 2026 session (Nasdaq -43 pts at the bell after NQ -0.7% premarket) as oil +5-6% (~$80 WTI) on the Trump-Iran strike report pushed the 10Y to 5.175% and hawkish-Fed 2027 hike talk hit chips; a strong 188K claims print and a BTC/crypto-equity bid only partly offset.",
-      "bias": "risk-off — Iran strike risk + oil spike driving 10Y to 5.17% (highest since Oct 14) and Fed-hike repricing weigh on Mag7/semis into thin year-end liquidity; crypto names and solid labor data are the only offsets",
-      "items": [
-        "@DeItaone (~9:32 AM ET): 10Y yield up 11.9 bps to 5.175%, highest since Oct 14; 5Y/7Y +10 bps — Bearish NQ",
-        "@DeItaone (~9:39 AM ET): Fed signals more hikes in 2027 with core PCE sticky at 3.4%; nearly all officials expect further tightening — Bearish NQ",
-        "@zerohedge (~8:23 AM ET): Mag7 all red premarket (NVDA/AMZN/META -0.8%, MSFT -0.5%, AAPL/TSLA -0.4%); Investopedia: SOXX -1%, MU -2% — Bearish NQ",
-        "@FirstSquawk (~8:31 AM ET): Jobless claims 188K vs 190K est; continuing 1.637M vs 1.655M — Mixed NQ (strong labor keeps hikes in play)",
-        "@DeItaone (~9:33 AM ET): Crypto stocks rally as BTC +4.1% — MSTR +6.9%, CRCL +5.8%, COIN +5.2%, HOOD +2.3% — Mixed NQ"
-      ],
-      "trump": "NYT report (overnight): Trump seriously weighing new strikes on Iran, no decision yet — oil +5-6%; Israel security cabinet meeting Thursday (@DeItaone ~7:59 AM ET). 15% tariff on refined copper imports effective Jan 1 (copper +8-9% London, FCX +11% pre). @WhiteHouse 9:14 AM: '2026: A MONUMENTAL year... In 2027, President Trump will continue leading America to NEW HEIGHTS'.",
-      "watch": "Today: thin year-end tape, bond market early close 2:00 PM ET, stocks close 4:00 PM ET, CME NQ halts 5:00 PM ET (closed Fri Jan 1, reopens Sun Jan 3 6:00 PM ET). S&P close below ~7,344 = 4th straight monthly loss (BTIG). Iran strike decision / Israel cabinet headlines, Houthi Red Sea mines, oil >$80, 10Y 5.2%. Next week: ISM/jobs data, STZ & JEF Jan 6 AMC, APLD (AI data centers) Jan 7 AMC.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-31T21:18:03Z",
-      "pulse": "NQ/Nasdaq and ES/S&P closed the final 2026 session down about 1% as oil surged 5%+ on reports Trump is weighing fresh Iran strikes, pushing 10Y yields over 5.15-5.20% amid lingering hawkish FOMC minutes and AI sector weakness into thin year-end liquidity.",
-      "bias": "risk-off — Iran strike risk elevating oil and yields, compounding sticky Fed hike expectations after minutes and AI spending doubts, outweigh thin holiday tape",
-      "items": [
-        "@ETFInvestmentsX (~4:17 PM ET): Stocks closed lower; SPY -0.89%, QQQ -1.07%, USO +4.57% as oil jump on Iran tensions",
-        "@StreetbizInvest (~12:43 PM ET): Nasdaq -1.73% at 24,301 as oil up ~6% on Iran strike fears, higher yields, and options expiry hit tech",
-        "@Morpheu5Watcher (~4:17 PM ET): S&P 500 closed 7,265.61 (-0.90%), Nasdaq 24,493.17 (-0.96%); 10Y to 5.20% with energy only sector green",
-        "@MarketVerdictAI (~4:17 PM ET): US stocks slide as rising Iran tensions end year on dour note; Brent to $90.33, Mag7 annual loss",
-        "@ayanserwann (~4:16 PM ET): 2026 ended red with S&P -0.9%, Nasdaq -1%; oil jumped on Iran strike reports, yields surged, FCX +13% on copper tariff"
-      ],
-      "trump": "Reports (NYT and others) indicate weighing major new military strikes on Iran over shipping attacks and stalled talks, driving oil surge; no final decision yet. Also 15% tariff on refined copper imports effective Jan 1 (FCX rally).",
-      "watch": "Markets closed Fri Jan 1 for New Year's; reopen Monday Jan 4. Watch weekend Iran strike decision/headlines (oil, yields), AI sentiment follow-through, and next week's jobs/ISM data plus earnings into thin post-holiday tape.",
-      "forSite": []
-    },
-    {
-      "at": "2026-12-31T21:27:33Z",
-      "pulse": "NQ closed out 2026 red (Nasdaq Comp -0.98% at 24,486.72, QQQ -1.06%, SOXX -1.56%) as WTI +5.9% to $80.87 on Trump-Iran strike reports pushed the 10Y to ~5.18% and March hike odds to 70%; only offset was late Trump/Qatar de-escalation talk and VIX contained ~17.7.",
-      "bias": "risk-off — oil >$80 + 10Y >5.15% + 70% March hike odds weigh on long-duration tech/semis into a 3-day weekend with Iran strike decision pending",
-      "items": [
-        "@FirstSquawk (~4:01 PM ET): Nasdaq unofficially closes -243.10 / -0.98% at 24,486.72; S&P -0.94% at 7,262.64; Dow -0.95% at 49,488.68 — 4th straight down day — Bearish NQ",
-        "@iambokensha (~4:23 PM ET): WTI settles $80.87 (+$4.51, +5.9%), Brent $90.33 (+7.1%) on reported Trump options for large-scale Iran strikes — Bearish NQ",
-        "@zerohedge (~4:09 PM ET): year-end yield surge (10Y ~5.18%, first year-end >5% since 2001) sends March rate-hike odds to 70% — Bearish NQ",
-        "@zerohedge (~4:02 PM ET): NVDA -28% for 2026; @gomarketbeater close: QQQ 662.52 -1.06%, SOXX 135.67 -1.56%, NVDA -1.33% — Bearish NQ",
-        "@FirstSquawk (~3:25 PM ET): Qatar emir and Trump discuss de-escalation by phone; Iran FM plans regional meeting in coming days (~3:34 PM) — Mixed NQ"
-      ],
-      "trump": "Weighing large-scale Iran strike options (NYT report on Dec 30 Mar-a-Lago meeting; no final decision) — the oil/yield driver; later spoke with Qatar's emir on de-escalation. 15% refined-copper tariff effective Jan 1 (FCX +12.5%).",
-      "watch": "Fri Jan 1 markets closed (Globex reopens Sun 6 PM ET). Weekend Iran strike/de-escalation headlines (CL, 10Y). Tue Jan 5 10:00 AM ISM Mfg + JOLTS; Wed Jan 6 STZ AMC; Thu Jan 7 8:30 AM trade bal, 10:00 AM ISM Services, SNX BMO; Fri Jan 8 8:30 AM Dec jobs report.",
-      "forSite": []
-    }
-  ]
+  "trump": "Reports (NYT) indicate Trump seriously weighing new military strikes on Iran over shipping attacks and stalled talks, driving oil surge; no final decision yet. Later de-escalation discussion with Qatar emir. Also 15% tariff on refined copper imports effective Jan 1.",
+  "watch": "Markets closed Fri Jan 1 for New Year's; reopen Monday Jan 4 (Globex Sun 6 PM ET). Watch weekend Iran strike decision/headlines (oil, yields), AI sentiment follow-through, and next week's ISM/JOLTS Tue and jobs Fri into thin post-holiday tape.",
+  "forSite": []
 }
