@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:35:25Z",
+  "updatedAt": "2027-01-01T07:14:38Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -448,8 +448,8 @@
       "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T23:49:15Z",
-      "time": "Thu 6:49 PM",
+      "publishedAt": "2027-01-01T04:10:27Z",
+      "time": "Thu 11:10 PM",
       "section": "econ",
       "impact": "High",
       "lean": "risk-off",
