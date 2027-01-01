@@ -1,15 +1,48 @@
 {
-  "at": "2027-01-01T14:36:00Z",
-  "pulse": "NQ shut for New Year's Day after 2026 closed with a fourth straight loss on oil +6-7% from Iran strike reports and 10Y ~5.2% amid hawkish FOMC minutes and AI doubts, while overnight China AI retaliation bill, Taiwan tensions, IRGC drills, and US Navy Iran blockade keep risk elevated despite Trump saying no imminent action.",
-  "bias": "mixed — holiday-closed tape; carry-over risk-off from oil/yields/Fed hike path and China/Taiwan/AI tensions vs Trump's 'no imminent' on Iran cooling the bid into Sunday Globex",
+  "date": "2027-01-01",
+  "at": "2027-01-01T14:37:40Z",
+  "pulse": "NQ still shut for New Year's Day (Globex reopens Sun ~6 PM ET) with pre-open risk tilting lower: new US chip export curbs on China set to become law today plus Beijing vowing retaliation on the Chinese-car ban hit semis, and Hormuz tanker/blockade headlines keep the CL bid alive, only partly offset by Trump's upbeat 2027 economy message.",
+  "bias": "risk-off — semis face fresh China chip-curb law (NVDA/AMD/AVGO/ASML) + China retaliation threats, and Iran/Hormuz tanker disruptions keep oil/yields pressure on NQ into Sunday's reopen; Trump's 'record economy' jawbone is the only offset",
   "items": [
-    "@FirstSquawk (~9:34 AM ET): China vowed to retaliate after US banned sale of its vehicles, slamming the move as 'vile' — Bearish NQ (trade tension)",
-    "@FirstSquawk (~9:12 AM ET): More than 20 US Navy warships supporting Middle East missions including naval blockade of Iran — Bearish NQ (oil/CL headline risk)",
-    "@FirstSquawk (~6:09 AM ET): IRGC to hold security/military drills in Tehran Jan 6-9 — Bearish NQ (oil risk)",
-    "@WatcherGuru (~2:58 AM ET): China unveils AI bill letting it retaliate against 'discriminatory' foreign restrictions — Bearish NQ (semis/export-control escalation)",
-    "@FirstSquawk (~5:38 AM ET): EU warns China's activity east of Taiwan risks regional stability and shipping — Bearish NQ (TSM/semis tail risk)"
+    "@DeItaone (~9:33 AM ET): Sweeping US curbs on advanced chip + chipmaking-equipment exports to China set to become law Fri without Trump's signature (Reuters) — Bearish NQ (NVDA/AMD/AVGO/ASML, SOXX)",
+    "@FirstSquawk (~9:34 AM ET): China vows to retaliate after US bans sale of Chinese vehicles, calls it 'vile' — Bearish NQ (trade-war escalation)",
+    "X News (~9:11 AM ET): Iranian naval statements say up to 15 tankers set on fire/disabled over 48h in Strait of Hormuz/Gulf of Oman — Bearish NQ (CL/Brent bid)",
+    "@FirstSquawk (~9:12 AM ET): CENTCOM says 20+ US warships support Mideast missions incl. the Iran naval blockade; USS Theodore Roosevelt in Arabian Sea — Bearish NQ (oil headline risk)",
+    "@DeItaone (~9:29 AM ET): Trump New Year message predicts record-breaking US economy in 2027, says US in strongest financial position ever — Mixed NQ (sentiment jawbone, no policy)"
   ],
-  "trump": "At Mar-a-Lago NYE arrival Trump said there are no imminent plans against Iran despite accusing its leaders of 'misbehaving'. His 15% refined-copper import tariff took effect today (doubling later); copper spiked on the proclamation.",
-  "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk on Iran/oil, China/Taiwan, copper). Mon Jan 4 cash open into thin tape, S&P Global Mfg PMI final. Tue Jan 5 ISM Mfg; Fri Jan 8 Dec NFP. Late-Jan FOMC hike odds elevated after hawkish minutes.",
-  "forSite": []
+  "trump": "New Year message: predicts a 'record-breaking' 2027 US economy and says the country is in its strongest financial position ever. Let the China chip-export curbs become law without his signature (effective Fri). Said 'all options are open' on Cuba (per CNN, ~8:35 AM ET). 15% refined-copper tariff live since 12:01 AM ET; Thu night said no imminent action vs Iran.",
+  "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk: chip-curb law/China retaliation on semis, Hormuz tankers/oil, copper tariff). Mon Jan 4: cash open 9:30 AM ET, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Wed Jan 6: STZ AMC; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET.",
+  "forSite": [],
+  "reports": [
+    {
+      "at": "2027-01-01T14:36:00Z",
+      "pulse": "NQ shut for New Year's Day after 2026 closed with a fourth straight loss on oil +6-7% from Iran strike reports and 10Y ~5.2% amid hawkish FOMC minutes and AI doubts, while overnight China AI retaliation bill, Taiwan tensions, IRGC drills, and US Navy Iran blockade keep risk elevated despite Trump saying no imminent action.",
+      "bias": "mixed — holiday-closed tape; carry-over risk-off from oil/yields/Fed hike path and China/Taiwan/AI tensions vs Trump's 'no imminent' on Iran cooling the bid into Sunday Globex",
+      "items": [
+        "@FirstSquawk (~9:34 AM ET): China vowed to retaliate after US banned sale of its vehicles, slamming the move as 'vile' — Bearish NQ (trade tension)",
+        "@FirstSquawk (~9:12 AM ET): More than 20 US Navy warships supporting Middle East missions including naval blockade of Iran — Bearish NQ (oil/CL headline risk)",
+        "@FirstSquawk (~6:09 AM ET): IRGC to hold security/military drills in Tehran Jan 6-9 — Bearish NQ (oil risk)",
+        "@WatcherGuru (~2:58 AM ET): China unveils AI bill letting it retaliate against 'discriminatory' foreign restrictions — Bearish NQ (semis/export-control escalation)",
+        "@FirstSquawk (~5:38 AM ET): EU warns China's activity east of Taiwan risks regional stability and shipping — Bearish NQ (TSM/semis tail risk)"
+      ],
+      "trump": "At Mar-a-Lago NYE arrival Trump said there are no imminent plans against Iran despite accusing its leaders of 'misbehaving'. His 15% refined-copper import tariff took effect today (doubling later); copper spiked on the proclamation.",
+      "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk on Iran/oil, China/Taiwan, copper). Mon Jan 4 cash open into thin tape, S&P Global Mfg PMI final. Tue Jan 5 ISM Mfg; Fri Jan 8 Dec NFP. Late-Jan FOMC hike odds elevated after hawkish minutes.",
+      "forSite": []
+    },
+    {
+      "at": "2027-01-01T14:37:40Z",
+      "pulse": "NQ still shut for New Year's Day (Globex reopens Sun ~6 PM ET) with pre-open risk tilting lower: new US chip export curbs on China set to become law today plus Beijing vowing retaliation on the Chinese-car ban hit semis, and Hormuz tanker/blockade headlines keep the CL bid alive, only partly offset by Trump's upbeat 2027 economy message.",
+      "bias": "risk-off — semis face fresh China chip-curb law (NVDA/AMD/AVGO/ASML) + China retaliation threats, and Iran/Hormuz tanker disruptions keep oil/yields pressure on NQ into Sunday's reopen; Trump's 'record economy' jawbone is the only offset",
+      "items": [
+        "@DeItaone (~9:33 AM ET): Sweeping US curbs on advanced chip + chipmaking-equipment exports to China set to become law Fri without Trump's signature (Reuters) — Bearish NQ (NVDA/AMD/AVGO/ASML, SOXX)",
+        "@FirstSquawk (~9:34 AM ET): China vows to retaliate after US bans sale of Chinese vehicles, calls it 'vile' — Bearish NQ (trade-war escalation)",
+        "X News (~9:11 AM ET): Iranian naval statements say up to 15 tankers set on fire/disabled over 48h in Strait of Hormuz/Gulf of Oman — Bearish NQ (CL/Brent bid)",
+        "@FirstSquawk (~9:12 AM ET): CENTCOM says 20+ US warships support Mideast missions incl. the Iran naval blockade; USS Theodore Roosevelt in Arabian Sea — Bearish NQ (oil headline risk)",
+        "@DeItaone (~9:29 AM ET): Trump New Year message predicts record-breaking US economy in 2027, says US in strongest financial position ever — Mixed NQ (sentiment jawbone, no policy)"
+      ],
+      "trump": "New Year message: predicts a 'record-breaking' 2027 US economy and says the country is in its strongest financial position ever. Let the China chip-export curbs become law without his signature (effective Fri). Said 'all options are open' on Cuba (per CNN, ~8:35 AM ET). 15% refined-copper tariff live since 12:01 AM ET; Thu night said no imminent action vs Iran.",
+      "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk: chip-curb law/China retaliation on semis, Hormuz tankers/oil, copper tariff). Mon Jan 4: cash open 9:30 AM ET, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Wed Jan 6: STZ AMC; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET.",
+      "forSite": []
+    }
+  ]
 }
