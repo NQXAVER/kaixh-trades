@@ -2,18 +2,18 @@
   "date": "2026-12-31",
   "grok": {
     "date": "2026-12-31",
-    "at": "2027-01-01T01:33:21Z",
-    "pulse": "NQ closed 2026 on a 4th straight red day (Nasdaq -0.96% to 24,493, S&P -0.90% to 7,265.61) as the Iran-strike oil spike (WTI ~$80.9) and a 10Y at ~5.21% crushed tech, with a new Trump copper tariff and Taiwan friction adding overnight risk; only offset is the holiday break (cash closed Fri 1/1) and NVDA-style valuation resets drawing dip buyers.",
-    "bias": "risk-off — oil/Iran strike risk, 10Y 5.2%+ and 2Y ~5% on Fed-hike pricing, a strong DXY (~107.4) and fresh tariffs (copper 15%, Canada autos 35%) outweigh thin-tape bounce hopes into the Sunday Globex open",
+    "at": "2027-01-01T03:28:10Z",
+    "pulse": "NQ heads into the 2027 holiday break heavy after a 4th straight loss (NDX -1.06% to 27,264), with Iran headline risk still the driver. Unverified explosion reports near Bandar Abbas/Hormuz (~9:01 PM ET), which CENTCOM called fake, keep oil bid into a thin Sunday Globex reopen, partly offset by Trump's 'nothing imminent regarding Iran' (~8:55 PM ET).",
+    "bias": "risk-off — oil/Iran escalation risk, 10Y ~5.2% with Fed-hike odds and new tariffs (copper, Canada autos) outweigh Trump's 'nothing imminent' on Iran; cash is closed Fri 1/1 so gap risk builds into Sun 6 PM ET",
     "items": [
-      "@ISITrading2717 (~8:10 PM ET): Wrap — Nasdaq -0.96% to 24,493.17, S&P -0.90%; week Nasdaq -2.76%, S&P -2.22%; 2Y 4.98% (+15bp) — Bearish NQ",
-      "X News (~8:27 PM ET): Trump sets 15% Section 232 tariff on refined copper imports from 1/1/27, rising to 30% a year later; copper futures up to +15% — Bearish NQ",
-      "@FirstSquawk (~7:52 PM ET): Taiwan's Lai says Trump's descriptions of Taiwan are untrue, 'Taiwan is Taiwan and China is China' — Bearish NQ (semis/TSM geopolitics)",
-      "X News (~7:55 PM ET): Iran hardening Pickaxe Mountain tunnels vs potential US raid; Qatar emir (~5:27 PM ET) urged Trump to prioritize diplomacy — Mixed NQ (oil/CL headline risk both ways)",
-      "@unusual_whales (~8:11 PM ET): $NVDA trades near its price of 2 yrs ago while trailing rev tripled to $361.8B, NI up 3.6x — Mixed NQ (valuation reset vs AI-capex doubts)"
+      "@FirstSquawk (~8:55 PM ET): Trump says 'there is nothing imminent regarding Iran', 'Iran is misbehaving', US has 'a very good relationship with China' — Mixed NQ (de-escalation tone vs ongoing threat)",
+      "X News (~9:01 PM ET): Explosions reported in southern Iran (Bandar Abbas, Qeshm, Sirik) near Hormuz; CENTCOM calls US-airstrike claims fake news — Bearish NQ (oil/CL spike risk on reopen)",
+      "@FirstSquawk (~9:29 PM ET): Anthropic eng head Patil says 'some mistakes were found' in a review; zerohedge (~10:13 PM ET) says chat titles/prompts and locations leaked to an outside vendor since 2024 — Bearish NQ (AI sentiment)",
+      "@Metricshourcom (~10:20 PM ET): Final closes SPX 7,265.61 (-0.90%), NDX 27,264.36 (-1.06%), RUT 2,621.44 (-0.90%), all four down — Bearish NQ",
+      "@unusual_whales (~9:11 PM ET): Average 30Y mortgage ended 2026 at 7.25% vs 6.15% a year ago, first year-end above 7% since 2001 — Bearish NQ (rates pressure)"
     ],
-    "trump": "Announced a 15% tariff on refined copper imports effective Jan 1, 2027 (30% in 2028); raised Canadian auto tariffs to 35% (~7:26 PM ET news); signed an order reviving the Communist Control Act aimed at Cuban-regime allies (@WhiteHouse ~6:58 PM ET); still reported (NYT) to be weighing limited or large-scale Iran strikes after the 12/30 Mar-a-Lago meeting.",
-    "watch": "Fri 1/1: US cash markets closed (New Year's Day). Sun 1/3 ~6:00 PM ET: CME Globex reopen — gap risk on Iran/oil, copper tariff and Taiwan headlines. Week of 1/4: ISM Mfg, JOLTS and Dec jobs report (Fri 1/8, typically 8:30 AM ET); Fed-hike odds for late-Jan FOMC. Earnings: RPM 1/5 BMO, STZ 1/6 AMC, SNX 1/7 BMO. Democrats take House/Senate gavels 1/3 with Iran war-powers push.",
+    "trump": "Told reporters (~8:55 PM ET via @FirstSquawk) 'there is nothing imminent regarding Iran' but 'Iran is misbehaving'; said the US has 'a very good relationship with China' and that Canada 'has been taking advantage of the U.S. for many years'. This follows today's 15% refined-copper tariff (from 1/1/27) and the 35% tariff on Canadian autos.",
+    "watch": "Fri 1/1: US cash and bond markets closed. Sun 1/3 ~6:00 PM ET: CME Globex reopen with gap risk on Iran/Hormuz headlines (CL), copper tariff and Taiwan. Week of 1/4: ISM Mfg, JOLTS and Dec NFP (Fri 1/8, typically 8:30 AM ET); late-Jan FOMC hike odds. Earnings: RPM 1/5 BMO, STZ 1/6 AMC, SNX 1/7 BMO. 1/3: Democrats take House/Senate gavels with an Iran war-powers push.",
     "forSite": [],
     "reports": [
       {
@@ -134,6 +134,36 @@
         ],
         "trump": "Announced a 15% tariff on refined copper imports effective Jan 1, 2027 (30% in 2028); raised Canadian auto tariffs to 35% (~7:26 PM ET news); signed an order reviving the Communist Control Act aimed at Cuban-regime allies (@WhiteHouse ~6:58 PM ET); still reported (NYT) to be weighing limited or large-scale Iran strikes after the 12/30 Mar-a-Lago meeting.",
         "watch": "Fri 1/1: US cash markets closed (New Year's Day). Sun 1/3 ~6:00 PM ET: CME Globex reopen — gap risk on Iran/oil, copper tariff and Taiwan headlines. Week of 1/4: ISM Mfg, JOLTS and Dec jobs report (Fri 1/8, typically 8:30 AM ET); Fed-hike odds for late-Jan FOMC. Earnings: RPM 1/5 BMO, STZ 1/6 AMC, SNX 1/7 BMO. Democrats take House/Senate gavels 1/3 with Iran war-powers push.",
+        "forSite": []
+      },
+      {
+        "at": "2027-01-01T03:05:07Z",
+        "pulse": "NQ and ES closed 2026 with a fourth straight loss (Nasdaq -0.96% to 24,493, S&P -0.90% to 7,266) as oil surged over 5% to ~$80 on reports Trump is weighing Iran strikes, lifting 10Y yields to ~5.2% amid hawkish FOMC minutes and AI sector weakness into the holiday close.",
+        "bias": "risk-off — oil spike on Iran geo risk, elevated yields from hawkish Fed hike path after minutes, and AI spending doubts outweigh year-end close and thin liquidity",
+        "items": [
+          "@AlexMarenco1 (~10:03 PM ET): Market extended losses for the 4th day in a row as oil and yields spike; 2026 S&P +6.1%",
+          "@optifutures (~10:01 PM ET): Pre-market note: Wall St S&P -0.9% (4th straight loss), 2026 +6.1%; Brent jumps on US-Iran fears",
+          "@IamAtulRoy (~10:01 PM ET): SPX -0.90% DJI -0.88% Nasdaq -0.96%; Crude $90.3 on Iran strike reports, US 10Y 5.20%",
+          "@oilensapp (~10:00 PM ET): Global cues: US S&P -1.11% Nasdaq 100 -1.21%; Brent 90.33 on oil jump from Trump Iran strikes; US 10Y to 5.20% first close >5% since 2001",
+          "Reuters (~7:00 PM ET): US stocks stumble to end 2026 down for 4th straight day on AI jitters, rate hikes, and Iran strike oil surge"
+        ],
+        "trump": "Reports (NYT) indicate seriously weighing new military strikes on Iran over shipping attacks and stalled talks, driving oil surge; no final decision. Later comments suggested no imminent new attack but Iran behaving badly. Also 15% tariff on refined copper imports effective Jan 1.",
+        "watch": "Markets closed Fri Jan 1 for New Year's; Globex reopens Sun ~6 PM ET. Watch weekend Iran strike decision/headlines (oil, yields), AI sentiment, then Mon Jan 4 cash open into thin post-holiday tape; next week ISM Mfg/JOLTS Tue, jobs report Fri Jan 8.",
+        "forSite": []
+      },
+      {
+        "at": "2027-01-01T03:28:10Z",
+        "pulse": "NQ heads into the 2027 holiday break heavy after a 4th straight loss (NDX -1.06% to 27,264), with Iran headline risk still the driver. Unverified explosion reports near Bandar Abbas/Hormuz (~9:01 PM ET), which CENTCOM called fake, keep oil bid into a thin Sunday Globex reopen, partly offset by Trump's 'nothing imminent regarding Iran' (~8:55 PM ET).",
+        "bias": "risk-off — oil/Iran escalation risk, 10Y ~5.2% with Fed-hike odds and new tariffs (copper, Canada autos) outweigh Trump's 'nothing imminent' on Iran; cash is closed Fri 1/1 so gap risk builds into Sun 6 PM ET",
+        "items": [
+          "@FirstSquawk (~8:55 PM ET): Trump says 'there is nothing imminent regarding Iran', 'Iran is misbehaving', US has 'a very good relationship with China' — Mixed NQ (de-escalation tone vs ongoing threat)",
+          "X News (~9:01 PM ET): Explosions reported in southern Iran (Bandar Abbas, Qeshm, Sirik) near Hormuz; CENTCOM calls US-airstrike claims fake news — Bearish NQ (oil/CL spike risk on reopen)",
+          "@FirstSquawk (~9:29 PM ET): Anthropic eng head Patil says 'some mistakes were found' in a review; zerohedge (~10:13 PM ET) says chat titles/prompts and locations leaked to an outside vendor since 2024 — Bearish NQ (AI sentiment)",
+          "@Metricshourcom (~10:20 PM ET): Final closes SPX 7,265.61 (-0.90%), NDX 27,264.36 (-1.06%), RUT 2,621.44 (-0.90%), all four down — Bearish NQ",
+          "@unusual_whales (~9:11 PM ET): Average 30Y mortgage ended 2026 at 7.25% vs 6.15% a year ago, first year-end above 7% since 2001 — Bearish NQ (rates pressure)"
+        ],
+        "trump": "Told reporters (~8:55 PM ET via @FirstSquawk) 'there is nothing imminent regarding Iran' but 'Iran is misbehaving'; said the US has 'a very good relationship with China' and that Canada 'has been taking advantage of the U.S. for many years'. This follows today's 15% refined-copper tariff (from 1/1/27) and the 35% tariff on Canadian autos.",
+        "watch": "Fri 1/1: US cash and bond markets closed. Sun 1/3 ~6:00 PM ET: CME Globex reopen with gap risk on Iran/Hormuz headlines (CL), copper tariff and Taiwan. Week of 1/4: ISM Mfg, JOLTS and Dec NFP (Fri 1/8, typically 8:30 AM ET); late-Jan FOMC hike odds. Earnings: RPM 1/5 BMO, STZ 1/6 AMC, SNX 1/7 BMO. 1/3: Democrats take House/Senate gavels with an Iran war-powers push.",
         "forSite": []
       }
     ]
