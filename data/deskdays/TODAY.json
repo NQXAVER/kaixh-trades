@@ -1,18 +1,18 @@
 {
   "date": "2027-01-01",
   "grok": {
-    "at": "2027-01-01T12:00:00Z",
-    "pulse": "NQ/Nasdaq and ES/S&P closed 2026 with a fourth straight daily loss of nearly 1% as oil surged 6-7% on reports Trump is weighing fresh Iran strikes, pushing 10Y yields to 5.2% amid hawkish FOMC minutes and lingering AI trade doubts.",
-    "bias": "risk-off — Iran oil spike and elevated yields from hawkish Fed hike path after minutes, plus AI spending concerns, outweigh any thin-tape offsets into the holiday close",
+    "at": "2027-01-01T21:20:00Z",
+    "pulse": "Holiday-closed NQ/Nasdaq and ES/S&P futures set to reopen Sunday 6 PM ET after year-end fourth straight ~1% decline, with oil still carrying a risk premium from Thursday's 6-7% surge on Iran strike reports and 10Y yields near 5.2% amid hawkish FOMC path.",
+    "bias": "risk-off — elevated oil premium from Iran/Hormuz tensions and sticky high yields on expected further Fed hikes outweigh thin holiday liquidity and Trump's 'nothing imminent' comment into Sunday Globex",
     "items": [
-      "@TheCalmTrade (~6:54 AM ET): Oil +7% copper +10% on Iran strike reports and 15% copper tariff; S&P -0.90% Nasdaq -0.96% 10Y 5.2% highest year-end since 1999",
-      "@StanXheX (~6:56 AM ET): 4 straight declines S&P 7265.61 -0.90% Nasdaq 24493.17 -0.96%; year S&P +6.1%; watch oil and yields into Monday open more than PMI",
-      "@ChangqingXue (~6:58 AM ET): 10Y breached 5.18% highest of century; copper tariff effective oil spike 5.9% to >$80 on Iran threats and Havana strikes",
-      "Bloomberg/Reuters (~overnight): Stocks end year with 4th straight loss; Brent $90.33 +7.1% WTI $80.87 +5.9% on Trump Iran strike options; 10Y 5.2% first year-end >5% since 2001",
-      "Xinhua/News (~various): Traders price >85% chance of Jan Fed hike after hawkish Dec minutes; energy only green sector as AI/tech lagged"
+      "@MarioNawfal (~4:02 PM ET): BREAKING reports Trump has decided to strike Iran again (NY Post), timing unclear with Rubio/Miller backing — oil headline risk",
+      "@TradingTit18796 (~4:11 PM ET): Trump says no strikes imminent but oil risk premium lingers after Thu surge to ~$90 Brent; markets closed, futures reopen Sunday",
+      "@dygensilver (~4:15 PM ET): Last Iran war saw Brent $72 to ~$120; if new strike watch Sunday oil futures open before other positions",
+      "@FinWireHQ (~4:15 PM ET): 2026 week recap S&P -2.2% Nasdaq -2.8%; copper +9.9% on 15% tariff, oil spike Thursday",
+      "@MCreekFutures (~4:06 PM ET): CL settled $80.87 +5.91% on Strait of Hormuz disruptions; S&P/Nasdaq closed ~ -0.9%"
     ],
-    "trump": "Reports (NYT and others) indicate weighing major new military strikes on Iran over shipping attacks and stalled talks after Mar-a-Lago meeting, driving oil surge; no final decision and some comments said nothing imminent while noting Iran is misbehaving. Also imposed 15% tariff on refined copper imports effective Jan 1 (rising to 30% later).",
-    "watch": "Markets closed Fri Jan 1 for New Year's. Globex reopens Sun ~6 PM ET with gap risk on any Iran/oil headlines or copper tariff impact. Mon Jan 4 cash open into thin post-holiday tape: watch oil/yields reaction, S&P Global PMI final, then ISM Mfg/JOLTS Tue and Dec NFP Fri Jan 8; late-Jan FOMC hike odds elevated.",
+    "trump": "At Mar-a-Lago NYE: 'Nothing imminent, but Iran is misbehaving.' Still reviewing strike options after security meeting; 15% refined copper tariff effective today. Some fresh reports claim decision made but contradicted by his comments.",
+    "watch": "Sunday Jan 3 ~6 PM ET Globex reopen for gap risk on overnight Iran/oil or China/semis headlines. Mon Jan 4 cash open into thin post-holiday tape: oil/yields reaction, S&P Global Mfg PMI final. Tue ISM Mfg/JOLTS, Fri Jan 8 Dec NFP. Late-Jan FOMC hike odds elevated.",
     "forSite": []
   }
 }
