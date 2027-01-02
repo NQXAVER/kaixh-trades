@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:10:29Z",
+  "updatedAt": "2027-01-02T06:15:47Z",
   "generatedBy": "scripts/refresh_desk_news.py",
   "schedule": "Weekdays every 30 minutes from 09:00-23:59 UTC, weekday overnights every 2 hours, weekends every 3 hours, plus Sunday 22:20 and 23:20 UTC.",
   "disclaimer": "Impact and the Bullish / Bearish / Mixed label are an automatic keyword guess for NQ, not trading advice.",
@@ -204,6 +204,18 @@
   ],
   "items": [
     {
+      "id": "fb40151b74ffe",
+      "headline": "Iran Has Upended Oil Markets for Months With Attacks on Ships",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+      "publishedAt": "2027-01-02T05:56:09Z",
+      "time": "Sat 12:56 AM",
+      "section": "war",
+      "impact": "High",
+      "lean": "risk-off",
+      "auto": true
+    },
+    {
       "id": "f2c4bd199e9c8",
       "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "source": "MarketWatch",
@@ -312,18 +324,6 @@
       "auto": true
     },
     {
-      "id": "f93fcf2d0a3ca",
-      "headline": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "publishedAt": "2026-12-31T21:17:56Z",
-      "time": "Thu 4:17 PM",
-      "section": "war",
-      "impact": "High",
-      "lean": "risk-off",
-      "auto": true
-    },
-    {
       "id": "ffd82da072fc7",
       "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "source": "The Guardian",
@@ -414,18 +414,6 @@
       "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
       "publishedAt": "2026-12-30T12:16:46Z",
       "time": "Wed 7:16 AM",
-      "section": "fed",
-      "impact": "Medium",
-      "lean": null,
-      "auto": true
-    },
-    {
-      "id": "fbd053d14872e",
-      "headline": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-      "publishedAt": "2026-12-30T06:00:13Z",
-      "time": "Wed 1:00 AM",
       "section": "fed",
       "impact": "Medium",
       "lean": null,
