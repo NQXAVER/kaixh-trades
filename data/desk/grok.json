@@ -1,138 +1,15 @@
 {
-  "date": "2027-01-01",
-  "at": "2027-01-02T01:30:04Z",
-  "pulse": "NQ closed for New Year's Day but faces a hard gap-down risk into Sunday's 6 PM ET Globex reopen after the US and Israel launched major strikes on Iran and Iran fired back at Israel and US bases; only offset is no cash session until Mon and Saudi calls for de-escalation.",
-  "bias": "risk-off — confirmed US/Israel strikes on Iran (IRGC, leadership targeted) plus Iranian missile waves at Israel/Gulf bases = oil/CL spike and yield/vol risk into the Globex reopen; BTC already -~3% (<$47K) as the live risk proxy",
+  "at": "2027-01-02T03:04:52Z",
+  "pulse": "NQ/Nasdaq and ES/S&P futures closed for New Year's Day face gap-down risk into Sunday Globex reopen after confirmed US-Israel strikes on Iran drove oil higher and reinforced the hawkish FOMC hike path amid lingering AI trade caution.",
+  "bias": "risk-off — confirmed Iran strikes elevate geopolitical and oil premium into weekend reopen, compounding year-end ~1% losses on elevated 10Y yields near 5.2% and expected further Fed tightening",
   "items": [
-    "@realDonaldTrump (~6:23 PM ET): Statement: 'This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack' — Bearish NQ (oil/CL bid, risk-off gap)",
-    "@zerohedge (~6:36 PM ET): Iran launches attacks on US bases in region (Nour News); IDF flags missiles from Iran toward Israel — Bearish NQ",
-    "@DeItaone (~7:29 PM ET): Iran's Supreme Leader among those targeted, fate unknown; NYT says strikes targeted leaders incl. Ghalibaf — Bearish NQ (escalation tail)",
-    "@DeItaone (~7:37 PM ET): Hegseth confirms precision missile/air/drone strikes on IRGC; US military says ops ongoing; IRGC vows 'crushing response' (~7:51 PM) — Bearish NQ",
-    "@WatcherGuru (~7:17 PM ET): Bitcoin falls under $47,000, $350M crypto liquidated in 3h as US/Israel-Iran war resumes — Bearish NQ (weekend risk proxy)"
+    "@realDonaldTrump (~6:20 PM ET): Confirmed the US struck Iran in a missile, aerial, and drone attack the likes of which rarely seen; warns of obliterating energy infrastructure if Iran hits regional energy",
+    "@stockspine (~10:03 PM ET): US and Israel launch fresh strikes on Iran; Brent already jumped 7.1% to $90.33 before strikes, BTC fell >4% to ~$46.7K",
+    "@session_edge (~10:03 PM ET): Here we go again — quoting Trump confirmation of missile/aerial attack and that Iran was weeks from nuclear weapons",
+    "MarketWatch (~evening ET): Crude perpetual futures on Hyperliquid spiked more than 6% to about $85 after Trump's announcement even with US markets closed",
+    "@pranay_purohit (~10:03 PM ET): Weekend markets closed but risk not; fresh strikes plus possible Iran retaliation, Monday first reaction on crude, rupee, VIX"
   ],
-  "trump": "Trump (~6:23 PM ET statement) confirmed the US 'struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been' seen; zerohedge headline quotes him: 'This cancer must be eradicated.' He holds a Mar-a-Lago press conference on Iran Sat Jan 2, 9 AM ET with Hegseth and Ratcliffe. Also: 35% tariff on Canadian autos (NYE) and 15% refined-copper tariff live since 12:01 AM ET today.",
-  "watch": "Sat Jan 2 9 AM ET: Trump/Hegseth Iran presser. Weekend: Iran retaliation (Gulf bases, Hormuz/tankers, Dubai blasts), Supreme Leader status, BTC as risk gauge. Sun Jan 3 ~6 PM ET: Globex reopen — CL/Brent gap up, NQ/ES gap-down risk, VIX. Mon Jan 4: cash open 9:30 AM, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Wed Jan 6: STZ AMC; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET.",
-  "forSite": [],
-  "reports": [
-    {
-      "at": "2027-01-01T12:00:00Z",
-      "pulse": "NQ/Nasdaq and ES/S&P closed 2026 with a fourth straight daily loss of nearly 1% as oil surged 6-7% on reports Trump is weighing fresh Iran strikes, pushing 10Y yields to 5.2% amid hawkish FOMC minutes and lingering AI trade doubts.",
-      "bias": "risk-off — Iran oil spike and elevated yields from hawkish Fed hike path after minutes, plus AI spending concerns, outweigh any thin-tape offsets into the holiday close",
-      "items": [
-        "@TheCalmTrade (~6:54 AM ET): Oil +7% copper +10% on Iran strike reports and 15% copper tariff; S&P -0.90% Nasdaq -0.96% 10Y 5.2% highest year-end since 1999",
-        "@StanXheX (~6:56 AM ET): 4 straight declines S&P 7265.61 -0.90% Nasdaq 24493.17 -0.96%; year S&P +6.1%; watch oil and yields into Monday open more than PMI",
-        "@ChangqingXue (~6:58 AM ET): 10Y breached 5.18% highest of century; copper tariff effective oil spike 5.9% to >$80 on Iran threats and Havana strikes",
-        "Bloomberg/Reuters (~overnight): Stocks end year with 4th straight loss; Brent $90.33 +7.1% WTI $80.87 +5.9% on Trump Iran strike options; 10Y 5.2% first year-end >5% since 2001",
-        "Xinhua/News (~various): Traders price >85% chance of Jan Fed hike after hawkish Dec minutes; energy only green sector as AI/tech lagged"
-      ],
-      "trump": "Reports (NYT and others) indicate weighing major new military strikes on Iran over shipping attacks and stalled talks after Mar-a-Lago meeting, driving oil surge; no final decision and some comments said nothing imminent while noting Iran is misbehaving. Also imposed 15% tariff on refined copper imports effective Jan 1 (rising to 30% later).",
-      "watch": "Markets closed Fri Jan 1 for New Year's. Globex reopens Sun ~6 PM ET with gap risk on any Iran/oil headlines or copper tariff impact. Mon Jan 4 cash open into thin post-holiday tape: watch oil/yields reaction, S&P Global PMI final, then ISM Mfg/JOLTS Tue and Dec NFP Fri Jan 8; late-Jan FOMC hike odds elevated.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-01T12:30:57Z",
-      "pulse": "NQ shut for New Year's Day (CME/cash closed) after 2026 ended on a 4th straight loss (S&P 7,265.61 -0.9%, Nasdaq ~-1%) with oil +6-7% on Iran strike talk and 10Y ~5.2%; overnight is all China/Taiwan and Iran headline risk, partly offset by Trump saying no imminent Iran action.",
-      "bias": "mixed — holiday-closed tape; carry-over risk-off from oil/yields and fresh China AI-retaliation + Taiwan headlines vs Trump's 'no imminent action' on Iran cooling the oil bid into Sunday's Globex reopen",
-      "items": [
-        "@WatcherGuru (~2:58 AM ET): China unveils AI bill letting it retaliate against 'discriminatory' foreign restrictions — Bearish NQ (semis/export-control escalation)",
-        "@FirstSquawk (~5:38 AM ET): EU warns China's activity east of Taiwan risks regional stability and shipping — Bearish NQ (TSM/semis tail risk)",
-        "@FirstSquawk (~6:09 AM ET): IRGC to hold security/military drills in Tehran Jan 6-9 — Bearish NQ (oil/CL headline risk)",
-        "@FirstSquawk (~7:26 AM ET): China promises action against US law banning Chinese cars — Bearish NQ (trade tension)",
-        "@zerohedge (~10:13 PM ET Thu): Anthropic admits leaking chat titles/prompts to an outside vendor since Jun 2024; launches data audit — Mixed NQ (AI sentiment)"
-      ],
-      "trump": "At Mar-a-Lago NYE arrival (Thu night) Trump said there are no imminent plans against Iran despite accusing its leaders of 'misbehaving', quipping they copied his 'locked and loaded' line. His 15% refined-copper import tariff took effect 12:01 AM ET today (doubling to 30% in a year); copper spiked as much as 15% on the proclamation.",
-      "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk on Iran/oil, China/Taiwan, copper tariff). Mon Jan 4: cash open 9:30 AM ET into thin post-holiday tape, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Jan 6: STZ; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET. Late-Jan FOMC hike odds elevated after hawkish minutes.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-01T14:36:00Z",
-      "pulse": "NQ shut for New Year's Day after 2026 closed with a fourth straight loss on oil +6-7% from Iran strike reports and 10Y ~5.2% amid hawkish FOMC minutes and AI doubts, while overnight China AI retaliation bill, Taiwan tensions, IRGC drills, and US Navy Iran blockade keep risk elevated despite Trump saying no imminent action.",
-      "bias": "mixed — holiday-closed tape; carry-over risk-off from oil/yields/Fed hike path and China/Taiwan/AI tensions vs Trump's 'no imminent' on Iran cooling the bid into Sunday Globex",
-      "items": [
-        "@FirstSquawk (~9:34 AM ET): China vowed to retaliate after US banned sale of its vehicles, slamming the move as 'vile' — Bearish NQ (trade tension)",
-        "@FirstSquawk (~9:12 AM ET): More than 20 US Navy warships supporting Middle East missions including naval blockade of Iran — Bearish NQ (oil/CL headline risk)",
-        "@FirstSquawk (~6:09 AM ET): IRGC to hold security/military drills in Tehran Jan 6-9 — Bearish NQ (oil risk)",
-        "@WatcherGuru (~2:58 AM ET): China unveils AI bill letting it retaliate against 'discriminatory' foreign restrictions — Bearish NQ (semis/export-control escalation)",
-        "@FirstSquawk (~5:38 AM ET): EU warns China's activity east of Taiwan risks regional stability and shipping — Bearish NQ (TSM/semis tail risk)"
-      ],
-      "trump": "At Mar-a-Lago NYE arrival Trump said there are no imminent plans against Iran despite accusing its leaders of 'misbehaving'. His 15% refined-copper import tariff took effect today (doubling later); copper spiked on the proclamation.",
-      "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk on Iran/oil, China/Taiwan, copper). Mon Jan 4 cash open into thin tape, S&P Global Mfg PMI final. Tue Jan 5 ISM Mfg; Fri Jan 8 Dec NFP. Late-Jan FOMC hike odds elevated after hawkish minutes.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-01T14:37:40Z",
-      "pulse": "NQ still shut for New Year's Day (Globex reopens Sun ~6 PM ET) with pre-open risk tilting lower: new US chip export curbs on China set to become law today plus Beijing vowing retaliation on the Chinese-car ban hit semis, and Hormuz tanker/blockade headlines keep the CL bid alive, only partly offset by Trump's upbeat 2027 economy message.",
-      "bias": "risk-off — semis face fresh China chip-curb law (NVDA/AMD/AVGO/ASML) + China retaliation threats, and Iran/Hormuz tanker disruptions keep oil/yields pressure on NQ into Sunday's reopen; Trump's 'record economy' jawbone is the only offset",
-      "items": [
-        "@DeItaone (~9:33 AM ET): Sweeping US curbs on advanced chip + chipmaking-equipment exports to China set to become law Fri without Trump's signature (Reuters) — Bearish NQ (NVDA/AMD/AVGO/ASML, SOXX)",
-        "@FirstSquawk (~9:34 AM ET): China vows to retaliate after US bans sale of Chinese vehicles, calls it 'vile' — Bearish NQ (trade-war escalation)",
-        "X News (~9:11 AM ET): Iranian naval statements say up to 15 tankers set on fire/disabled over 48h in Strait of Hormuz/Gulf of Oman — Bearish NQ (CL/Brent bid)",
-        "@FirstSquawk (~9:12 AM ET): CENTCOM says 20+ US warships support Mideast missions incl. the Iran naval blockade; USS Theodore Roosevelt in Arabian Sea — Bearish NQ (oil headline risk)",
-        "@DeItaone (~9:29 AM ET): Trump New Year message predicts record-breaking US economy in 2027, says US in strongest financial position ever — Mixed NQ (sentiment jawbone, no policy)"
-      ],
-      "trump": "New Year message: predicts a 'record-breaking' 2027 US economy and says the country is in its strongest financial position ever. Let the China chip-export curbs become law without his signature (effective Fri). Said 'all options are open' on Cuba (per CNN, ~8:35 AM ET). 15% refined-copper tariff live since 12:01 AM ET; Thu night said no imminent action vs Iran.",
-      "watch": "Markets closed today; Globex reopens Sun Jan 3 ~6 PM ET (gap risk: chip-curb law/China retaliation on semis, Hormuz tankers/oil, copper tariff). Mon Jan 4: cash open 9:30 AM ET, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Wed Jan 6: STZ AMC; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-01T21:20:00Z",
-      "pulse": "Holiday-closed NQ/Nasdaq and ES/S&P futures set to reopen Sunday 6 PM ET after year-end fourth straight ~1% decline, with oil still carrying a risk premium from Thursday's 6-7% surge on Iran strike reports and 10Y yields near 5.2% amid hawkish FOMC path.",
-      "bias": "risk-off — elevated oil premium from Iran/Hormuz tensions and sticky high yields on expected further Fed hikes outweigh thin holiday liquidity and Trump's 'nothing imminent' comment into Sunday Globex",
-      "items": [
-        "@MarioNawfal (~4:02 PM ET): BREAKING reports Trump has decided to strike Iran again (NY Post), timing unclear with Rubio/Miller backing — oil headline risk",
-        "@TradingTit18796 (~4:11 PM ET): Trump says no strikes imminent but oil risk premium lingers after Thu surge to ~$90 Brent; markets closed, futures reopen Sunday",
-        "@dygensilver (~4:15 PM ET): Last Iran war saw Brent $72 to ~$120; if new strike watch Sunday oil futures open before other positions",
-        "@FinWireHQ (~4:15 PM ET): 2026 week recap S&P -2.2% Nasdaq -2.8%; copper +9.9% on 15% tariff, oil spike Thursday",
-        "@MCreekFutures (~4:06 PM ET): CL settled $80.87 +5.91% on Strait of Hormuz disruptions; S&P/Nasdaq closed ~ -0.9%"
-      ],
-      "trump": "At Mar-a-Lago NYE: 'Nothing imminent, but Iran is misbehaving.' Still reviewing strike options after security meeting; 15% refined copper tariff effective today. Some fresh reports claim decision made but contradicted by his comments.",
-      "watch": "Sunday Jan 3 ~6 PM ET Globex reopen for gap risk on overnight Iran/oil or China/semis headlines. Mon Jan 4 cash open into thin post-holiday tape: oil/yields reaction, S&P Global Mfg PMI final. Tue ISM Mfg/JOLTS, Fri Jan 8 Dec NFP. Late-Jan FOMC hike odds elevated.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-01T21:29:05Z",
-      "pulse": "Cash closed for New Year's Day; NQ reopens Sun 6 PM ET with Iran escalation risk (Trump weighing renewed strikes, BTC <$48K on strike reports) the main driver, partly offset by thin holiday liquidity and no confirmed action yet.",
-      "bias": "risk-off — renewed Iran strike headlines keep an oil/geopolitical premium into Globex reopen, plus new copper/Canada auto tariffs and AI-pause talk on Mag7",
-      "items": [
-        "@DeItaone (~12:57 PM ET): Trump weighs resuming major combat ops vs Iran, meets natsec team Fri; UK pulls Iran staff (~1:08 PM) — Bearish NQ",
-        "@DeItaone (~3:42 PM ET): Trump told Qatar emir Iran 'needs to be punished' (Axios) despite emir urging de-escalation — Bearish NQ",
-        "@WatcherGuru (~4:23 PM ET): BTC falls under $48K on reports Trump expected to launch new wave of major Iran strikes, $100M+ longs liquidated — Bearish NQ",
-        "X News (~4:16 PM ET): Trump 15% Sec. 232 tariff on refined copper effective Jan 1 (30% in 2028); Canada auto tariffs to 35% (~1:30 PM, @zerohedge) — Bearish NQ",
-        "@DeItaone (~12:43 PM ET): Incoming Speaker Jeffries calls for pause in advanced AI development — $NVDA $MSFT $GOOGL $META headline risk — Mixed NQ"
-      ],
-      "trump": "Told Qatar's emir Iran 'needs to be punished' (Axios); weighing renewed major combat ops vs Iran after Eisenkot call, natsec meeting Fri. NYE: 'nothing imminent.' 15% refined copper tariff live today; Canada auto tariffs raised to 35%.",
-      "watch": "Sun Jan 3 6 PM ET Globex reopen (gap risk on Iran/oil). Sat Jan 3 Tehran regional security meeting. Mon Jan 4 cash open + S&P Global Mfg PMI final. Tue ISM Mfg/JOLTS. Tue Jan 5 RPM BMO, Wed Jan 6 STZ AMC, Thu Jan 7 SNX BMO; CES next week (NVDA Nemotron). Fri Jan 8 Dec NFP 8:30 AM ET.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-02T01:10:14Z",
-      "pulse": "US and Israel confirmed major strikes on Iran late Jan 1 with cash and futures closed for New Year; NQ and ES face gap risk on Sunday 6 PM ET Globex reopen amid oil premium and hawkish FOMC path.",
-      "bias": "risk-off — confirmed Iran strikes elevate geopolitical and oil risk into Sunday reopen, compounding year-end ~1% losses on elevated yields and AI doubts",
-      "items": [
-        "@realDonaldTrump (~6:23 PM ET): Confirmed large-scale US missile, aerial, and drone strikes on Iran; threatens to obliterate energy infrastructure if Iran attacks regional energy facilities",
-        "@JonWSPCapital (~7:54 PM ET): US + Israel strike Iran again; prior strikes saw NQ gap ~1% lower Sunday open — watch crude Sunday 5 PM CT",
-        "@alphaware_xyz (~7:33 PM ET): WTI weekend prices jumped 8.61%, Nasdaq futures -1.09%, BTC toward $47k as US/Israel resumed strikes and Trump confirmed",
-        "@5280Theta (~7:41 PM ET): Since futures closed, BTC -5.5% to ~$46.6k, ETH -4.1%; Thursday NQ futures -1.3% with crude +5.6% before strikes",
-        "@labubu_trader (~7:35 PM ET): Oil market view — if Iran massively retaliates and hits export terminals then long oil, else long NQ, gold, and bonds"
-      ],
-      "trump": "This evening the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack. If Iran attacks regional energy, their energy and infrastructure will be simultaneously obliterated. Iran will never have a nuclear weapon.",
-      "watch": "Sunday Jan 3 ~6 PM ET Globex reopen for gap risk on oil response and any Iran retaliation; Monday Jan 4 cash open into thin post-holiday tape watching oil/yields, then ISM Mfg and Dec NFP later in week; late-Jan FOMC hike odds remain elevated.",
-      "forSite": []
-    },
-    {
-      "at": "2027-01-02T01:30:04Z",
-      "pulse": "NQ closed for New Year's Day but faces a hard gap-down risk into Sunday's 6 PM ET Globex reopen after the US and Israel launched major strikes on Iran and Iran fired back at Israel and US bases; only offset is no cash session until Mon and Saudi calls for de-escalation.",
-      "bias": "risk-off — confirmed US/Israel strikes on Iran (IRGC, leadership targeted) plus Iranian missile waves at Israel/Gulf bases = oil/CL spike and yield/vol risk into the Globex reopen; BTC already -~3% (<$47K) as the live risk proxy",
-      "items": [
-        "@realDonaldTrump (~6:23 PM ET): Statement: 'This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack' — Bearish NQ (oil/CL bid, risk-off gap)",
-        "@zerohedge (~6:36 PM ET): Iran launches attacks on US bases in region (Nour News); IDF flags missiles from Iran toward Israel — Bearish NQ",
-        "@DeItaone (~7:29 PM ET): Iran's Supreme Leader among those targeted, fate unknown; NYT says strikes targeted leaders incl. Ghalibaf — Bearish NQ (escalation tail)",
-        "@DeItaone (~7:37 PM ET): Hegseth confirms precision missile/air/drone strikes on IRGC; US military says ops ongoing; IRGC vows 'crushing response' (~7:51 PM) — Bearish NQ",
-        "@WatcherGuru (~7:17 PM ET): Bitcoin falls under $47,000, $350M crypto liquidated in 3h as US/Israel-Iran war resumes — Bearish NQ (weekend risk proxy)"
-      ],
-      "trump": "Trump (~6:23 PM ET statement) confirmed the US 'struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been' seen; zerohedge headline quotes him: 'This cancer must be eradicated.' He holds a Mar-a-Lago press conference on Iran Sat Jan 2, 9 AM ET with Hegseth and Ratcliffe. Also: 35% tariff on Canadian autos (NYE) and 15% refined-copper tariff live since 12:01 AM ET today.",
-      "watch": "Sat Jan 2 9 AM ET: Trump/Hegseth Iran presser. Weekend: Iran retaliation (Gulf bases, Hormuz/tankers, Dubai blasts), Supreme Leader status, BTC as risk gauge. Sun Jan 3 ~6 PM ET: Globex reopen — CL/Brent gap up, NQ/ES gap-down risk, VIX. Mon Jan 4: cash open 9:30 AM, S&P Global Mfg PMI final 9:45 AM. Tue Jan 5: ISM Mfg 10 AM, RPM BMO. Wed Jan 6: STZ AMC; IRGC Tehran drills Jan 6-9. Thu Jan 7: SNX BMO. Fri Jan 8: Dec NFP 8:30 AM ET.",
-      "forSite": []
-    }
-  ]
+  "trump": "This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. If Iran attacks regional energy facilities, their energy and infrastructure will be simultaneously obliterated. Iran will never have a nuclear weapon.",
+  "watch": "Sunday Jan 3 ~6 PM ET Globex reopen for CL/Brent gap-up and NQ/ES gap-down risk on oil response and any Iran retaliation; Monday Jan 4 cash open 9:30 AM ET into thin post-holiday tape watching oil/yields, S&P Global Mfg PMI final; later ISM Mfg, Dec NFP Fri Jan 8; late-Jan FOMC hike odds remain elevated.",
+  "forSite": []
 }
