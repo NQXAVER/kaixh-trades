@@ -1,17 +1,17 @@
 {
   "date": "2027-01-02",
-  "at": "2027-01-02T12:35:13Z",
-  "pulse": "Weekend tape is risk-off for NQ: renewed US-Israeli strikes on Iran, a Hormuz shipping halt and IRGC tanker/refinery threats have weekend crude perps up ~7% and Nasdaq-100 indicatives ~1-2% lower; the only offset is markets stay shut until Sunday's 6 PM ET Globex reopen.",
-  "bias": "risk-off — Hormuz halt, Iran ban on Gulf tanker docking and threats to regional refineries push CL/Brent sharply higher and inflation/yield fears, setting up an NQ gap-down at Sunday's open.",
+  "at": "2027-01-02T14:36:12Z",
+  "pulse": "NQ set up risk-off into Sunday's 6 PM ET Globex reopen: Iran says Hormuz is closed and Kpler puts flows near zero, pushing oil/inflation risk, while Trump's presser vows no letup; the only offset is Tesla's Q4 delivery beat and no cash session until Sunday night.",
+  "bias": "risk-off — Hormuz shutdown plus Iranian threats to Gulf refineries point to a CL spike and higher yields, with Trump saying the US is 'not dropping any war' and sanctions will last, so expect an NQ gap-down at the reopen.",
   "items": [
-    "@DeItaone (~7:04 AM ET): Hormuz shipping appears halted as US suspends security support for commercial transits after renewed US-Israeli strikes — Bearish NQ",
-    "X News (~6:10 AM ET): IRGC bans oil tankers from docking at Persian Gulf/Gulf of Oman terminals from 5 PM Tehran time; Qatar suspends Ras Laffan and Mesaieed ports — Bearish NQ",
-    "@DeItaone (~7:33 AM ET): IRGC threatens to strike regional refineries and petrochemical facilities; Saudi civil defense warns of danger in oil-rich Eastern Region (~7:27 AM) — Bearish NQ",
-    "@FirstSquawk (~7:21 AM ET): Tanker hit by two projectiles 44nm NW of Mina Al Fahal, Oman (UKMTO); Israel halts gas exports to Egypt (~7:30 AM, WSJ) — Bearish NQ",
-    "@InstantNews73 (~10:44 PM ET Fri): Weekend perps since Thursday close: WTI ~$86.1 (+6.8%), Brent ~$95.1 (+5.5%), BTC lower; S&P closed 2026 at 7,265.61 (+6.1% YTD) — Bearish NQ"
+    "@WatcherGuru (~8:40 AM ET): Iran says the Strait of Hormuz is now closed; ~9:30 AM: shipping traffic has almost completely halted — Bearish NQ",
+    "@DeItaone (~9:18 AM ET): Kpler says oil flows through Hormuz are 'probably close to zero' — Bearish NQ",
+    "@WatcherGuru (~9:00 AM ET): Iran warns it will strike energy infrastructure across the Middle East, 'a response is on the way' — Bearish NQ",
+    "@DeItaone (~9:31-9:34 AM ET): Trump presser: strikes severely damaged Iran's weapons base, US 'not dropping any war', sanctions 'will last a long time' — Bearish NQ",
+    "@FirstSquawk (~9:04 AM ET): TSLA Q4 deliveries 511,037 vs 479,348 est; FY 1,835,718 vs 1,796,224 est — Bullish NQ"
   ],
-  "trump": "Announced major missile, aerial and drone strikes on Iran and demanded full eradication of the IRGC, calling it a 'cancer'; separately raised tariffs on Canadian cars to 35% (X News ~7:13 AM ET), Carney called it unjustified.",
-  "watch": "Weekend: Iran retaliation on Gulf refineries/tankers, Hormuz status, Hezbollah stance, Macron defence council Sun; Sun Jan 3 ~6 PM ET Globex reopen (CL/Brent gap-up, NQ/ES gap-down risk); Mon Jan 4 9:30 AM ET cash open, S&P Global Mfg PMI final 9:45 AM; ISM Mfg later in week; RPM BMO Tue Jan 5, STZ AMC Wed Jan 6, SNX BMO Thu Jan 7; Dec NFP Fri Jan 8 8:30 AM ET.",
+  "trump": "Florida press conference on Iran (~9:25 AM ET): said latest strikes dwarfed the Feb 2026 attacks and 'severely damaged' Iran's weapons stockpiles, called Iran's retaliation 'less than half' of a year ago, said the US is 'not dropping any war' and economic sanctions 'will last a long time'. Separately Rep. Ro Khanna says impeachment articles will be filed Jan 3.",
+  "watch": "Iran retaliation on Gulf energy sites / Hormuz headlines all weekend; impeachment articles Sun Jan 3; CME Globex reopen Sun 6:00 PM ET (CL/NQ gap); RPM Tue Jan 5 BMO, STZ Wed Jan 6 AMC, SNX Thu Jan 7 BMO; CES in Las Vegas next week (NVDA).",
   "forSite": [],
   "reports": [
     {
@@ -27,6 +27,21 @@
       ],
       "trump": "Announced major missile, aerial and drone strikes on Iran and demanded full eradication of the IRGC, calling it a 'cancer'; separately raised tariffs on Canadian cars to 35% (X News ~7:13 AM ET), Carney called it unjustified.",
       "watch": "Weekend: Iran retaliation on Gulf refineries/tankers, Hormuz status, Hezbollah stance, Macron defence council Sun; Sun Jan 3 ~6 PM ET Globex reopen (CL/Brent gap-up, NQ/ES gap-down risk); Mon Jan 4 9:30 AM ET cash open, S&P Global Mfg PMI final 9:45 AM; ISM Mfg later in week; RPM BMO Tue Jan 5, STZ AMC Wed Jan 6, SNX BMO Thu Jan 7; Dec NFP Fri Jan 8 8:30 AM ET.",
+      "forSite": []
+    },
+    {
+      "at": "2027-01-02T14:36:12Z",
+      "pulse": "NQ set up risk-off into Sunday's 6 PM ET Globex reopen: Iran says Hormuz is closed and Kpler puts flows near zero, pushing oil/inflation risk, while Trump's presser vows no letup; the only offset is Tesla's Q4 delivery beat and no cash session until Sunday night.",
+      "bias": "risk-off — Hormuz shutdown plus Iranian threats to Gulf refineries point to a CL spike and higher yields, with Trump saying the US is 'not dropping any war' and sanctions will last, so expect an NQ gap-down at the reopen.",
+      "items": [
+        "@WatcherGuru (~8:40 AM ET): Iran says the Strait of Hormuz is now closed; ~9:30 AM: shipping traffic has almost completely halted — Bearish NQ",
+        "@DeItaone (~9:18 AM ET): Kpler says oil flows through Hormuz are 'probably close to zero' — Bearish NQ",
+        "@WatcherGuru (~9:00 AM ET): Iran warns it will strike energy infrastructure across the Middle East, 'a response is on the way' — Bearish NQ",
+        "@DeItaone (~9:31-9:34 AM ET): Trump presser: strikes severely damaged Iran's weapons base, US 'not dropping any war', sanctions 'will last a long time' — Bearish NQ",
+        "@FirstSquawk (~9:04 AM ET): TSLA Q4 deliveries 511,037 vs 479,348 est; FY 1,835,718 vs 1,796,224 est — Bullish NQ"
+      ],
+      "trump": "Florida press conference on Iran (~9:25 AM ET): said latest strikes dwarfed the Feb 2026 attacks and 'severely damaged' Iran's weapons stockpiles, called Iran's retaliation 'less than half' of a year ago, said the US is 'not dropping any war' and economic sanctions 'will last a long time'. Separately Rep. Ro Khanna says impeachment articles will be filed Jan 3.",
+      "watch": "Iran retaliation on Gulf energy sites / Hormuz headlines all weekend; impeachment articles Sun Jan 3; CME Globex reopen Sun 6:00 PM ET (CL/NQ gap); RPM Tue Jan 5 BMO, STZ Wed Jan 6 AMC, SNX Thu Jan 7 BMO; CES in Las Vegas next week (NVDA).",
       "forSite": []
     }
   ]
